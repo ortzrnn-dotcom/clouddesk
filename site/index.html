@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>clouddesk — dashboard meja emas</title>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<div class="viz-root">
+  <header class="atas">
+    <div>
+      <h1>clouddesk</h1>
+      <p class="sub">Data meja emas yang diperbarui otomatis di cloud (GitHub Actions)</p>
+    </div>
+    <div id="status" class="status" aria-live="polite"></div>
+  </header>
+
+  <nav class="tab" id="tab" role="tablist"></nav>
+
+  <main id="isi"></main>
+
+  <footer class="bawah">
+    Semua jam ditampilkan dalam WIB. Data mentah: <code>site/data/*.json</code> di repo.
+    Bukan saran investasi.
+  </footer>
+</div>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="app.js?v=2"></script>
+</body>
+</html>
