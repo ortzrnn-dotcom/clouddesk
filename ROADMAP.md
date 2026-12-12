@@ -1,0 +1,42 @@
+# clouddesk — rencana 7 hari (13–19 Des 2026)
+
+Tujuan: semua pipeline data yang bisa jalan tanpa Mac pindah ke server cloud gratis
+(GitHub Actions), dengan satu dashboard (GitHub Pages) yang diperbarui otomatis.
+
+## Server
+
+| Peran | Layanan | Biaya |
+|---|---|---|
+| Penjadwal + mesin olah data | GitHub Actions (cron, Ubuntu, Python 3.11) | gratis (repo publik: tanpa batas menit; privat: 2.000 menit/bln) |
+| Hosting dashboard | GitHub Pages (folder `site/`) | gratis untuk repo publik |
+| Penyimpanan data besar (cot_long.csv 25 MB) | Actions cache, bukan commit | gratis (batas 10 GB) |
+| Rahasia (FRED key, dll.) | GitHub Secrets | gratis |
+
+Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
+
+## Jadwal
+
+| Hari | Tanggal | Pekerjaan | Status |
+|---|---|---|---|
+| 1 | Min 13 Des | Kerangka repo, workflow, dashboard, **cotdesk** | ✅ kerangka siap lokal |
+| 2 | Sen 14 Des | Buat repo GitHub + push, aktifkan Pages; uji run pertama di cloud | ⏳ butuh akun GitHub kamu |
+| 3 | Sel 15 Des | **macrodesk**: kurva Treasury T+0, breakeven, NY Fed, ZQ/policy_now | ⏳ |
+| 4 | Rab 16 Des | **econ** (FRED via Secrets, BLS, H.15) + kalender rilis 7 hari | ⏳ |
+| 5 | Kam 17 Des | **fomcdesk** (cek perubahan pernyataan/notulen) + recap harga dari Yahoo | ⏳ |
+| 6 | Jum 18 Des | Dashboard lengkap: tab per divisi, grafik, tanda "data basi", notifikasi gagal | ⏳ |
+| 7 | Sab 19 Des | Audit: bandingkan angka cloud vs lokal; matikan launchd yang sudah pindah | ⏳ |
+
+## Yang TIDAK pindah ke cloud (tetap di Mac)
+
+| Pipeline | Alasan |
+|---|---|
+| MT5 / pembukuan Clara | butuh terminal MT5 (Wine) + data akun privat — jangan pernah ke repo publik |
+| TradingView (CDP, gambar, ekspor) | butuh aplikasi TradingView Desktop |
+| geodesk (papan risiko) | isinya ditulis agent AI — di cloud perlu API berbayar |
+| berita sesipasar (investing.com) | situs memblok IP server; diuji hari 5, kalau gagal tetap lokal |
+
+## Jadwal cron (UTC → WIB)
+
+| Workflow | Cron UTC | WIB | Alasan |
+|---|---|---|---|
+| cotdesk | `30 1 * * *` | 08.30 tiap hari | cek rilis baru; CFTC kadang geser rilis ke Senin |
