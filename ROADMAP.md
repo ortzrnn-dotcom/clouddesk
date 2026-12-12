@@ -18,9 +18,9 @@ Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
 
 | Hari | Tanggal | Pekerjaan | Status |
 |---|---|---|---|
-| 1 | Min 13 Des | Kerangka repo, workflow, dashboard, **cotdesk** | ✅ kerangka siap lokal |
-| 2 | Sen 14 Des | Buat repo GitHub + push, aktifkan Pages; uji run pertama di cloud | ⏳ butuh akun GitHub kamu |
-| 3 | Sel 15 Des | **macrodesk**: kurva Treasury T+0, breakeven, NY Fed, ZQ/policy_now | ⏳ |
+| 1 | Min 13 Des | Kerangka repo, workflow, dashboard, **cotdesk** | ✅ selesai |
+| 2 | Sen 14 Des | Buat repo GitHub + push, aktifkan Pages; uji run pertama di cloud | ✅ selesai 13 Des (repo publik, Pages aktif) |
+| 3 | Sel 15 Des | **macrodesk**: kurva Treasury T+0, breakeven, NY Fed, ZQ/policy_now | ✅ maju ke 13 Des; Yahoo tidak diblokir dari IP Actions |
 | 4 | Rab 16 Des | **econ** (FRED via Secrets, BLS, H.15) + kalender rilis 7 hari | ⏳ |
 | 5 | Kam 17 Des | **fomcdesk** (cek perubahan pernyataan/notulen) + recap harga dari Yahoo | ⏳ |
 | 6 | Jum 18 Des | Dashboard lengkap: tab per divisi, grafik, tanda "data basi", notifikasi gagal | ⏳ |
@@ -40,3 +40,5 @@ Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
 | Workflow | Cron UTC | WIB | Alasan |
 |---|---|---|---|
 | cotdesk | `30 1 * * *` | 08.30 tiap hari | cek rilis baru; CFTC kadang geser rilis ke Senin |
+| macrodesk | `0 23 * * 1-5` | 06.00 Sel–Sab | kurva Treasury T+0 terbit ±15.30 ET |
+| macrodesk | `30 14 * * 1-5` | 21.30 Sen–Jum | futures setelah rilis data 08.30 ET |
