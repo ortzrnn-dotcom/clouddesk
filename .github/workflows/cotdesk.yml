@@ -1,0 +1,74 @@
+name: cotdesk
+
+# COT CFTC emas. Jalan tiap hari 08.30 WIB: cot.py hanya menarik ulang kalau ada
+# report_date baru (CFTC kadang geser rilis Jumat ke Senin saat libur AS).
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 01.30 UTC = 08.30 WIB
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        description: "Tarik ulang seluruh riwayat"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit      # satu penulis data pada satu waktu
+  cancel-in-progress: false
+
+jobs:
+  tarik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      berubah: ${{ steps.commit.outputs.berubah }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # cot_long.csv (±25 MB) disimpan di cache, bukan di-commit.
+      - name: Ambil riwayat dari cache
+        uses: actions/cache/restore@v4
+        with:
+          path: pipelines/cotdesk/data
+          key: cot-${{ github.run_id }}
+          restore-keys: cot-
+
+      - name: Jalankan cot.py
+        working-directory: pipelines/cotdesk
+        run: |
+          if [ "${{ inputs.rebuild }}" = "true" ]; then
+            python cot.py --no-color --rebuild
+          else
+            python cot.py --no-color
+          fi
+
+      - name: Simpan riwayat ke cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: pipelines/cotdesk/data
+          key: cot-${{ github.run_id }}
+
+      - name: Ringkas untuk dashboard
+        run: python pipelines/cotdesk/ringkas.py
+
+      - name: Commit data
+        id: commit
+        run: |
+          bash alat/commit_data.sh "cotdesk: data $(date -u +%F)" site/data/cot.json
+
+  terbit:
+    needs: tarik
+    if: needs.tarik.outputs.berubah == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
