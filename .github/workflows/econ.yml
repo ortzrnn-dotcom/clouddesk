@@ -1,0 +1,63 @@
+name: econ
+
+# BLS (CPI/PPI/kerja), FRED (PCE, ekspektasi, likuiditas), Fed RSS + H.15, DXY, kalender rilis.
+# Kunci FRED dari GitHub Secrets (FRED_API_KEY). Tanpa kunci: FRED dilewati, kalender pakai perkiraan.
+on:
+  schedule:
+    - cron: "45 13 * * 1-5"   # 20.45 WIB Sen-Jum: 15 menit setelah rilis 08.30 ET
+    - cron: "30 23 * * 1-5"   # 06.30 WIB Sel-Sab: FRED/H.15 harian sudah diperbarui
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  tarik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      berubah: ${{ steps.commit.outputs.berubah }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # _state.json (deteksi rilis baru), releases.log, cadangan fred.csv, kalender exact.
+      - name: Pulihkan data econ
+        uses: actions/cache/restore@v4
+        with:
+          path: pipelines/econ/data
+          key: econ-${{ github.run_id }}
+          restore-keys: econ-
+
+      - name: Tarik + ringkas
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python pipelines/econ/ringkas.py
+
+      - name: Simpan data econ
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: pipelines/econ/data
+          key: econ-${{ github.run_id }}
+
+      - name: Commit data
+        id: commit
+        run: |
+          bash alat/commit_data.sh "econ: data $(date -u +%FT%H%MZ)" site/data/econ.json
+
+  terbit:
+    needs: tarik
+    if: needs.tarik.outputs.berubah == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
