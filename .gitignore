@@ -1,0 +1,11 @@
+# data besar disimpan di cache Actions, bukan di repo
+pipelines/*/data/
+pipelines/*/export/
+pipelines/*/logs/
+*.tmp
+__pycache__/
+.DS_Store
+# jangan pernah commit rahasia atau data akun
+.env
+*.key
+mt5*/
