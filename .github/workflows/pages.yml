@@ -1,0 +1,37 @@
+name: pages
+
+# Terbitkan folder site/ ke GitHub Pages.
+# Dipanggil oleh workflow data setelah commit (push dari GITHUB_TOKEN tidak
+# memicu workflow lain, jadi tidak bisa mengandalkan trigger push saja).
+on:
+  push:
+    branches: [main]
+    paths: ["site/**"]
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main          # ambil commit data terbaru, bukan SHA pemicu
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
