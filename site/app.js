@@ -1,17 +1,11 @@
-// clouddesk — dashboard. Tiap panel membaca satu JSON di data/.
-// Menambah pipeline baru = tambah satu entri di PANEL dan satu fungsi render.
+// clouddesk — rangka dashboard + helper bersama + panel COT.
+// Daftar panel ada di panels.js; panel lain di panel-<id>.js (mendaftar ke RENDER).
 "use strict";
-
-const PANEL = [
-  { id: "cot",   nama: "Positioning (COT)", file: "data/cot.json", basiJam: 24 * 9, render: renderCot },
-  { id: "macro", nama: "Makro & bunga",     file: null, rencana: "Sel 15 Des" },
-  { id: "econ",  nama: "Data ekonomi",      file: null, rencana: "Rab 16 Des" },
-  { id: "fomc",  nama: "FOMC",              file: null, rencana: "Kam 17 Des" },
-];
 
 const fmt = new Intl.NumberFormat("id-ID");
 const f0 = (v) => (v == null ? "–" : fmt.format(Math.round(v)));
 const f1 = (v) => (v == null ? "–" : v.toLocaleString("id-ID", { minimumFractionDigits: 1, maximumFractionDigits: 1 }));
+const f2 = (v) => (v == null ? "–" : v.toLocaleString("id-ID", { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
 const sg = (v) => (v == null ? "–" : (v > 0 ? "+" : v < 0 ? "−" : "") + f0(Math.abs(v)));
 const el = (tag, attrs = {}, html = "") => {
   const e = document.createElement(tag);
@@ -134,10 +128,12 @@ function renderCot(isi, d) {
   g.append(cat);
   isi.append(g);
 }
+RENDER.cot = renderCot;
 
 // ------------------------------------------------------------ rangka
 
 async function muat() {
+  const PANEL = window.PANEL;
   const tab = document.getElementById("tab"), isi = document.getElementById("isi"), status = document.getElementById("status");
   const hasil = {};
   await Promise.all(PANEL.filter((p) => p.file).map(async (p) => {
@@ -154,7 +150,7 @@ async function muat() {
     isi.innerHTML = "";
     const p = PANEL.find((x) => x.id === id), h = hasil[id];
     if (!h || h.err) { isi.append(el("p", { class: "kosong" }, "Data belum tersedia. Workflow mungkin belum pernah jalan.")); return; }
-    p.render(isi, h.data);
+    RENDER[p.id](isi, h.data);
     history.replaceState(null, "", "#" + id);
   };
   for (const p of PANEL) {
@@ -165,4 +161,5 @@ async function muat() {
   const awal = location.hash.slice(1);
   buka(PANEL.some((p) => p.id === awal && p.file) ? awal : PANEL.find((p) => p.file).id);
 }
-muat();
+// Jalan setelah semua <script> (termasuk panel-*.js) selesai dimuat.
+document.addEventListener("DOMContentLoaded", muat);
