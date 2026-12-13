@@ -10,7 +10,7 @@ Tujuan: semua pipeline data yang bisa jalan tanpa Mac pindah ke server cloud gra
 | Penjadwal + mesin olah data | GitHub Actions (cron, Ubuntu, Python 3.11) | gratis (repo publik: tanpa batas menit; privat: 2.000 menit/bln) |
 | Hosting dashboard | GitHub Pages (folder `site/`) | gratis untuk repo publik |
 | Penyimpanan data besar (cot_long.csv 25 MB) | Actions cache, bukan commit | gratis (batas 10 GB) |
-| Rahasia (FRED key, dll.) | GitHub Secrets | gratis |
+| Rahasia (FRED key, dll.) | GitHub Secrets | gratis (opsional untuk FRED: tanpa kunci, seri ditarik dari CSV publik) |
 
 Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
 
@@ -21,7 +21,7 @@ Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
 | 1 | Min 13 Des | Kerangka repo, workflow, dashboard, **cotdesk** | ✅ selesai |
 | 2 | Sen 14 Des | Buat repo GitHub + push, aktifkan Pages; uji run pertama di cloud | ✅ selesai 13 Des (repo publik, Pages aktif) |
 | 3 | Sel 15 Des | **macrodesk**: kurva Treasury T+0, breakeven, NY Fed, ZQ/policy_now | ✅ maju ke 13 Des; Yahoo tidak diblokir dari IP Actions |
-| 4 | Rab 16 Des | **econ** (FRED via Secrets, BLS, H.15) + kalender rilis 7 hari | ⏳ |
+| 4 | Rab 16 Des | **econ** (FRED via Secrets, BLS, H.15) + kalender rilis 7 hari | ✅ maju ke 13 Des; FRED lewat CSV publik selama Secret belum ada |
 | 5 | Kam 17 Des | **fomcdesk** (cek perubahan pernyataan/notulen) + recap harga dari Yahoo | ⏳ |
 | 6 | Jum 18 Des | Dashboard lengkap: tab per divisi, grafik, tanda "data basi", notifikasi gagal | ⏳ |
 | 7 | Sab 19 Des | Audit: bandingkan angka cloud vs lokal; matikan launchd yang sudah pindah | ⏳ |
@@ -42,3 +42,5 @@ Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
 | cotdesk | `30 1 * * *` | 08.30 tiap hari | cek rilis baru; CFTC kadang geser rilis ke Senin |
 | macrodesk | `0 23 * * 1-5` | 06.00 Sel–Sab | kurva Treasury T+0 terbit ±15.30 ET |
 | macrodesk | `30 14 * * 1-5` | 21.30 Sen–Jum | futures setelah rilis data 08.30 ET |
+| econ | `45 13 * * 1-5` | 20.45 Sen–Jum | setelah rilis data 08.30 ET |
+| econ | `30 23 * * 1-5` | 06.30 Sel–Sab | FRED/H.15 sore ET sudah terbit |
