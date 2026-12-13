@@ -50,3 +50,4 @@ Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
 | harga | `15 22 * * 1-5` | 05.15 Sel–Sab | setelah penutupan New York 17.00 ET |
 | harga | `0 9 * * 1-5` | 16.00 Sen–Jum | potret sesi Asia–London |
 | jaga | `0 2 * * *` | 09.00 tiap hari | + otomatis setelah tiap workflow data selesai |
+| wef | `0 23 * * *` + `0 11 * * *` | 06.00 + 18.00 tiap hari | ditambah 13 Des: judul WEF lewat Google News RSS |
