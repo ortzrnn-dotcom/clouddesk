@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-13T19:31:30Z",
+ "dibuat_utc": "2026-12-13T22:27:29Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 204,
- "jumlah_24j": 28,
+ "jumlah": 210,
+ "jumlah_24j": 31,
  "kategori": [
   {
    "nama": "Perang",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 38
+   "n": 40
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,56 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 43
+   "n": 45
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 41
+   "n": 43
   },
   {
    "nama": "Partai & Kongres",
-   "n": 57
+   "n": 59
   },
   {
    "nama": "Lainnya",
-   "n": 37
+   "n": 38
   }
  ],
  "artikel": [
+  {
+   "judul": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
+   "ringkas": "Lee Majors, the action star who captivated television audiences in “The Six Million Dollar Man” and “The Fall Guy,” died Saturday at the age of 87, The Associated Press reported, citing a statement from his wife.",
+   "link": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302",
+   "terbit_utc": "2026-12-13T22:15:01Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/obituaries"
+  },
+  {
+   "judul": "Trump set to meet with new Israeli PM Gadi Eisenkot",
+   "ringkas": "New Israeli Prime Minister Gadi Eisenkot is expected to meet with President Donald Trump at Mar-a-Lago next week, a senior White House official told NBC News.",
+   "link": "https://www.nbcnews.com/politics/trump-administration/trump-set-meet-new-israeli-pm-gadi-eisenkot-rcna614366",
+   "terbit_utc": "2026-12-13T21:37:56Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
   {
    "judul": "Thom Tillis: President Trump ‘made a bad bet early’ with Putin",
    "ringkas": "",
@@ -64,6 +98,22 @@
    "kategori": [
     "Perang",
     "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Thom Tillis says JD Vance can’t ‘recreate that magic’ of ‘what President Trump did’",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTE02RkN2cmFadWpnOXJSNF9YLTVwUWdtcjNPUF9paVk1cXFlb2FlSDJSbjRtNnNqMHBJR1EwanFabVFFeW1nZ0FOZWNiVW16U2JCRWxCWjlrTzZQRTdEbjVHNVpja2Q0QzJrRGNWR1ctOFp6b3VtNWFCOUdFUmVLWjRZSXFwaEhmMjBpQl9OS3BqdThvTzVSWF9pZkNnV2hBT01KV19DeTNuWlFMU2djLVFFclU5c3h5VTlPc2tsMGZvaGR4ZVo0RERkV3VtSWloaFpr?oc=5",
+   "terbit_utc": "2026-12-13T17:34:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -321,7 +371,7 @@
    "judul": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5",
-   "terbit_utc": "2026-12-13T07:51:41Z",
+   "terbit_utc": "2026-12-13T07:51:00Z",
    "feed": [
     "Google News"
    ],
@@ -1456,6 +1506,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/national-security"
+  },
+  {
+   "judul": "Unemployment insurance websites down in several states after suspected cyberattack",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObk5rcDl2TXVzYXBXS21LVVc1dU1xeTdsbVdYanVLdDlRSC10dllBVDhEbTFVay00eFFDWWRldTVsSVdwUkc2YkRfajZhc19uNklucUNpMlluWUlwQm9mang4THRjNUJtelAxV1hUdGRKenF1SGpnclEwdm1FLVM5QWxJT0V3bldhLTNscVF6UmN2dlJkMV9PZms5bG1uU25aU25fMHd1NkpsVElicjR4WFZsaGNwZXdSOGlMbHBvVXo5YkY3?oc=5",
+   "terbit_utc": "2026-12-10T15:29:19Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Mangione to face state murder trial after judge rejects double jeopardy argument",
@@ -2812,6 +2877,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Will AOC make a bid for Schumer's Senate seat?",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGZkSVcwbF83T01PZjhBX1RydlRuZHRhTUtxWE83cWgtblhaMkliNm9FVVZ2STVZUTlqd0ZmbmdGeFQxQ2dNZjUyUTljVzBEb2JUXzRFcW9KS19wUzlwejdmeXdvWHA4d2NEbDlqdjlGX1RSeDNvclhvNnhBbktPaTJjTU5wVGVJTlRNRGVmdjVvc24xNGlzWmstYw?oc=5",
+   "terbit_utc": "2026-12-07T13:18:02Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
    "ringkas": "Elon Musk’s two trillion-dollar companies, SpaceX and Tesla, have terminated merger talks after not being able to settle on a valuation for the resulting firm, Tesla said in a Securities and Exchange Commission filing Monday.",
    "link": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
@@ -3208,6 +3288,21 @@
    "pertama_dilihat_utc": "2026-12-04T08:00:00Z",
    "kategori": [
     "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "The U.S. job market is terrible. But don’t panic — yet.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZTZxcE5JamhQTkMzdlQ1X0ZuZjQ4N1NFMW16N0dvbU9wSllJa2U5bHNpanQtVG92V1FLOWtDMEUtUmpoZXNYenFjVGJtejBhVU0yVGVFRDUxdHYteENMeGh6MHFtUW5Ec0VhOUhRYnNsZ0ZtN2VmVGZWejRxQm96WlNVR1Fib0poU3c?oc=5",
+   "terbit_utc": "2026-12-04T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
+   "kategori": [
+    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
