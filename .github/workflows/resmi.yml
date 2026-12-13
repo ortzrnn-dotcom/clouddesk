@@ -1,0 +1,44 @@
+name: resmi
+
+# Rilis resmi The Fed (federalreserve.gov/feeds) dan White House (whitehouse.gov RSS): judul, ringkasan, tautan.
+on:
+  schedule:
+    - cron: "35 */2 * * *"   # tiap 2 jam (xx.35 UTC): feed Fed/WH hanya memuat 15-30 item terakhir
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  tarik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      berubah: ${{ steps.commit.outputs.berubah }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Tarik + ringkas
+        run: python pipelines/resmi/ringkas.py
+
+      - name: Commit data
+        id: commit
+        run: |
+          bash alat/commit_data.sh "resmi: data $(date -u +%FT%H%MZ)" site/data/fed.json site/data/wh.json
+
+  terbit:
+    needs: tarik
+    if: needs.tarik.outputs.berubah == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
