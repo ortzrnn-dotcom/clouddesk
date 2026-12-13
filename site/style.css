@@ -134,3 +134,13 @@ code { font-size: 0.86rem; }
 .peta-grid figcaption { display: flex; justify-content: space-between; gap: .5rem; align-items: baseline; margin: 0 0 .4rem; }
 .peta-grid figcaption a { color: var(--text-secondary); white-space: nowrap; font-size: .86rem; }
 td a, p a { overflow-wrap: anywhere; }
+/* Daftar berita/rilis: kartu berkolom, jumlah kolom ikut lebar layar */
+.saring { display: flex; gap: .4rem; flex-wrap: wrap; margin: 0 0 .6rem; }
+.saring .pil { cursor: pointer; font: inherit; font-size: .86rem; }
+.daftar-berita { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 28rem), 1fr)); gap: .7rem; margin-top: .4rem; }
+.berita { background: var(--surface-2); border-radius: 6px; padding: .7rem .85rem; min-width: 0; }
+.berita .waktu { color: var(--text-secondary); font-size: .86rem; margin-bottom: .2rem; }
+.berita a { color: var(--text-primary); font-weight: 600; text-decoration-color: var(--text-secondary); }
+.berita p { margin: .35rem 0 0; color: var(--text-secondary); }
+.berita .label { margin-top: .4rem; color: var(--text-secondary); font-size: .86rem; }
+.berita .label b { color: var(--text-primary); font-weight: 500; }
