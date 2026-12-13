@@ -1,0 +1,44 @@
+name: jaga
+
+# Penjaga: setelah tiap workflow data selesai, dan sekali sehari, cek run gagal / data basi /
+# sumber yang gagal. Buka atau tutup issue berlabel "jaga" = notifikasi GitHub ke pemilik repo.
+on:
+  workflow_run:
+    workflows: [cotdesk, macrodesk, econ, fomc, harga]
+    types: [completed]
+  schedule:
+    - cron: "0 2 * * *"   # 09.00 WIB tiap hari: menangkap jadwal yang berhenti diam-diam (data basi)
+  workflow_dispatch:
+    inputs:
+      uji:
+        description: "Buka issue uji untuk mencoba notifikasi"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+  issues: write
+
+concurrency:
+  group: jaga
+  cancel-in-progress: false
+
+jobs:
+  jaga:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main          # data terbaru, termasuk commit dari run yang baru selesai
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Periksa pipeline
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          JAGA_UJI: ${{ inputs.uji }}
+        run: python alat/jaga.py
