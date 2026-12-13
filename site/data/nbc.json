@@ -1,0 +1,3092 @@
+{
+ "nama": "NBC News",
+ "dibuat_utc": "2026-12-13T14:09:33Z",
+ "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
+ "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
+ "jumlah": 192,
+ "jumlah_24j": 22,
+ "kategori": [
+  {
+   "nama": "Perang",
+   "n": 42
+  },
+  {
+   "nama": "Iran",
+   "n": 6
+  },
+  {
+   "nama": "Minyak",
+   "n": 7
+  },
+  {
+   "nama": "Emas",
+   "n": 0
+  },
+  {
+   "nama": "Ekonomi",
+   "n": 36
+  },
+  {
+   "nama": "Suku bunga",
+   "n": 12
+  },
+  {
+   "nama": "The Fed",
+   "n": 13
+  },
+  {
+   "nama": "Presiden AS",
+   "n": 40
+  },
+  {
+   "nama": "Pemerintahan & kebijakan",
+   "n": 38
+  },
+  {
+   "nama": "Partai & Kongres",
+   "n": 55
+  },
+  {
+   "nama": "Lainnya",
+   "n": 34
+  }
+ ],
+ "artikel": [
+  {
+   "judul": "Mamdani says Milwaukee mosque shooting raised a ‘sense of fear’ among Muslims: Full interview",
+   "ringkas": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city and calls out what he describes as the “normalization...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-says-milwaukee-mosque-shooting-raised-a-sense-of-fear-among-muslims-full-interview-275189317772",
+   "terbit_utc": "2026-12-13T14:00:10Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:00:10Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans",
+   "ringkas": "NBC News Chief Data Analyst Steve Kornacki joins Meet the Press to analyze NBC News’ latest Decision Desk poll and what voters have to say about the incoming Democratic-controlled Congress.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767",
+   "terbit_utc": "2026-12-13T14:00:07Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:00:07Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
+   "ringkas": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) discusses the outrage and fallout from the killing of Chinese chef Jacky Liang, saying he hasn’t seen evidence that the attack was driven by “hate...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682",
+   "terbit_utc": "2026-12-13T14:00:06Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:00:06Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Mamdani reacts to Alexandria Ocasio-Cortez’s Senate bid and its impact on the presidential race",
+   "ringkas": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) expresses enthusiasm for a “new direction” in the 2028 Democratic presidential primary after Rep. Alexandria Ocasio-Cortez (D-N.Y.) announced her bid...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-reacts-to-alexandria-ocasio-cortez-s-senate-bid-and-its-impact-on-the-presidential-race-275188805804",
+   "terbit_utc": "2026-12-13T14:00:05Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:00:05Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Poll: Americans split on top priorities for the next Congress after big Democratic wins",
+   "ringkas": "Americans want the new Congress to bring change and a greater willingness to compromise to Washington, but disagree on what policies matter most, according to a new national NBC News Decision Desk Poll powered by SurveyMonkey.",
+   "link": "https://www.nbcnews.com/politics/politics-news/poll-americans-split-top-priorities-congress-big-democratic-wins-rcna613281",
+   "terbit_utc": "2026-12-13T14:00:00Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:00:00Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "Poll: Who’s ahead in the 2028 Democratic presidential primary? It depends how you ask.",
+   "ringkas": "Former Vice President Kamala Harris is either the early front-runner for the 2028 Democratic presidential nomination, or one of a handful of possible contenders polling neck and neck in a wide-open primary.",
+   "link": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
+   "terbit_utc": "2026-12-13T14:00:00Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:00:00Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/2028-election"
+  },
+  {
+   "judul": "Serbia mourns victims of devastating blasts that killed 13 and injured 1,700",
+   "ringkas": "Serbia began three days of national mourning on Sunday after a series of massive blasts at an explosives factory killed at least 13 people and injured more than 1,700, a tragedy which has rattled the Balkan state.",
+   "link": "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291",
+   "terbit_utc": "2026-12-13T12:10:03Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T12:10:03Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/europe"
+  },
+  {
+   "judul": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5",
+   "terbit_utc": "2026-12-13T07:51:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T07:51:00Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
+   "ringkas": "A federal judge in Washington issued a ruling Saturday night keeping East Potomac Park and its golf courses open indefinitely — putting a damper on President Donald Trump’s plans to swiftly transform it into a championship-style golf...",
+   "link": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094",
+   "terbit_utc": "2026-12-13T05:09:58Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T05:09:58Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "Louisiana House District 6 General Election Runoff 2026 Live Results",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzJfQkFvamUzVEZHQnlLSGRoMTRJbGRzRkVjVUdJc3NpV1NDUWRKX3p6RnVldUVPaFZzN2ZBdC1ELVRfOElYc2JWdzQtVTVMcHNqQm5SSHNUQzR2d0N3SmxVY2RPOVltXzlTZ1lQRzdlbXEyM29LVHFqXzI0ZkpIMFM1Nm9MZmp5ZEFtcUxBVU1QUVJWcEdB?oc=5",
+   "terbit_utc": "2026-12-13T04:34:41Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T04:34:41Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Republicans win two House runoffs in Louisiana, NBC News projects",
+   "ringkas": "Republicans Gabe Firment and Blake Miguez are projected to win the Louisiana runoff elections for House seats in the 5th and 6th Congressional Districts, finalizing the balance of power in Congress.",
+   "link": "https://www.nbcnews.com/now/video/republicans-win-two-house-runoffs-in-louisiana-nbc-news-projects-275181637711",
+   "terbit_utc": "2026-12-13T04:16:18Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T04:16:18Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Republicans win two House runoffs in Louisiana",
+   "ringkas": "Republicans won a pair of House runoffs in Louisiana Saturday, NBC News projects, flipping a seat they redrew earlier this year in redistricting and staving off any potential upset after a disappointing midterm cycle.",
+   "link": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
+   "terbit_utc": "2026-12-13T02:53:32Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T02:53:32Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/2026-election"
+  },
+  {
+   "judul": "Social Security Administration cuts off some computer connections from states to protect from cyberattacks",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3hYY0NZRzZvM1FyMTQ1REdIdWFPS0NqUGdEWlVxeXB5Y3lyNnRSSkpmcWRTbVR1dWVrUWFkRkFmVUdBU2RXWjRfZUdDbTUtY2ZDRDk5ZFB5ZVM2WnVDak1rLXlHUnAzTVpMb0RPTXZXWUY3ZFlidWtENEs1ZUpzWjJ3c1Vjc0F4WjhBNm9ZN1ZfWFRoVmltNm5sWHVyWG1Jb0dTR3ZIWTZYUEJwZ3MybXBhMTRpeHBaMWs4bQ?oc=5",
+   "terbit_utc": "2026-12-13T02:09:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T02:09:00Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Family of slain Brooklyn chef arrives for funeral after joint effort by Trump and Mamdani",
+   "ringkas": "The family of Liang “Jacky” Jie Cai, who died after being beaten at a Brooklyn subway station, has arrived in New York City from China after President Donald Trump approved a request for their visas from Mayor Zohran Mamdani.",
+   "link": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263",
+   "terbit_utc": "2026-12-13T01:05:12Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T01:05:12Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/donald-trump"
+  },
+  {
+   "judul": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+   "ringkas": "Vice President JD Vance urged business leaders to do more to uplift working-class people during a G20 roundtable on Saturday, digging deeper into populist rhetoric he’s revived as speculation grows over a 2028 presidential bid.",
+   "link": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
+   "terbit_utc": "2026-12-13T00:18:46Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T00:18:46Z",
+   "kategori": [
+    "Ekonomi",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/jd-vance"
+  },
+  {
+   "judul": "Volunteer security guard hailed as hero after deadly mosque attack",
+   "ringkas": "A volunteer security guard is being hailed as a hero after he helped stop the gunman from Friday’s deadly shooting at a mosque in Milwaukee. NBC News’ Maggie Vespa reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708",
+   "terbit_utc": "2026-12-13T00:13:42Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T00:13:42Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Masked thieves burglarize LA mansions",
+   "ringkas": "In southern California, police are investigating back-to-back home burglaries at mansions in the Los Angeles area after masked thieves made off with thousands of dollars' worth of jewelry. NBC News' Dana Griffin reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/masked-thieves-burglarize-la-mansions-275176005833",
+   "terbit_utc": "2026-12-12T23:58:40Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T23:58:40Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Thousands march for chef who died after Brooklyn subway beating",
+   "ringkas": "Thousands marched in cities across the nation on Saturday to remember Jacky Liang, a 42-year-old chef who died after he was beaten at a Brooklyn subway station, and to call for safer public spaces. NBC News’ Valerie Castro reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832",
+   "terbit_utc": "2026-12-12T23:45:11Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T23:45:11Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+   "ringkas": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing evacuations, officials said. It was not immediately clear what...",
+   "link": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819",
+   "terbit_utc": "2026-12-12T23:38:58Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T23:38:58Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
+   "ringkas": "Thousands marched in cities across the nation on Saturday to remember Liang Jie Cai, a 42-year-old chef who died after he was beaten at a Brooklyn subway station, and to call for safer public spaces.",
+   "link": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+   "terbit_utc": "2026-12-12T17:37:38Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T17:37:38Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Belgian government collapses, Premier De Wever quits amid budget spat",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDFwczRMTmJzWURFdnRSRkRrXzVGcVVNT0JIb1hvX3luMTJqU3ZWdkNFbW1UdzFJSkxvT1M1ZG5adjJwVWhsNXVQN1dwNUNZNmRXUXp0R0hBaG9RdHhMRzFMY0w1alJjYURwN25tcTk4Zl94U2IzbFlpVjRsMnJyQUpNM3p2N3lhal9VTERRbzNjTm5YSGhMRXBPN0MyZWRiWTZTTA?oc=5",
+   "terbit_utc": "2026-12-12T15:14:02Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T15:14:02Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "A pause, not peace: Why Putin’s holiday ceasefire is unlikely to end the war in Ukraine",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdEJwbWR0SHgtREMxakQtTWF2eUhJLTkxVlBPNGRPYXI2bTMyYXI4b3FxU3JKa0Vvd09ORjdPYk91anRpcTBIVEJGc3NWaXp6VmhyVE1NSGxadkxGWmNPQlhScG1aR2N4VEVxOUFNZGV6em04c2doSU44VER0R0Vtamh1THIyNjV6cW5lRjdmbE96dGRtWS1BMFdoaG1JdWM0Vk1HWUZ5Qk5zbThicEJSSTVWN0Y?oc=5",
+   "terbit_utc": "2026-12-12T14:27:49Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T14:27:49Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Two runoffs in deep-red Louisiana districts cap off the 2026 elections",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnFVaXN6TXJfVS1OQkRZVFhucGdkcnJFNE9ISUpseXd1UTlsbXk0QTNvd0w3ZWY3cnEyREpORi1pNGxRTkptb0h1X2x4Vm9GNUNNNlRJTWxSakQtX28wUU1fazd2NFo1N045WWNZTzBUdmZUVmVfYnpBYU5qWDFqcktPUktsS3ozamJNRW1jLWQ2UXdzWWVHY1dXRmtqM0JfNWNJR2FjRGcwRkJGWEpwcThfZHJtQlhr?oc=5",
+   "terbit_utc": "2026-12-12T13:55:43Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T13:55:43Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Why some lawmakers are pushing for firing squad executions as an alternative to lethal injection",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdTQxMU8tXzRHclU2U2NubnFYRXBhS016WFhNR3ctSXJZTVJWVXBDc0VxM245eDBzZDBMMDlmVXBBMmQwQ2I1cWlXX1JaWHp3V0FpUmNLS01nOVl2TXBZa29VYmdyRVpxc21hOXVkZWZhdjN3andzRGNCZUY3UGhOc3pLNGMtY1BCZzJ0NV80LW10YmRzaEVlNGNRZ0RTbjl4Wll4em1mWUd0VFR3WjM4aVlDalhNaGtySHc?oc=5",
+   "terbit_utc": "2026-12-12T13:00:41Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T13:00:41Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Federal prosecutors seek life sentence for Luigi Mangione",
+   "ringkas": "Federal prosecutors are urging a judge to sentence Luigi Mangione to life in prison over the killing of UnitedHealthcare CEO Brian Thompson.",
+   "link": "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190",
+   "terbit_utc": "2026-12-12T11:38:17Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T11:38:17Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump’s immigration policies are leading to population decline and leaving jobs unfilled, industry leaders say",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjNQZ0hneS1DejRJMmFLdjlHb1M0ZWdlemZyaTlIdWFQTVY1TTRJc2E1NnJxa0Q3RGNpQmtuLVJuZ204am84SjNfeEU5SUZKSWtxRG9BVEJIeGVraUN6UGtWazlLU3VaRzktalM3TDdSQWNLQWpzV0N4U0JfQWNReTlLQ0htR0ZDMl82LU1FOGdaRmhGdVJMV0RYczdmRm9Sc3lBVXdfVFlCdzdQSFcwSzF2b0lvRVV1QXc?oc=5",
+   "terbit_utc": "2026-12-12T11:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T11:00:00Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "How Israel’s new PM plans to navigate an ideologically divided Cabinet",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2YwVy1NSnJ0dlZJYjlTYW95OV9FNHlZb1VFUno1RGtKdnhiVFlNU3pONHY5VHpVM3hicVg1a2JZV3ZLZTVWZDJseTI5SVh2aEVvSnZtdEJJaEFQaVQ2bVhidmFlUWxMeWFUSkVJZWczR1doSldOMWNRS1JxeVA3RXNOMmc1RGZxcWk0aDFfSUJXTkZSNnZiSXU4RGFSQXNXTGtXbTZPYloxNm8?oc=5",
+   "terbit_utc": "2026-12-12T10:53:13Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T10:53:13Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW1WejBHVmVBTU1RRjhvQ280MzhWMnlEXzZ3YlNBc3NlMm9GM0Jpc1g3MFlYSDZtWS02Vjg2WlpScVdKbkMwQ2pFSmRQcmNXdWZVdGVGRU5BZmpraFItdHJyeV81WnZnLUpPRW9mTUUxQVplTW9qSXg0NTVNc244SjBYdURDa0JGRlhiWg?oc=5",
+   "terbit_utc": "2026-12-12T10:15:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T10:15:00Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Man killed in Islamic center shooting was a volunteer at the mosque",
+   "ringkas": "MILWAUKEE — The man killed in an attack at a Milwaukee Islamic center Friday was a volunteer working security at the mosque, a local Muslim leader and the man’s aunt said.",
+   "link": "https://www.nbcnews.com/news/us-news/man-killed-islamic-center-shooting-was-volunteer-was-involved-communit-rcna614172",
+   "terbit_utc": "2026-12-12T05:53:05Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T05:53:05Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "‘Unusual’ cyber activity disrupts health insurance marketplaces in multiple states",
+   "ringkas": "A cybersecurity issue disrupted the health insurance marketplace websites across multiple states, leading to an outage that for some continued into a third day.",
+   "link": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+   "terbit_utc": "2026-12-12T03:33:12Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T03:33:12Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "tech/security"
+  },
+  {
+   "judul": "Senate passes funding bill to avoid government shutdown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWRlTVJZNFVjWTZ5WGUtNFNMdkUtbTZxNmZmUWFLLWlDNnBXME11OWZSd013ZTN2SWFpMFNReVl6S0FmTGF3YkFQV2tGdDJNXzhyUnZXVFRkdzNiNDNjWnZXZVN5VlppVUVNSzJDTnNWTFNfNFJITFprVnJqSHpkbDBZUTdzNFFZVkUwVWUyNVRSbGdsNC16M0tzVHZuUV9oTUNXNQ?oc=5",
+   "terbit_utc": "2026-12-12T02:20:41Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T02:20:41Z",
+   "kategori": [
+    "Ekonomi",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "What we know about the deadly Milwaukee Islamic Da’wa Center shooting",
+   "ringkas": "Local and federal authorities are investigating what is believed to be a targeted attack on the Muslim community in Milwaukee after a teenager opened fire outside of a mosque.",
+   "link": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164",
+   "terbit_utc": "2026-12-12T01:57:09Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T01:57:09Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Arizona bus driver accused of driving under the influence with kids on board",
+   "ringkas": "An Arizona school bus driver is accused of driving under the influence with children on board after police received reports of reckless driving. The arrest comes amid calls for alcohol detection technology on school buses. NBC News'...",
+   "link": "https://www.nbcnews.com/video/arizona-bus-driver-accused-of-driving-under-the-influence-with-kids-on-board-275150917602",
+   "terbit_utc": "2026-12-12T01:50:50Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T01:50:50Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "House passes farm bill that includes two-year delay to SNAP cuts",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzlTVXZJdkpkT1lBZnFJalZRbE1LdVNKOUhwUkZNcGV1OEdDTVJXbFlkY1NteTRWZ1l1eFlaU0F4OFd6QUFiYlRnNFRIQk1vNERnN0VzM1lYY3FTYllfWWdMbS1qT01ybFNzNU1xM3RFSUczWTZHU3RlaWxTUWNqajlYYWhVbzlOMnlUQnBPeXNZa0k4SFZQbEJlc2phaXZrUDFCSDAteVlDRGM?oc=5",
+   "terbit_utc": "2026-12-12T01:16:08Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T01:16:08Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5",
+   "terbit_utc": "2026-12-12T01:00:22Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T01:00:22Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Gunman kills one in targeted mosque attack",
+   "ringkas": "In Wisconsin, a terrifying attack on a Milwaukee mosque. Authorities say a 19-year-old man shot two people outside the Islamic Dawah Center, killing one of them. NBC News’ Maggie Vespa reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/gunman-kills-one-in-targeted-mosque-attack-275145797875",
+   "terbit_utc": "2026-12-12T00:40:42Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T00:40:42Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "President Trump works phones for holiday ceasefire in Ukraine",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUldYME1CWFhic0lEeHZ6bjFfdnYyRllraXNiVDhfOW1Zcmk3aFRFWUNBRGdWM3M1TWp3WGs2eVMydUpsTjZVRG02aWtqR3VQenh0cFNLdG5NZTRJZmg2cDQ4emw4VzhvRVNfVkFrZkFfbkZZbHpiS1JDNk9UektVZDB6dHI5a3JuSjZ6XzMwOXY1NXR4SW9HelRoaWpvQXh4YTB6b1lVVmVlYXhuUmxqdVh4U01tSGpF?oc=5",
+   "terbit_utc": "2026-12-12T00:34:10Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T00:34:10Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "China shows new military tech at Zhuhai Airshow",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlFNRUoxVU9hSVlUOHo3ajRiQ3FVcGVYcUZ0UW9RTzk1OHI0S3JjblZJN1FHTnQ3Ym1pVEhMN19SRjN5NC1uTXhZOG5ETUNTcnhuREhRbWlEZU5Qd2pXakMwN0cyTFlyWTQyWTFRWThocE9ONjFnRmNFd1gwSTRIRVFBU1BoZmN4YWdkSGJ3UHlkMzY0N1ZkVUxIWlBJdw?oc=5",
+   "terbit_utc": "2026-12-11T21:02:02Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T21:02:02Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Supreme Court to hear Trump appeal over U.S. attorney appointments",
+   "ringkas": "WASHINGTON — The Supreme Court on Friday agreed to consider the Trump administration’s attempt to circumvent the Senate in appointing U.S. attorneys.",
+   "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290",
+   "terbit_utc": "2026-12-11T20:59:43Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T20:59:43Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/supreme-court"
+  },
+  {
+   "judul": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll",
+   "ringkas": "The CDC on Friday acknowledged all 17 measles deaths reported by states this year after months of disputing that several of the deaths were associated with the virus.",
+   "link": "https://www.nbcnews.com/health/health-news/cdc-acknowledges-17-measles-deaths-reported-states-disputing-toll-rcna614113",
+   "terbit_utc": "2026-12-11T19:30:09Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T19:30:09Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/health-news"
+  },
+  {
+   "judul": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating",
+   "ringkas": "Local organizations across the country will hold rallies and vigils Saturday to remember Liang Jie Cai, a 42-year-old chef who died after he was beaten at a Brooklyn subway station, and to call for safer public spaces.",
+   "link": "https://www.nbcnews.com/news/us-news/national-jacky-liang-day-rallies-nationwide-rcna614087",
+   "terbit_utc": "2026-12-11T19:10:13Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T19:10:13Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Midterm losses spark a challenge for Trump’s RNC chair",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkE0WW12VjBuQjdjTE9HZVIwOVRyaXlpU1lkYzFkRUpOeWRGbmVnRTIzcVNCazY2UTBGcWh2YVFXc01FRFdCbUtlYTBPdjFFUWdXVUxHSER2WF93SUhEZDFBdmdnTDlfWjItZmpwSGY5ZEY3RkJTR1BsdmFCMUE1MkQwek1KbTk5WlZBN1dzN2JwbVZTTXlRaVdnbnFxNWtEWmpTeERrVDQ?oc=5",
+   "terbit_utc": "2026-12-11T18:33:34Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T18:33:34Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump says Putin has agreed to holiday ceasefires in Ukraine",
+   "ringkas": "Vladimir Putin has agreed to two brief ceasefires in Ukraine over the holiday period, President Donald Trump announced Friday after a call with his Russian counterpart.",
+   "link": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
+   "terbit_utc": "2026-12-11T18:23:20Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T18:23:20Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/russia"
+  },
+  {
+   "judul": "Japan announces record defense spending to build up its military",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzdFR3VTRWE3c05QUFBBdWJ6eFJnUnR1VjJGVm9ZRWhBZFdReE5GdDc3eDNDNUNLV21JNUV3c3U3ZHZIbE02QVlQSnZqc014aVRoRlFYUEZWakFhSHQ2clFhMDJjdVlXdGlJdEpNa05PNGg0a0pGT1k3WElpSlJEQVptZlJ5UVM2dGFQWGJobm5DYV9ObFc2RzZxUzdSbVlMTThv?oc=5",
+   "terbit_utc": "2026-12-11T18:21:45Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T18:21:45Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump signs short-term funding bill, averting a government shutdown",
+   "ringkas": "With a midnight deadline approaching, a short-term funding bill cleared a procedural hurdle in the Senate on Friday, paving the way for the Congress to pass it later in the day.",
+   "link": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+   "terbit_utc": "2026-12-11T18:04:45Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T18:04:45Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Republicans agree to delay some SNAP and Medicaid cuts in Trump’s ‘big, beautiful bill’",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUThlZjBnTEx0bzBrcFVJNGdJQmcxLU5OenFDXzRHU0oyOTlld3JtejRBV3d1MFoyNDNqZ3QwSV8td0ZDRWVlV1RHdzV0dXVDOWJuclpzRjZQMkpVa2dQdGJXbV8zRWwwZ2JoWjJ3SjItMW10QWh0am80REVYVGQ3SDVVSkhjZzJLcDhveWoxLUdIX3VHMTRzZDM3U2tIbnRyX24zSzFTT0g4cWI2TldhYm9ST1RrMGFHTHZ1VFFR?oc=5",
+   "terbit_utc": "2026-12-11T17:08:51Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T17:08:51Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Hegseth can’t punish Mark Kelly for urging troops to disobey illegal orders, court says",
+   "ringkas": "An appeals court backed a federal judge who blocked Defense Secretary Pete Hegseth from retaliating against Sen. Mark Kelly for urging service members to “refuse illegal orders.”",
+   "link": "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075",
+   "terbit_utc": "2026-12-11T16:57:48Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T16:57:48Z",
+   "kategori": [
+    "Perang",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Mississippi Republicans pass state legislative redistricting plan",
+   "ringkas": "Republican lawmakers in Mississippi passed a new redistricting plan for state Senate and House seats Friday, diluting Black-majority districts in the state Legislature to draw more districts that are expected to elect Republicans.",
+   "link": "https://www.nbcnews.com/politics/elections/mississippi-republicans-pass-state-legislative-redistricting-plan-rcna613663",
+   "terbit_utc": "2026-12-11T16:50:03Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T16:50:03Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/elections"
+  },
+  {
+   "judul": "Arkansas man accused of murdering missing wife",
+   "ringkas": "An Arkansas man was arrested on Thursday and accused of murdering his wife a week after she went missing.",
+   "link": "https://www.nbcnews.com/news/us-news/arkansas-man-accused-murdering-missing-wife-rcna614046",
+   "terbit_utc": "2026-12-11T16:04:22Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T16:04:22Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "26 states delay Medicaid work requirements, pushing enforcement to July",
+   "ringkas": "Twenty-six states plus Washington, D.C., are delaying federal Medicaid work requirements set to start on Jan. 1.",
+   "link": "https://www.nbcnews.com/health/health-care/medicaid-work-requirements-26-states-are-delaying-enforcement-new-rule-rcna613513",
+   "terbit_utc": "2026-12-11T15:24:31Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T15:24:31Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/health-care"
+  },
+  {
+   "judul": "Man in ICE detention for 2 years severely burns hands while doing electrical work",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb0NuNGxsS2NJNDB6OUVhbllKanFScThuOENoem9EdUk5d19MUHlsbGlkckhYZDY1ODhDNGdFV3JzeUZCTk81MHdHSW9HcTI1ZTdTTnVnZzJuSVRxZnNyaFlSbGF3X3haSmtQNHVlMFkzcU9NdEpjd21FNWs0Ti14Y1VwMkk3VWtsUXdXbG9KSC13eWtzMEVnaHY1cWJJSTlWYWc2c3lMS19oMlhPWmg4?oc=5",
+   "terbit_utc": "2026-12-11T15:18:38Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T15:18:38Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "How Eisenkot could repair Israel’s ties with the U.S. and New Jersey faces gambling addiction crisis: Morning Rundown",
+   "ringkas": "Israel welcomes a new prime minister who appears open to working with U.S. leaders.",
+   "link": "https://www.nbcnews.com/news/us-news/eisenkot-israel-prime-minister-new-jersey-gambling-morning-rundown-rcna614027",
+   "terbit_utc": "2026-12-11T12:04:17Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T12:04:17Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-11T11:38:58Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump’s push to outsource veterans’ healthcare sends billions to private equity",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONFMzVGFfbkN6YzN2M0xjWXNRc3JhR0FfempGcFJFaV9GeGJvV1hnUjlWVzJuQUxVTHM0NjVHUkI1MERrTDA3N3NHLW9CRHBOdUJrMkJfTjF6UTMweTF2aXN3NzJfd2RsOEpWX2I2cnRMZzFPWUNUYnNIakE4LWEyUHVITlFHV2JaeE1rOEduR1F6R1oyb2xMbTNGWU1BTmlvLWZoVHVDcnNpblVCSXRVY2RKLTdZRHA3cHpYano0ekpEQVczSDhB?oc=5",
+   "terbit_utc": "2026-12-11T11:06:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T11:06:00Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Four dead after car blast and fire in central Kyiv, police say",
+   "ringkas": "Four people died after a “car explosion” set two vehicles on fire in downtown Kyiv on Friday, in what Ukrainian authorities have called a Russian “terrorist attack.”",
+   "link": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037",
+   "terbit_utc": "2026-12-11T10:37:16Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T10:37:16Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Market sell-off in Asia as anxiety grows over inflation report and AI",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcnM4ZVNHZXNQc2kxNVJJQk42eHAxQ2trQjhuM19rTEV1M2hpYmhUb3pJaktsbUFZVGtlNzVMeDF2cUY1WmNuZFFVcXFwTmNhdVkzbHc1SzlXU3MwUHROR3BYR2UwNG01VzZETmc4c1U2aE1VZ0xxb3NfY1B0US1RT0FIWm03N1NSaHNlenJIN1BISHVQelQyUWdDZTM?oc=5",
+   "terbit_utc": "2026-12-11T09:31:42Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T09:31:42Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump says he spoke to Xi about killing of Chinese immigrant chef",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT05NMTh2RDgxYTE4TnhNQWpvaTV5VjhIWmh5dkR4S09MeFVMNERIdVNCb19CNDU4cjZtTGRKQVpLd1JxWms3N3JRSldpNHcyWXg3QVJCbzZ4aU1LZmlyVEk0V0UtN2lSNjRmWGZlTkR3Vi1hbjB5T2d3ckZoZ3RpZGxqUWNBalVLY3pKYzhNOXFULUVrdGZ2Q2ZpZEpHQQ?oc=5",
+   "terbit_utc": "2026-12-11T08:45:05Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T08:45:05Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump seeks adult prosecution of minors for violent crimes in new executive order",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDVncXVHRGV2bnI1MEIyOEFvUUsza3ZJUGxVNl9ib3BVUS1KZUlpeldsUmNReU94QjZuMUVhY2hmUnZvVVhDVDlwcVJuaXlOb3lPNVlYT2c5cjVqOGRvanNvWEl4WHRFN3k2UnZzZWZpVWIyOXVfN3RteWRtV1dqS21vNXpuckNkOFE2ZlhxU05PeElhWEloQi10Y0pGQktoVFlhSFlvakRMS2VTcEFlQ0lhT3c2eG4zLVB2cXh1Qjg2Zw?oc=5",
+   "terbit_utc": "2026-12-11T08:37:27Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T08:37:27Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "‘Counterintelligence catastrophe’: Lawmakers criticize Jensen Huang after his latest testimony",
+   "ringkas": "After listening to closed-door testimony from embattled Nvidia CEO Jensen Huang on Thursday, members of the House Intelligence Committee said they are still left with more questions than answers.",
+   "link": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005",
+   "terbit_utc": "2026-12-11T03:19:53Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T03:19:53Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Dec. 10: Mangione accused of smuggling, Stock market tanks",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMF9rREgwbWdfZ21XNTd2bVFxTDBGOV9iMGg5UlVSTjBPaDBSbk1FWHFHN0c4RnZvcDlFYXJlOWpHVlA1aFVGRE5UVHdYOG5HdGRDbHNUUDhqbmpBZmdkNkFFQXdCNGdsc1o0a0Rldm00UE1xSEdVakR4bWUyQV85RnAzeDc5ZzV4SDRjbTJrMjF0cTdNakpRQmJURVJOc1RMbUE?oc=5",
+   "terbit_utc": "2026-12-11T02:38:43Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T02:38:43Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Gadi Eisenkot sworn in as prime minister of Israel, ousting Netanyahu",
+   "ringkas": "Benjamin Netanyahu, Israel's longest-serving prime minister, is out, replaced by former general Gadi Eisenkot, who inherits a multi-front war and strained ties with the American public. NBC News' Matt Bradley reports.",
+   "link": "https://www.nbcnews.com/video/gadi-eisenkot-sworn-in-as-prime-minister-of-israel-ousting-netanyahu-275078213786",
+   "terbit_utc": "2026-12-11T02:22:40Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T02:22:40Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Stock market tanks over A.I. buildout concerns",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmRqM05GZG5tNi1lVzZORHJNUlhlQ0NKS09LTTdMNk1tWXhfSHZIUW1oNk1kS3R2Z1FQVVJFcVZXOGdEU2dqZEViUFItVHYzSFpjRmsyOWh0b3V6VEdnclpMUVpSSnF4R1VwM0lPakJBd0xlUzJ3azdMbUZKcktFWkI2cjBpODJpdHdwektCcGFyZVZPV1lPbWhMVHNqZWFFd2lZ?oc=5",
+   "terbit_utc": "2026-12-11T01:27:54Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T01:27:54Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Netanyahu voted out as Israel’s Prime Minister",
+   "ringkas": "Benjamin Netanyahu, the longest serving prime minister, was officially voted off the job, and replaced by former military general Gadi Eisenkot. NBC News’ Matt Bradley reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704",
+   "terbit_utc": "2026-12-11T00:19:22Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T00:19:22Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "State unemployment sites hacked",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0tBcUNsSHIzcUpFb1hxenc0eDhMOGJ0ckJDR2ZvTXhCdG5NZVhoMVhndjBpTmtaY24yMXpwSk1XS09fNm9TVDhUWkhSY0J6WjlJeTZIVl9zZFlLQmtVcFV0Z3VRYnBteDczcTVQSHdvaEtNSjVjV0t2UnRoNVUzZ3phZm9EV0xkcVFqeXdSeVM?oc=5",
+   "terbit_utc": "2026-12-11T00:18:19Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T00:18:19Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Critical Senate vote to avoid federal government shutdown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDg1bDJrOWJfa2hMYWNUUFNQbmR6c3FkQ1BlelhRbVE3eFZ4YXVkWTk3cVBhZE13bzNKUHl1MFJ4azVQV3ZPVzlIMXRtNjhGenR1MU9paDFVeWdNcVgyXzRjeG1zYm9RVzIxclhtU0I3ZkJSTnZqSW9PMVUtS0FNY0t3bUEzRmZiN2JteHZFdnRkOUN0NVlaVUozbUZUWFVTTTAxSXkzRzdXZWQ2Q21nb3RWbw?oc=5",
+   "terbit_utc": "2026-12-10T23:56:02Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T23:56:02Z",
+   "kategori": [
+    "Ekonomi",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "President Trump says Epstein bill passed by Congress is 'a lot of time wasted'",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdDQ3T0VldmdRV2VLU0ZkV3J0V0puNVNQV29pYWMwNVNSV2tZd3lzY0V5dDFKaTN0QVNKMUZJMzRhUUROUkFneWU3M2c3bEJVdkM3QkVORFJnaGEyR3ZvNnFGTmRUc3JuTkJ1aGYwSzZPb3hpQ2Z6ZmlxY0RvWE44RmdfTVBZQ1RWcFQxY0pnS05kdTN5M0lPODdhdUU5TFdqclVrY0k0WFBFdXhiOVJmRXdydEFZR2g5Q0cw?oc=5",
+   "terbit_utc": "2026-12-10T23:46:25Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T23:46:25Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump says there are ‘always limits’ to his support for Jensen Huang",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYk5CenhZa0VHNU5hbFI2c0Z1cnJOQWp3RXlxTHhUeVBPS1lkMFI1RmdxT0lCUVRWdkZHZFpNbGlxX3ktVE5zRlR0WlRqSzd1NVVOemQzQnI1c2VqdHJOS2h0MUJuZllZWWJrc2Nzd1pPQmlVb3k0d3ZpQ1lqRDNzR1NGOTdiWllCeGFmTS1aUkU3WmNZOWNHU1V2XzZRZlV0Sms4UzZUSjdKSGtUYWdMRFZMSEZacmJTcU9ZdzVsVnpJUQ?oc=5",
+   "terbit_utc": "2026-12-10T22:12:35Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T22:12:35Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "The 2028 Democratic field could be dominated by men: From the Politics Desk",
+   "ringkas": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
+   "link": "https://www.nbcnews.com/politics/politics-news/2028-democratic-field-dominated-men-politics-desk-rcna613946",
+   "terbit_utc": "2026-12-10T22:00:00Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T22:00:00Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "Northwestern ignored warnings about student with history of sexual misconduct, lawsuit says",
+   "ringkas": "A Northwestern University student filed a federal lawsuit against the school Wednesday, alleging it failed to prevent the “extreme trauma and distress” she endured at the hands of a fellow student with a history of alleged sexual...",
+   "link": "https://www.nbcnews.com/news/us-news/northwestern-lawsuit-student-athlete-history-sexual-misconduct-rcna613909",
+   "terbit_utc": "2026-12-10T21:34:47Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T21:34:47Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Gadi Eisenkot becomes Israel’s new prime minister after coalition wins confidence vote",
+   "ringkas": "Gadi Eisenkot, leader of the Yashar party, is voted in as Israel’s new prime minister after a coalition was approved by the country’s parliament. Eisenkot’s win means the end of Benjamin Netanyahu’s controversial longtime tenure.",
+   "link": "https://www.nbcnews.com/now/video/gadi-eisenkot-becomes-israel-s-new-prime-minister-275054661519",
+   "terbit_utc": "2026-12-10T20:43:58Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T20:43:58Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Luigi Mangione placed in special housing unit after attempting to smuggle flash drive, sources say",
+   "ringkas": "Luigi Mangione was recently moved to the special housing unit of the Brooklyn Metropolitan Detention Center after attempting to smuggle in a USB flash drive from someone who was in the visitors center, two sources with knowledge of the...",
+   "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-placed-special-housing-unit-attempting-smuggle-flash-dr-rcna613950",
+   "terbit_utc": "2026-12-10T20:24:47Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T20:24:47Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trial delayed for teen accused of provoking chef’s fatal NYC subway attack",
+   "ringkas": "A trial against the 15-year-old girl accused of instigating a fatal subway attack against immigrant chef Liang Jie Cai last month was delayed on Thursday as the suspect’s lawyers argued that she was actually a victim.",
+   "link": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781",
+   "terbit_utc": "2026-12-10T20:23:01Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T20:23:01Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Haitians who lost protected status turn to Zoom for refuge from deportation fears",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObDN0Ty14cTVhZTNRcktfSmFGdzFzWElBNjZFWGxmMXZSYkdtVHVzbEoxa0ljaVJSb1JXVnlKcUZGVFlPMTlEVGhla3ZXcklrdnh6VUo3TnBmckJNVldaZzVJSVRfNk82OFJnOWYtRm1XaWF3d0FHNEpxYXN5ZmlLQU9QdjF6QTJlZ1hkLW05TnM5SmczOEhzbE1zVzlNTnZLSnpDQ3NtQWJ6NGxMeUVpd21INkxsbmlaV1E?oc=5",
+   "terbit_utc": "2026-12-10T20:00:12Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T20:00:12Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Stocks tank after Fed hikes rates and signals more are on the way",
+   "ringkas": "Technology shares and the broad S&P 500 stock index tumbled a day after the Federal Reserve raised its benchmark interest rate by a quarter point.",
+   "link": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
+   "terbit_utc": "2026-12-10T18:29:29Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T18:29:29Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga",
+    "The Fed"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/markets"
+  },
+  {
+   "judul": "Key Democrat demands answers on Kash Patel’s handling of FBI database breaches",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVG9SNDdNMk8wSndjNTN3T0JKZDdLSm93UzlKTUQ1OEk0Rlg2Y1lUNGpqZmpySFpJVEIya2JHOFpFMFJLU0s2eXM0S0EyVWJKZ25zWlNuRFp2WFQ5YWVKNzZicU5pWUFreDlPdm9GOWRUbk9XOHhzSkN0eXRSZnNqdzdNZDM0Nld5N1lfRUZHUHY1ekZCalpXNlhSTWRCUmhGbWJ4X3lZeTNGR3hSUm56QjdYTlhLd2xUNmZPZ1k3eGZmd1NqQjJaazFWRG02QQ?oc=5",
+   "terbit_utc": "2026-12-10T18:15:55Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T18:15:55Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
+   "ringkas": "Anthropic co-founder and CEO Dario Amodei has been named TIME's 2026 Person of the Year amid a turbulent period for artificial intelligence. Anthropic is one of the world's leading AI companies, worth roughly $1.5 trillion.",
+   "link": "https://www.nbcnews.com/now/video/anthropic-ceo-dario-amodei-named-time-s-2026-person-of-the-year-275040837646",
+   "terbit_utc": "2026-12-10T17:40:07Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T17:40:07Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Gaza infant dies of hypothermia as storms flood tents and wreck buildings",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlJLZDIxR3AyMUI4MElyc3VfeGxnWjNDNmRRMnZHamZmR015TU1pYTZVQTQzdl9mbERBbVZJR1p1STN2TXVYZ0w5Mi1NWmtIVGRSa2ZwRXFyX1dPMHRORlhPZTB5TE1mS3B1M043X21GeU1DTXJxdjNGcnkwS3QteFJPNWF4cHRhZzhNYzdVUGh2TUc2LUpqU2xMek5qbjYwbUdmWEUtUkx4WWRtOVE?oc=5",
+   "terbit_utc": "2026-12-10T16:52:35Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T16:52:35Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Russian President Putin touts progress in Ukraine at annual news conference",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNFlJd2w2Sk8zeEtaVHpKbGdDaVp4aklkeWd6ZDJOTWJDZjlzNXFDVlFZdWJST1podHJnTFNBLXZpRGM4RW03a1pHQm9zaXBtMnhmOFFSdlB3MDNXUEdBRk1vcTFMZzVGOTZXUTlQV19iUWNXUlBxYnloY2N3dm5tTWFQTTFneU1sU2dDbnQ2R2FvR2traUVEQlRsRXFqVV8wWDdfazlGN2tSOTRNOHBxOFljXzVnS0xQelE?oc=5",
+   "terbit_utc": "2026-12-10T16:14:29Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T16:14:29Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Democrats introducing bill seeking to rebuild DOD effort to reduce civilian casualties",
+   "ringkas": "Democrats introducing bill that seeks to track civilian casualties by Pentagon",
+   "link": "https://www.nbcnews.com/politics/national-security/democrats-introducing-bill-seeking-rebuild-dod-effort-reduce-civilian-rcna613828",
+   "terbit_utc": "2026-12-10T16:00:41Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T16:00:41Z",
+   "kategori": [
+    "Perang",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/national-security"
+  },
+  {
+   "judul": "Mangione to face state murder trial after judge rejects double jeopardy argument",
+   "ringkas": "Luigi Mangione can be prosecuted on state murder and weapons charges in the killing of United Healthcare CEO Brian Thompson, a New York judge ruled Thursday, rejecting his lawyers’ argument that his guilty plea to federal stalking...",
+   "link": "https://www.nbcnews.com/news/us-news/judge-rejects-luigi-mangiones-bid-dismiss-state-murder-weapons-case-rcna613713",
+   "terbit_utc": "2026-12-10T14:42:14Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T14:42:14Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "November inflation rose 3.7% year over year and fell 0.1% month over month",
+   "ringkas": "Inflation cooled slightly last month as falling gas prices eased price pressures, the Bureau of Labor Statistics reported. Editor-in-Chief at Investopedia Caleb Silver reports on the inflation cool-off.",
+   "link": "https://www.nbcnews.com/now/video/november-inflation-rose-3-7-year-over-year-and-fell-0-1-month-over-month-275023941935",
+   "terbit_utc": "2026-12-10T14:31:31Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T14:31:31Z",
+   "kategori": [
+    "Minyak",
+    "Ekonomi"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Inflation cooled a little in November due to a decline in energy prices",
+   "ringkas": "Inflation cooled slightly as expected last month, as falling gas prices helped ease price pressures, the Bureau of Labor Statistics reported Thursday morning.",
+   "link": "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
+   "terbit_utc": "2026-12-10T13:39:48Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T13:39:48Z",
+   "kategori": [
+    "Minyak",
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
+   "judul": "Fake Vintage Jewelry Sales on the Rise: How to Avoid Scams",
+   "ringkas": "All that glitters may not be gold after all. With vintage jewelry sales on the rise at a fraction of the price, an NBC News investigation found some designer pieces may not be as authentic as retailers claim. NBC chief consumer...",
+   "link": "https://www.today.com/video/fake-vintage-jewelry-sales-on-the-rise-nbc-investigation-finds-275019845888",
+   "terbit_utc": "2026-12-10T13:31:31Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T13:31:31Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Timeline: How and when Trump’s investment accounts traded millions in Nvidia stocks",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEJfUGxIcHBHR1VPQ0xLMzlSVDQtRmVoOU5vSmRCRWZhanN3NXI2Z0luNU9fRURNSVplNFJvT29oSTJ3bFU4SVNUNHpDdzFfeEwtVG8zb19LeXk3UDdoMENtWDlSWjhzQzlHLWRWN3F5WE1hdEZKeU9oYUNoX1NsSVd1ck53elFZMWlaMnFhdEdoZWVHZEVBTWxNdFZKM01GeFZOQURhLU9RM0RWS1I5S19NeGs?oc=5",
+   "terbit_utc": "2026-12-10T13:31:11Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T13:31:11Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Military admits to ‘entirely unacceptable’ healthcare failures and announces changes",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPclpFVFNPdDN0enptQTM0SzBWVnczcmhYTC1xelhIMFowUkFXNHd6bjRjRmlLQmNSX0dhU1dRYU1Ebnp3SXRHZ01aY0YwM015TVVKUlZEcUhaRFZ2ZlpiTWFMaUdMUDRnNzBJbF9NVFdUeUtvLVdVSlBOdEpHTXJkQzRwYlJ4U0JUb3VzQWpGWGFEQnZMWl8wRm1xWURNV2hRV2h5R0ZQT0NHLUFweFN1SQ?oc=5",
+   "terbit_utc": "2026-12-10T13:21:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T13:21:00Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Israeli parliament to vote on new coalition government led by Eisenkot",
+   "ringkas": "Israeli parliament will vote to formally usher in new leadership for the Jewish state, marking an end to Benjamin Netanyahu’s time as prime minister. NBC News’ Matt Bradley details what to expect from today’s vote.",
+   "link": "https://www.nbcnews.com/now/video/israeli-parliament-to-vote-on-new-coalition-government-led-by-eisenkot-275015749958",
+   "terbit_utc": "2026-12-10T12:39:21Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T12:39:21Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Trump Speaks out After Fed Raises Interest Rates to Slow Inflation",
+   "ringkas": "The Federal Reserve announced Wednesday it is hiking interest rates by a quarter point despite a failed pressure campaign from President Donald Trump. This decision means borrowing money will become more expensive, delivering an even...",
+   "link": "https://www.today.com/video/trump-speaks-out-after-fed-raises-interest-rates-to-slow-inflation-275016261905",
+   "terbit_utc": "2026-12-10T12:30:38Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T12:30:38Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga",
+    "The Fed",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Why Hezbollah protesters have paralyzed parts of Lebanon for weeks",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXJUQ0pBRkdIV21Yb19mbmJuZTFJWVlNN1FBTWZIcnBsTm5LWjhDZURPb3MtNFQ1OGVRWjRyeEFxQzJpdEJWd0kzSHNHckhxYU13MmxVZXB2YUZBS3haV3h5NVBaSS16MDdmR2JHMmhvN2ZVemU1WEo0Znd3OFMyUlpWYU0yX3RRVHM3SHEycFBwU2ZEdkU5aFZXdXlGU1Z2UEUzczJn?oc=5",
+   "terbit_utc": "2026-12-10T12:26:29Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T12:26:29Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Israel votes on a new government and inflation shows few signs of abating: Morning Rundown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUdtUkM5c2VVenViaUx5SGJhN2s5cE5kU2lSb3lZWk1EUTV1TnRRQXN3by0xZDN5cEF4eUFaMGJIZXZiNHRrclFTTHpQR21DQ3RsMHRzRkEtRktnQmpndDVJNzVGeUx4dkVrQnhveHBTdS16S0JLNC1WelRqYWc4czE5VWpEWGgzbHZGSF9QVzhIYmw3LXlGc2RQamUxc0RGUFJyWDdrOXlLNWxLNHNWaWd2MG9Tdw?oc=5",
+   "terbit_utc": "2026-12-10T12:06:24Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T12:06:24Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "North Korea fires short-range ballistic missiles for a second straight day, Seoul says",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3BHM3IzeWk2Y3FwXzNtc1J4ZzFWdU9KaWl2Z2dmenNGWjRleUtOOWRVRUt4dkUtczFtU0ZnT0R4QmtzTzQtN0lYWURuMWc5NHYtWTZhdEoxRU9YcWpSMzVBdDBQaEw0UHRrREdCMXNvUjZ6OGo3Q2k1TVp3cWQ5emxHdlVvMDMycDZINGd6M1YzMWFPcmJUbEN0NFltLUJfRTFMVUVZOTRocjZIUXp3dUI0Wms?oc=5",
+   "terbit_utc": "2026-12-10T10:40:30Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T10:40:30Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Democratic governors say they are best positioned to chart the party’s course ahead of 2028",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXA4bXlmOFQ3X21zY0FKMUxKdjU2Nkk1aFFTUW0tQm1jWTByMW9JMEp6RTFuS25pN2hGOUNoblpWaEM5RUJBdm02bGtjZ3EyVElkejhMZ1V3RzVMd2VxQzlVZVRjUm0yY0lPM1llcU40X3dEVVpuYURYU1JLLUFvcktVajFXTmluZzRvOTRtMmNPcTBSX0dxSkVZa1UwR08xR2JLOGtfcXJpZUUzWFNBX3lQdWJVRFV1cC1v?oc=5",
+   "terbit_utc": "2026-12-10T10:00:41Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T10:00:41Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
+   "ringkas": "Former Israeli military chief Gadi Eisenkot became the country’s new leader Thursday after lawmakers voted to approve his minority coalition government and install him as prime minister.",
+   "link": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331",
+   "terbit_utc": "2026-12-10T08:41:00Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T08:41:00Z",
+   "kategori": [
+    "Perang",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/middle-east"
+  },
+  {
+   "judul": "Meet the Press: Latest Politics Stories with Kristen Welker on Trump Administration, Congress and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUaDJqZWZJUTVPWlM4UmNGRjU1MGNMbGdNbnlELW0tdDZMYWl4SEF6bGRLeWtqRllPcGJrOU5McVl2OWdkdjNMUUpNYWhYeDQ?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T08:00:00Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+   "ringkas": "President Vladimir Putin boasted of Russia’s nuclear might and military advances in Ukraine while taking questions from the Russian public and journalists on Thursday in a marathon news conference that has become an annual trademark.",
+   "link": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650",
+   "terbit_utc": "2026-12-10T07:00:40Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T07:00:40Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/russia"
+  },
+  {
+   "judul": "Wilmington library pushes back on plans to house Biden’s presidential center",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3hCQjYyWGlnZUpCNDY5TU5JMUJ3ZGNEQUF4amxaOVlxX0NLM0ZuMkprMlBEQkZxOXZUT1NIQlZTSzMzQVhTLVRZZWZ0blN3b1hMb1JiczhKeEU5UVRIM3VTcWZqUFdqZE55S09PYWlrVFdsRURqNUpEZ0M0ZHp6QzRtejZaU0hOMmJTejNOcDAwenA1TUhKS05lT1FDMTZwN0hBSjNDQUViZ3F4NjAzNmZtYmZfaGppUmV3?oc=5",
+   "terbit_utc": "2026-12-10T04:20:54Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T04:20:54Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump administration revokes American Bar Association’s role accrediting law schools",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYUdweUthNXN6S2NFNjZrS2JYRzM0Wi0xa1M4RHBZTTM2STZGRDZOamRDeW14a05EZ2tWc1ZLZmRyZVRCLTFLRmdTWHJOMDQ3cXJBbUVjOUduN1ZfZmhJc3pSTk1XZXVpTEtTZ2tHYnhvZ0JjSjFUWWdaYTRmNUd3Q3JMVFA0c2tsaHRzbmFFNmxWWlhfcWdoRWx0MTlZUGlfRmNKeWQ5WlIxbUZHTzRUX0dQSFh0U3E0bWRmNmJJVEtVUWtUT2NJWU1meUM?oc=5",
+   "terbit_utc": "2026-12-10T03:23:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T03:23:00Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Dec. 9: Nvidia cuts Huang’s salary, Fed raises interest rates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdENtV0libllZZ3UyZG1UVHdXR1ZENDlkSzdzVXlOX0kwUWlvc3JWcHAzV3dSeE9uYmlONUFyMDM5LXEzWlVfa1FLT1Q3ZWdqUnpCNmdQMERsZzI3NERKU1p0U1JWZWg3S1pYT2w1Nkd1aFpJWlloNURUNjlnZTVlRGdBVnBwRmpGRDNvTnZ1LXlMU3RnaHU0TjB2WTJpazBw?oc=5",
+   "terbit_utc": "2026-12-10T02:35:58Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T02:35:58Z",
+   "kategori": [
+    "Suku bunga",
+    "The Fed"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "In parting shot, Sen. Bill Cassidy calls vote to convict Trump the ‘best’ of his life",
+   "ringkas": "In a farewell address Wednesday, Sen. Bill Cassidy, R-La., defended his vote to convict President Donald Trump after the Jan. 6, 2021, attack on the Capitol.",
+   "link": "https://www.nbcnews.com/politics/congress/parting-shot-cassidy-calls-vote-convict-trump-best-life-rcna613826",
+   "terbit_utc": "2026-12-10T01:44:11Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T01:44:11Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Potential progress as federal government shutdown looms",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTzVxcDVKUzFOeXZnUmZRWXZrcDFKNDNzSDJUUE12a0ZpSWtlV2VHamZjLW5NWTM4TS11anlEVDltVGZKNmJoVkluZ2YyNy1NN3pCQWwzR3NoOUlEaE02Y3JwRDMxMGRlNkZ6U0lIbmRRVlRaQVN6eWJmZkF0SDN2eGk2YXFtX3ZXeFBkYUl0bkVwUl9wcmRCOFdsdUdQRzRoWWVlTTJnNURjNkE3LURlaA?oc=5",
+   "terbit_utc": "2026-12-10T00:15:12Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T00:15:12Z",
+   "kategori": [
+    "Ekonomi",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump fumes after failed pressure campaign on Fed interest rates",
+   "ringkas": "The Federal Reserve raised rates Wednesday for the second time this year. The president had publicly lobbied for a “giant” cut.",
+   "link": "https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804",
+   "terbit_utc": "2026-12-10T00:14:27Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T00:14:27Z",
+   "kategori": [
+    "Suku bunga",
+    "The Fed",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/donald-trump"
+  },
+  {
+   "judul": "Fed raises interest rates despite pressure from President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnlNY2NhQ1NBdVlGMElaU3kyT0xTTlZDanljaXpPaW94MUU2a1pBc1pURzlVNDJVaGdvblBweDlrMjlzRHR0R2JKU29JZlZLN1NCM0wyeGZIY2hMMDNNUjcwckxfQWNnWGEyUUt2WUtseC1YdEdXeVlubmlpbkROZGdheTUyMlhGRW9FNTIyM1BXVndrYTJQeW5tSTFmcmFXZGpRbzNqNFowcmdBamdVNmdObEJHZzV2blY0?oc=5",
+   "terbit_utc": "2026-12-10T00:05:35Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T00:05:35Z",
+   "kategori": [
+    "Suku bunga",
+    "The Fed",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "House passes bill to ban stock purchases by the president and certain elected officials",
+   "ringkas": "The House Wednesday evening passed a bill to ban the purchasing of stocks by members of Congress, the president, vice president and Supreme Court justices.",
+   "link": "https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818",
+   "terbit_utc": "2026-12-09T23:38:35Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T23:38:35Z",
+   "kategori": [
+    "Ekonomi",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Louisiana runoffs begin to draw national attention: From the Politics Desk",
+   "ringkas": "Saturday’s House runoffs in Louisiana, the last elections of the 2026 midterms, are starting to draw national attention from both parties.",
+   "link": "https://www.nbcnews.com/politics/politics-news/louisiana-runoffs-begin-draw-national-attention-politics-desk-rcna613793",
+   "terbit_utc": "2026-12-09T23:28:35Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T23:28:35Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "House passes a short-term bill to avert a shutdown as the Senate struggles for a deal",
+   "ringkas": "The House voted to pass a bill to keep the government funded through March 19 and avert a shutdown when money expires at the end of the week.",
+   "link": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+   "terbit_utc": "2026-12-09T23:08:13Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T23:08:13Z",
+   "kategori": [
+    "Ekonomi",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "FBI Director Kash Patel travels to Russia",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOXVYRl83Nk5xdDB1RVJ4SUlPbkZVcWNrSEljTHN6bk0zbmJ5ejN0RHFEQ3dYUHdYYkV0T1VHU2dnNXJ4dlp4bUxEZ1ZJd1RNRDhCX29rRnFCSHRxMTZSUll3WC1Kb19ha3ViV3RqWTNJU2hOd09aRTA2WmZuZTI1Q0VsQmRnbHc5SlFWOA?oc=5",
+   "terbit_utc": "2026-12-09T23:07:31Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T23:07:31Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "The Fed gears up for a longer fight against inflation",
+   "ringkas": "Even with gas prices falling last month, overall inflation continues to dog consumers — and will for the next few years, according to the Federal Reserve.",
+   "link": "https://www.nbcnews.com/business/economy/cpi-preview-federal-reserve-inflation-rcna613368",
+   "terbit_utc": "2026-12-09T23:00:40Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T23:00:40Z",
+   "kategori": [
+    "Minyak",
+    "Ekonomi",
+    "The Fed"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
+   "judul": "Blanche says FBI Director Patel traveled to Russia for 'cybersecurity' matters",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYnJUMTFpN1UyM05HdjBFN2pUQmpEUE5OVE0wanhPSXFHb3k5eGZjaW9YVHFISzlycVNld21idXQxTjI4bTJVSm1aYS1ZWWhMTzZGd1FJZkczZG1mY2VVVEFWMnFBemFTLUg5UmhSdWp2MnhOSXp5WjI2ZndmaW5mSi1rekp5RmdzbTYtdFNtWTlRRDZiM1R2ODd0TW4wbzlseW5FTF9jQWN2MkhNZTFuRXczaEo4UDdSNnRN?oc=5",
+   "terbit_utc": "2026-12-09T22:36:18Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T22:36:18Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+   "ringkas": "Nvidia acknowledged a broader swath of probes into its business and said it had cut CEO Jensen Huang’s salary to $1, according to securities filings Wednesday.",
+   "link": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
+   "terbit_utc": "2026-12-09T22:13:23Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T22:13:23Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "Senate Dem 'not sure’ restricting Iran funding as part of shutdown deal obtains ‘goal’ to end war",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYjhrT01tQ3pyN0JOWHZfRmVjYm9fSUo4RVRGQVlhZzFyX1o2endaVkZfSks2ekhWWENsVlFzZjFSMDdnWTRFblFJTDhqdUZYRkp1QVIxZ0V6YzdxWFc4YzJjZU90WVNCZ3ZqRURRbmUzNDNDQ3lQOHJycUVRelpGc3AyQjItbUFTNkNsUkZxb0VLNG5zNjdaVnUxTUNoR0JMZmljbWVFZU9hMklrX24yX0s4ck9FYUgydDJKeUdyaXM0WHBWWVV3OHFnb2xhYjRRQVBZN3dSYkRHakxWZUhpZFgwQXM3dw?oc=5",
+   "terbit_utc": "2026-12-09T22:07:58Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T22:07:58Z",
+   "kategori": [
+    "Perang",
+    "Iran",
+    "Ekonomi",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Rubio ‘100% confident’ State Department ‘accurately’ informed government on AI chip dangers",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWHloMVBDWjlYTS1wMXJIYjlQSDhOX3JldWxQUkh5cGZ0T1dsWHVEQ0V5R0xNT0ZlSTJsWnp2QlpnYy1FYUQwTDNGTlRaWmRQUzEtOU1LSTZHTklGcTNfQnJDb1dQQ2k4Sm0wdkY5QlBMMkpMcTJjSTRVaEZGanZ5dE9mVW93ZjRnaGRfbFNyNEhOM2RHQnBIRjJyeHd6R3ktTEsxVzhtMjh2dGlRSUdmeTlhN2x1T2FldVVwdkxRRGR6aVNBQjFMTDNfVVZYbjg5cHVJVlFlbDNuYk8y?oc=5",
+   "terbit_utc": "2026-12-09T21:46:50Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T21:46:50Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Housing market hits worst month since 2010 as Fed votes unanimously to raise interest rates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQVhyMWpBSUdXRXRYakU0UWgySURfLXJXYlhseDJmd0ZUR29FVHVYWTIteGZUZGdjRXk1NVc5U1psN1JpSmI2N2VRRkg1ejVNdHZ0V2Z5aTJyekRhT0JpZVo1eV9zNlRjSkIwZFdGRVJuT1BXb1V2ZTFjaExnTU9nc01GcEdOcTNOemJIT2ZDZzd3N0Y3Tk84SG1OMHNfTGpoeFpJQndFckk2NFBIRjJmVzZLUjhPY1lQMkJfcVQwQWdtLTFiTzBaUFEyTkRKdUI2MW14aTlyamd2TmZJbEFFWml5MA?oc=5",
+   "terbit_utc": "2026-12-09T21:33:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T21:33:00Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga",
+    "The Fed"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Rubio calls Zelenskyy’s comments ‘ungrateful’",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2x3NXBKS1doR2tmR25DYUxsa2MzLTV2VG1WamxVZm54ZW53dDNpWDNTUGtSdTVYYkpaQ2djUm9mR19UbmdxWUppMU5vNkhSWHNEVEhaTTYzSzhXY3Q2QVo1YUk0YkN4VjcwOW5BZ0J4RXRVSnloT1pjVmg0c0poWEI2UXk2Wk93ZDY3aFpnRF9JM3RBZXpPdjNhSGZTQm1NYUlQTTlXRQ?oc=5",
+   "terbit_utc": "2026-12-09T20:50:19Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T20:50:19Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Federal Reserve raises interest rates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkNrbmhNNW53VjkyQjZVUmQzM0l5QzlsQXU3Yk0yd2RDanowaUxpanlPTWtINW9sMGNEQUpFdmlMY0NOWlNVMDdYN1ZyMGJWQkdHM0pldVJTeTFOQTAzVVpSUjFSdkZjVFh6Y2pQSEY4d3dQLUt4RC1fT3czNFNsMnBMeXR3LWhuV0dHbTdldXE?oc=5",
+   "terbit_utc": "2026-12-09T19:46:53Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T19:46:53Z",
+   "kategori": [
+    "Suku bunga",
+    "The Fed"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Kash Patel visited Russia this week",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUxpenJrbmhYZWV1djc0TkkxeWluTnRGTU80a2U2ckJjd1N4WElGMkpQc2hjMnZJSVBWeWRBRDRlS3JPZmJvUVhGUFNZbDVmQ2tJNWx6M1ZyUF9rS096Mng3SEs5UDczaTJtNm4xZTJsYjVSUzRsZkRLNWdmWVZNdVNzbmFuSlRkSHlxMnVOUHpTNmItc0xISw?oc=5",
+   "terbit_utc": "2026-12-09T19:45:45Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T19:45:45Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "DOJ drops grand jury subpoenas for FBI employees involved in Mar-a-Lago search",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY1JabjBvaFN0LVRXNzZ2SVVsM09acUdwbGw0cUtTVWtnLVJ4Rk5QSW5BUGxMU2pXeE1EZ1JfNWgycjdGTV9qYkVJSmhoRFA2dWFEcDVKMW5JSnlrQkNwMUhLeW9aeS1xWURoOThYakh0TUdCT1ZzeXBpM0hRYk5DNFd4M3UyakFac1JFWmlqUlZ6SVVibzdCbzBHUHN3Umh5SWNkaS1OdVJncHhVeDNmVkttQW10ekJuLTc3c01qQjBBSVBzTHBlZg?oc=5",
+   "terbit_utc": "2026-12-09T19:40:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T19:40:00Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2FwakxvQUZweTdJeUU1Nzlyak1NbkdaWFB0MDZrRGs0VUdEZGpFcnhZV2VPTTBEV2c2aWx1RXRQemJvcUV5endYeVRrUU5ZYVlqSXdPRUotUWRXT1BWYkM5UGhWeXppVWtIdEtCNmZIVlFZTHFmcDV6amNOS0NkZWF6Ri00RXV0Q0hfMzNCSFRTc3ZEcTZibUFiVDJGc2FTN2J4TzM5Ujk5NGhFelN2Y2h4MGdROV84NTNBN292bUhkNjdlbDNR?oc=5",
+   "terbit_utc": "2026-12-09T19:27:01Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T19:27:01Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Federal Reserve hikes interest rates for second time this year",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjBCRkNPT0p5Xy1DakxQQXJzejZUUmZvbm1Za0FHd3F5UFMwb09ZTU1kMll4cDRvOEZ3d0FXTnNybzF0Q1JYS2hxN19KcHRGaHoyVlFtQ1AwczJzaEpySWdHZ2c1OWJGS0FoSnRzVndfWF8yVWpUSUI3Q280QzFOY25xaHdac1FBS2pHVU90SEFIdE9rZUNwV3hvdGprRk9xNnZPTWE4d1d3WG9ialE?oc=5",
+   "terbit_utc": "2026-12-09T19:13:25Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T19:13:25Z",
+   "kategori": [
+    "Suku bunga",
+    "The Fed"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
+   "ringkas": "The Federal Reserve raised interest rates for the second time this year, ignoring President Donald Trump’s demands for a cut, as inflation remains high.",
+   "link": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+   "terbit_utc": "2026-12-09T19:01:51Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T19:01:51Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga",
+    "The Fed",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
+   "judul": "On her farewell tour, Pelosi says she has reconciled with Biden after 2024 election fallout",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDI1VFdwc2haWWtVaVJjSkRSNWFQYUNnWVUwMnY4OTd3SXdwYzl2bHpwUXFLdUxhdXlzOUg0Si1XdWZudm43aTA4ajExVzZkcXpxdllsR1FDODRWX1JlR0FHY2hUQk1wVU1tYXFpTjVTeUNfSDdUWWE2dE42M0RNVV9KSm5uLTFwN1lOSkdXazQxY1dGTUZrYXI0QjlGZ1lPM1FSLWhud1B4MmRYNFNMVlJn?oc=5",
+   "terbit_utc": "2026-12-09T18:28:59Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T18:28:59Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Amazon’s delivery robots start rolling around Austin",
+   "ringkas": "Four-legged robots are making their way from Amazon delivery trucks to customers’ front doors in Austin, Texas.",
+   "link": "https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670",
+   "terbit_utc": "2026-12-09T18:21:02Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T18:21:02Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "tech/tech-news"
+  },
+  {
+   "judul": "Supreme Court weighs policy that deports migrants to third-party countries",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWZkQ05Wa2R2U1pueXA1SDZrc2dfRnZKazN4NnV3R3E2Y202TkNaNm5xZzlaOVh3TGU0MVZMdjRYVnV2TTY1Wjd1bHlVb2Z6Q2Q3MlBoMElvTkEtVFY1MGZEZ0FocExwUkg0bXpBLTJnSGJBOTVOYTNoOU5nTnBoeG5vbWxndFBPeTZxT19ZY3FISnNEMXJnUkwtSC1xdWlqX2VjaGdIdkVQQ1o4?oc=5",
+   "terbit_utc": "2026-12-09T17:49:53Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T17:49:53Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump’s threat to redeploy troops over a government shutdown would face major hurdles, experts say",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmxZdDhlZXNnUDd4cVk2UHpSa053VzRUMENOa3BMb0c1cHdoaW1jT0k4X09wVzl5LTFCbmt3UHZpSGh0MXNhT2NISE9lZUFlaWFnTXlyd1R6a1JTdmNIQkhUc2szdVpLYzBMS21IM1lMVERDb0ZpeTMydzdmX2M4TFpnZG1WSlZTUkhJMzhWVlNpeTU1U2Z6ajNQdm5jcUE1cG1vR3FvTld6RHJvOXBSNkRUcU1mRWZuNmNXS0dJTkFEUVlOUTlwRg?oc=5",
+   "terbit_utc": "2026-12-09T15:21:06Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T15:21:06Z",
+   "kategori": [
+    "Perang",
+    "Ekonomi",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "ICE officer’s body camera was not turned on when he shot man in San Antonio",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYS1XeUkyVHlMNmJoUjRQWnNmRnpsRENqMjNNN1Q0czFrYzdPQ19PbGphTWZQcndTTUY0WUcwbmVWYnhrY09ldk95aHdYS05qdkFQZUFLclpUR05GUWk2OVE1TzZZd3BLS214VC1EX2NqY0dBMlpmNkc3NHIyZmQxbldoWHdDc0ctcmVxYlFUSUR4U1ZCZkFybDZZanZ5NVNQ?oc=5",
+   "terbit_utc": "2026-12-09T14:52:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T14:52:00Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
+   "ringkas": "Russian forces will soon launch an operation to seize the city of Zaporizhzhia in southeastern Ukraine, a key military target in President Vladimir Putin’s war, Russia’s top military commander said Wednesday.",
+   "link": "https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661",
+   "terbit_utc": "2026-12-09T14:45:56Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T14:45:56Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Megaspeed denies working with Chinese national charged with smuggling Nvidia chips",
+   "ringkas": "Megaspeed International said Wednesday that a Chinese executive who was charged with conspiring to divert Nvidia’s AI chips to China has never been an employee of the Singapore-based company or been authorized to work on its behalf.",
+   "link": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
+   "terbit_utc": "2026-12-09T14:05:18Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T14:05:18Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVFBtTzRYbjFwc21PbmpCdkdMbXRiTUJBcngxc0NhdEhYM3VNT1JuT2pKaWVDcUZ2QXJ5MS0zUlRLbDAwQUxJNnQ4a25pNURwWGZuWWgzWVpzalNFYXFOaU9TMmRiVXJRNTFHc2Vvd3VoSVJHNkZGWXV6QzhGeTVGRU9XcF8wemNuZmw1Qkt0XzNzTmt1dUo3N1IxbmlJT2FCYzJjQkhYV0g4TkFmS3AwdWQtd3NaeWVtWVE?oc=5",
+   "terbit_utc": "2026-12-09T12:00:24Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T12:00:24Z",
+   "kategori": [
+    "Suku bunga",
+    "The Fed",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "North Korea resumes missile tests, days after leader Kim’s visit to China",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHBFUFh1VG9rRExlTXpKR3dGZkxwNmhtYktxVjhRZUI2Z1JEeUlkWGYwdDZTbGR4eFQ1MUxiNkFvazdSTS1kNVFHQ0dabXMteGNfZC10M3o4MGRRM1loMVFnRDJpWG80TXBBY1dkYnZlQnNYbW04eTZBaHJTMnpyZ0IwZ0ZuQW4yb1hGX2NVSUVsREQteGNxaHpHOENKbzZQbTBqWVZDUmNiLXZoQWpBOC1SX2x4Zw?oc=5",
+   "terbit_utc": "2026-12-09T10:39:37Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T10:39:37Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump’s Medicaid cuts strip care from disabled refugees who fled war and persecution",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVBGdU9PbmNLcVNnZ0FZaWpvYVd4UnZaVk9xTVI3YzdzNFlmZUFRX2NvZS1RNUJXaHFBT3o1RXBITUdXR093YnY1bktULTNDejJBbkdBS1R3YmNYeDB2M0stbGtlVVZoMnhrTExZcFNBdTlEcVZ6UmNUTXU5QnljQllidnVCVzhLblUyWFFOWU5ZckxWN0tuRldHSWdQbDVUazZRVEhuVVJqSF9tall1aTR6LXFJS2RF?oc=5",
+   "terbit_utc": "2026-12-09T10:30:43Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T10:30:43Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHlpMF93NXV0Tl9YRW1BVVhoRlJ4OUVJc2lfU0toZEtQbEV5WnhqRnU4VTlzRkJkT2dQLTR6aTB5YjNqa3o5d3FpQ0QxQ2xKQ1g3MWZKQ0hOeEZ2Mkpadjh4RnpRcmRMc0NNYnBVNzR4QjJqRkY5ckJONDN6cEdMRXhPTnZzRVMySVp1M3FHZTlwVEJIeWtaalhNZmI5TG85clhNVXU3U2JUeU1vQ1QxTGtwOXB2Q09UNW4zQnZEdDVhdw?oc=5",
+   "terbit_utc": "2026-12-09T09:59:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T09:59:00Z",
+   "kategori": [
+    "Perang",
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "China secretly tries U.S. seismologist ahead of Trump-Xi meeting, U.S. officials and wife say",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVmlaR0N2aHE3b3NuV3dWYnVPRDhTTmZEeEFVYzFXVktzcVhGdy1vOU9kQUFORHlpQ01qS3dNc05pb2ZvdmMyWk9kNURoY2h0UTFpRlFVZlFwd01NSHA4NHBpbi1KNEZ2M291TXBXeEd2SWpFQV96MUVRSTB2emc2Z2xxZmM2SXI1bjZvU05lWHJROUxIdnRvN3pRbnlaNFdsanVSenR6Rk9pSUNJYUNoeQ?oc=5",
+   "terbit_utc": "2026-12-09T09:24:58Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T09:24:58Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Gabby Petito’s parents bring wrongful death lawsuit to Utah Supreme Court",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2tMWnluaHBzUXczekZHd05RYzZHcDlkdWxSNmZ1SmM2T1JoZlR4Z2JobkJpWmN5eVNQRUdRNjhwN2w2SnBLcU9zeGc3RmVvLUUwQktQdUllQkUtdzF1am5hYWgzOFpYbFFIaU5Dall3b21yNS0ySll0SkhiNEItZWNLNGV0ZklUN2lmcURPaXgxNjhxNFBCbXJtTjBSQzRiNURRVVpNbGhJZjBMODBhMWNvc2RGekRB?oc=5",
+   "terbit_utc": "2026-12-09T09:04:49Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T09:04:49Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "In Arkansas county, ardent Trump supporters join efforts to release man detained by ICE",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWl1Wnl3SFFuUl9QMjQxWmVfTGJBdWVRdHFfNVVpSWJZanFtN3BsNmxWck12b0ZOOFZzckZoSUlPWVdXMUFIbUZ6T0sxTEYwN3BUcExoYmlrRkRjVXdlV2w1bDVINDJBV3ZCN1ZEVG9KVWR4X09fbUpJdmhfb0pUdmRCalpnalJWVEVBeTZEbTJKLXlCT2MwZWVrb1FfSW4taDRpTjRwMFJGcGVHYzBlbkdObk10TDQ3d3c?oc=5",
+   "terbit_utc": "2026-12-09T08:56:47Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T08:56:47Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "House holds moment of silence for Liang ‘Jacky’ Jie Cai",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2FTX21DTHZhbm5rT3IxTi02VzJ3dWZaai0yX2dhaUd0OG5sVFZkel9uUDdvX3FsNTE2VkNLb19QWTNnWXJWaUdVSEkwR3BaZXZzZGtuQktOWEJiemF5ZFM3WXczaUQ2ZllfWHBrdEs4Q2QwcF9JSnlKNVZtNGE4a21QU0s2Sm5ZaUhtRFd4dndkMmtaQlJFT0dzNnc?oc=5",
+   "terbit_utc": "2026-12-09T05:40:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T05:40:46Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Vietnam fast-tracks $920 million Trump Tower in Hanoi as U.S. tariff talks continue",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFRzQUp2S280WlV1SVN2UkRtNWFqaldhV21zYU9Cc2lKU1lPdmMxSWY4Q3c5ck93WEdTZ0l1NnRvcm1JZjFzTW1HWGR3QUVMajNOZzdrTnQ3U28zbzlKdHMxZGZqeWp3V2xSV2RKXzZuVTFWMDZoLTBNWmtCZjZjaEZhTzE2NTJaeklwRzd6LW94UEZWNk4wX1BZMFd1SWN6R2lwaWRzb2FPbDJUUk4teA?oc=5",
+   "terbit_utc": "2026-12-09T03:11:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T03:11:00Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Mamdani talks Gov. Hochul's tax increase proposal, criticizes Elon Musk",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSkRBOFRRZ3JDNkNaekV1ZVJsTUp1NVQ2SjhPZXhhZURCeU9WUWpRMmp6dmd1NllRdnkyOTBfc1VlUkRKWG9WeGJ0U1JuT2YtTzJBUlpmZUdPRmpwMi1YR003M1kwZE92STI2QjJLRi10VXU4bndUZXZKOTVNSE9FLWNySExDVjh4OGFsUE15MWdBVWhBc2lVZ2YtUlpwVGt0OVJpbnpiYTNhM1FnVjVBWTFB?oc=5",
+   "terbit_utc": "2026-12-09T03:04:52Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T03:04:52Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNNX25jMUV1WTNwb2Y2WVdLNXlwQ3FPTy1BQlNjT2NkbzFzWjV3amFhNkhkLXNNQXl6eGlhZE9FUXVGQjUybXRIZTJUU0Y3OFN1WEFKbi05UmUyY2pWdjVSYi0tSVprLTQxWGZ2NndmS0c4SjU4WktmaUdkVnNSTEZpOTctNjdmbEVDTU40M1ZYd0VISnF6RmVKRGJLTW9tRE1tV2RORFY3Z0ZMYlFnTmNn?oc=5",
+   "terbit_utc": "2026-12-09T01:50:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T01:50:00Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Full speech: Rep. Nancy Pelosi delivers farewell address on House floor",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjl2NWJuZjloQ0RnVzQycnF3NnZTWHcxV0pGZzNURjMydGt2dDhzVC0wb2tHLUR4ZlZvZWVYaWxkaGtBTlp2OTktS25YQWlrM3F1M1E0ZkVMc2QwYTdldXNVdHRJUWdlNzg2My1EUDVGbzN2WjIzQ3BOSFh6VXBHNEgybjlETWlDTUZnLXhUYXdCOEFZc213dHBFTnFsa2MxTl9jYVhmVjJudFVRUTZFLXhR?oc=5",
+   "terbit_utc": "2026-12-09T01:17:45Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T01:17:45Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut",
+   "ringkas": "President Donald Trump wants a “giant” interest rate cut from the Federal Reserve.",
+   "link": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
+   "terbit_utc": "2026-12-09T00:00:40Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T00:00:40Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga",
+    "The Fed",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
+   "judul": "AOC’s decision to run for Senate scrambles the left’s 2028 presidential plans",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVl4LVlFTllDUVFnVHc5LU5JUDlpTHJmaTFKejlhblRhblYyXzJuc3BlZHJrQXd4aGJxUWlRYTByamF3dGE3MGpLUkpka002cTNDVURTbENSOUdMckQ1c1FaeGNFT2RiMXR6eE9YR2hXbE1iWnV1QkVaSE9fOFVwUS1Bb19za1lvT2c4T1dlRGhaQWJyTEthRUxZNjY1QjNHWWR1TEk3X0R2bGN6aTJRNDZUaHY4bTVaRGttdHhmOA?oc=5",
+   "terbit_utc": "2026-12-08T22:50:57Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T22:50:57Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Congressional Black Caucus Chair-elect on Dems’ new majority: ‘It’s a mandate now to govern’",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcmRXS0d1MFFLQmtkY0djZ1JrdGFSVDZQWTNXZExtN2U1emI4TXRHaU11OGFoWklTa0FWRzlqMEN3OXVjZzdXaW5lX0hESmxKaDNHYlFuSHdIZHBYM08tS2hHSnQ0S1BzRWF5N0VUbkZ5QmZ3bFVQTjVwVUZvZ0xEdnBTcnNGQy1kbUZOXzZ1cmVDbnBKai1oYlJsT3pkMENxRm9FMUFCT05BUG11c0U0eVpfY29qb3ByNXBDZHpKbHRZdERBc0xka3pYTFlVRHNJYlB4RmkzTDlhTnFUcG9J?oc=5",
+   "terbit_utc": "2026-12-08T21:56:44Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T21:56:44Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "In Syria, joyful crowds mark 2 years since Assad’s fall amid a stubborn economic reality",
+   "ringkas": "DAMASCUS, Syria — Revelers filled the central Umayyad Square in Damascus Tuesday to mark two years since the overthrow of the decades-long rule of the Assad dynasty.",
+   "link": "https://www.nbcnews.com/world/syria/syria-joyful-crowds-mark-2-years-assads-fall-stubborn-economic-reality-rcna613580",
+   "terbit_utc": "2026-12-08T21:29:47Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T21:29:47Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/syria"
+  },
+  {
+   "judul": "Supreme Court wrestles with Arizona law targeting alleged noncitizen voters",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUJHSTJwdHJPTE0tQjB2Ri1MeExTbnJORDFrd1M5R0hKcmpPRWNzR3R0V0RDOTR4V0d6SVluYWVCNlpyWEFnU240MVVqWnVRZHc0My1qQVZsZ2lyVzA2aHNnX3pkZE0wQXQ1cy1JMk9YaUthbmxMWlc4UWRwbWNjRzByWTBuV04wZEl0TnBUWGZtWWprWWMzUkh1QjNpVDlMWk9sUmRab3QySnFkdUktN2NPRDlXQXBrQ0E?oc=5",
+   "terbit_utc": "2026-12-08T18:56:55Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T18:56:55Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "House releases short-term bill to avert a holiday shutdown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTlDQzlXTm5rSDYxd0N5S0JFVURFRnhHcVdYT1UtZERMeWN5c3hwRF9IaTNfd09zNlYtOC1IMXFyanZ6UFlvNGhtZ3Jsczg2TlZ4QnpxYlRWdWVXdUxOM3I2ampqLWVnUzI5bEFIYXljbkJORHJCUFc5bzVkcmJGYXFZM2M1cDBRenB5cURHMlBqMGE3RGtNZ1hWeEJXN1I4WEFWNjBheENPaC10cW1ISlRnenNkWFdx?oc=5",
+   "terbit_utc": "2026-12-08T18:31:23Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T18:31:23Z",
+   "kategori": [
+    "Ekonomi",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Zohran Mamdani pitches tax hikes on the wealthy to fund childcare and free buses",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbGUwYUpLVVNNdGN3VG9GZkZWV1Q1bzZIYWwxMjJycG1qR2dvUjNlY180Qi1GaTdGZ1dzOHVJSG5FbTlsX0lhZTd1bDRuSy1RenU4R2JBdm5kQVlYbEE4WW9Hc2x3TUJ4YmZjU0xkS1ZQQ19FSHJNc2NCM3hwaVRYSTBCZmVTMHdTaE5hdG1yQldBTlJ4NHRHRHdDZy1VZG1idzBPa1J3alZXdWtNNHFjc1NRbjkyaGF2XzVKN2VLNkNHUQ?oc=5",
+   "terbit_utc": "2026-12-08T17:02:55Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T17:02:55Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Rep. Alexandria Ocasio-Cortez says she’s running for Senate, forgoing a presidential run",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUm4xekgtTnZLbGQ3aGdUV3hVVllpcTFpX25qWGE3QzBvX2d5dTc2a045VTZyaWx1WTFzeWJjbkIwR2xpN3gzWGNCZlJ6N0N3SFZmREtrbW9sRjc1VXh3NV9weWg0STJFTnMzdWZuc1dtM19HdEYzdFl3NzJKN3lnVkM2RjJUMWlJZTFreTloMWIwbzYzeTdVc1hfOUZ1LUZJcDBqeGJETWhqdXVHQjF1eFZETHRjZzRoYmViUXkxMlA?oc=5",
+   "terbit_utc": "2026-12-08T13:19:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T13:19:00Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "What to know about the Alternative for Germany and how it broke the firewall against the far right",
+   "ringkas": "A victory on Tuesday for the Alternative for Germany party has triggered a major political change: For the first time since 1945 and the collapse of the Nazis, a far-right government will lead a German state.",
+   "link": "https://www.nbcnews.com/world/europe/what-alternative-germany-broke-firewall-far-right-rcna613471",
+   "terbit_utc": "2026-12-08T12:55:32Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T12:55:32Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/europe"
+  },
+  {
+   "judul": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown",
+   "ringkas": "President Donald Trump threatened to end aid to Ukraine and withdraw American troops from countries around the world, including NATO nations, if Congress goes ahead with a government shutdown.",
+   "link": "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445",
+   "terbit_utc": "2026-12-08T11:31:51Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T11:31:51Z",
+   "kategori": [
+    "Perang",
+    "Ekonomi",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "The Data Dive: Steve Kornacki on the last elections of the midterms",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbGFzNWI0SnBJeHk0THMtbnU2U0FMa1lrRjVQUmptTUtFcjhoejlJYUpvaWJBTFBFdjVjM0Z1LUNzY1dfUEk3MjRLM2ROOXdOdGhUMmVhcnBGX0pZX1NORW5vaFFTWVJlWUI3Q3JXb3hnc0Q4MjNzUUtfZmJ0WWNad0lCY1B0all6dy1CQ0RyUzlBdkRZbFpqUkw1ckVuZWRwYk5fRG5xSUNQZw?oc=5",
+   "terbit_utc": "2026-12-08T11:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T11:00:00Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Far right takes power in a German state for first time since World War II",
+   "ringkas": "A far-right politician will lead a German state for the first time since World War II after he was voted in by lawmakers in Saxony-Anhalt on Tuesday.",
+   "link": "https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455",
+   "terbit_utc": "2026-12-08T10:57:59Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T10:57:59Z",
+   "kategori": [
+    "Perang",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/germany"
+  },
+  {
+   "judul": "Notre Dame unveils vivid stained-glass windows after heritage fight",
+   "ringkas": "The purples, reds, yellows and other colors are as vivid as the rainbow as they join other windows in Notre Dame Cathedral.",
+   "link": "https://www.nbcnews.com/world/france/notre-dame-unveils-vivid-modern-stained-glass-windows-heritage-fight-rcna613451",
+   "terbit_utc": "2026-12-08T08:34:26Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T08:34:26Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/france"
+  },
+  {
+   "judul": "Trump defends administration plans to finance D.C. projects with TikTok settlement funds",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONDlvVEVWR0xUV09XX05VNzJjb3o1YzlFUHB5WXRKalFCWnhkc01nQ3o5aDFseXpVa1ZMZGhLeHgxZlZMa1F2RXNuQTZjSVVYQ3JxS1NOeHAtWVVCc3BSMGJSN0lCVmNPZFdVbnVEekl0dFR3bFZCaU4xTnE2TlpZeXhpMG45NVJPNDd0ckNGN19EOUI2b3hIbkhvS0hVTDFpR1RMSnAzNDAyS09KbWs2UjhJcktEQQ?oc=5",
+   "terbit_utc": "2026-12-08T03:02:08Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T03:02:08Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Chuck Schumer lays out legislative agenda for Senate Democrats",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHV6UTEyTEFvMXV4ZzFoeDU2RWdiLTRlYWRhS3d2WWpKMmpkUjIyRmFLNS1JYi01UDlqamRQYTlJdW9jcXBUZUZNSkJVeFZaZUFUOGtvbjYwVUIxQ25PZk5LampySkVob28yamNvOUpZYlNtNEdOelVPM0k2bk10VGZwRkh1RU1fOTFyZ0RqUG5pUzVwcVhiOENxMy10MW9TQ3EwMEJ5b2ZjVVhDZnZ0MkF2aU9tNVJZLVRWSXByNA?oc=5",
+   "terbit_utc": "2026-12-08T02:31:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T02:31:00Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "San Antonio man shot by ICE is intubated and sedated but expected to recover, his attorney says",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXpyS2l3TGt6OHFrbHF5M3ZkcDV0UmkyNl80RE1oN2hnMTlGdkdiZEtmREpDWTMtQm5JSmZBQUpHajlVSFlVU1dLc2FHdkZtbmlsUl9HZDF5UDM1dDZ2R2RHNXJwWFdkNHRpcGFFNHIySV9NbEFPZHJHWmhxYnFYZHVCdXV4MTdpZlNFelB4Vng5cTlhZ3A1NnJNY2E0Q0g5ZGdtR2dLVDRaM29LVGU4OW0xajVqQm5jNnc?oc=5",
+   "terbit_utc": "2026-12-08T01:07:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T01:07:00Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGNIcjlQWmJrU0lhb0h2QU8wZmVrUlVwcTRndGk0UnlhZ20zUG1EOFN3SEcxdGtoT2x0bjZ1TTdxZ0RGbHpZWGczQ202OXBSNXN2YjFYUllaNW9jSWtFS0NXNldhX0tDTzJPdnA4bFFJVDlwdnk5c1dVS1B3cTQ2WnFmdmpnc0dVNFNfMXNrTWpHbk53ZmI2TGN0bXFMbHpNeV9SLXp6VnM?oc=5",
+   "terbit_utc": "2026-12-07T23:23:57Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T23:23:57Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+   "ringkas": "LONDON — Britain will supply Kyiv with a “significant package” of long-range cruise missiles starting next month, Prime Minister Andy Burnham said Monday as visiting Ukrainian President Volodymyr Zelenskyy called for tougher sanctions...",
+   "link": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
+   "terbit_utc": "2026-12-07T23:09:47Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T23:09:47Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/united-kingdom"
+  },
+  {
+   "judul": "Mississippi governor asks lawmakers to draw new state legislative maps ahead of 2027 elections",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNak5WaEZCMXR0MWpvazRJekVmUVh1Y0RUekF5UmcxU3hBOWJqMHozM2xRX1pZUkxVVWZ1cXBFNzc3eDQ2N0xzcXE0dDM0UzYxaHowT2M5QTFDTXZrQnlLZXViaFVtR21QUUtmVVVqOWk2bHc2NnlFZ1JmWk9RZ01KSHhFaGlDUkswNDlFSTJaOUR0Y0RHS0c3dFdpeW5laEI4S3Btb0VWb0czWjBtYTZtMkFmLWFxUQ?oc=5",
+   "terbit_utc": "2026-12-07T21:52:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T21:52:46Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
+   "ringkas": "Nvidia’s top lawyer, Tim Teter, told House lawmakers in hours of closed-door testimony that he didn’t “know what Jensen was thinking” in taking his personal devices to China, according to a transcript released Monday.",
+   "link": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
+   "terbit_utc": "2026-12-07T21:28:13Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T21:28:13Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "In a shift, Pentagon stresses U.S. munitions shortage in funding battle",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDV0RFp2d2ZsWEE5elluUkh0VmtJT19CSThjUnVTc1VSWmRVd2N1aFUzdnBDMXFNSTZieVp0U3lucTRaMGoxUjFzSU9GZzY4R2VuSDA3WUM4b2djYmlka3BfZFdzZFh2YUpNOEpkaGRHZi1NdjVSU3dhOHIzdTlCaDBlcFF5VXJ6NkswSUhxN0VzcXFpNU5GVUlOMWNwcHZ2Wnhzcy1OZ1Jybk5SVEVnc0xDUWN5bDFBdjFvcmkxYw?oc=5",
+   "terbit_utc": "2026-12-07T21:02:47Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T21:02:47Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "DOJ seeks to close East Potomac golf course with new law despite judge’s temporary block",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZndPV1luSi1PQWpQUVZlOUJKeXB1VElyc3d2Y19laUl0R2xYUDdOYzFEaWgtQWY1S2pNVU1BVGhwQjBpRDY5bnlfVnlrREJWLVdKUEZ1Tl9OT0ZEUWMtYWhPVGhvb2kzR2ZCT3VjTlh3aHllS2M3STNPYUtZUUszOVRjYU9DRm5XbUtrdEJ0ZHFFVy1lY1N3U1JDS0o1djcyc0thN3VoYnN3cnZieW1DR3pBRkI?oc=5",
+   "terbit_utc": "2026-12-07T19:45:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T19:45:00Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Wall Street begins trading 23 hours a day, 5 days a week",
+   "ringkas": "Overnight trading began on major U.S. markets for the first time in a bid to capture global investments.",
+   "link": "https://www.nbcnews.com/business/markets/wall-street-begins-trading-23-hours-day-5-days-week-rcna613322",
+   "terbit_utc": "2026-12-07T17:38:47Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T17:38:47Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/markets"
+  },
+  {
+   "judul": "Fragile coalition will make or break Eisenkot’s bid to replace Netanyahu",
+   "ringkas": "Former Israeli military chief Gadi Eisenkot has declared himself ready to replace Benjamin Netanyahu as prime minister, but his path to power rests on a fragile coalition that could depend on support from Arab-led and ultra-Orthodox...",
+   "link": "https://www.nbcnews.com/world/middle-east/israel-eisenkot-netanyahu-fragile-coalition-election-rcna613241",
+   "terbit_utc": "2026-12-07T15:49:56Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T15:49:56Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/middle-east"
+  },
+  {
+   "judul": "Chinese immigrant’s killing in NYC draws sorrow in his home village and across China",
+   "ringkas": "Outrage over the killing of a Chinese immigrant in New York City has spread to his home country, where authorities condemned “discriminatory acts of violence.”",
+   "link": "https://www.nbcnews.com/world/asia/liang-jie-cai-china-immigrant-killing-new-york-subway-anger-protests-rcna613232",
+   "terbit_utc": "2026-12-07T14:23:56Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T14:23:56Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/asia"
+  },
+  {
+   "judul": "Trump to celebrate Kennedy Center Honors across town as the venue itself is closed for repairs",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWG1QZi1OdF9IUjQxNHRVU2NqWVFVd0dHcldsUFFtQVJ6RVpNenQwUS1maWh0SDlVcUUwTVdmdklvbkE0VmoyRll0bmxTYnd5bkg3NWtsdFZtTEFKd253Zl9GSUVXeHItZnk2M3M3TGR4bHpBcVdramZ2UzdqeDFqcWtCNjJVazNwQlpRc1VudU5YRTFJUm1FRG10MmFyOXhzakt5bi1EdDZlandEZEtCaG1TRQ?oc=5",
+   "terbit_utc": "2026-12-07T13:25:44Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T13:25:44Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+   "ringkas": "Elon Musk’s two trillion-dollar companies, SpaceX and Tesla, have terminated merger talks after not being able to settle on a valuation for the resulting firm, Tesla said in a Securities and Exchange Commission filing Monday.",
+   "link": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+   "terbit_utc": "2026-12-07T12:03:13Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T12:03:13Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "Why the Trump administration has barred South Africa from the G20 summit",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjI0aDI3WW5Vc3NKbzJuSDlpX28yajk3aFc3RzRRUkJJX0F1ZU51alQ1aHU2Q1hmY1c5aDRBLThORDdZSnZoMDNCbGZ5Z3ZERHVxTHBLSzhqWkVCNTdtN1dXNGF1TWVDZmdUd3hCRVluNjlLdF9PeDdyeXluLWhYbmVtY1JvVGJXNUsyczZlNC16QkhhSDRRRHNjbXAxMEtZ?oc=5",
+   "terbit_utc": "2026-12-07T10:10:23Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T10:10:23Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "China touts new era of military capability at Zhuhai air show as U.S. officers look on",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFQwZmpBNjNTVmItelRsdWtpODdOU0gtQnlIQmlCNFpvejF4UV81dGJmN002OWpySm9xbUlHLVptR2RvVWtlY0N1ZDVpMTdiSEN4cUJlcnVoUEo0d2xfMzd5d0U4TGdrT19pWmY3UUlZWUNYeWl0NVhNRTNBVVlCTHZwb2NPT3BRRjgxbFAxRXRUNW9UdzRHQWRTWTY4elZSYTBB?oc=5",
+   "terbit_utc": "2026-12-07T07:40:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T07:40:00Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDR1SlA3MWpRSHJES3FfOUhoSFotNzRqVWg1Q1QyUjZBTEJIMzd1QTlmV1dLeVZEbnRGbjNNRTZZVEtsRmo2ajBkOS1XT28waVRYMjBtWTZ5SnNlSjRLWmVjZWVQNDFUa0lWN0JaLTJNek9EMU5ZYzdMaktnb2Y5TEVGVG5iR3M3d0lwTnY1UjRaSFlVZHRMbUZnYm9yZDQ?oc=5",
+   "terbit_utc": "2026-12-07T06:03:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T06:03:00Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "U.S. military kills 2 in strike on alleged drug boat in Caribbean",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVkZaa19JXzlnckQ2TXpWa2RyYUtuQXJMQVA5MEFmZHFseUk1NzJ0VXVKMmlfZkdqenk3N29LR01ya0dnWkQ3Z0VER2hZWjZlYVNhbzVZeFpWOGRUZmNQckQtZGxyX3dyWjN1SHp4aThla1JCZkhXc0FIX0JpNXVFelpTVDZKZG1jNXJKeGxqMDI3NVBjWlE0NFZOU0RwQ3BhOS04enRZR095YWlwTXNYUkx3?oc=5",
+   "terbit_utc": "2026-12-06T23:00:47Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T23:00:47Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Fort Hood shooter executed and Sen. Chuck Schumer to retire in 2028: Weekend Rundown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DaVNNUDROWmt5Q29KMVB4T2tDbEItb2M0eVV2R041ZTd3TGJPQ0t1WlBEb25rZFFzSUtqWnJmOFkzekNxbVYweE11OHFybmRkS0E3MVNYSkRkN05QU295SzQ0RHUwS1JSUEpnNEdFRDEtR190U3RaNXpkRWFlYkE?oc=5",
+   "terbit_utc": "2026-12-06T23:00:43Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T23:00:43Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Israel’s Gadi Eisenkot says he has formed a government that could oust Netanyahu",
+   "ringkas": "Former military chief Gadi Eisenkot said Sunday he had formed a government and would seek parliament’s approval, bringing him a step closer to replacing Benjamin Netanyahu, Israel’s longest-serving prime minister.",
+   "link": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158",
+   "terbit_utc": "2026-12-06T19:30:18Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T19:30:18Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/middle-east"
+  },
+  {
+   "judul": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
+   "ringkas": "President Donald Trump on Sunday raged at the Federal Reserve in an all-caps post on social media, demanding a “giant” interest rate cut.",
+   "link": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
+   "terbit_utc": "2026-12-06T18:09:29Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T18:09:29Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga",
+    "The Fed",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/markets"
+  },
+  {
+   "judul": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+   "ringkas": "DOHA, Qatar — A skyscraper in Saudi Arabia’s capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+   "link": "https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098",
+   "terbit_utc": "2026-12-06T17:20:08Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T17:20:08Z",
+   "kategori": [
+    "Perang",
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/iran"
+  },
+  {
+   "judul": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcGxYTmR3d0FIb0N0YURHM3hfUTVkWmVMc2gzdVRWYmo0bkhtcTRkN3dEUklBbFJxVzJuSGJLQjRCYWNLaEhFX3ZHWEhCSm5lMTZ6VHZlUVhFQzlWVmIzSHBWa1BtcTVKNUVIMHphbFNEOWwwRjBFdkM2SGZsLVdqTHVfREU4ZVl0cGRJLVYwTFBYTDR0NXhXeEstdzFpdnN2ZjZlNEtSa1p2OWh6ZFUtYmlQSlZ4cFZjMnNjSw?oc=5",
+   "terbit_utc": "2026-12-06T15:50:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T15:50:00Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Todd Blanche says he doesn’t believe Jensen Huang broke any laws",
+   "ringkas": "Attorney General Todd Blanche said he did not believe “based on watching the hearing” that Nvidia CEO Jensen Huang or the company had broken any laws.",
+   "link": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+   "terbit_utc": "2026-12-06T15:10:46Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T15:10:46Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/justice-department"
+  },
+  {
+   "judul": "Todd Blanche: Lutnick’s delay blacklisting Megaspeed ‘not something that I would ever investigate’",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ3dFQmxxTE5OUndKVEp5VnFnZHh5UFFTd1J0Yms5bUttdFdjc2JJRllrVWxiX1pJQXdfZ0Fla3lNTG9wSllFSVlNS2lsZ1FsN05jWEdOQjZvaHJHb0NGNmJxcFBPNExWNmFSUkNBVXdkMl9zdzkwSlY2V1p2dFJ5OUlPSHFHR2E2LUJfWnBwb2QyRU9SSVBhcjlGbW1Hc1o2SDBRR3hxM1NyLTlGdDRDNU5pU0F1ZV9vNkZYaU1Edi05RExmV2lCRFMtTkxxNk1qUGk3RWlPamxrYlBvZ3B5T2JmQUVYWmFt?oc=5",
+   "terbit_utc": "2026-12-06T15:03:07Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T15:03:07Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Sen. Chris van Hollen says he’s prepared to withhold funding over Nvidia scandal",
+   "ringkas": "Sen. Chris van Hollen said he is prepared to withhold funding from the Commerce Department over Secretary Howard Lutnick’s handling of the Nvidia chips scandal.",
+   "link": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
+   "terbit_utc": "2026-12-06T14:53:09Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T14:53:09Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Elizabeth Warren says AOC ‘would make a terrific senator’ to replace Chuck Schumer",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS0RLd2JVaFVUZnZaQlhTdlBfU3JBVnhkcERzVDNlcm9ldnF4Nm1pdmFNX2lnMWtHb0FQaXJlZEM1YmV3SFI4RzZvemlmbGtKNEtuR2ZBY1FpUGRLODNaaWttOXI3dmxBaV9IeUlwYTJCR1A0VDlCcnlIdW5jazZKV2hSZW1zeXAtTE55Y0ltbjJhUV9xQzIxU1NKanNwdzBxN3JpbWU4UmlqVzdSd2hNdUwwYTVORDNoZm5UV1pmbmNpbVFCWHNURDROalFzM3dtNW5CSw?oc=5",
+   "terbit_utc": "2026-12-06T14:40:47Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T14:40:47Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Republicans confront depleted battleground benches after midterm wipeout",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa1ZNekktWEtJcWwtY0laaUZJYTdUQXg3bnN2OG01YXBlWjYxLTA5RW1xUndsb3p2UDRnYlo3bGppREh4WjMyLUlSMEFhRzUxZnFSNXNrNnU5MGVfRWoyamlCbmtLQnkxWHVYeWFMcDkxMG1FeGZrbXYxOHROczNJVEF4bEMwS2tDMjNIMGRBWng5MDhTMDBvYlpTR1c0RjI1dmZ0dDRwd1gyM09DeHNYYTNhUWZOdExfVUxNdA?oc=5",
+   "terbit_utc": "2026-12-06T12:00:40Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T12:00:40Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
+   "ringkas": "Israel was on tenterhooks Sunday to see if a former general had secured enough support to finally oust Prime Minister Benjamin Netanyahu by an evening deadline.",
+   "link": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
+   "terbit_utc": "2026-12-06T10:00:07Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T10:00:07Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/israel"
+  },
+  {
+   "judul": "CIA director: By end of month, Iran will have no more oil revenue",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmN5UW5GZ3JEcUNoWnphSTR6YVdYV0hVcWszdDlabVZ5ODNaNGpWMDRSdGxZbTBhU2JtZ2E4bk9BdlhpOE9lSUdvSVA0cHRlZ2hENEpjWEotaDRaTUhxd08zelMwVWE2NXpuOFA3S0pqdDZLVXV6WWNSZGJ0VkRWelpRUzNPY0pxNGgzaUtMMWxScjdCRmFRdEk0UG5OeTVFZW9WRmhrZElOOW4ySkE?oc=5",
+   "terbit_utc": "2026-12-06T02:21:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T02:21:00Z",
+   "kategori": [
+    "Iran",
+    "Minyak"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
+   "ringkas": "Dramatic footage captured from the southeastern Ukrainian city of Zaporizhzhia on Saturday appeared to show a drone blast hitting a number of people gathered by a large Christmas tree.",
+   "link": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
+   "terbit_utc": "2026-12-05T16:00:06Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-05T16:00:06Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Tracking U.S., state and county gas prices, in maps and charts. Updated daily.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWgwSVltbkxJVmRPeHZtbUNLb0wwcEFVUnpnc0MzdEsxSTVTd3NnVGI3TGQ5Y2t2RHVad05VZmF2UmlIZFhFSS00Q05xTEpJSW9nbnJXMndOLVU1bmFLUkJCeGtnSE9uODE0NnFWUmU2YS1rM2FfbjgzNDRObmZpYk9DMWoyUTlUMkZBMU04THAxTFFLdEJockxn?oc=5",
+   "terbit_utc": "2026-12-05T11:31:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-05T11:31:00Z",
+   "kategori": [
+    "Minyak",
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+   "ringkas": "The House Foreign Affairs Committee on Friday released the transcript of Nvidia CEO Jensen Huang’s closed-door testimony.",
+   "link": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+   "terbit_utc": "2026-12-05T00:01:27Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-05T00:01:27Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+   "ringkas": "Nvidia will delay the release of a key securities filing as the scandal surrounding the AI chip giant’s CEO, Jensen Huang, weighs on the company’s outlook.",
+   "link": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878",
+   "terbit_utc": "2026-12-04T22:07:57Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-04T22:07:57Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "Hezbollah supporters block Beirut roads as tension rises over weapons case",
+   "ringkas": "BEIRUT — Hezbollah supporters closed major roads for a fourth consecutive day and threw stones at security forces in several Beirut neighborhoods Friday, as tension rises over the referral of a weapons shipment case to a judicial...",
+   "link": "https://www.nbcnews.com/world/lebanon/hezbollah-supporters-block-beirut-roads-tension-rises-weapons-case-rcna612889",
+   "terbit_utc": "2026-12-04T21:32:01Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-04T21:32:01Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/lebanon"
+  },
+  {
+   "judul": "Blast at Russia’s main nuclear research center kills 5",
+   "ringkas": "A blast at Russia’s largest nuclear research center Thursday night killed five workers and sparked a fire that was quickly contained and put out, authorities said.",
+   "link": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+   "terbit_utc": "2026-12-04T09:18:25Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-04T09:18:25Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/russia"
+  },
+  {
+   "judul": "WHO research agency says smoking cannabis probably causes cancer",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGdjdC05S0laNzdRWWJWaGcwMmVYRkxMNGJRZWhzbU5RNWhhRWZEQjdDWnhldjNCU0dQYkpqZW1sTjJEMjFiTnVCM0VzWVk4dmVud0JBaktSS2dqMlNQWk5iN2d3cWVEUjhvU2pKR0YtYmRic1V4WmlMQVhnZTdlSDJrYjQ5cFpWS201UmNSaFZEMk1Gdkw5Y1JNTUhyV29EZkxCV25USkQ3Rzk2ZTFGamxibVM5dk91NXYw?oc=5",
+   "terbit_utc": "2026-12-04T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-04T08:00:00Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakIzd3hQTTYtZzNNNTZnYVN0bWptTXpibktYd2o4V3pYWDVNVk13RGJjb1hpRzJQTWQxd3VnRFlsSWtpUFpnTS1hMzFaa1Yxbjd3bnRlaWFqbGF3ODZfRExaYlEwUDM1SUJMLUpHR2ZoSXdzaXhxUmFEb2xtVUVSbFhvTE9wdlFmZ1dXUlVOZXlVT1lVaUdYSW9BbkROYk1pRFNVUEpEWks2TnhneFZ4MVRBTFJ2NF9tWndmQWZFdDl0c1k?oc=5",
+   "terbit_utc": "2026-12-04T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-04T08:00:00Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+   "ringkas": "Nvidia CEO Jensen Huang gave testimony that yielded multiple revelations about Nvidia’s role in the export of advanced AI chips to China.",
+   "link": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+   "terbit_utc": "2026-12-03T22:50:00Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-03T22:50:00Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "A guide to major U.S. sanctions imposed during Trump’s second term",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWQta2toTUllZEdlQnYzaXlSSjcya09aN3lnYVpEUFJBd1JGVkgxcTA0VDhrSGY3MW95NVNNUEpVTENvbHJob3FLVm8xS1Q1WFFZci1UTzlLWFhmZlFneGM1UF9vc2lUQ1B2dEl3OWEtcW5kSVRFOUhKT0p5R3F6UDkyUlpGaVZFaElaWE5PdmE1ZGozREVZSVlzbXJmOTJp?oc=5",
+   "terbit_utc": "2026-12-01T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-01T08:00:00Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Gas prices fall below $3.50 for the first time since early days of Iran war",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalY3dWlqbGlnOWlidzlUSy02Ym1BaV81VmNJVERCTnJxVmMySVhIQllGMDd3RS1TbDc4TTJ3di1zeGdLcV9Jb09uazJLWmc5OEVwQzVZMHZncTZIaHVaaTJ1MmNUNjR1R2tpY3lfMWtLblR0THcxUVlVWnl4X2R5UUh4c2ctTVh6WldvQzZfWQ?oc=5",
+   "terbit_utc": "2026-12-01T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-01T08:00:00Z",
+   "kategori": [
+    "Perang",
+    "Iran",
+    "Minyak",
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Tracking ship traffic through the Strait of Hormuz. Updated regularly.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkdJWTU0VkQwQ1ZGMTlhS2ZoY0ExeXo4X25UX1k2NnFwdXgybTFtNEtoNlVMSHRlUFExVVZIX1FFelBMMk9jZkEzWmprZEktcTByZUJVcWsxVVE1WG92QjZ3dkhjX25DNFlqS3ZTRXFLSUVjRWpGNHhtdmtlMVdJWEFFZXJoM1RYU2JLS2F5emRFX0w2cVlmRWFZOGlzUQ?oc=5",
+   "terbit_utc": "2026-12-01T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-01T08:00:00Z",
+   "kategori": [
+    "Iran",
+    "Minyak"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  }
+ ],
+ "errors": []
+}
