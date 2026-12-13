@@ -42,6 +42,46 @@ RENDER.ringkasan = function (isi, _d, k) {
   k1.innerHTML = `<h2>Angka utama</h2><p class="ket">Klik kotak untuk membuka tab asalnya · data terakhir dari tiap pipeline, bukan harga real-time</p><div class="tile-baris">${t.join("")}</div>`;
   g.append(k1);
 
+  // peta live: embed resmi yang mengizinkan dipasang di situs lain. MarineTraffic dan PlaneFinder
+  // menolak dipasang (X-Frame-Options SAMEORIGIN), jadi diganti VesselFinder dan adsb.lol;
+  // tautan ke situs aslinya tetap ada. loading=lazy: peta baru dimuat saat terlihat.
+  const ra = encodeURIComponent(location.href.split("#")[0]);
+  const PETA = [
+    { judul: "Kapal · AIS live", sumber: "VesselFinder (embed resmi)", h: 400,
+      src: `https://www.vesselfinder.com/aismap?zoom=2&lat=0&lon=-24.4&width=100%25&height=400&names=false&track=false&fleet=false&fleet_name=false&fleet_hide_old_positions=false&clicktoact=false&store_pos=false&ra=${ra}`,
+      asli: ["MarineTraffic", "https://www.marinetraffic.com/en/ais/home/centerx:-24.4/centery:0.0/zoom:2"] },
+    { judul: "Pesawat · ADS-B live (Teluk Persia–Hormuz)", sumber: "adsb.lol, data ADS-B terbuka", h: 400,
+      src: "https://globe.adsb.lol/?lat=26.5&lon=55.5&zoom=6",
+      asli: ["PlaneFinder", "https://planefinder.net/"] },
+    { judul: "Ombak · Laut Andaman–Selat Malaka", sumber: "Windy (embed resmi, model ECMWF)", h: 420, lebar: true,
+      src: "https://embed.windy.com/embed2.html?lat=6.279&lon=94.252&detailLat=6.279&detailLon=94.252&zoom=4&level=surface&overlay=waves&product=ecmwfWaves&menu=&message=true&marker=&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=kt&metricTemp=%C2%B0C&radarRange=-1",
+      asli: ["Windy", "https://www.windy.com/-Waves-waves?waves,6.279,94.252,4"] },
+    { judul: "Iklim titik 27,35° U 55,20° T (Hormozgan, dekat Selat Hormuz)", sumber: "climate-maps.com · rata-rata iklim 1981–2010 dan proyeksi, bukan live", h: 560, lebar: true, cuaca: true,
+      src: "https://climate-maps.com/en/climate/point/27.3501/55.2012",
+      asli: ["climate-maps", "https://climate-maps.com/en/climate/point/27.3501/55.2012"] },
+  ];
+  const kp = el("section", { class: "kartu lebar" });
+  kp.innerHTML = `<h2>Peta live</h2><p class="ket">Peta berjalan langsung dari situs sumbernya di dalam dashboard (geser/zoom bisa) · MarineTraffic dan PlaneFinder tidak mengizinkan dipasang di situs lain, jadi dipakai sumber setara; tombol ↗ membuka situs aslinya</p>` +
+    `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:12px">` +
+    PETA.map((p) => `<figure style="margin:0${p.lebar ? ";grid-column:1/-1" : ""}"><figcaption style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin:0 0 6px">` +
+      `<span><b>${esc(p.judul)}</b><br><small style="color:var(--text-secondary)">${esc(p.sumber)}</small>` +
+      (p.cuaca ? `<br><small class="cuaca-titik" style="color:var(--text-primary)">Cuaca sekarang: memuat…</small>` : "") + `</span>` +
+      `<a href="${esc(p.asli[1])}" target="_blank" rel="noopener" style="color:var(--text-secondary);white-space:nowrap;font-size:12px">${esc(p.asli[0])} ↗</a></figcaption>` +
+      `<iframe src="${esc(p.src)}" title="${esc(p.judul)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;height:${p.h}px;border:0;border-radius:6px;background:var(--surface-2)"></iframe></figure>`).join("") +
+    `</div>`;
+  g.append(kp);
+  // cuaca live di titik iklim: Open-Meteo (gratis, tanpa kunci, CORS terbuka), dibaca di browser
+  const ARAH = ["U", "TL", "T", "Tg", "S", "BD", "B", "BL"];
+  fetch("https://api.open-meteo.com/v1/forecast?latitude=27.3501&longitude=55.2012&current=temperature_2m,relative_humidity_2m,wind_speed_10m,wind_direction_10m,wind_gusts_10m&timezone=UTC")
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((j) => {
+      const c = j.current, sel = kp.querySelector(".cuaca-titik");
+      if (!c || !sel) return;
+      sel.textContent = `Cuaca sekarang (Open-Meteo, ${jamWIB(c.time + "Z")}): ${f1(c.temperature_2m)} °C · kelembapan ${f0(c.relative_humidity_2m)}% · ` +
+        `angin ${f0(c.wind_speed_10m)} km/j dari ${ARAH[Math.round(c.wind_direction_10m / 45) % 8]}, hembusan ${f0(c.wind_gusts_10m)} km/j`;
+    })
+    .catch(() => { const sel = kp.querySelector(".cuaca-titik"); if (sel) sel.textContent = "Cuaca sekarang: Open-Meteo tidak terbaca"; });
+
   // agenda 7 hari
   const kini = new Date(), batas = new Date(kini.getTime() + 7 * 864e5);
   const agenda = [];
