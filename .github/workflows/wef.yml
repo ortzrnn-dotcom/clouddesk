@@ -1,0 +1,45 @@
+name: wef
+
+# Judul terbaru World Economic Forum lewat Google News RSS (site:weforum.org).
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 06.00 WIB tiap hari
+    - cron: "0 11 * * *"   # 18.00 WIB tiap hari
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  tarik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      berubah: ${{ steps.commit.outputs.berubah }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Tarik + ringkas
+        run: python pipelines/wef/ringkas.py
+
+      - name: Commit data
+        id: commit
+        run: |
+          bash alat/commit_data.sh "wef: data $(date -u +%FT%H%MZ)" site/data/wef.json
+
+  terbit:
+    needs: tarik
+    if: needs.tarik.outputs.berubah == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
