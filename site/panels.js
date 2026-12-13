@@ -12,5 +12,7 @@ window.PANEL = [
   { id: "wef",   nama: "WEF",               file: "data/wef.json",   wf: "wef",       basiJam: 36 },
   { id: "nbc",   nama: "NBC News",          file: "data/nbc.json",   wf: "nbc",       basiJam: 12 },
   { id: "bls",   nama: "BLS",               file: "data/bls.json",   wf: "bls",       basiJam: 30 },
+  { id: "fed",   nama: "The Fed",           file: "data/fed.json",   wf: "resmi",     basiJam: 12 },
+  { id: "wh",    nama: "White House",       file: "data/wh.json",    wf: "resmi",     basiJam: 12 },
 ];
 window.RENDER = {};
