@@ -18,15 +18,15 @@ GitHub Actions (cron)  →  pipelines/<nama>/*.py  →  site/data/<nama>.json  �
 | `site/` | dashboard statis: `index.html`, `app.js`, `style.css`, `data/*.json` |
 | `alat/commit_data.sh` | commit data kalau berubah, push dengan rebase |
 
-Data besar (mis. `cot_long.csv` 25 MB) disimpan di **Actions cache**, bukan di-commit.
+Data besar (mis. `cot_long.csv` ±100 MB) disimpan di **Actions cache**, bukan di-commit.
 Kalau cache hilang (tidak dipakai 7 hari), run berikutnya menarik ulang seluruh riwayat
-(±4 menit untuk COT) dan tidak ada data yang hilang.
+(beberapa menit untuk COT) dan tidak ada data yang hilang.
 
 ## Pipeline
 
 | Pipeline | Workflow | Jadwal WIB | Status |
 |---|---|---|---|
-| cotdesk (CFTC COT emas) | `cotdesk.yml` | 08.30 tiap hari | ✅ |
+| cotdesk (CFTC COT emas + EUR, GBP, JPY, AUD, NZD, CHF, CAD, indeks USD) | `cotdesk.yml` | 08.30 tiap hari | ✅ |
 | macrodesk (kurva Treasury T+0, breakeven, NY Fed, ZQ) | `macrodesk.yml` | 06.00 Sel–Sab + 21.30 Sen–Jum | ✅ |
 | econ (inflasi BLS/PCE, tenaga kerja, 13 seri FRED, berita Fed, kalender rilis) | `econ.yml` | 20.45 Sen–Jum + 06.30 Sel–Sab | ✅ |
 | fomc (keputusan, selisih pernyataan, SEP, dot plot, rilis pers Fed) | `fomc.yml` | 02.30 + 06.00 Sel–Sab | ✅ |
@@ -35,6 +35,16 @@ Kalau cache hilang (tidak dipakai 7 hari), run berikutnya menarik ulang seluruh 
 | nbc (berita NBC News 14 hari: RSS resmi feeds.nbcnews.com + Google News site:nbcnews.com; saring perang, Iran, minyak, emas, ekonomi, suku bunga, Fed, presiden AS, pemerintahan, partai) | `nbc.yml` | tiap 3 jam | ✅ |
 | bls (12 rilis BLS per kategori: sudah rilis + PDF, akan rilis, angka utama; BLS API v1 + kalender FRED + `jadwal_bls.json`) | `bls.yml` | 20.45 + 22.45 Sen–Jum + 06.10 tiap hari | ✅ |
 | resmi (rilis The Fed + White House dari RSS resmi; kategori resmi + topik kata kunci) | `resmi.yml` | tiap 2 jam | ✅ |
+
+## COT (tab Positioning)
+
+Sumber: API resmi CFTC (`publicreporting.cftc.gov`), Futures + Options gabungan.
+
+- **Emas** (COMEX 088691): Disaggregated (managed money) + Legacy; futures-only ikut disimpan untuk melihat porsi opsi.
+- **Mata uang**: Traders in Financial Futures (leveraged funds) + Legacy untuk EUR, GBP, JPY, AUD, NZD, CHF, CAD (CME) dan indeks USD (ICE).
+  Kontrak CME dihargai dalam USD per unit mata uang, jadi net positif = long mata uang itu terhadap USD; indeks USD sebaliknya.
+- Tabel atas membandingkan semua pasar (net, Δ w/w, COT index 1 dan 3 tahun); tombol di bawahnya membuka rincian dan grafik tiap pasar.
+- `cot.py` hanya meminta kolom yang dipakai (`$select`) supaya unduhan riwayat legacy menyusut lebih dari separuh.
 
 ## Peta live (tab Ringkasan)
 
