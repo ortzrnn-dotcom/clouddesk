@@ -1,0 +1,45 @@
+name: harga
+
+# Recap harga harian dari Yahoo: emas (GC=F), perak, DXY, UST 10Y, S&P 500, WTI.
+on:
+  schedule:
+    - cron: "15 22 * * 1-5"   # 05.15 WIB Sel-Sab: setelah penutupan New York 17.00 ET
+    - cron: "0 9 * * 1-5"     # 16.00 WIB Sen-Jum: potret sesi Asia-London
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  tarik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      berubah: ${{ steps.commit.outputs.berubah }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Tarik + ringkas
+        run: python pipelines/harga/ringkas.py
+
+      - name: Commit data
+        id: commit
+        run: |
+          bash alat/commit_data.sh "harga: data $(date -u +%FT%H%MZ)" site/data/harga.json
+
+  terbit:
+    needs: tarik
+    if: needs.tarik.outputs.berubah == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
