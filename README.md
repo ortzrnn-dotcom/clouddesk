@@ -32,6 +32,15 @@ Kalau cache hilang (tidak dipakai 7 hari), run berikutnya menarik ulang seluruh 
 | fomc (keputusan, selisih pernyataan, SEP, dot plot, rilis pers Fed) | `fomc.yml` | 02.30 + 06.00 Sel–Sab | ✅ |
 | harga (recap Yahoo: emas GC=F, perak, DXY, UST 10Y, S&P 500, WTI) | `harga.yml` | 05.15 Sel–Sab + 16.00 Sen–Jum | ✅ |
 | wef (judul World Economic Forum 30 hari lewat Google News RSS; weforum.org tanpa RSS/API dan memblokir bot) | `wef.yml` | 06.00 + 18.00 tiap hari | ✅ |
+| nbc (berita NBC News 14 hari: RSS resmi feeds.nbcnews.com + Google News site:nbcnews.com; saring perang, Iran, minyak, emas, ekonomi, suku bunga, Fed, presiden AS, pemerintahan, partai) | `nbc.yml` | tiap 3 jam | ✅ |
+
+## Peta live (tab Ringkasan)
+
+Embed resmi yang dibuka langsung di browser, tanpa pipeline: kapal (VesselFinder), pesawat
+(globe.adsb.lol, Teluk Persia–Hormuz), ombak (Windy), iklim titik 27,35 U 55,20 T (climate-maps.com,
+rata-rata 1981–2010) + cuaca sekarang di titik itu (Open-Meteo). MarineTraffic dan PlaneFinder
+menolak dipasang di situs lain (X-Frame-Options SAMEORIGIN, dicek 13 Des 2026), jadi hanya ditautkan.
+Data peta ini tidak disimpan di repo.
 
 ## Notifikasi gagal
 
@@ -53,6 +62,7 @@ python3 pipelines/econ/ringkas.py    # FRED_API_KEY opsional; tanpa kunci pakai 
 python3 pipelines/fomc/ringkas.py    # unduh pertama ±16 MB dokumen Fed; PyMuPDF opsional
 python3 pipelines/harga/ringkas.py
 python3 pipelines/wef/ringkas.py
+python3 pipelines/nbc/ringkas.py
 python3 -m http.server 8773 --directory site    # buka http://localhost:8773
 ```
 
