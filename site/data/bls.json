@@ -1,0 +1,1744 @@
+{
+ "nama": "BLS",
+ "dibuat_utc": "2026-12-13T14:50:02Z",
+ "sumber": "BLS Public Data API (angka) + kalender rilis FRED dan jadwal resmi BLS (tanggal); PDF ditautkan ke bls.gov",
+ "jadwal_disalin": "2026-12-13",
+ "catatan": "www.bls.gov menolak pengambilan otomatis, jadi PDF tidak diunduh pipeline: tombol PDF membuka berkas resmi di bls.gov dari browser. Jam rilis ET dikonversi ke WIB.",
+ "kategori": [
+  "Harga & inflasi",
+  "Tenaga kerja",
+  "Tenaga kerja daerah",
+  "Upah & kompensasi",
+  "Produktivitas"
+ ],
+ "rilis": [
+  {
+   "kode": "cpi",
+   "nama": "Consumer Price Index (CPI)",
+   "kategori": "Harga & inflasi",
+   "jam_et": "08:30",
+   "sudah": [
+    {
+     "tanggal": "2026-12-10",
+     "utc": "2026-12-10T13:30:00Z",
+     "wib": "2026-12-10 20:30",
+     "periode": "Nov 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_12102026.pdf"
+    },
+    {
+     "tanggal": "2026-11-10",
+     "utc": "2026-11-10T13:30:00Z",
+     "wib": "2026-11-10 20:30",
+     "periode": "Okt 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_11102026.pdf"
+    },
+    {
+     "tanggal": "2026-10-14",
+     "utc": "2026-10-14T12:30:00Z",
+     "wib": "2026-10-14 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_10142026.pdf"
+    },
+    {
+     "tanggal": "2026-09-11",
+     "utc": "2026-09-11T12:30:00Z",
+     "wib": "2026-09-11 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_09112026.pdf"
+    },
+    {
+     "tanggal": "2026-08-12",
+     "utc": "2026-08-12T12:30:00Z",
+     "wib": "2026-08-12 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_08122026.pdf"
+    },
+    {
+     "tanggal": "2026-07-14",
+     "utc": "2026-07-14T12:30:00Z",
+     "wib": "2026-07-14 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_07142026.pdf"
+    },
+    {
+     "tanggal": "2026-06-10",
+     "utc": "2026-06-10T12:30:00Z",
+     "wib": "2026-06-10 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_06102026.pdf"
+    },
+    {
+     "tanggal": "2026-05-12",
+     "utc": "2026-05-12T12:30:00Z",
+     "wib": "2026-05-12 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_05122026.pdf"
+    },
+    {
+     "tanggal": "2026-04-10",
+     "utc": "2026-04-10T12:30:00Z",
+     "wib": "2026-04-10 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_04102026.pdf"
+    },
+    {
+     "tanggal": "2026-03-11",
+     "utc": "2026-03-11T12:30:00Z",
+     "wib": "2026-03-11 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_03112026.pdf"
+    },
+    {
+     "tanggal": "2026-02-13",
+     "utc": "2026-02-13T13:30:00Z",
+     "wib": "2026-02-13 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_02132026.pdf"
+    },
+    {
+     "tanggal": "2026-01-13",
+     "utc": "2026-01-13T13:30:00Z",
+     "wib": "2026-01-13 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_01132026.pdf"
+    },
+    {
+     "tanggal": "2025-12-18",
+     "utc": "2025-12-18T13:30:00Z",
+     "wib": "2025-12-18 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cpi_12182025.pdf"
+    }
+   ],
+   "akan": [
+    {
+     "tanggal": "2027-01-13",
+     "utc": "2027-01-13T13:30:00Z",
+     "wib": "2027-01-13 20:30",
+     "periode": "Des 2026"
+    },
+    {
+     "tanggal": "2027-02-11",
+     "utc": "2027-02-11T13:30:00Z",
+     "wib": "2027-02-11 20:30",
+     "periode": "Jan 2027"
+    },
+    {
+     "tanggal": "2027-03-10",
+     "utc": "2027-03-10T13:30:00Z",
+     "wib": "2027-03-10 20:30",
+     "periode": "Feb 2027"
+    },
+    {
+     "tanggal": "2027-04-13",
+     "utc": "2027-04-13T12:30:00Z",
+     "wib": "2027-04-13 19:30",
+     "periode": "Mar 2027"
+    },
+    {
+     "tanggal": "2027-05-12",
+     "utc": "2027-05-12T12:30:00Z",
+     "wib": "2027-05-12 19:30",
+     "periode": "Apr 2027"
+    },
+    {
+     "tanggal": "2027-06-10",
+     "utc": "2027-06-10T12:30:00Z",
+     "wib": "2027-06-10 19:30",
+     "periode": "Mei 2027"
+    }
+   ],
+   "angka": [
+    {
+     "seri": "CUSR0000SA0",
+     "label": "CPI m/m",
+     "cara": "mm",
+     "nilai": -0.083,
+     "sebelum": 0.35,
+     "periode": "Nov 2026"
+    },
+    {
+     "seri": "CUUR0000SA0",
+     "label": "CPI y/y",
+     "cara": "yy",
+     "nilai": 3.677,
+     "sebelum": null,
+     "periode": "Nov 2026"
+    },
+    {
+     "seri": "CUSR0000SA0L1E",
+     "label": "CPI inti m/m",
+     "cara": "mm",
+     "nilai": 0.245,
+     "sebelum": 0.296,
+     "periode": "Nov 2026"
+    },
+    {
+     "seri": "CUUR0000SA0L1E",
+     "label": "CPI inti y/y",
+     "cara": "yy",
+     "nilai": 2.888,
+     "sebelum": null,
+     "periode": "Nov 2026"
+    }
+   ],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/cpi.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/cpi.htm"
+  },
+  {
+   "kode": "ppi",
+   "nama": "Producer Price Index (PPI)",
+   "kategori": "Harga & inflasi",
+   "jam_et": "08:30",
+   "sudah": [
+    {
+     "tanggal": "2026-11-13",
+     "utc": "2026-11-13T13:30:00Z",
+     "wib": "2026-11-13 20:30",
+     "periode": "Okt 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_11132026.pdf"
+    },
+    {
+     "tanggal": "2026-10-15",
+     "utc": "2026-10-15T12:30:00Z",
+     "wib": "2026-10-15 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_10152026.pdf"
+    },
+    {
+     "tanggal": "2026-09-10",
+     "utc": "2026-09-10T12:30:00Z",
+     "wib": "2026-09-10 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_09102026.pdf"
+    },
+    {
+     "tanggal": "2026-08-13",
+     "utc": "2026-08-13T12:30:00Z",
+     "wib": "2026-08-13 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_08132026.pdf"
+    },
+    {
+     "tanggal": "2026-07-15",
+     "utc": "2026-07-15T12:30:00Z",
+     "wib": "2026-07-15 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_07152026.pdf"
+    },
+    {
+     "tanggal": "2026-06-11",
+     "utc": "2026-06-11T12:30:00Z",
+     "wib": "2026-06-11 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_06112026.pdf"
+    },
+    {
+     "tanggal": "2026-05-13",
+     "utc": "2026-05-13T12:30:00Z",
+     "wib": "2026-05-13 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_05132026.pdf"
+    },
+    {
+     "tanggal": "2026-04-14",
+     "utc": "2026-04-14T12:30:00Z",
+     "wib": "2026-04-14 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_04142026.pdf"
+    },
+    {
+     "tanggal": "2026-03-18",
+     "utc": "2026-03-18T12:30:00Z",
+     "wib": "2026-03-18 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_03182026.pdf"
+    },
+    {
+     "tanggal": "2026-02-27",
+     "utc": "2026-02-27T13:30:00Z",
+     "wib": "2026-02-27 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_02272026.pdf"
+    },
+    {
+     "tanggal": "2026-01-30",
+     "utc": "2026-01-30T13:30:00Z",
+     "wib": "2026-01-30 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_01302026.pdf"
+    },
+    {
+     "tanggal": "2026-01-14",
+     "utc": "2026-01-14T13:30:00Z",
+     "wib": "2026-01-14 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_01142026.pdf"
+    },
+    {
+     "tanggal": "2025-11-25",
+     "utc": "2025-11-25T13:30:00Z",
+     "wib": "2025-11-25 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ppi_11252025.pdf"
+    }
+   ],
+   "akan": [
+    {
+     "tanggal": "2026-12-15",
+     "utc": "2026-12-15T13:30:00Z",
+     "wib": "2026-12-15 20:30",
+     "periode": "Nov 2026"
+    },
+    {
+     "tanggal": "2027-01-14",
+     "utc": "2027-01-14T13:30:00Z",
+     "wib": "2027-01-14 20:30",
+     "periode": "Des 2026"
+    },
+    {
+     "tanggal": "2027-02-12",
+     "utc": "2027-02-12T13:30:00Z",
+     "wib": "2027-02-12 20:30",
+     "periode": "Jan 2027"
+    },
+    {
+     "tanggal": "2027-03-12",
+     "utc": "2027-03-12T13:30:00Z",
+     "wib": "2027-03-12 20:30",
+     "periode": "Feb 2027"
+    },
+    {
+     "tanggal": "2027-04-14",
+     "utc": "2027-04-14T12:30:00Z",
+     "wib": "2027-04-14 19:30",
+     "periode": "Mar 2027"
+    },
+    {
+     "tanggal": "2027-05-13",
+     "utc": "2027-05-13T12:30:00Z",
+     "wib": "2027-05-13 19:30",
+     "periode": "Apr 2027"
+    }
+   ],
+   "angka": [
+    {
+     "seri": "WPSFD4",
+     "label": "PPI final demand m/m",
+     "cara": "mm",
+     "nilai": 0.348,
+     "sebelum": 1.408,
+     "periode": "Okt 2026"
+    },
+    {
+     "seri": "WPUFD4",
+     "label": "PPI final demand y/y",
+     "cara": "yy",
+     "nilai": 6.52,
+     "sebelum": 6.286,
+     "periode": "Okt 2026"
+    },
+    {
+     "seri": "WPUFD49104",
+     "label": "PPI ex pangan & energi y/y",
+     "cara": "yy",
+     "nilai": 5.046,
+     "sebelum": 5.011,
+     "periode": "Okt 2026"
+    }
+   ],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/ppi.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/ppi.htm"
+  },
+  {
+   "kode": "ximpim",
+   "nama": "Import/Export Price Indexes",
+   "kategori": "Harga & inflasi",
+   "jam_et": "08:30",
+   "sudah": [
+    {
+     "tanggal": "2026-11-17",
+     "utc": "2026-11-17T13:30:00Z",
+     "wib": "2026-11-17 20:30",
+     "periode": "Okt 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_11172026.pdf"
+    },
+    {
+     "tanggal": "2026-10-16",
+     "utc": "2026-10-16T12:30:00Z",
+     "wib": "2026-10-16 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_10162026.pdf"
+    },
+    {
+     "tanggal": "2026-09-16",
+     "utc": "2026-09-16T12:30:00Z",
+     "wib": "2026-09-16 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_09162026.pdf"
+    },
+    {
+     "tanggal": "2026-08-18",
+     "utc": "2026-08-18T12:30:00Z",
+     "wib": "2026-08-18 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_08182026.pdf"
+    },
+    {
+     "tanggal": "2026-07-17",
+     "utc": "2026-07-17T12:30:00Z",
+     "wib": "2026-07-17 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_07172026.pdf"
+    },
+    {
+     "tanggal": "2026-06-16",
+     "utc": "2026-06-16T12:30:00Z",
+     "wib": "2026-06-16 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_06162026.pdf"
+    },
+    {
+     "tanggal": "2026-05-14",
+     "utc": "2026-05-14T12:30:00Z",
+     "wib": "2026-05-14 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_05142026.pdf"
+    },
+    {
+     "tanggal": "2026-04-15",
+     "utc": "2026-04-15T12:30:00Z",
+     "wib": "2026-04-15 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_04152026.pdf"
+    },
+    {
+     "tanggal": "2026-03-25",
+     "utc": "2026-03-25T12:30:00Z",
+     "wib": "2026-03-25 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_03252026.pdf"
+    },
+    {
+     "tanggal": "2026-03-05",
+     "utc": "2026-03-05T13:30:00Z",
+     "wib": "2026-03-05 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_03052026.pdf"
+    },
+    {
+     "tanggal": "2026-02-10",
+     "utc": "2026-02-10T13:30:00Z",
+     "wib": "2026-02-10 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_02102026.pdf"
+    },
+    {
+     "tanggal": "2026-01-15",
+     "utc": "2026-01-15T13:30:00Z",
+     "wib": "2026-01-15 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_01152026.pdf"
+    },
+    {
+     "tanggal": "2025-12-03",
+     "utc": "2025-12-03T13:30:00Z",
+     "wib": "2025-12-03 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_12032025.pdf"
+    }
+   ],
+   "akan": [
+    {
+     "tanggal": "2026-12-17",
+     "utc": "2026-12-17T13:30:00Z",
+     "wib": "2026-12-17 20:30",
+     "periode": "Nov 2026"
+    },
+    {
+     "tanggal": "2027-01-15",
+     "utc": "2027-01-15T13:30:00Z",
+     "wib": "2027-01-15 20:30",
+     "periode": "Des 2026"
+    },
+    {
+     "tanggal": "2027-02-17",
+     "utc": "2027-02-17T13:30:00Z",
+     "wib": "2027-02-17 20:30",
+     "periode": "Jan 2027"
+    },
+    {
+     "tanggal": "2027-03-17",
+     "utc": "2027-03-17T12:30:00Z",
+     "wib": "2027-03-17 19:30",
+     "periode": "Feb 2027"
+    },
+    {
+     "tanggal": "2027-04-16",
+     "utc": "2027-04-16T12:30:00Z",
+     "wib": "2027-04-16 19:30",
+     "periode": "Mar 2027"
+    },
+    {
+     "tanggal": "2027-05-14",
+     "utc": "2027-05-14T12:30:00Z",
+     "wib": "2027-05-14 19:30",
+     "periode": "Apr 2027"
+    }
+   ],
+   "angka": [
+    {
+     "seri": "EIUIR",
+     "label": "Harga impor m/m",
+     "cara": "mm",
+     "nilai": 1.051,
+     "sebelum": 1.062,
+     "periode": "Okt 2026"
+    },
+    {
+     "seri": "EIUIQ",
+     "label": "Harga ekspor m/m",
+     "cara": "mm",
+     "nilai": 1.111,
+     "sebelum": 2.395,
+     "periode": "Okt 2026"
+    }
+   ],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/ximpim.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/ximpim.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/ximpim.htm"
+  },
+  {
+   "kode": "empsit",
+   "nama": "Employment Situation (NFP)",
+   "kategori": "Tenaga kerja",
+   "jam_et": "08:30",
+   "sudah": [
+    {
+     "tanggal": "2026-12-04",
+     "utc": "2026-12-04T13:30:00Z",
+     "wib": "2026-12-04 20:30",
+     "periode": "Nov 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf"
+    },
+    {
+     "tanggal": "2026-11-06",
+     "utc": "2026-11-06T13:30:00Z",
+     "wib": "2026-11-06 20:30",
+     "periode": "Okt 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_11062026.pdf"
+    },
+    {
+     "tanggal": "2026-10-02",
+     "utc": "2026-10-02T12:30:00Z",
+     "wib": "2026-10-02 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_10022026.pdf"
+    },
+    {
+     "tanggal": "2026-09-04",
+     "utc": "2026-09-04T12:30:00Z",
+     "wib": "2026-09-04 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_09042026.pdf"
+    },
+    {
+     "tanggal": "2026-08-07",
+     "utc": "2026-08-07T12:30:00Z",
+     "wib": "2026-08-07 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_08072026.pdf"
+    },
+    {
+     "tanggal": "2026-07-02",
+     "utc": "2026-07-02T12:30:00Z",
+     "wib": "2026-07-02 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_07022026.pdf"
+    },
+    {
+     "tanggal": "2026-06-05",
+     "utc": "2026-06-05T12:30:00Z",
+     "wib": "2026-06-05 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_06052026.pdf"
+    },
+    {
+     "tanggal": "2026-05-08",
+     "utc": "2026-05-08T12:30:00Z",
+     "wib": "2026-05-08 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_05082026.pdf"
+    },
+    {
+     "tanggal": "2026-04-03",
+     "utc": "2026-04-03T12:30:00Z",
+     "wib": "2026-04-03 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_04032026.pdf"
+    },
+    {
+     "tanggal": "2026-03-06",
+     "utc": "2026-03-06T13:30:00Z",
+     "wib": "2026-03-06 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_03062026.pdf"
+    },
+    {
+     "tanggal": "2026-02-11",
+     "utc": "2026-02-11T13:30:00Z",
+     "wib": "2026-02-11 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_02112026.pdf"
+    },
+    {
+     "tanggal": "2026-01-09",
+     "utc": "2026-01-09T13:30:00Z",
+     "wib": "2026-01-09 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_01092026.pdf"
+    },
+    {
+     "tanggal": "2025-12-16",
+     "utc": "2025-12-16T13:30:00Z",
+     "wib": "2025-12-16 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/empsit_12162025.pdf"
+    }
+   ],
+   "akan": [
+    {
+     "tanggal": "2027-01-08",
+     "utc": "2027-01-08T13:30:00Z",
+     "wib": "2027-01-08 20:30",
+     "periode": "Des 2026"
+    },
+    {
+     "tanggal": "2027-02-05",
+     "utc": "2027-02-05T13:30:00Z",
+     "wib": "2027-02-05 20:30",
+     "periode": "Jan 2027"
+    },
+    {
+     "tanggal": "2027-03-05",
+     "utc": "2027-03-05T13:30:00Z",
+     "wib": "2027-03-05 20:30",
+     "periode": "Feb 2027"
+    },
+    {
+     "tanggal": "2027-04-02",
+     "utc": "2027-04-02T12:30:00Z",
+     "wib": "2027-04-02 19:30",
+     "periode": "Mar 2027"
+    },
+    {
+     "tanggal": "2027-05-07",
+     "utc": "2027-05-07T12:30:00Z",
+     "wib": "2027-05-07 19:30",
+     "periode": "Apr 2027"
+    },
+    {
+     "tanggal": "2027-06-04",
+     "utc": "2027-06-04T12:30:00Z",
+     "wib": "2027-06-04 19:30",
+     "periode": "Mei 2027"
+    }
+   ],
+   "angka": [
+    {
+     "seri": "CES0000000001",
+     "label": "Payroll nonfarm, perubahan (ribu)",
+     "cara": "chg",
+     "nilai": -6.0,
+     "sebelum": 144.0,
+     "periode": "Nov 2026"
+    },
+    {
+     "seri": "LNS14000000",
+     "label": "Tingkat pengangguran %",
+     "cara": "nilai",
+     "nilai": 4.0,
+     "sebelum": 4.1,
+     "periode": "Nov 2026"
+    },
+    {
+     "seri": "CES0500000003",
+     "label": "Upah per jam m/m",
+     "cara": "mm",
+     "nilai": 0.21,
+     "sebelum": 0.37,
+     "periode": "Nov 2026"
+    },
+    {
+     "seri": "CES0500000003",
+     "label": "Upah per jam y/y",
+     "cara": "yy",
+     "nilai": 2.973,
+     "sebelum": 3.175,
+     "periode": "Nov 2026"
+    },
+    {
+     "seri": "LNS11300000",
+     "label": "Partisipasi angkatan kerja %",
+     "cara": "nilai",
+     "nilai": 61.8,
+     "sebelum": 61.9,
+     "periode": "Nov 2026"
+    }
+   ],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/empsit.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/empsit.htm"
+  },
+  {
+   "kode": "jolts",
+   "nama": "Job Openings and Labor Turnover (JOLTS)",
+   "kategori": "Tenaga kerja",
+   "jam_et": "10:00",
+   "sudah": [
+    {
+     "tanggal": "2026-12-01",
+     "utc": "2026-12-01T15:00:00Z",
+     "wib": "2026-12-01 22:00",
+     "periode": "Okt 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_12012026.pdf"
+    },
+    {
+     "tanggal": "2026-11-03",
+     "utc": "2026-11-03T15:00:00Z",
+     "wib": "2026-11-03 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_11032026.pdf"
+    },
+    {
+     "tanggal": "2026-09-29",
+     "utc": "2026-09-29T14:00:00Z",
+     "wib": "2026-09-29 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_09292026.pdf"
+    },
+    {
+     "tanggal": "2026-09-01",
+     "utc": "2026-09-01T14:00:00Z",
+     "wib": "2026-09-01 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_09012026.pdf"
+    },
+    {
+     "tanggal": "2026-08-04",
+     "utc": "2026-08-04T14:00:00Z",
+     "wib": "2026-08-04 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_08042026.pdf"
+    },
+    {
+     "tanggal": "2026-06-30",
+     "utc": "2026-06-30T14:00:00Z",
+     "wib": "2026-06-30 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_06302026.pdf"
+    },
+    {
+     "tanggal": "2026-06-02",
+     "utc": "2026-06-02T14:00:00Z",
+     "wib": "2026-06-02 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_06022026.pdf"
+    },
+    {
+     "tanggal": "2026-05-05",
+     "utc": "2026-05-05T14:00:00Z",
+     "wib": "2026-05-05 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_05052026.pdf"
+    },
+    {
+     "tanggal": "2026-03-31",
+     "utc": "2026-03-31T14:00:00Z",
+     "wib": "2026-03-31 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_03312026.pdf"
+    },
+    {
+     "tanggal": "2026-03-13",
+     "utc": "2026-03-13T14:00:00Z",
+     "wib": "2026-03-13 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_03132026.pdf"
+    },
+    {
+     "tanggal": "2026-02-05",
+     "utc": "2026-02-05T15:00:00Z",
+     "wib": "2026-02-05 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_02052026.pdf"
+    },
+    {
+     "tanggal": "2026-01-07",
+     "utc": "2026-01-07T15:00:00Z",
+     "wib": "2026-01-07 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_01072026.pdf"
+    },
+    {
+     "tanggal": "2025-12-09",
+     "utc": "2025-12-09T15:00:00Z",
+     "wib": "2025-12-09 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/jolts_12092025.pdf"
+    }
+   ],
+   "akan": [
+    {
+     "tanggal": "2027-01-05",
+     "utc": "2027-01-05T15:00:00Z",
+     "wib": "2027-01-05 22:00",
+     "periode": "Nov 2026"
+    },
+    {
+     "tanggal": "2027-02-02",
+     "utc": "2027-02-02T15:00:00Z",
+     "wib": "2027-02-02 22:00",
+     "periode": "Des 2026"
+    },
+    {
+     "tanggal": "2027-03-09",
+     "utc": "2027-03-09T15:00:00Z",
+     "wib": "2027-03-09 22:00",
+     "periode": "Jan 2027"
+    },
+    {
+     "tanggal": "2027-03-30",
+     "utc": "2027-03-30T14:00:00Z",
+     "wib": "2027-03-30 21:00",
+     "periode": "Feb 2027"
+    },
+    {
+     "tanggal": "2027-05-04",
+     "utc": "2027-05-04T14:00:00Z",
+     "wib": "2027-05-04 21:00",
+     "periode": "Mar 2027"
+    },
+    {
+     "tanggal": "2027-06-02",
+     "utc": "2027-06-02T14:00:00Z",
+     "wib": "2027-06-02 21:00",
+     "periode": "Apr 2027"
+    }
+   ],
+   "angka": [
+    {
+     "seri": "JTS000000000000000JOL",
+     "label": "Lowongan kerja (ribu)",
+     "cara": "nilai",
+     "nilai": 7739.0,
+     "sebelum": 7525.0,
+     "periode": "Okt 2026"
+    },
+    {
+     "seri": "JTS000000000000000QUR",
+     "label": "Quits rate %",
+     "cara": "nilai",
+     "nilai": 2.1,
+     "sebelum": 2.2,
+     "periode": "Okt 2026"
+    }
+   ],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/jolts.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/jolts.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/jolts.htm"
+  },
+  {
+   "kode": "laus",
+   "nama": "State Employment and Unemployment",
+   "kategori": "Tenaga kerja daerah",
+   "jam_et": "10:00",
+   "sudah": [
+    {
+     "tanggal": "2026-11-20",
+     "utc": "2026-11-20T15:00:00Z",
+     "wib": "2026-11-20 22:00",
+     "periode": "Okt 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/laus_11202026.pdf"
+    },
+    {
+     "tanggal": "2026-10-20",
+     "utc": "2026-10-20T14:00:00Z",
+     "wib": "2026-10-20 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_10202026.pdf"
+    },
+    {
+     "tanggal": "2026-09-18",
+     "utc": "2026-09-18T14:00:00Z",
+     "wib": "2026-09-18 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_09182026.pdf"
+    },
+    {
+     "tanggal": "2026-08-21",
+     "utc": "2026-08-21T14:00:00Z",
+     "wib": "2026-08-21 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_08212026.pdf"
+    },
+    {
+     "tanggal": "2026-07-21",
+     "utc": "2026-07-21T14:00:00Z",
+     "wib": "2026-07-21 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_07212026.pdf"
+    },
+    {
+     "tanggal": "2026-06-23",
+     "utc": "2026-06-23T14:00:00Z",
+     "wib": "2026-06-23 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_06232026.pdf"
+    },
+    {
+     "tanggal": "2026-05-22",
+     "utc": "2026-05-22T14:00:00Z",
+     "wib": "2026-05-22 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_05222026.pdf"
+    },
+    {
+     "tanggal": "2026-05-06",
+     "utc": "2026-05-06T14:00:00Z",
+     "wib": "2026-05-06 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_05062026.pdf"
+    },
+    {
+     "tanggal": "2026-04-22",
+     "utc": "2026-04-22T14:00:00Z",
+     "wib": "2026-04-22 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_04222026.pdf"
+    },
+    {
+     "tanggal": "2026-04-08",
+     "utc": "2026-04-08T14:00:00Z",
+     "wib": "2026-04-08 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_04082026.pdf"
+    },
+    {
+     "tanggal": "2026-01-27",
+     "utc": "2026-01-27T15:00:00Z",
+     "wib": "2026-01-27 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_01272026.pdf"
+    },
+    {
+     "tanggal": "2026-01-07",
+     "utc": "2026-01-07T15:00:00Z",
+     "wib": "2026-01-07 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_01072026.pdf"
+    },
+    {
+     "tanggal": "2025-12-11",
+     "utc": "2025-12-11T15:00:00Z",
+     "wib": "2025-12-11 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/laus_12112025.pdf"
+    }
+   ],
+   "akan": [
+    {
+     "tanggal": "2026-12-18",
+     "utc": "2026-12-18T15:00:00Z",
+     "wib": "2026-12-18 22:00",
+     "periode": "Nov 2026"
+    },
+    {
+     "tanggal": "2027-01-26",
+     "utc": "2027-01-26T15:00:00Z",
+     "wib": "2027-01-26 22:00",
+     "periode": "Des 2026"
+    },
+    {
+     "tanggal": "2027-03-15",
+     "utc": "2027-03-15T14:00:00Z",
+     "wib": "2027-03-15 21:00",
+     "periode": "Jan 2027"
+    },
+    {
+     "tanggal": "2027-03-26",
+     "utc": "2027-03-26T14:00:00Z",
+     "wib": "2027-03-26 21:00",
+     "periode": "Feb 2027"
+    },
+    {
+     "tanggal": "2027-04-20",
+     "utc": "2027-04-20T14:00:00Z",
+     "wib": "2027-04-20 21:00",
+     "periode": "Mar 2027"
+    },
+    {
+     "tanggal": "2027-05-21",
+     "utc": "2027-05-21T14:00:00Z",
+     "wib": "2027-05-21 21:00",
+     "periode": "Apr 2027"
+    }
+   ],
+   "angka": [],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/laus.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/laus.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/laus.htm"
+  },
+  {
+   "kode": "metro",
+   "nama": "Metropolitan Area Employment and Unemployment",
+   "kategori": "Tenaga kerja daerah",
+   "jam_et": "10:00",
+   "sudah": [
+    {
+     "tanggal": "2026-12-02",
+     "utc": "2026-12-02T15:00:00Z",
+     "wib": "2026-12-02 22:00",
+     "periode": "Okt 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/metro_12022026.pdf"
+    },
+    {
+     "tanggal": "2026-10-28",
+     "utc": "2026-10-28T14:00:00Z",
+     "wib": "2026-10-28 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_10282026.pdf"
+    },
+    {
+     "tanggal": "2026-09-30",
+     "utc": "2026-09-30T14:00:00Z",
+     "wib": "2026-09-30 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_09302026.pdf"
+    },
+    {
+     "tanggal": "2026-09-02",
+     "utc": "2026-09-02T14:00:00Z",
+     "wib": "2026-09-02 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_09022026.pdf"
+    },
+    {
+     "tanggal": "2026-07-29",
+     "utc": "2026-07-29T14:00:00Z",
+     "wib": "2026-07-29 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_07292026.pdf"
+    },
+    {
+     "tanggal": "2026-07-01",
+     "utc": "2026-07-01T14:00:00Z",
+     "wib": "2026-07-01 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_07012026.pdf"
+    },
+    {
+     "tanggal": "2026-06-03",
+     "utc": "2026-06-03T14:00:00Z",
+     "wib": "2026-06-03 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_06032026.pdf"
+    },
+    {
+     "tanggal": "2026-05-19",
+     "utc": "2026-05-19T14:00:00Z",
+     "wib": "2026-05-19 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_05192026.pdf"
+    },
+    {
+     "tanggal": "2026-04-29",
+     "utc": "2026-04-29T14:00:00Z",
+     "wib": "2026-04-29 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_04292026.pdf"
+    },
+    {
+     "tanggal": "2026-04-16",
+     "utc": "2026-04-16T14:00:00Z",
+     "wib": "2026-04-16 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_04162026.pdf"
+    },
+    {
+     "tanggal": "2026-02-06",
+     "utc": "2026-02-06T15:00:00Z",
+     "wib": "2026-02-06 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_02062026.pdf"
+    },
+    {
+     "tanggal": "2026-01-16",
+     "utc": "2026-01-16T15:00:00Z",
+     "wib": "2026-01-16 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_01162026.pdf"
+    },
+    {
+     "tanggal": "2025-12-17",
+     "utc": "2025-12-17T15:00:00Z",
+     "wib": "2025-12-17 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/metro_12172025.pdf"
+    }
+   ],
+   "akan": [
+    {
+     "tanggal": "2026-12-30",
+     "utc": "2026-12-30T15:00:00Z",
+     "wib": "2026-12-30 22:00",
+     "periode": "Nov 2026"
+    },
+    {
+     "tanggal": "2027-02-03",
+     "utc": "2027-02-03T15:00:00Z",
+     "wib": "2027-02-03 22:00",
+     "periode": "Des 2026"
+    },
+    {
+     "tanggal": "2027-03-19",
+     "utc": "2027-03-19T14:00:00Z",
+     "wib": "2027-03-19 21:00",
+     "periode": "Jan 2027"
+    },
+    {
+     "tanggal": "2027-04-07",
+     "utc": "2027-04-07T14:00:00Z",
+     "wib": "2027-04-07 21:00",
+     "periode": "Feb 2027"
+    },
+    {
+     "tanggal": "2027-04-28",
+     "utc": "2027-04-28T14:00:00Z",
+     "wib": "2027-04-28 21:00",
+     "periode": "Mar 2027"
+    },
+    {
+     "tanggal": "2027-06-02",
+     "utc": "2027-06-02T14:00:00Z",
+     "wib": "2027-06-02 21:00",
+     "periode": "Apr 2027"
+    }
+   ],
+   "angka": [],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/metro.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/metro.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/metro.htm"
+  },
+  {
+   "kode": "cewqtr",
+   "nama": "County Employment and Wages (QCEW)",
+   "kategori": "Tenaga kerja daerah",
+   "jam_et": "10:00",
+   "sudah": [
+    {
+     "tanggal": "2026-12-02",
+     "utc": "2026-12-02T15:00:00Z",
+     "wib": "2026-12-02 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_12022026.pdf"
+    },
+    {
+     "tanggal": "2026-08-28",
+     "utc": "2026-08-28T14:00:00Z",
+     "wib": "2026-08-28 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_08282026.pdf"
+    },
+    {
+     "tanggal": "2026-06-02",
+     "utc": "2026-06-02T14:00:00Z",
+     "wib": "2026-06-02 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_06022026.pdf"
+    },
+    {
+     "tanggal": "2026-03-10",
+     "utc": "2026-03-10T14:00:00Z",
+     "wib": "2026-03-10 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_03102026.pdf"
+    },
+    {
+     "tanggal": "2025-12-19",
+     "utc": "2025-12-19T15:00:00Z",
+     "wib": "2025-12-19 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_12192025.pdf"
+    },
+    {
+     "tanggal": "2025-09-09",
+     "utc": "2025-09-09T14:00:00Z",
+     "wib": "2025-09-09 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_09092025.pdf"
+    },
+    {
+     "tanggal": "2025-06-04",
+     "utc": "2025-06-04T14:00:00Z",
+     "wib": "2025-06-04 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_06042025.pdf"
+    },
+    {
+     "tanggal": "2025-03-05",
+     "utc": "2025-03-05T15:00:00Z",
+     "wib": "2025-03-05 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_03052025.pdf"
+    }
+   ],
+   "akan": [],
+   "angka": [],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/cewqtr.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/cewqtr.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/cewqtr.htm"
+  },
+  {
+   "kode": "eci",
+   "nama": "Employment Cost Index (ECI)",
+   "kategori": "Upah & kompensasi",
+   "jam_et": "08:30",
+   "sudah": [
+    {
+     "tanggal": "2026-10-30",
+     "utc": "2026-10-30T12:30:00Z",
+     "wib": "2026-10-30 19:30",
+     "periode": "Q3 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/eci_10302026.pdf"
+    },
+    {
+     "tanggal": "2026-07-31",
+     "utc": "2026-07-31T12:30:00Z",
+     "wib": "2026-07-31 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/eci_07312026.pdf"
+    },
+    {
+     "tanggal": "2026-04-30",
+     "utc": "2026-04-30T12:30:00Z",
+     "wib": "2026-04-30 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/eci_04302026.pdf"
+    },
+    {
+     "tanggal": "2026-02-10",
+     "utc": "2026-02-10T13:30:00Z",
+     "wib": "2026-02-10 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/eci_02102026.pdf"
+    },
+    {
+     "tanggal": "2025-12-10",
+     "utc": "2025-12-10T13:30:00Z",
+     "wib": "2025-12-10 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/eci_12102025.pdf"
+    },
+    {
+     "tanggal": "2025-07-31",
+     "utc": "2025-07-31T12:30:00Z",
+     "wib": "2025-07-31 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/eci_07312025.pdf"
+    },
+    {
+     "tanggal": "2025-04-30",
+     "utc": "2025-04-30T12:30:00Z",
+     "wib": "2025-04-30 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/eci_04302025.pdf"
+    },
+    {
+     "tanggal": "2025-01-31",
+     "utc": "2025-01-31T13:30:00Z",
+     "wib": "2025-01-31 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/eci_01312025.pdf"
+    }
+   ],
+   "akan": [
+    {
+     "tanggal": "2027-01-29",
+     "utc": "2027-01-29T13:30:00Z",
+     "wib": "2027-01-29 20:30",
+     "periode": "Q4 2026"
+    },
+    {
+     "tanggal": "2027-04-30",
+     "utc": "2027-04-30T12:30:00Z",
+     "wib": "2027-04-30 19:30",
+     "periode": "Q1 2027"
+    },
+    {
+     "tanggal": "2027-07-30",
+     "utc": "2027-07-30T12:30:00Z",
+     "wib": "2027-07-30 19:30",
+     "periode": "Q2 2027"
+    },
+    {
+     "tanggal": "2027-10-29",
+     "utc": "2027-10-29T12:30:00Z",
+     "wib": "2027-10-29 19:30",
+     "periode": "Q3 2027"
+    }
+   ],
+   "angka": [
+    {
+     "seri": "CIS1010000000000Q",
+     "label": "ECI kuartalan %",
+     "cara": "nilai",
+     "nilai": 0.8,
+     "sebelum": 0.9,
+     "periode": "Q3 2026"
+    },
+    {
+     "seri": "CIU1010000000000A",
+     "label": "ECI 12 bulan %",
+     "cara": "nilai",
+     "nilai": 3.4,
+     "sebelum": 3.4,
+     "periode": "Q3 2026"
+    }
+   ],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/eci.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/eci.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/eci.htm"
+  },
+  {
+   "kode": "realer",
+   "nama": "Real Earnings",
+   "kategori": "Upah & kompensasi",
+   "jam_et": "08:30",
+   "sudah": [
+    {
+     "tanggal": "2026-12-10",
+     "utc": "2026-12-10T13:30:00Z",
+     "wib": "2026-12-10 20:30",
+     "periode": "Nov 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/realer_12102026.pdf"
+    },
+    {
+     "tanggal": "2026-11-10",
+     "utc": "2026-11-10T13:30:00Z",
+     "wib": "2026-11-10 20:30",
+     "periode": "Okt 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/realer_11102026.pdf"
+    },
+    {
+     "tanggal": "2026-10-14",
+     "utc": "2026-10-14T12:30:00Z",
+     "wib": "2026-10-14 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/realer_10142026.pdf"
+    },
+    {
+     "tanggal": "2026-09-11",
+     "utc": "2026-09-11T12:30:00Z",
+     "wib": "2026-09-11 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/realer_09112026.pdf"
+    },
+    {
+     "tanggal": "2026-08-12",
+     "utc": "2026-08-12T12:30:00Z",
+     "wib": "2026-08-12 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/realer_08122026.pdf"
+    },
+    {
+     "tanggal": "2026-07-14",
+     "utc": "2026-07-14T12:30:00Z",
+     "wib": "2026-07-14 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/realer_07142026.pdf"
+    },
+    {
+     "tanggal": "2026-06-10",
+     "utc": "2026-06-10T12:30:00Z",
+     "wib": "2026-06-10 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/realer_06102026.pdf"
+    },
+    {
+     "tanggal": "2026-05-12",
+     "utc": "2026-05-12T12:30:00Z",
+     "wib": "2026-05-12 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/realer_05122026.pdf"
+    },
+    {
+     "tanggal": "2026-04-10",
+     "utc": "2026-04-10T12:30:00Z",
+     "wib": "2026-04-10 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/realer_04102026.pdf"
+    },
+    {
+     "tanggal": "2026-03-11",
+     "utc": "2026-03-11T12:30:00Z",
+     "wib": "2026-03-11 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/realer_03112026.pdf"
+    },
+    {
+     "tanggal": "2026-02-13",
+     "utc": "2026-02-13T13:30:00Z",
+     "wib": "2026-02-13 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/realer_02132026.pdf"
+    },
+    {
+     "tanggal": "2026-01-13",
+     "utc": "2026-01-13T13:30:00Z",
+     "wib": "2026-01-13 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/realer_01132026.pdf"
+    },
+    {
+     "tanggal": "2025-12-18",
+     "utc": "2025-12-18T13:30:00Z",
+     "wib": "2025-12-18 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/realer_12182025.pdf"
+    }
+   ],
+   "akan": [
+    {
+     "tanggal": "2027-01-13",
+     "utc": "2027-01-13T13:30:00Z",
+     "wib": "2027-01-13 20:30",
+     "periode": "Des 2026"
+    },
+    {
+     "tanggal": "2027-02-11",
+     "utc": "2027-02-11T13:30:00Z",
+     "wib": "2027-02-11 20:30",
+     "periode": "Jan 2027"
+    },
+    {
+     "tanggal": "2027-03-10",
+     "utc": "2027-03-10T13:30:00Z",
+     "wib": "2027-03-10 20:30",
+     "periode": "Feb 2027"
+    },
+    {
+     "tanggal": "2027-04-13",
+     "utc": "2027-04-13T12:30:00Z",
+     "wib": "2027-04-13 19:30",
+     "periode": "Mar 2027"
+    },
+    {
+     "tanggal": "2027-05-12",
+     "utc": "2027-05-12T12:30:00Z",
+     "wib": "2027-05-12 19:30",
+     "periode": "Apr 2027"
+    },
+    {
+     "tanggal": "2027-06-10",
+     "utc": "2027-06-10T12:30:00Z",
+     "wib": "2027-06-10 19:30",
+     "periode": "Mei 2027"
+    }
+   ],
+   "angka": [
+    {
+     "seri": "CES0500000013",
+     "label": "Upah riil per jam m/m",
+     "cara": "mm",
+     "nilai": 0.266,
+     "sebelum": 0.089,
+     "periode": "Nov 2026"
+    },
+    {
+     "seri": "CES0500000013",
+     "label": "Upah riil per jam y/y",
+     "cara": "yy",
+     "nilai": -0.703,
+     "sebelum": null,
+     "periode": "Nov 2026"
+    }
+   ],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/realer.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/realer.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/realer.htm"
+  },
+  {
+   "kode": "wkyeng",
+   "nama": "Usual Weekly Earnings",
+   "kategori": "Upah & kompensasi",
+   "jam_et": "10:00",
+   "sudah": [
+    {
+     "tanggal": "2026-10-21",
+     "utc": "2026-10-21T14:00:00Z",
+     "wib": "2026-10-21 21:00",
+     "periode": "Q3 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_10212026.pdf"
+    },
+    {
+     "tanggal": "2026-07-21",
+     "utc": "2026-07-21T14:00:00Z",
+     "wib": "2026-07-21 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_07212026.pdf"
+    },
+    {
+     "tanggal": "2026-04-16",
+     "utc": "2026-04-16T14:00:00Z",
+     "wib": "2026-04-16 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_04162026.pdf"
+    },
+    {
+     "tanggal": "2026-01-28",
+     "utc": "2026-01-28T15:00:00Z",
+     "wib": "2026-01-28 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_01282026.pdf"
+    },
+    {
+     "tanggal": "2025-12-04",
+     "utc": "2025-12-04T15:00:00Z",
+     "wib": "2025-12-04 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_12042025.pdf"
+    },
+    {
+     "tanggal": "2025-07-22",
+     "utc": "2025-07-22T14:00:00Z",
+     "wib": "2025-07-22 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_07222025.pdf"
+    },
+    {
+     "tanggal": "2025-04-16",
+     "utc": "2025-04-16T14:00:00Z",
+     "wib": "2025-04-16 21:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_04162025.pdf"
+    },
+    {
+     "tanggal": "2025-01-22",
+     "utc": "2025-01-22T15:00:00Z",
+     "wib": "2025-01-22 22:00",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_01222025.pdf"
+    }
+   ],
+   "akan": [
+    {
+     "tanggal": "2027-01-20",
+     "utc": "2027-01-20T15:00:00Z",
+     "wib": "2027-01-20 22:00",
+     "periode": "Q4 2026"
+    },
+    {
+     "tanggal": "2027-04-20",
+     "utc": "2027-04-20T14:00:00Z",
+     "wib": "2027-04-20 21:00",
+     "periode": "Q1 2027"
+    },
+    {
+     "tanggal": "2027-07-21",
+     "utc": "2027-07-21T14:00:00Z",
+     "wib": "2027-07-21 21:00",
+     "periode": "Q2 2027"
+    },
+    {
+     "tanggal": "2027-10-20",
+     "utc": "2027-10-20T14:00:00Z",
+     "wib": "2027-10-20 21:00",
+     "periode": "Q3 2027"
+    }
+   ],
+   "angka": [
+    {
+     "seri": "LEU0252881500",
+     "label": "Median upah mingguan (USD)",
+     "cara": "nilai",
+     "nilai": 1232.0,
+     "sebelum": 1251.0,
+     "periode": "Q3 2026"
+    },
+    {
+     "seri": "LEU0252881500",
+     "label": "Median upah mingguan y/y",
+     "cara": "yy",
+     "nilai": 1.483,
+     "sebelum": 4.599,
+     "periode": "Q3 2026"
+    }
+   ],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/wkyeng.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/wkyeng.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/wkyeng.htm"
+  },
+  {
+   "kode": "prod2",
+   "nama": "Productivity and Costs",
+   "kategori": "Produktivitas",
+   "jam_et": "08:30",
+   "sudah": [
+    {
+     "tanggal": "2026-12-08",
+     "utc": "2026-12-08T13:30:00Z",
+     "wib": "2026-12-08 20:30",
+     "periode": "Q3 2026 (revisi)",
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_12082026.pdf"
+    },
+    {
+     "tanggal": "2026-11-05",
+     "utc": "2026-11-05T13:30:00Z",
+     "wib": "2026-11-05 20:30",
+     "periode": "Q3 2026 (awal)",
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_11052026.pdf"
+    },
+    {
+     "tanggal": "2026-09-03",
+     "utc": "2026-09-03T12:30:00Z",
+     "wib": "2026-09-03 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_09032026.pdf"
+    },
+    {
+     "tanggal": "2026-08-06",
+     "utc": "2026-08-06T12:30:00Z",
+     "wib": "2026-08-06 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_08062026.pdf"
+    },
+    {
+     "tanggal": "2026-06-04",
+     "utc": "2026-06-04T12:30:00Z",
+     "wib": "2026-06-04 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_06042026.pdf"
+    },
+    {
+     "tanggal": "2026-05-07",
+     "utc": "2026-05-07T12:30:00Z",
+     "wib": "2026-05-07 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_05072026.pdf"
+    },
+    {
+     "tanggal": "2026-03-24",
+     "utc": "2026-03-24T12:30:00Z",
+     "wib": "2026-03-24 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_03242026.pdf"
+    },
+    {
+     "tanggal": "2026-03-05",
+     "utc": "2026-03-05T13:30:00Z",
+     "wib": "2026-03-05 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_03052026.pdf"
+    },
+    {
+     "tanggal": "2026-01-29",
+     "utc": "2026-01-29T13:30:00Z",
+     "wib": "2026-01-29 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_01292026.pdf"
+    },
+    {
+     "tanggal": "2026-01-08",
+     "utc": "2026-01-08T13:30:00Z",
+     "wib": "2026-01-08 20:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_01082026.pdf"
+    },
+    {
+     "tanggal": "2025-09-04",
+     "utc": "2025-09-04T12:30:00Z",
+     "wib": "2025-09-04 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_09042025.pdf"
+    },
+    {
+     "tanggal": "2025-08-07",
+     "utc": "2025-08-07T12:30:00Z",
+     "wib": "2025-08-07 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_08072025.pdf"
+    },
+    {
+     "tanggal": "2025-06-05",
+     "utc": "2025-06-05T12:30:00Z",
+     "wib": "2025-06-05 19:30",
+     "periode": null,
+     "pdf": "https://www.bls.gov/news.release/archives/prod2_06052025.pdf"
+    }
+   ],
+   "akan": [
+    {
+     "tanggal": "2027-02-04",
+     "utc": "2027-02-04T13:30:00Z",
+     "wib": "2027-02-04 20:30",
+     "periode": "Q4 2026 (awal)"
+    },
+    {
+     "tanggal": "2027-03-04",
+     "utc": "2027-03-04T13:30:00Z",
+     "wib": "2027-03-04 20:30",
+     "periode": "Q4 2026 (revisi)"
+    },
+    {
+     "tanggal": "2027-05-06",
+     "utc": "2027-05-06T12:30:00Z",
+     "wib": "2027-05-06 19:30",
+     "periode": "Q1 2027 (awal)"
+    },
+    {
+     "tanggal": "2027-06-03",
+     "utc": "2027-06-03T12:30:00Z",
+     "wib": "2027-06-03 19:30",
+     "periode": "Q1 2027 (revisi)"
+    },
+    {
+     "tanggal": "2027-08-05",
+     "utc": "2027-08-05T12:30:00Z",
+     "wib": "2027-08-05 19:30",
+     "periode": "Q2 2027 (awal)"
+    },
+    {
+     "tanggal": "2027-09-02",
+     "utc": "2027-09-02T12:30:00Z",
+     "wib": "2027-09-02 19:30",
+     "periode": "Q2 2027 (revisi)"
+    }
+   ],
+   "angka": [
+    {
+     "seri": "PRS85006092",
+     "label": "Produktivitas nonfarm, q/q tahunan %",
+     "cara": "nilai",
+     "nilai": 4.9,
+     "sebelum": 2.1,
+     "periode": "Q3 2026"
+    },
+    {
+     "seri": "PRS85006112",
+     "label": "Biaya tenaga kerja per unit, q/q tahunan %",
+     "cara": "nilai",
+     "nilai": -2.0,
+     "sebelum": 0.9,
+     "periode": "Q3 2026"
+    }
+   ],
+   "pdf_terbaru": "https://www.bls.gov/news.release/pdf/prod2.pdf",
+   "html_terbaru": "https://www.bls.gov/news.release/prod2.nr0.htm",
+   "arsip": "https://www.bls.gov/bls/news-release/prod.htm"
+  }
+ ],
+ "errors": []
+}
