@@ -46,9 +46,10 @@ RENDER.ringkasan = function (isi, _d, k) {
   // menolak dipasang (X-Frame-Options SAMEORIGIN), jadi diganti VesselFinder dan adsb.lol;
   // tautan ke situs aslinya tetap ada. loading=lazy: peta baru dimuat saat terlihat.
   const ra = encodeURIComponent(location.href.split("#")[0]);
+  const tinggiPeta = Math.min(900, Math.max(400, Math.round(innerHeight * 0.52)));  // sama dengan CSS .peta-grid iframe
   const PETA = [
     { judul: "Kapal · AIS live (Teluk Persia–Selat Hormuz–Teluk Oman)", sumber: "VesselFinder (embed resmi)", h: 400,
-      src: `https://www.vesselfinder.com/aismap?zoom=6&lat=26.5&lon=56.3&width=100%25&height=400&names=false&track=false&fleet=false&fleet_name=false&fleet_hide_old_positions=false&clicktoact=false&store_pos=false&ra=${ra}`,
+      src: `https://www.vesselfinder.com/aismap?zoom=6&lat=26.5&lon=56.3&width=100%25&height=${tinggiPeta}&names=false&track=false&fleet=false&fleet_name=false&fleet_hide_old_positions=false&clicktoact=false&store_pos=false&ra=${ra}`,
       asli: ["MarineTraffic", "https://www.marinetraffic.com/en/ais/home/centerx:56.3/centery:26.6/zoom:7"] },
     { judul: "Pesawat · ADS-B live (Iran dan Teluk Persia)", sumber: "adsb.lol, data ADS-B terbuka", h: 400,
       src: "https://globe.adsb.lol/?lat=29&lon=54&zoom=5",
@@ -62,12 +63,12 @@ RENDER.ringkasan = function (isi, _d, k) {
   ];
   const kp = el("section", { class: "kartu lebar" });
   kp.innerHTML = `<h2>Peta live · Selat Hormuz dan Iran</h2><p class="ket">Peta berjalan langsung dari situs sumbernya di dalam dashboard (geser/zoom bisa) · MarineTraffic dan PlaneFinder tidak mengizinkan dipasang di situs lain, jadi dipakai sumber setara; tombol ↗ membuka situs aslinya</p>` +
-    `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:12px">` +
-    PETA.map((p) => `<figure style="margin:0${p.lebar ? ";grid-column:1/-1" : ""}"><figcaption style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin:0 0 6px">` +
+    `<div class="peta-grid">` +
+    PETA.map((p) => `<figure class="${p.lebar ? "lebar" : ""}${p.cuaca ? " iklim" : ""}"><figcaption>` +
       `<span><b>${esc(p.judul)}</b><br><small style="color:var(--text-secondary)">${esc(p.sumber)}</small>` +
       (p.cuaca ? `<br><small class="cuaca-titik" style="color:var(--text-primary)">Cuaca sekarang: memuat…</small>` : "") + `</span>` +
-      `<a href="${esc(p.asli[1])}" target="_blank" rel="noopener" style="color:var(--text-secondary);white-space:nowrap;font-size:12px">${esc(p.asli[0])} ↗</a></figcaption>` +
-      `<iframe src="${esc(p.src)}" title="${esc(p.judul)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;height:${p.h}px;border:0;border-radius:6px;background:var(--surface-2)"></iframe></figure>`).join("") +
+      `<a href="${esc(p.asli[1])}" target="_blank" rel="noopener">${esc(p.asli[0])} ↗</a></figcaption>` +
+      `<iframe src="${esc(p.src)}" title="${esc(p.judul)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></figure>`).join("") +
     `</div>`;
   g.append(kp);
   // cuaca live di titik iklim: Open-Meteo (gratis, tanpa kunci, CORS terbuka), dibaca di browser
