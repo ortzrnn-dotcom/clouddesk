@@ -14,5 +14,6 @@ window.PANEL = [
   { id: "bls",   nama: "BLS",               file: "data/bls.json",   wf: "bls",       basiJam: 30 },
   { id: "fed",   nama: "The Fed",           file: "data/fed.json",   wf: "resmi",     basiJam: 12 },
   { id: "wh",    nama: "White House",       file: "data/wh.json",    wf: "resmi",     basiJam: 12 },
+  { id: "investing", nama: "Kalender Investing", gabungan: true },  // widget resmi, tanpa file data
 ];
 window.RENDER = {};
