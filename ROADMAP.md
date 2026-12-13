@@ -24,7 +24,7 @@ Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
 | 4 | Rab 16 Des | **econ** (FRED via Secrets, BLS, H.15) + kalender rilis 7 hari | ✅ maju ke 13 Des; FRED lewat CSV publik selama Secret belum ada |
 | 5 | Kam 17 Des | **fomcdesk** (cek perubahan pernyataan/notulen) + recap harga dari Yahoo | ✅ maju ke 13 Des; panel FOMC (selisih pernyataan, SEP, dot) + panel Harga |
 | 6 | Jum 18 Des | Dashboard lengkap: tab per divisi, grafik, tanda "data basi", notifikasi gagal | ✅ maju ke 13 Des; tab Ringkasan + status run, workflow jaga membuka/menutup issue |
-| 7 | Sab 19 Des | Audit: bandingkan angka cloud vs lokal; matikan launchd yang sudah pindah | ⏳ |
+| 7 | Sab 19 Des | Audit: bandingkan angka cloud vs lokal; matikan launchd yang sudah pindah | ✅ maju ke 13 Des; 125/126 cek identik, kalender diperbaiki ([AUDIT.md](AUDIT.md)); launchd lokal tetap jalan karena agent divisi membaca CSV lokal |
 
 ## Yang TIDAK pindah ke cloud (tetap di Mac)
 
@@ -33,7 +33,8 @@ Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
 | MT5 / pembukuan Clara | butuh terminal MT5 (Wine) + data akun privat — jangan pernah ke repo publik |
 | TradingView (CDP, gambar, ekspor) | butuh aplikasi TradingView Desktop |
 | geodesk (papan risiko) | isinya ditulis agent AI — di cloud perlu API berbayar |
-| berita sesipasar (investing.com) | situs memblok IP server; diuji hari 5, kalau gagal tetap lokal |
+| berita sesipasar (investing.com) | situs memblok IP server dan scraping melanggar ToS; tetap lokal |
+| macrodesk, cotdesk, optdesk (launchd) | tetap jalan: agent divisi membaca CSV lokal dan `policy_now.py`; cloud = dashboard + cadangan (keputusan 13 Des) |
 
 ## Jadwal cron (UTC → WIB)
 
