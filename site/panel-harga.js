@@ -26,7 +26,7 @@ RENDER.harga = function (isi, d) {
       `<div class="tile"><div class="lab">MA50</div><div class="hero">${f1(e.ma50)}</div><div class="dlt">harga ${jarak(e.ma50)}</div></div>` +
       `<div class="tile"><div class="lab">MA200</div><div class="hero">${f1(e.ma200)}</div><div class="dlt">harga ${jarak(e.ma200)}</div></div>` +
       `<div class="tile"><div class="lab">Return 12 bulan</div><div class="hero">${ubah(e.ret_12b, "pct")}</div><div class="dlt">252 bar bursa</div></div>` +
-      `<div class="tile"><div class="lab">Rentang 52 minggu</div><div class="hero" style="font-size:16px">${f1(e.rendah_52m)}–${f1(e.tinggi_52m)}</div>` +
+      `<div class="tile"><div class="lab">Rentang 52 minggu</div><div class="hero" style="font-size:1.15rem">${f1(e.rendah_52m)}–${f1(e.tinggi_52m)}</div>` +
         `<div class="dlt">harga di ${f0(100 * (last - e.rendah_52m) / (e.tinggi_52m - e.rendah_52m))}% rentang</div>` +
         `<div class="meter"><span style="width:${100 * (last - e.rendah_52m) / (e.tinggi_52m - e.rendah_52m)}%"></span></div></div>` +
       `</div>`;
