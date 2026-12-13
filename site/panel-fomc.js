@@ -22,9 +22,9 @@ RENDER.fomc = function (isi, d) {
       `<div class="tile"><div class="lab">Suara</div><div class="hero">${esc(t.suara_setuju)}–${esc(t.suara_menolak)}</div>` +
         `<div class="dlt">${t.penentang ? "ada penentang" : "tanpa penentang"}</div></div>` +
       `<div class="tile"><div class="lab">IORB · ON RRP</div><div class="hero">${pct(t.iorb)}</div><div class="dlt">ON RRP ${pct(t.on_rrp)}</div></div>` +
-      `<div class="tile"><div class="lab">Notulen rapat ini</div><div class="hero" style="font-size:16px">${t.notulen ? "terbit" : wibTeks(t.notulen_perkiraan)}</div>` +
+      `<div class="tile"><div class="lab">Notulen rapat ini</div><div class="hero" style="font-size:1.15rem">${t.notulen ? "terbit" : wibTeks(t.notulen_perkiraan)}</div>` +
         `<div class="dlt">${t.notulen ? esc(t.notulen) : "perkiraan (3 minggu setelah keputusan)"}</div></div>` +
-      (b ? `<div class="tile"><div class="lab">Rapat berikut</div><div class="hero" style="font-size:16px">${wibTeks(b.wib)}</div>` +
+      (b ? `<div class="tile"><div class="lab">Rapat berikut</div><div class="hero" style="font-size:1.15rem">${wibTeks(b.wib)}</div>` +
         `<div class="dlt">${esc(b.hari)} ${bl(b.bulan)} · ${b.hari_lagi} hari lagi · ${b.sep ? "dengan SEP + dot" : "tanpa SEP"}</div></div>` : "") +
       `</div>` +
       (t.penentang ? `<p class="ket" style="margin:0">Penentang: ${esc(t.penentang)}</p>` : "") : "");
@@ -40,7 +40,7 @@ RENDER.fomc = function (isi, d) {
     k2.innerHTML = `<h2>Perubahan pernyataan · ${tgl(s.dari)} → ${tgl(s.ke)}</h2>` +
       `<p class="ket">${s.kalimat_sama} dari ${s.kalimat_baru} kalimat sama · +${s.kata_tambah} kata ditambah (garis bawah) · −${s.kata_hapus} kata dihapus (dicoret) · dihitung otomatis, tanpa tafsiran</p>` +
       s.blok.map((x) => x.sama != null
-        ? `<p style="margin:6px 0;color:var(--text-secondary);font-size:12px">⋯ ${x.sama} kalimat sama ⋯</p>`
+        ? `<p style="margin:6px 0;color:var(--text-secondary);font-size:.86rem">⋯ ${x.sama} kalimat sama ⋯</p>`
         : `<p style="margin:6px 0;line-height:1.6">${x.token.map(tok).join(" ")}</p>`).join("");
   } else k2.innerHTML = `<h2>Perubahan pernyataan</h2><p class="kosong">Belum ada pembanding.</p>`;
   g.append(k2);
