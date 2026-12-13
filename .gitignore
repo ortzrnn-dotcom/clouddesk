@@ -9,3 +9,5 @@ __pycache__/
 .env
 *.key
 mt5*/
+pipelines/*/raw/
+pipelines/*/teks/
