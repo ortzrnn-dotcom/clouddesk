@@ -26,12 +26,27 @@ function tglPendek(s) {
 
 // ------------------------------------------------------------ status
 
-function pil(p, data, err) {
+// Masalah satu panel: run terakhir gagal > data basi > sebagian sumber gagal.
+function daftarError(d) {
+  const e = d && d.errors;
+  if (Array.isArray(e)) return e.map(String);
+  if (e && typeof e === "object") return Object.entries(e).map(([k, v]) => k + ": " + v);
+  return [];
+}
+function statusPanel(p, data, run) {
+  const masalah = [];
+  if (run && run.gagal) masalah.push("run terakhir gagal");
+  if (data && (Date.now() - new Date(data.dibuat_utc)) / 36e5 > p.basiJam) masalah.push("data basi");
+  const err = daftarError(data);
+  if (err.length) masalah.push(err.length + " sumber gagal");
+  const kelas = run && run.gagal ? "gagal" : masalah.length ? "basi" : "segar";
+  return { kelas, ikon: kelas === "gagal" ? "✕" : kelas === "basi" ? "▲" : "●", masalah, err };
+}
+function pil(p, data, err, run) {
   if (err) return `<span class="pil gagal"><span class="ikon">✕</span><b>${esc(p.nama)}</b> gagal dimuat</span>`;
-  const umurJam = (Date.now() - new Date(data.dibuat_utc)) / 36e5;
-  const basi = umurJam > p.basiJam;
-  return `<span class="pil ${basi ? "basi" : "segar"}" title="dibuat ${jamWIB(data.dibuat_utc)}">` +
-    `<span class="ikon">${basi ? "▲" : "●"}</span><b>${esc(p.nama)}</b> ${basi ? "basi · " : ""}${jamWIB(data.dibuat_utc)}</span>`;
+  const s = statusPanel(p, data, run);
+  return `<a class="pil ${s.kelas}" href="#${p.id}" style="text-decoration:none" title="dibuat ${jamWIB(data.dibuat_utc)}${s.err.length ? " · " + esc(s.err.join("; ")) : ""}">` +
+    `<span class="ikon">${s.ikon}</span><b>${esc(p.nama)}</b> ${s.masalah.length ? esc(s.masalah.join(", ")) + " · " : ""}${jamWIB(data.dibuat_utc)}</a>`;
 }
 
 // ------------------------------------------------------------ grafik garis (satu seri, satu sumbu)
@@ -132,34 +147,55 @@ RENDER.cot = renderCot;
 
 // ------------------------------------------------------------ rangka
 
+// Run terakhir tiap workflow dari API publik GitHub (tanpa token, 60 permintaan/jam per IP).
+// Gagal diambil = status run tidak ditampilkan; data tetap tampil.
+async function ambilRun() {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${window.REPO}/actions/runs?per_page=60&status=completed`, { cache: "no-store" });
+    if (!r.ok) return null;
+    const out = {};
+    for (const x of (await r.json()).workflow_runs) {
+      const wf = x.path.split("/").pop().replace(".yml", "");
+      // Deploy Pages yang dibatalkan oleh deploy lebih baru menandai run "cancelled": bukan gagal.
+      if (!out[wf]) out[wf] = { gagal: x.conclusion === "failure" || x.conclusion === "timed_out", hasil: x.conclusion, url: x.html_url, waktu: x.updated_at };
+    }
+    return out;
+  } catch (e) { return null; }
+}
+
 async function muat() {
   const PANEL = window.PANEL;
   const tab = document.getElementById("tab"), isi = document.getElementById("isi"), status = document.getElementById("status");
   const hasil = {};
-  await Promise.all(PANEL.filter((p) => p.file).map(async (p) => {
+  const [runs] = await Promise.all([ambilRun(), ...PANEL.filter((p) => p.file).map(async (p) => {
     try {
       const r = await fetch(p.file + "?t=" + Date.now(), { cache: "no-store" });
       if (!r.ok) throw new Error(r.status);
       hasil[p.id] = { data: await r.json() };
     } catch (e) { hasil[p.id] = { err: e }; }
-  }));
-  status.innerHTML = PANEL.filter((p) => p.file).map((p) => pil(p, hasil[p.id].data, hasil[p.id].err)).join("");
+  })]);
+  status.innerHTML = PANEL.filter((p) => p.file).map((p) => pil(p, hasil[p.id].data, hasil[p.id].err, runs && runs[p.wf])).join("");
+  const konteks = { hasil, runs, PANEL };
+  const aktif = (p) => p.file || p.gabungan;
 
   const buka = (id) => {
     for (const b of tab.children) b.setAttribute("aria-selected", b.dataset.id === id);
     isi.innerHTML = "";
     const p = PANEL.find((x) => x.id === id), h = hasil[id];
-    if (!h || h.err) { isi.append(el("p", { class: "kosong" }, "Data belum tersedia. Workflow mungkin belum pernah jalan.")); return; }
-    RENDER[p.id](isi, h.data);
-    history.replaceState(null, "", "#" + id);
+    if (!p.gabungan && (!h || h.err)) { isi.append(el("p", { class: "kosong" }, "Data belum tersedia. Workflow mungkin belum pernah jalan.")); return; }
+    RENDER[p.id](isi, h ? h.data : null, konteks);
+    if (location.hash !== "#" + id) history.replaceState(null, "", "#" + id);
+    window.scrollTo(0, 0);
   };
   for (const p of PANEL) {
-    const b = el("button", { role: "tab", "data-id": p.id }, esc(p.nama) + (p.file ? "" : ` <small>· ${esc(p.rencana)}</small>`));
-    if (!p.file) b.disabled = true; else b.onclick = () => buka(p.id);
+    const b = el("button", { role: "tab", "data-id": p.id }, esc(p.nama) + (aktif(p) ? "" : ` <small>· ${esc(p.rencana)}</small>`));
+    if (!aktif(p)) b.disabled = true; else b.onclick = () => buka(p.id);
     tab.append(b);
   }
+  // Tautan #id (pil status, kartu ringkasan) membuka tab yang bersangkutan.
+  window.addEventListener("hashchange", () => { const id = location.hash.slice(1); if (PANEL.some((p) => p.id === id && aktif(p))) buka(id); });
   const awal = location.hash.slice(1);
-  buka(PANEL.some((p) => p.id === awal && p.file) ? awal : PANEL.find((p) => p.file).id);
+  buka(PANEL.some((p) => p.id === awal && aktif(p)) ? awal : PANEL.find(aktif).id);
 }
 // Jalan setelah semua <script> (termasuk panel-*.js) selesai dimuat.
 document.addEventListener("DOMContentLoaded", muat);
