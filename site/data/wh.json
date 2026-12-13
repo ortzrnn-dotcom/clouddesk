@@ -1,0 +1,778 @@
+{
+ "nama": "wh",
+ "dibuat_utc": "2026-12-13T14:57:57Z",
+ "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
+ "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
+ "jumlah": 52,
+ "jumlah_24j": 2,
+ "kategori": [
+  {
+   "nama": "Perintah eksekutif",
+   "n": 7
+  },
+  {
+   "nama": "Memorandum presiden",
+   "n": 5
+  },
+  {
+   "nama": "Proklamasi",
+   "n": 11
+  },
+  {
+   "nama": "Nominasi & penunjukan",
+   "n": 7
+  },
+  {
+   "nama": "Fact sheet",
+   "n": 3
+  },
+  {
+   "nama": "Briefing & pernyataan",
+   "n": 8
+  },
+  {
+   "nama": "Rilis",
+   "n": 11
+  },
+  {
+   "nama": "Artikel",
+   "n": 0
+  },
+  {
+   "nama": "Tindakan presiden lain",
+   "n": 0
+  },
+  {
+   "nama": "Lainnya",
+   "n": 0
+  }
+ ],
+ "topik": [
+  {
+   "nama": "Tarif & dagang",
+   "n": 2
+  },
+  {
+   "nama": "Energi & minyak",
+   "n": 3
+  },
+  {
+   "nama": "Iran & Timur Tengah",
+   "n": 0
+  },
+  {
+   "nama": "Ekonomi & fiskal",
+   "n": 7
+  },
+  {
+   "nama": "Suku bunga & moneter",
+   "n": 0
+  },
+  {
+   "nama": "Pertahanan & keamanan",
+   "n": 6
+  },
+  {
+   "nama": "Imigrasi & perbatasan",
+   "n": 3
+  },
+  {
+   "nama": "Emas & logam",
+   "n": 0
+  }
+ ],
+ "item": [
+  {
+   "judul": "Congressional Bill H.R. 1520 Signed into Law",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+   "terbit_utc": "2026-12-12T17:51:38Z",
+   "ringkas": "On Saturday, December 12, 2026, the President signed into law: H.R. 1520, the “Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027,” which provides full-year Fiscal Year 2027 appropriations for the…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [
+    "Ekonomi & fiskal",
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Presidential Message on the Feast of Our Lady of Guadalupe",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/",
+   "terbit_utc": "2026-12-12T17:09:00Z",
+   "ringkas": "Today, I send my best wishes to every American celebrating the Feast of Our Lady of Guadalupe—the “Patroness of the Americas,” a beloved figure in the Hispanic American community and an enduring inspiration of faith for millions of souls in the United States and all across the…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+   "terbit_utc": "2026-12-11T21:37:30Z",
+   "ringkas": "AUTHORIZING THE GENERAL SERVICES ADMINISTRATION TO CONSTRUCT, MAINTAIN, AND OPERATE THE DOUGLAS COMMERCIAL LAND PORT OF ENTRY By virtue of the authority vested in me as President of the United States of America (the “President”), I hereby grant permission, subject to the…",
+   "kategori": "Memorandum presiden",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "National Security Presidential Memorandum/NSPM-19",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+   "terbit_utc": "2026-12-11T21:36:10Z",
+   "ringkas": "MEMORANDUM FOR THE VICE PRESIDENT THE HEADS OF EXECUTIVE DEPARTMENTS AND AGENCIES THE ASSISTANT TO THE PRESIDENT AND CHIEF OF STAFF THE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS THE ASSISTANT TO THE PRESIDENT AND HOMELAND SECURITY ADVISOR THE ASSISTANT TO THE…",
+   "kategori": "Memorandum presiden",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+   "terbit_utc": "2026-12-11T21:27:29Z",
+   "ringkas": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Thursday,…",
+   "kategori": "Perintah eksekutif",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Executive Orders"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "AMERICA’S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others",
+   "link": "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/",
+   "terbit_utc": "2026-12-11T21:12:32Z",
+   "ringkas": "Tomorrow, the Army Black Knights and Navy Midshipmen meet for the 127th Army-Navy Game at MetLife Stadium — the fiercest and most storied rivalry in American sports — with President Donald J. Trump in attendance. For more than a century, two of the nation’s finest institutions…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "President Trump Scores Major Wins for the American People in a Week of Bold Action",
+   "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/",
+   "terbit_utc": "2026-12-11T19:42:26Z",
+   "ringkas": "President Donald J. Trump has once again delivered for the American people, securing a series of major victories this week that put American citizens first, restore fairness, protect national security, and reverse years of failed policies. From ending discriminatory contracting…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/",
+   "terbit_utc": "2026-12-10T21:39:08Z",
+   "ringkas": "PROTECTING AMERICANS FROM FOREIGN EXTREMISM, VIOLENCE, AND FRAUD: Today, President Donald J. Trump signed an Executive Order to require the State Department and United States Citizenship and Immigration Services to take additional measures to prevent the entry of aliens into…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Imigrasi & perbatasan"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Protecting Americans from Foreign Extremism",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/",
+   "terbit_utc": "2026-12-10T21:28:29Z",
+   "ringkas": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose and Policy. The Federal Government has a fundamental obligation to guarantee the safety and security of the American people.…",
+   "kategori": "Perintah eksekutif",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Executive Orders"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief",
+   "link": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/",
+   "terbit_utc": "2026-12-10T20:41:17Z",
+   "ringkas": "President Donald J. Trump’s America First economic agenda is delivering: lower prices, stronger growth, and real wage gains for Americans. New data shows consumer prices fell in November as energy costs tumbled — just as President Trump promised. Here’s what you need to know:…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Energi & minyak",
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Congressional Bill H.R. 4624 Signed into Law",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/",
+   "terbit_utc": "2026-12-10T20:26:23Z",
+   "ringkas": "On Thursday, December 10, 2026, the President signed into law: H.R. 4624, the “Muhammad Ali American Boxing Revival Act of 2026,” which establishes Unified Boxing Organizations with an anti-doping testing program and anti-betting policies; a minimum payment per round and…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Establishing the National Compact to Defeat Violent Crime",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+   "terbit_utc": "2026-12-10T16:14:28Z",
+   "ringkas": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose. My Administration has achieved the largest reduction in violent crime ever recorded. By closing our border, supporting our…",
+   "kategori": "Perintah eksekutif",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Executive Orders"
+   ],
+   "topik": [
+    "Imigrasi & perbatasan"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Establishes The National Compact to Defeat Violent Crime",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/",
+   "terbit_utc": "2026-12-10T16:14:20Z",
+   "ringkas": "COMBATING VIOLENT CRIME: Today, President Donald J. Trump signed an Executive Order to establish a compact with governors and state legislators to defeat violent crime in every state across the country. PROTECTING AMERICAN COMMUNITIES: The Trump Administration has achieved the…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Providing An Order Of Succession Within The Department of Justice",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
+   "terbit_utc": "2026-12-09T21:07:53Z",
+   "ringkas": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the Federal Vacancies Reform Act of 1998, 5 U.S.C. 3345 et seq. (the “Act”), it is hereby ordered: Section 1. Order of Succession. Subject to the provisions of…",
+   "kategori": "Perintah eksekutif",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Executive Orders"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "President Trump Ends Biden’s Race-Based Contracting Racket",
+   "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket/",
+   "terbit_utc": "2026-12-09T20:45:13Z",
+   "ringkas": "President Donald J. Trump has delivered another huge win, restoring basic fairness to one of the federal government’s biggest contracting programs. For years, Biden-era rules sorted small business owners by race, steering billions in exclusive contracts to favored groups while…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Congressional Bills H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496, and H.R. 1155 Signed into Law",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/",
+   "terbit_utc": "2026-12-09T20:15:56Z",
+   "ringkas": "On Wednesday, December 9, 2026, the President signed into law: H.R. 973, the “Setting Consumer Standards for Lithium-Ion Batteries Act,” which requires the creation of consumer standards for lithium-ion batteries used in light electric vehicles, e-bikes, and e-mobility devices;…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
+   "link": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
+   "terbit_utc": "2026-12-08T22:40:12Z",
+   "ringkas": "On Monday, Vice President JD Vance, Attorney General Todd Blanche, and the White House Task Force to Eliminate Fraud announced the indictment of 31 foreign nationals — mostly illegal aliens — for a years-long fraud scheme that stole $730 million from American taxpayers. These…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
+   "terbit_utc": "2026-12-08T21:31:59Z",
+   "ringkas": "First Lady Melania Trump visited Children’s National Hospital in Washington DC today, continuing her annual holiday tradition. She spent time with children in the Cardiac Intensive Care Unit and offered support and encouragement to their families. First Lady Melania Trump said,…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+   "terbit_utc": "2026-12-08T19:27:48Z",
+   "ringkas": "First Lady Melania Trump visited Children’s National Hospital in Washington, DC, today, continuing her annual holiday tradition as First Lady bringing Christmas cheer to young patients and their families. Mrs. Trump spent time with children receiving care in the hospital’s…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
+   "link": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
+   "terbit_utc": "2026-12-08T17:37:53Z",
+   "ringkas": "A small-town Minnesota police chief is dead because Democrats put career criminals and illegal aliens over American citizens. It’s yet another tragic result of Democrats’ soft-on-crime, so-called “sanctuary” policies that have devastated countless families and communities.…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
+   "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
+   "terbit_utc": "2026-12-07T21:49:31Z",
+   "ringkas": "President Donald J. Trump announced that Ambassador Mike Waltz — a combat-decorated Army Special Forces officer, former Congressman, and U.S. Ambassador to the United Nations — will become the 38th White House Press Secretary on January 1, 2027. He is an America First fighter…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
+   "link": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
+   "terbit_utc": "2026-12-06T23:41:50Z",
+   "ringkas": "This morning, UN Ambassador Mike Waltz and Attorney General Todd Blanche took President Trump’s historic record straight to the American people on the Sunday shows. Ambassador Waltz spoke about his recent appointment as Press Secretary and laid out how this Administration is…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "President Trump Delivers Historic Investment in American Technological Dominance",
+   "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
+   "terbit_utc": "2026-12-06T01:55:30Z",
+   "ringkas": "President Donald J. Trump, along with business and technology leaders, broke ground on TSMC Arizona’s massive expansion project, securing a future where America is the world leader in making the vital component that powers all modern technologies: the semiconductor chip.…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
+   "terbit_utc": "2026-12-05T02:12:58Z",
+   "ringkas": "Eighty-five years ago, a peaceful Sunday morning on the Hawaiian island of Oahu was shattered when Imperial Japanese air and naval forces launched an unprovoked surprise attack on the United States Pacific Fleet at Pearl Harbor. That fateful day tragically claimed the lives of…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
+   "terbit_utc": "2026-12-05T01:40:31Z",
+   "ringkas": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including 16 U.S.C. 473, it is hereby ordered: Section 1. Honoring John Wayne. (a) The San Bernardino National Forest in the State of California is hereby renamed “John…",
+   "kategori": "Perintah eksekutif",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Executive Orders"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne’s Legacy Against Radicals Who Seek to Tear Down American Culture",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/",
+   "terbit_utc": "2026-12-05T01:24:08Z",
+   "ringkas": "RENAMING SIGNIFICANT GEOGRAPHIC FEATURES AFTER AMERICAN ICON JOHN WAYNE: Today, President Donald J. Trump signed an Executive Order to rename a National Forest and mountaintop after the great American Actor John Wayne. HONORING THE GREAT JOHN WAYNE AND HIS LEGACY: President…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Presidential Message on Hanukkah",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+   "terbit_utc": "2026-12-04T20:00:00Z",
+   "ringkas": "The First Lady and I send our best wishes to the Jewish communities in the United States and around the world celebrating Hanukkah. Known as the Festival of Lights, Hanukkah stands as a treasured testament to the resilience of the Jewish people and the unstoppable power of…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways",
+   "link": "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/",
+   "terbit_utc": "2026-12-04T19:49:38Z",
+   "ringkas": "Democrats threw open the border to millions of illegal aliens, then Democrat-run states handed commercial driver’s licenses to drivers who had no right to them — many of whom couldn’t even read a road sign. Under President Donald J. Trump, illegal alien truckers are finally…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Imigrasi & perbatasan"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again",
+   "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
+   "terbit_utc": "2026-12-04T01:39:15Z",
+   "ringkas": "Today, President Donald J. Trump officially signed the Bipartisan American Affordability and Jobs Act of 2026 into law, delivering the most consequential permitting reform in generations. After decades of talk, President Trump ended the endless reviews, frivolous lawsuits, and…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Energi & minyak",
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Presidential Message on National Impaired Driving Prevention Month",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
+   "terbit_utc": "2026-12-03T22:45:13Z",
+   "ringkas": "The freedom to travel our Nation’s roadways is one of the great privileges of American life, and it carries the solemn responsibility of every driver to protect their fellow citizens traveling alongside them. During National Impaired Driving Prevention Month, we renew our…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Nominations Sent to the Senate",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
+   "terbit_utc": "2026-12-03T20:24:00Z",
+   "ringkas": "NOMINATIONS SENT TO THE SENATE: Nelwyn Inman, of Tennessee, to be a Member of the Board of Directors of the Tennessee Valley Authority for the remainder of the term expiring May 18, 2027. Nelwyn Inman, of Tennessee, to be a Member of the Board of Directors of the Tennessee…",
+   "kategori": "Nominasi & penunjukan",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Nominations & Appointments"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Nominations Sent to the Senate",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/",
+   "terbit_utc": "2026-12-01T01:53:28Z",
+   "ringkas": "NOMINATIONS SENT TO THE SENATE: Stephen P. Fahey, of Texas, to be United States District Judge for the Northern District of Texas, vice Jane J. Boyle, retired. James R. O’Neill, of North Carolina, to be United States District Judge for the Middle District of North Carolina,…",
+   "kategori": "Nominasi & penunjukan",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Nominations & Appointments"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Nominations Sent to the Senate",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
+   "terbit_utc": "2026-11-30T20:27:43Z",
+   "ringkas": "NOMINATIONS SENT TO THE SENATE: Melanie Bevan, of Florida, to be United States Marshal for the Middle District of Florida for the term of four years. Eric Coln, of Louisiana, to be United States Marshal for the Eastern District of Louisiana for the term of four years. Kirsten…",
+   "kategori": "Nominasi & penunjukan",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Nominations & Appointments"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Thanksgiving Day, 2026",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/",
+   "terbit_utc": "2026-11-25T14:30:00Z",
+   "ringkas": "As families and friends gather across our country to celebrate Thanksgiving in this 250th anniversary year of American Independence, we pledge to carry forward the spirit of faith and fellowship that marked the first Thanksgiving feast, and we renew our mission to continue…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/",
+   "terbit_utc": "2026-11-23T23:36:12Z",
+   "ringkas": "Memorandum for THE ATTORNEY GENERAL SUBJECT: Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes By the authority vested in me as President by the Constitution and the laws of the United States of America, I hereby direct:…",
+   "kategori": "Memorandum presiden",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "NATIONAL ADOPTION MONTH, 2026",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/national-adoption-month-2026/",
+   "terbit_utc": "2026-11-21T02:31:38Z",
+   "ringkas": "From the moment a child is conceived, they are a gift from God, bringing hope, love, and a future filled with promise into the world. For countless children across our Nation, adoption provides the gift of a loving family and nurturing home where they can feel safe, supported,…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "PROTECTING THE EXECUTIVE’S PRIVILEGES AND ENHANCING EFFICIENCIES IN FEDERAL CONTRACTING",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting/",
+   "terbit_utc": "2026-11-21T02:31:05Z",
+   "ringkas": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the Federal Property and Administrative Services Act (40 U.S.C. 101 et seq.) and the common law, it is hereby ordered: Section 1. Purpose and Policy. In order…",
+   "kategori": "Perintah eksekutif",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Executive Orders"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Nominations Sent to the Senate",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-a864/",
+   "terbit_utc": "2026-11-16T20:50:09Z",
+   "ringkas": "NOMINATIONS SENT TO THE SENATE: Kara Frederick, of California, to be Ambassador Extraordinary and Plenipotentiary of the United States of America to the Plurinational State of Bolivia. Eric Matthew Ueland, of Virginia, to be Comptroller General of the United States for a term…",
+   "kategori": "Nominasi & penunjukan",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Nominations & Appointments"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Nominations Sent to the Senate",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-16a6/",
+   "terbit_utc": "2026-11-12T22:04:41Z",
+   "ringkas": "NOMINATIONS SENT TO THE SENATE: Nathan Anonick, of Virginia, to be a Commissioner of the Commodity Futures Trading Commission for a term expiring June 19, 2031, vice Rostin Behnam, term expired. Kristin N. Johnson, of Michigan, to be a Member of the Securities and Exchange…",
+   "kategori": "Nominasi & penunjukan",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Nominations & Appointments"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Nominations and Withdrawals Sent to the Senate",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/",
+   "terbit_utc": "2026-11-10T21:56:49Z",
+   "ringkas": "NOMINATIONS SENT TO THE SENATE: Mark Aesch, of Florida, to be Federal Transit Administrator, vice Marcus Molinaro. Mikhail Bogachek, of Florida, to be Ambassador Extraordinary and Plenipotentiary of the United States of America to the Republic of Kosovo. Andreas Borgeas, of…",
+   "kategori": "Nominasi & penunjukan",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Nominations & Appointments"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "VETERANS DAY, 2026",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/veterans-day-2026/",
+   "terbit_utc": "2026-11-10T21:12:15Z",
+   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION For over 250 years, the liberties and freedoms of every American have been safeguarded by the heroic men and women who have faithfully served in the United States Armed Forces. This Veterans Day, we honor our…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Presidential Determination Concerning Wildfire Suppression Activities in the United States",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/presidential-determination-concerning-wildfire-suppression-activities-in-the-united-states/",
+   "terbit_utc": "2026-11-10T21:11:07Z",
+   "ringkas": "MEMORANDUM FOR THE SECRETARY OF THE INTERIOR, THE SECRETARY OF AGRICULTURE, THE ADMINISTRATOR OF THE ENVIRONMENTAL PROTECTION AGENCY SUBJECT: Presidential Determination Concerning Wildfire Suppression Activities in the United States By the authority vested in me as President by…",
+   "kategori": "Memorandum presiden",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Nominations and Withdrawals Sent to the Senate",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-ba2b/",
+   "terbit_utc": "2026-11-09T22:53:29Z",
+   "ringkas": "NOMINATIONS SENT TO THE SENATE: Philip Lawrence Aubart, of North Carolina, to be United States District Judge for the Middle District of North Carolina, vice William Lindsay Osteen, Jr., retiring. Natalie Baker, of Texas, a Career Member of the Senior Foreign Service, Class of…",
+   "kategori": "Nominasi & penunjukan",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Nominations & Appointments"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "ESTABLISHMENT OF THE OVAL OFFICE NATIONAL MONUMENT",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/establishment-of-the-oval-office-national-monument/",
+   "terbit_utc": "2026-11-05T22:51:56Z",
+   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION The Oval Office stands as one of the most recognizable and historically significant spaces in the United States. Since its establishment in its present location and form during the administration of President…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "ANTI-COMMUNISM WEEK, 2026",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/anti-communism-week-2026/",
+   "terbit_utc": "2026-11-03T22:32:29Z",
+   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION For more than a century, human freedom has been threatened by communist and socialist ideologies that eliminate individual opportunity, subjugate individuals to the state, and extinguish the God-given rights upon…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "THE AMERICAN DECLARATION OF FREEDOM IN SPACE",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/11/the-american-declaration-of-freedom-in-space/",
+   "terbit_utc": "2026-11-03T21:50:59Z",
+   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION It is America’s destiny to explore and expand our frontiers beyond Earth to the farthest depths of space. Today, my Administration reaffirms that our solar system and all of outer space beyond Earth are the…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "ADJUSTING IMPORTS OF ROBOTICS, INDUSTRIAL MACHINERY, AND THEIR PARTS AND COMPONENTS INTO THE UNITED STATES",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/",
+   "terbit_utc": "2026-10-28T20:03:48Z",
+   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Within the past 90 days, the Secretary of Commerce (Secretary) transmitted to me a report on his investigation into the effects of imports of robotics and industrial machinery, as well as their parts and…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [
+    "Tarif & dagang"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "FURTHER MODIFYING THE SCOPE OF PRODUCTS OF CANADA SUBJECT TO THE ADDITIONAL DUTIES IMPOSED TO OFFSET CANADIAN DISCRIMINATION AGAINST THE COMMERCE OF THE UNITED STATES WITH RESPECT TO MOTOR VEHICLES",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/",
+   "terbit_utc": "2026-10-23T19:51:09Z",
+   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. In Proclamation 11048 of July 20, 2026 (Imposing Additional Duties To Offset Canadian Discrimination Against the Commerce of the United States With Respect to Motor Vehicles), I found as a fact that Canada is…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "National Seafood Month, 2026",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/national-seafood-month-2026/",
+   "terbit_utc": "2026-10-22T20:51:22Z",
+   "ringkas": "By the President of the United States of America A Proclamation Across our Nation’s harbors and fishing communities, the unrivaled skill and resolve of American fishermen and seafood producers turn the bounty of our waters into food for our families and enduring economic…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "DECREASING HOUSING COSTS FOR THE AMERICAN PEOPLE",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/decreasing-housing-costs-for-the-american-people/",
+   "terbit_utc": "2026-10-22T20:48:38Z",
+   "ringkas": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose. The American Dream of homeownership is a vital pillar of our great country. It is the policy of my Administration to reduce…",
+   "kategori": "Perintah eksekutif",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Executive Orders"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Presidential Determination Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Domestic Petroleum Production, Refining, and Logistics Capacity",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-domestic-petroleum-production-refining-and-logistics-capacity-c139/",
+   "terbit_utc": "2026-10-22T20:41:16Z",
+   "ringkas": "MEMORANDUM FOR THE SECRETARY OF WAR SUBJECT: Presidential Determination Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Domestic Petroleum Production, Refining, and Logistics Capacity On January 20, 2025, I issued Executive Order 14156 (Declaring a…",
+   "kategori": "Memorandum presiden",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "topik": [
+    "Energi & minyak",
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Adjusting Imports of Wind Turbines and Their Parts and Components into the United States",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-wind-turbines-and-their-parts-and-components-into-the-united-states/",
+   "terbit_utc": "2026-10-22T19:32:11Z",
+   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Within the past 90 days, the Secretary of Commerce (Secretary) transmitted to me a report on his investigation into the effects of imports of wind turbines and their parts and components on the national security…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  }
+ ],
+ "errors": []
+}
