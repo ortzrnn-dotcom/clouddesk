@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-13T14:09:33Z",
+ "dibuat_utc": "2026-12-13T16:23:14Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 192,
- "jumlah_24j": 22,
+ "jumlah": 199,
+ "jumlah_24j": 25,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 42
+   "n": 45
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 36
+   "n": 37
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,106 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 40
+   "n": 41
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 38
+   "n": 40
   },
   {
    "nama": "Partai & Kongres",
-   "n": 55
+   "n": 57
   },
   {
    "nama": "Lainnya",
-   "n": 34
+   "n": 36
   }
  ],
  "artikel": [
+  {
+   "judul": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
+   "ringkas": "Israel’s new foreign minister has signaled a major diplomatic reset with its Western allies and prominent critics, just days after Prime Minister Gadi Eisenkot took power.",
+   "link": "https://www.nbcnews.com/world/israel/israel-seeks-diplomatic-reset-west-eisenkot-continues-gaza-strikes-rcna614297",
+   "terbit_utc": "2026-12-13T15:44:34Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/israel"
+  },
+  {
+   "judul": "Post Game: While Harris leads 2028 polls, ‘the polls don’t matter’",
+   "ringkas": "Leigh Ann Caldwell, Jeh Johnson and Lanhee Chen join the Meet the Press Post Game for an extended conversation on the week’s biggest political stories.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/post-game-while-harris-leads-2028-polls-the-polls-don-t-matter-275193925619",
+   "terbit_utc": "2026-12-13T15:36:07Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Cpl. Thomas H. Begay, WWII War Hero, Dies at 101",
+   "ringkas": "Cpl. Thomas H. Begay, a member of the U.S. Marines’ elite Navajo Code Talkers, has died at 101. While serving in the Marine Corps, Begay used his native language to transmit secret tactical messages about Japanese troop movements and...",
+   "link": "https://www.today.com/video/cpl-thomas-h-begay-navajo-code-talkers-member-dies-at-101-275190341906",
+   "terbit_utc": "2026-12-13T15:16:01Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal",
+   "ringkas": "Sen. John Kennedy, R-La., said the Senate may plan to ask Secretary of State Marco Rubio and Treasury Secretary Scott Bessent to testify about the ongoing fallout from the scandal surrounding Nvidia CEO Jensen Huang.",
+   "link": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+   "terbit_utc": "2026-12-13T14:30:09Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "NYC mayor says there’s been ‘no evidence’ to suggest subway attack on chef was a hate crime",
+   "ringkas": "New York City Mayor Zohran Mamdani said Sunday there was “no evidence” that the deadly subway attack on Liang “Jacky” Jie Cai was a hate crime.",
+   "link": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
+   "terbit_utc": "2026-12-13T14:15:09Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
   {
    "judul": "Mamdani says Milwaukee mosque shooting raised a ‘sense of fear’ among Muslims: Full interview",
    "ringkas": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city and calls out what he describes as the “normalization...",
@@ -73,7 +157,8 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767",
    "terbit_utc": "2026-12-13T14:00:07Z",
    "feed": [
-    "Politics"
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-13T14:00:07Z",
    "kategori": [
@@ -89,7 +174,9 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682",
    "terbit_utc": "2026-12-13T14:00:06Z",
    "feed": [
-    "Politics"
+    "Google News",
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-13T14:00:06Z",
    "kategori": [
@@ -104,6 +191,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-reacts-to-alexandria-ocasio-cortez-s-senate-bid-and-its-impact-on-the-presidential-race-275188805804",
    "terbit_utc": "2026-12-13T14:00:05Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-13T14:00:05Z",
@@ -119,7 +207,9 @@
    "link": "https://www.nbcnews.com/politics/politics-news/poll-americans-split-top-priorities-congress-big-democratic-wins-rcna613281",
    "terbit_utc": "2026-12-13T14:00:00Z",
    "feed": [
-    "Politics"
+    "Google News",
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-13T14:00:00Z",
    "kategori": [
@@ -135,7 +225,9 @@
    "link": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
    "terbit_utc": "2026-12-13T14:00:00Z",
    "feed": [
-    "Politics"
+    "Google News",
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-13T14:00:00Z",
    "kategori": [
@@ -146,7 +238,7 @@
   },
   {
    "judul": "Serbia mourns victims of devastating blasts that killed 13 and injured 1,700",
-   "ringkas": "Serbia began three days of national mourning on Sunday after a series of massive blasts at an explosives factory killed at least 13 people and injured more than 1,700, a tragedy which has rattled the Balkan state.",
+   "ringkas": "Serbia began three days of national mourning on Sunday after a series of huge blasts at an explosives factory killed at least 13 people and injured more than 1,700, a tragedy that has rattled the Balkan state.",
    "link": "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291",
    "terbit_utc": "2026-12-13T12:10:03Z",
    "feed": [
@@ -177,7 +269,7 @@
   },
   {
    "judul": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
-   "ringkas": "A federal judge in Washington issued a ruling Saturday night keeping East Potomac Park and its golf courses open indefinitely — putting a damper on President Donald Trump’s plans to swiftly transform it into a championship-style golf...",
+   "ringkas": "A federal judge on Saturday night ordered the government to keep East Potomac Park and its golf courses open indefinitely, putting a damper on President Donald Trump’s plans to swiftly transform it into a championship-style golf course.",
    "link": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094",
    "terbit_utc": "2026-12-13T05:09:58Z",
    "feed": [
@@ -830,6 +922,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-11T15:59:24Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "26 states delay Medicaid work requirements, pushing enforcement to July",
    "ringkas": "Twenty-six states plus Washington, D.C., are delaying federal Medicaid work requirements set to start on Jan. 1.",
    "link": "https://www.nbcnews.com/health/health-care/medicaid-work-requirements-26-states-are-delaying-enforcement-new-rule-rcna613513",
@@ -876,21 +983,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-11T11:38:58Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Trump’s push to outsource veterans’ healthcare sends billions to private equity",
@@ -2248,6 +2340,23 @@
    "seksi": "business/economy"
   },
   {
+   "judul": "Lawmakers scramble to avoid federal government shutdown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObDNfdmRnLTFNZkl4dE1LS1BWekZ1ck40N2lkMVNCT2pFRWV2NjNwVTZYWHhfelhsOEN6endMbHhMVXpTdlpWdm5Fb09ibGtMT0lDU1Y3V3lMTHBiM01vLXFEU2JMLVpPelR6X1ZWUUVJS1B0QzI3N0ZZQmt2bTA4RmsyVEUtWi1yc2s3dHZxbXNfVVY3NzNsd3VMeS12YU9xVHd0a0RlRmVTZy1ZODFpWQ?oc=5",
+   "terbit_utc": "2026-12-08T23:53:50Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
+   "kategori": [
+    "Ekonomi",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "AOC’s decision to run for Senate scrambles the left’s 2028 presidential plans",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVl4LVlFTllDUVFnVHc5LU5JUDlpTHJmaTFKejlhblRhblYyXzJuc3BlZHJrQXd4aGJxUWlRYTByamF3dGE3MGpLUkpka002cTNDVURTbENSOUdMckQ1c1FaeGNFT2RiMXR6eE9YR2hXbE1iWnV1QkVaSE9fOFVwUS1Bb19za1lvT2c4T1dlRGhaQWJyTEthRUxZNjY1QjNHWWR1TEk3X0R2bGN6aTJRNDZUaHY4bTVaRGttdHhmOA?oc=5",
@@ -3037,6 +3146,21 @@
    ],
    "jenis": "artikel",
    "seksi": "business/corporations"
+  },
+  {
+   "judul": "EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVF9iZ3M0clRQcEN1LTQ1MTBiNDNEdkRIeERSLV9vNDBoWk1zcWtQMy1IQzhDR2RKdFlSeThIa2pSMEtLbXRFQkc1UW1qZGg2M2xwbEFfX09WR2NmT203N0JKX18xNUU4TmxwV3ZKREpNNWgxV1FBQTJfUm1pXzRybTRCZ0R6NDd4cGRMRDdUd2RycW93TXNfQTBPcGMwRFdZMUQwX2I0bFUwcWNJVUN2UFg0STI0YmJOMFE?oc=5",
+   "terbit_utc": "2026-12-02T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "A guide to major U.S. sanctions imposed during Trump’s second term",
