@@ -4,7 +4,7 @@ name: jaga
 # sumber yang gagal. Buka atau tutup issue berlabel "jaga" = notifikasi GitHub ke pemilik repo.
 on:
   workflow_run:
-    workflows: [cotdesk, macrodesk, econ, fomc, harga, wef, nbc, bls]
+    workflows: [cotdesk, macrodesk, econ, fomc, harga, wef, nbc, bls, resmi]
     types: [completed]
   schedule:
     - cron: "0 2 * * *"   # 09.00 WIB tiap hari: menangkap jadwal yang berhenti diam-diam (data basi)
