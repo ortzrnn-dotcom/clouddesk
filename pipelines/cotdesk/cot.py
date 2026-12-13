@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """
-cotdesk — CFTC Commitments of Traders untuk logam, format long.
+cotdesk — CFTC Commitments of Traders untuk emas dan mata uang, format long.
 
-Default: GOLD (COMEX, 088691), laporan **Futures-and-Options Combined**,
-dua sudut pandang sekaligus:
+Default: GOLD (COMEX, 088691) + delapan mata uang (EUR, GBP, JPY, AUD, NZD,
+CHF, CAD di CME dan indeks USD di ICE), laporan **Futures-and-Options Combined**:
 
   * legacy_combined  (jun7-fc8e) -> Non-commercial / Commercial / Non-reportable
   * disagg_combined  (kh3c-gbw2) -> Producer-Merchant / Swap / Managed Money / Other
+                                    (komoditas saja: emas dan logam)
+  * tff_combined     (yw9f-hn96) -> Dealer / Asset Manager / Leveraged Funds / Other
+                                    (Traders in Financial Futures: mata uang)
 
 Keluaran utama `data/cot_long.csv` berformat long (tidy):
 
@@ -53,8 +56,29 @@ CONTRACTS = {
     "copper":       ("085692", "COPPER #1 - COMEX"),
     "platinum":     ("076651", "PLATINUM - NYMEX"),
     "palladium":    ("075651", "PALLADIUM - NYMEX"),
+    # mata uang: harga futures = mata uang itu dalam USD, kecuali indeks USD
+    "eur":          ("099741", "EURO FX - CME"),
+    "gbp":          ("096742", "BRITISH POUND - CME"),
+    "jpy":          ("097741", "JAPANESE YEN - CME"),
+    "aud":          ("232741", "AUSTRALIAN DOLLAR - CME"),
+    "nzd":          ("112741", "NZ DOLLAR - CME"),
+    "chf":          ("092741", "SWISS FRANC - CME"),
+    "cad":          ("090741", "CANADIAN DOLLAR - CME"),
+    "usd":          ("098662", "USD INDEX - ICE"),
 }
-DEFAULT_CONTRACTS = ["gold"]
+FX = ["eur", "gbp", "jpy", "aud", "nzd", "chf", "cad", "usd"]
+DEFAULT_CONTRACTS = ["gold"] + FX
+
+# Laporan yang berlaku per kelompok. Disaggregated hanya untuk komoditas; mata
+# uang memakai TFF. Futures-only mata uang tidak disimpan: opsi FX di CME kecil
+# dan menggandakan ukuran cache tanpa banyak informasi.
+REPORTS_FX = ["legacy_combined", "tff_combined"]
+
+
+def berlaku(contract, report):
+    if contract in FX:
+        return report in REPORTS_FX
+    return not report.startswith("tff_")
 
 # ---------------------------------------------------------------- skema
 
@@ -187,6 +211,55 @@ DISAGG_MAP = [
     ("conc_net_le_8_tdr_short_all",   "conc_net_8_short",      "pct"),
 ]
 
+TFF_MAP = [
+    ("open_interest_all",             "oi",                    "contracts"),
+    ("dealer_positions_long_all",     "dealer_long",           "contracts"),
+    ("dealer_positions_short_all",    "dealer_short",          "contracts"),
+    ("dealer_positions_spread_all",   "dealer_spread",         "contracts"),
+    ("asset_mgr_positions_long",      "am_long",               "contracts"),
+    ("asset_mgr_positions_short",     "am_short",              "contracts"),
+    ("asset_mgr_positions_spread",    "am_spread",             "contracts"),
+    ("lev_money_positions_long",      "lev_long",              "contracts"),
+    ("lev_money_positions_short",     "lev_short",             "contracts"),
+    ("lev_money_positions_spread",    "lev_spread",            "contracts"),
+    ("other_rept_positions_long",     "other_long",            "contracts"),
+    ("other_rept_positions_short",    "other_short",           "contracts"),
+    ("other_rept_positions_spread",   "other_spread",          "contracts"),
+    ("tot_rept_positions_long_all",   "rept_long",             "contracts"),
+    ("tot_rept_positions_short",      "rept_short",            "contracts"),
+    ("nonrept_positions_long_all",    "nonrept_long",          "contracts"),
+    ("nonrept_positions_short_all",   "nonrept_short",         "contracts"),
+    ("change_in_open_interest_all",   "chg_oi",                "contracts"),
+    ("change_in_dealer_long_all",     "chg_dealer_long",       "contracts"),
+    ("change_in_dealer_short_all",    "chg_dealer_short",      "contracts"),
+    ("change_in_asset_mgr_long",      "chg_am_long",           "contracts"),
+    ("change_in_asset_mgr_short",     "chg_am_short",          "contracts"),
+    ("change_in_lev_money_long",      "chg_lev_long",          "contracts"),
+    ("change_in_lev_money_short",     "chg_lev_short",         "contracts"),
+    ("change_in_other_rept_long",     "chg_other_long",        "contracts"),
+    ("change_in_other_rept_short",    "chg_other_short",       "contracts"),
+    ("change_in_tot_rept_long_all",   "chg_rept_long",         "contracts"),
+    ("change_in_tot_rept_short",      "chg_rept_short",        "contracts"),
+    ("change_in_nonrept_long_all",    "chg_nonrept_long",      "contracts"),
+    ("change_in_nonrept_short_all",   "chg_nonrept_short",     "contracts"),
+    ("traders_tot_all",               "traders_total",         "traders"),
+    ("traders_dealer_long_all",       "traders_dealer_long",   "traders"),
+    ("traders_dealer_short_all",      "traders_dealer_short",  "traders"),
+    ("traders_asset_mgr_long_all",    "traders_am_long",       "traders"),
+    ("traders_asset_mgr_short_all",   "traders_am_short",      "traders"),
+    ("traders_lev_money_long_all",    "traders_lev_long",      "traders"),
+    ("traders_lev_money_short_all",   "traders_lev_short",     "traders"),
+    ("conc_net_le_4_tdr_long_all",    "conc_net_4_long",       "pct"),
+    ("conc_net_le_4_tdr_short_all",   "conc_net_4_short",      "pct"),
+]
+
+TFF_NETS = [("lev_net",     "lev_long",     "lev_short"),
+            ("am_net",      "am_long",      "am_short"),
+            ("dealer_net",  "dealer_long",  "dealer_short"),
+            ("other_net",   "other_long",   "other_short"),
+            ("rept_net",    "rept_long",    "rept_short"),
+            ("nonrept_net", "nonrept_long", "nonrept_short")]
+
 # report -> (dataset id, peta kolom, pasangan net turunan, metrik untuk COT index)
 REPORTS = {
     "legacy_combined": ("jun7-fc8e", LEGACY_MAP,
@@ -217,6 +290,7 @@ REPORTS = {
                         ("rept_net",    "rept_long",    "rept_short"),
                         ("nonrept_net", "nonrept_long", "nonrept_short")],
                        "mm_net"),
+    "tff_combined":   ("yw9f-hn96", TFF_MAP, TFF_NETS, "lev_net"),
 }
 # Permintaannya "option & futures" -> yang Combined. Futures-only ikut disimpan
 # sejak 2026-08-30 karena selisih combined - futonly ADALAH eksposur opsi, dan
@@ -225,7 +299,7 @@ REPORTS = {
 # futures-only cuma +21.697 -> 74% kenaikan ada di opsi. Kalau hanya combined
 # yang disimpan, fakta itu tidak terlihat sama sekali.
 DEFAULT_REPORTS = ["legacy_combined", "disagg_combined",
-                   "legacy_futonly", "disagg_futonly"]
+                   "legacy_futonly", "disagg_futonly", "tff_combined"]
 
 INDEX_WINDOWS = [("1y", 52), ("3y", 156)]
 
@@ -271,15 +345,20 @@ def latest_report_date(dataset, code):
     return rows[0][DATE_COL][:10] if rows else None
 
 
-def fetch_series(dataset, code, since=None):
-    """Seluruh riwayat satu kontrak, urut kronologis, dengan paging."""
+def fetch_series(dataset, code, since=None, cols=None):
+    """Seluruh riwayat satu kontrak, urut kronologis, dengan paging.
+
+    `cols` membatasi kolom yang diminta ($select): baris legacy punya ±190 kolom
+    (old/other/crop year) yang tidak dipakai, jadi unduhan menyusut lebih dari separuh.
+    """
     where = "%s='%s'" % (CODE_COL, code)
+    extra = {"select": ",".join([DATE_COL] + list(cols))} if cols else {}
     if since:
         where += " AND %s>='%sT00:00:00.000'" % (DATE_COL, since)
     out, offset = [], 0
     while True:
         url = BASE.format(ds=dataset, q=_q(where=where, limit=PAGE, offset=offset,
-                                           order=DATE_COL + " ASC"))
+                                           order=DATE_COL + " ASC", **extra))
         page = _get(url)
         out.extend(page)
         if len(page) < PAGE:
@@ -385,6 +464,14 @@ class C:
     def y(self, s): return self(s, "33")
 
 
+def nama_laporan(report):
+    if report.startswith("legacy"):
+        return "Legacy"
+    if report.startswith("tff"):
+        return "Traders in Financial Futures"
+    return "Disaggregated"
+
+
 def pivot(rows, contract, report, date):
     return {r["metric"]: _num(r["value"]) for r in rows
             if r["contract"] == contract and r["report"] == report
@@ -407,8 +494,7 @@ def dashboard(rows, contracts, reports, c):
             label = CONTRACTS.get(contract, (None, contract))[1]
             combined = "Futures + Options" if "combined" in report else "Futures only"
             L.append("")
-            L.append(c.b("%s · %s · %s" % (label, combined,
-                                           "Legacy" if "legacy" in report else "Disaggregated")))
+            L.append(c.b("%s · %s · %s" % (label, combined, nama_laporan(report))))
             L.append(c.d("posisi per %s · %d minggu riwayat (%s →)"
                          % (dates[-1], len(dates), dates[0])))
             L.append("")
@@ -485,7 +571,7 @@ def export(rows, contracts, reports):
     with open(os.path.join(EXPORT_DIR, "cot_latest_%s.json" % stamp), "w") as f:
         json.dump(latest, f, indent=2, sort_keys=True)
 
-    L = ["# COT logam — %s" % stamp, ""]
+    L = ["# COT emas dan mata uang — %s" % stamp, ""]
     for key in sorted(latest):
         contract, report = key.split(".", 1)
         cur = latest[key]["values"]
@@ -493,7 +579,7 @@ def export(rows, contracts, reports):
         L += ["## %s · %s · %s" % (
                   CONTRACTS.get(contract, (None, contract))[1],
                   "Futures + Options" if "combined" in report else "Futures only",
-                  "Legacy" if "legacy" in report else "Disaggregated"),
+                  nama_laporan(report)),
               "",
               "Posisi per **%s** (Selasa). Open interest %s kontrak%s." % (
                   latest[key]["report_date"],
@@ -531,11 +617,11 @@ def export(rows, contracts, reports):
 # ---------------------------------------------------------------- main
 
 def main():
-    p = argparse.ArgumentParser(description="CFTC COT logam, format long")
+    p = argparse.ArgumentParser(description="CFTC COT emas dan mata uang, format long")
     p.add_argument("--contract", action="append", choices=sorted(CONTRACTS),
-                   help="ulangi untuk beberapa kontrak (default: gold)")
+                   help="ulangi untuk beberapa kontrak (default: gold + 8 mata uang)")
     p.add_argument("--report", action="append", choices=sorted(REPORTS),
-                   help="default: legacy_combined + disagg_combined")
+                   help="default: semua yang berlaku per kontrak")
     p.add_argument("--rebuild", action="store_true",
                    help="tarik ulang seluruh riwayat walau tidak ada rilis baru")
     p.add_argument("--since", help="batasi riwayat mulai YYYY-MM-DD")
@@ -556,6 +642,8 @@ def main():
     for contract in contracts:
         code = CONTRACTS[contract][0]
         for report in reports:
+            if not berlaku(contract, report):
+                continue
             dataset = REPORTS[report][0]
             have = stored_max_date(existing, contract, report)
             try:
@@ -574,7 +662,8 @@ def main():
                 continue
 
             try:
-                raw = fetch_series(dataset, code, a.since)
+                raw = fetch_series(dataset, code, a.since,
+                                   [src for src, _m, _u in REPORTS[report][1]])
                 fresh += to_long(raw, contract, code, report)
                 fetched += 1
             except Exception as e:
