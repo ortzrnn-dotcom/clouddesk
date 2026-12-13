@@ -11,5 +11,6 @@ window.PANEL = [
   { id: "harga", nama: "Harga",             file: "data/harga.json", wf: "harga",     basiJam: 80 },
   { id: "wef",   nama: "WEF",               file: "data/wef.json",   wf: "wef",       basiJam: 36 },
   { id: "nbc",   nama: "NBC News",          file: "data/nbc.json",   wf: "nbc",       basiJam: 12 },
+  { id: "bls",   nama: "BLS",               file: "data/bls.json",   wf: "bls",       basiJam: 30 },
 ];
 window.RENDER = {};
