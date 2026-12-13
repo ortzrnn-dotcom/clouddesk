@@ -1,10 +1,13 @@
 // Daftar panel dashboard. Menambah pipeline = satu baris di sini + satu panel-<id>.js
-// (yang mengisi RENDER[id]) + satu <script> di index.html.
+// (yang mengisi RENDER[id]) + satu <script> di index.html. wf = nama workflow (status run
+// di dashboard dan penjaga alat/jaga.py); basiJam = batas umur data sebelum ditandai basi.
+window.REPO = "ortzrnn-dotcom/clouddesk";
 window.PANEL = [
-  { id: "cot",   nama: "Positioning (COT)", file: "data/cot.json",   basiJam: 24 * 9 },
-  { id: "macro", nama: "Makro & bunga",     file: "data/macro.json", basiJam: 80 },
-  { id: "econ",  nama: "Data ekonomi",      file: "data/econ.json",  basiJam: 80 },
-  { id: "fomc",  nama: "FOMC",              file: "data/fomc.json",  basiJam: 80 },
-  { id: "harga", nama: "Harga",             file: "data/harga.json", basiJam: 80 },
+  { id: "ringkasan", nama: "Ringkasan", gabungan: true },
+  { id: "cot",   nama: "Positioning (COT)", file: "data/cot.json",   wf: "cotdesk",   basiJam: 24 * 9 },
+  { id: "macro", nama: "Makro & bunga",     file: "data/macro.json", wf: "macrodesk", basiJam: 80 },
+  { id: "econ",  nama: "Data ekonomi",      file: "data/econ.json",  wf: "econ",      basiJam: 80 },
+  { id: "fomc",  nama: "FOMC",              file: "data/fomc.json",  wf: "fomc",      basiJam: 80 },
+  { id: "harga", nama: "Harga",             file: "data/harga.json", wf: "harga",     basiJam: 80 },
 ];
 window.RENDER = {};
