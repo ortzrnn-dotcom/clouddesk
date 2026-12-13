@@ -23,19 +23,18 @@ RENDER.nbc = function (isi, d) {
   g.append(k1);
 
   const k2 = el("section", { class: "kartu lebar" });
-  const saring = el("div", { style: "display:flex;gap:.4rem;flex-wrap:wrap;margin:0 0 .8rem", role: "group", "aria-label": "Saring kategori" });
+  const saring = el("div", { class: "saring", role: "group", "aria-label": "Saring kategori" });
   const pilihan = [{ nama: "Semua", n: d.artikel.length }, ...d.kategori];
-  const daftar = el("div");
+  const daftar = el("div", { class: "daftar-berita" });
   let aktif = "Semua";
   const gambar = () => {
     const xs = d.artikel.filter((x) => aktif === "Semua" || x.kategori.includes(aktif));
-    daftar.innerHTML = xs.length ? `<table><tbody>` + xs.map((x) =>
-      `<tr><td style="white-space:nowrap;color:var(--text-secondary);width:1%;vertical-align:top">${tgl(x.terbit_utc)}</td>` +
-      `<td><a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--text-primary);font-weight:600">${esc(x.judul)}</a>` +
-      (baru(x) ? ` <small style="color:var(--accent)">● baru</small>` : "") +
-      (x.ringkas ? `<br><span style="color:var(--text-secondary)">${esc(x.ringkas)}</span>` : "") +
-      `<br><small style="color:var(--text-secondary)">${esc(x.kategori.join(" · "))}` +
-      `${x.jenis === "video" ? " · video" : ""} · ${gn(x) ? "via Google News" : esc(x.seksi)}</small></td></tr>`).join("") + `</tbody></table>`
+    daftar.innerHTML = xs.length ? xs.map((x) =>
+      `<article class="berita"><div class="waktu">${tgl(x.terbit_utc)} WIB${baru(x) ? ` <span style="color:var(--accent)">● baru</span>` : ""}</div>` +
+      `<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.judul)}</a>` +
+      (x.ringkas ? `<p>${esc(x.ringkas)}</p>` : "") +
+      `<div class="label"><b>${esc(x.kategori.join(" · "))}</b>` +
+      `${x.jenis === "video" ? " · video" : ""} · ${gn(x) ? "via Google News" : esc(x.seksi)}</div></article>`).join("")
       : `<p class="kosong">Belum ada berita NBC untuk kategori ini dalam 14 hari.</p>`;
     for (const b of saring.children) {
       const on = b.dataset.t === aktif;
@@ -44,7 +43,7 @@ RENDER.nbc = function (isi, d) {
     }
   };
   for (const p of pilihan) {
-    const b = el("button", { class: "pil", "data-t": p.nama, type: "button", style: "cursor:pointer;font:inherit" }, `<b>${esc(p.nama)}</b> ${f0(p.n)}`);
+    const b = el("button", { class: "pil", "data-t": p.nama, type: "button" }, `<b>${esc(p.nama)}</b> ${f0(p.n)}`);
     b.onclick = () => { aktif = p.nama; gambar(); };
     saring.append(b);
   }
