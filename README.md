@@ -28,6 +28,7 @@ Kalau cache hilang (tidak dipakai 7 hari), run berikutnya menarik ulang seluruh 
 |---|---|---|---|
 | cotdesk (CFTC COT emas) | `cotdesk.yml` | 08.30 tiap hari | ✅ |
 | macrodesk (kurva Treasury T+0, breakeven, NY Fed, ZQ) | `macrodesk.yml` | 06.00 Sel–Sab + 21.30 Sen–Jum | ✅ |
+| econ (inflasi BLS/PCE, tenaga kerja, 13 seri FRED, berita Fed, kalender rilis) | `econ.yml` | 20.45 Sen–Jum + 06.30 Sel–Sab | ✅ |
 
 Rencana lengkap seminggu: [ROADMAP.md](ROADMAP.md).
 
@@ -36,6 +37,7 @@ Rencana lengkap seminggu: [ROADMAP.md](ROADMAP.md).
 ```bash
 cd pipelines/cotdesk && python3 cot.py --no-color && cd ../.. && python3 pipelines/cotdesk/ringkas.py
 cd pipelines/macrodesk && python3 backfill.py --from 2025 && cd ../.. && python3 pipelines/macrodesk/ringkas.py
+python3 pipelines/econ/ringkas.py    # FRED_API_KEY opsional; tanpa kunci pakai CSV publik FRED
 python3 -m http.server 8773 --directory site    # buka http://localhost:8773
 ```
 
