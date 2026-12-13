@@ -18,17 +18,16 @@ RENDER.wef = function (isi, d) {
   g.append(k1);
 
   const k2 = el("section", { class: "kartu lebar" });
-  const saring = el("div", { style: "display:flex;gap:.4rem;flex-wrap:wrap;margin:0 0 .8rem", role: "group", "aria-label": "Saring topik" });
+  const saring = el("div", { class: "saring", role: "group", "aria-label": "Saring topik" });
   const pilihan = [{ nama: "Semua", n: d.artikel.length }, { nama: "Laporan", n: nLap }, ...d.topik.filter((t) => t.n)];
-  const daftar = el("div");
+  const daftar = el("div", { class: "daftar-berita" });
   let aktif = "Semua";
   const gambar = () => {
     const xs = d.artikel.filter((x) => aktif === "Semua" || (aktif === "Laporan" ? x.jenis === "laporan" : x.topik.includes(aktif)));
-    daftar.innerHTML = xs.length ? `<table><tbody>` + xs.map((x) =>
-      `<tr><td style="white-space:nowrap;color:var(--text-secondary);width:1%">${tgl(x.terbit_utc)}</td>` +
-      `<td><a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--text-primary)">${esc(x.judul)}</a>` +
-      (baru(x) ? ` <small style="color:var(--accent)">● baru</small>` : "") +
-      `<br><small style="color:var(--text-secondary)">${x.jenis === "laporan" ? "laporan · " : ""}${esc(x.topik.join(" · "))}</small></td></tr>`).join("") + `</tbody></table>`
+    daftar.innerHTML = xs.length ? xs.map((x) =>
+      `<article class="berita"><div class="waktu">${tgl(x.terbit_utc)}${baru(x) ? ` <span style="color:var(--accent)">● baru</span>` : ""}</div>` +
+      `<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.judul)}</a>` +
+      `<div class="label">${x.jenis === "laporan" ? "<b>laporan</b> · " : ""}${esc(x.topik.join(" · "))}</div></article>`).join("")
       : `<p class="kosong">Tidak ada judul untuk topik ini.</p>`;
     for (const b of saring.children) {
       const on = b.dataset.t === aktif;
@@ -37,7 +36,7 @@ RENDER.wef = function (isi, d) {
     }
   };
   for (const p of pilihan) {
-    const b = el("button", { class: "pil", "data-t": p.nama, type: "button", style: "cursor:pointer;font:inherit" }, `<b>${esc(p.nama)}</b> ${f0(p.n)}`);
+    const b = el("button", { class: "pil", "data-t": p.nama, type: "button" }, `<b>${esc(p.nama)}</b> ${f0(p.n)}`);
     b.onclick = () => { aktif = p.nama; gambar(); };
     saring.append(b);
   }
