@@ -1,0 +1,48 @@
+name: bls
+
+# Rilis BLS: angka dari BLS Public Data API, tanggal dari kalender FRED + jadwal resmi BLS, PDF ditautkan.
+# Rilis BLS jam 08.30/10.00 ET (13.30/15.00 UTC musim dingin), jadi dijalankan sesudahnya di hari kerja + sekali tiap malam.
+on:
+  schedule:
+    - cron: "45 13,15 * * 1-5"   # 20.45 dan 22.45 WIB, hari kerja: sesudah rilis 08.30/10.00 ET
+    - cron: "10 23 * * *"        # 06.10 WIB tiap hari: segarkan jadwal "akan rilis"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  tarik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      berubah: ${{ steps.commit.outputs.berubah }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Tarik + ringkas
+        run: python pipelines/bls/ringkas.py
+        env:
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}   # opsional; kosong = API v1 tanpa kunci
+
+      - name: Commit data
+        id: commit
+        run: |
+          bash alat/commit_data.sh "bls: data $(date -u +%FT%H%MZ)" site/data/bls.json
+
+  terbit:
+    needs: tarik
+    if: needs.tarik.outputs.berubah == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
