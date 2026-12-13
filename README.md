@@ -29,6 +29,8 @@ Kalau cache hilang (tidak dipakai 7 hari), run berikutnya menarik ulang seluruh 
 | cotdesk (CFTC COT emas) | `cotdesk.yml` | 08.30 tiap hari | ✅ |
 | macrodesk (kurva Treasury T+0, breakeven, NY Fed, ZQ) | `macrodesk.yml` | 06.00 Sel–Sab + 21.30 Sen–Jum | ✅ |
 | econ (inflasi BLS/PCE, tenaga kerja, 13 seri FRED, berita Fed, kalender rilis) | `econ.yml` | 20.45 Sen–Jum + 06.30 Sel–Sab | ✅ |
+| fomc (keputusan, selisih pernyataan, SEP, dot plot, rilis pers Fed) | `fomc.yml` | 02.30 + 06.00 Sel–Sab | ✅ |
+| harga (recap Yahoo: emas GC=F, perak, DXY, UST 10Y, S&P 500, WTI) | `harga.yml` | 05.15 Sel–Sab + 16.00 Sen–Jum | ✅ |
 
 Rencana lengkap seminggu: [ROADMAP.md](ROADMAP.md).
 
@@ -38,6 +40,8 @@ Rencana lengkap seminggu: [ROADMAP.md](ROADMAP.md).
 cd pipelines/cotdesk && python3 cot.py --no-color && cd ../.. && python3 pipelines/cotdesk/ringkas.py
 cd pipelines/macrodesk && python3 backfill.py --from 2025 && cd ../.. && python3 pipelines/macrodesk/ringkas.py
 python3 pipelines/econ/ringkas.py    # FRED_API_KEY opsional; tanpa kunci pakai CSV publik FRED
+python3 pipelines/fomc/ringkas.py    # unduh pertama ±16 MB dokumen Fed; PyMuPDF opsional
+python3 pipelines/harga/ringkas.py
 python3 -m http.server 8773 --directory site    # buka http://localhost:8773
 ```
 
@@ -52,6 +56,8 @@ python3 -m http.server 8773 --directory site    # buka http://localhost:8773
 
 ## Aturan
 
+- Jangan menaruh karakter non-ASCII yang tak terlihat (NBSP, U+202F) di kode yang diunggah lewat
+  editor web: editor mengubahnya jadi spasi biasa. Pakai pola ASCII seperti `[^\S\n]`.
 - Repo publik = data terlihat umum. Hanya data pasar publik. **Data akun MT5 tidak boleh masuk.**
 - Cron GitHub bisa telat 5–30 menit; jangan pakai untuk sesuatu yang butuh tepat menit.
 - Repo publik yang 60 hari tanpa commit akan dimatikan jadwalnya. Commit data harian
