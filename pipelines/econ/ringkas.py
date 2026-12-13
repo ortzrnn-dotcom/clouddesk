@@ -117,6 +117,9 @@ def main():
     fred_aktif = bool(kunci)
     if kunci:  # econ.json masuk repo publik: kunci tidak boleh ikut walau terselip di pesan error
         errors = [e.replace(kunci, "***") for e in errors]
+    else:      # tanpa kunci: seri FRED dari CSV publik (tanggal rilis pasti tetap butuh kunci)
+        errors += jalan("fred_csv.py")
+    fred_sumber = "api" if kunci else "csv"
 
     bls = per_seri(baca("bls.csv"), "period")
     fred_rows = baca("fred.csv")
@@ -225,6 +228,7 @@ def main():
         "catatan": "YoY dari seri NSA, m/m dari seri SA. Kalender: ● pasti (sumber resmi), ◐ dihitung dari "
                    "aturan kalender, ○ perkiraan pola — cek ulang ○ sebelum dipakai.",
         "fred_aktif": fred_aktif,
+        "fred_sumber": fred_sumber,
         "inflasi": inflasi,
         "kerja": kerja,
         "indikator": indikator,
