@@ -1,0 +1,71 @@
+name: fomc
+
+# Dokumen FOMC dari federalreserve.gov: keputusan, selisih pernyataan, SEP, dot, rilis pers.
+# Pernyataan dan notulen terbit 14.00 ET = 02.00 WIB (03.00 WIB saat EDT).
+on:
+  schedule:
+    - cron: "30 19 * * 1-5"   # 02.30 WIB Sel-Sab: 30 menit setelah rilis 14.00 ET (musim dingin)
+    - cron: "0 23 * * 1-5"    # 06.00 WIB Sel-Sab: cadangan + rilis saat EDT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  tarik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      berubah: ${{ steps.commit.outputs.berubah }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # PyMuPDF hanya untuk transkrip konferensi pers (nama ketua); tanpa itu pipeline tetap jalan.
+      - name: Pasang PyMuPDF
+        run: pip install --quiet pymupdf || true
+
+      # Dokumen asli (±16 MB/tahun) tidak diunduh ulang tiap run.
+      - name: Pulihkan arsip FOMC
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            pipelines/fomc/raw
+            pipelines/fomc/teks
+            pipelines/fomc/data
+          key: fomc-${{ github.run_id }}
+          restore-keys: fomc-
+
+      - name: Tarik + ringkas
+        run: python pipelines/fomc/ringkas.py
+
+      - name: Simpan arsip FOMC
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            pipelines/fomc/raw
+            pipelines/fomc/teks
+            pipelines/fomc/data
+          key: fomc-${{ github.run_id }}
+
+      - name: Commit data
+        id: commit
+        run: |
+          bash alat/commit_data.sh "fomc: data $(date -u +%FT%H%MZ)" site/data/fomc.json
+
+  terbit:
+    needs: tarik
+    if: needs.tarik.outputs.berubah == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
