@@ -40,7 +40,8 @@ ia membuka issue berlabel `jaga` (satu per pipeline). Issue itu masuk notifikasi
 email). Issue ditutup otomatis saat pipeline pulih. Uji: Actions → jaga → Run workflow → centang
 "Buka issue uji", lalu jalankan sekali lagi tanpa centang untuk menutupnya.
 
-Rencana lengkap seminggu: [ROADMAP.md](ROADMAP.md).
+Rencana lengkap seminggu: [ROADMAP.md](ROADMAP.md). Audit angka cloud vs lokal: [AUDIT.md](AUDIT.md).
+Pipeline lokal di Mac (launchd) tetap jalan: agent divisi membaca CSV lokal, cloud jadi dashboard + cadangan.
 
 ## Jalankan lokal
 
