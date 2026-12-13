@@ -7,7 +7,8 @@ Website BLS juga memblokir bot (403 untuk semua halaman jadwal), walaupun API-ny
 terbuka. Jadi kalender ini dibangun dari sumber yang benar-benar boleh dan bisa:
 
   FOMC        federalreserve.gov  -> tanggal PASTI, diparse dari halaman resmi
-  FRED        opsional (FRED_API_KEY) -> tanggal rilis SEBENARNYA dari API releases
+  FRED        tanggal rilis SEBENARNYA: API releases kalau FRED_API_KEY ada, kalau tidak
+              halaman publik fred.stlouisfed.org/releases/calendar (tanpa kunci)
   Aturan      NFP, ISM -> dihitung pasti dari kalender (Jumat pertama, hari kerja ke-N)
               CPI/PPI/PCE/Retail/GDP -> POLA PERKIRAAN, ditandai jelas
 
@@ -145,6 +146,46 @@ def fetch_fred_releases(key, start, end):
     return rows, superseded
 
 
+def fetch_fred_calendar_html(start, end):
+    """Cadangan tanpa kunci: halaman publik fred.stlouisfed.org/releases/calendar?rid=N&y=YYYY
+    memuat semua tanggal rilis satu release dalam setahun (termasuk yang akan datang).
+    Jam di halaman itu waktu Central; jam ET tetap diambil dari FRED_RELEASES."""
+    # User-Agent bawaan Python, BUKAN _get: CDN FRED men-timeout UA bergaya browser (lihat fred_csv.py).
+    import urllib.request
+    from concurrent.futures import ThreadPoolExecutor
+    rows, superseded = [], set()
+    d0, d1 = date.fromisoformat(start), date.fromisoformat(end)
+    tugas = [(rid, y) for rid in FRED_RELEASES for y in range(d0.year, d1.year + 1)]
+
+    def ambil(rid_y):
+        try:
+            with urllib.request.urlopen("https://fred.stlouisfed.org/releases/calendar?rid=%d&y=%d" % rid_y,
+                                        timeout=45) as r:
+                return rid_y, r.read().decode("utf-8", "replace")
+        except Exception as e:  # noqa: BLE001
+            print("  ! FRED kalender rid=%d %d: %s" % (rid_y + (e,)), file=sys.stderr)
+            return rid_y, ""
+
+    with ThreadPoolExecutor(4) as ex:
+        halaman = dict(ex.map(ambil, tugas))
+    for rid, (name, src, t_et, sup) in FRED_RELEASES.items():
+        got = 0
+        for y in range(d0.year, d1.year + 1):
+            t = halaman.get((rid, y), "")
+            for mon, day, yr in re.findall(r"font-weight: bold;\">[A-Za-z]+ ([A-Za-z]+) (\d{1,2}), (\d{4})<", t):
+                try:
+                    d = date(int(yr), MONTHS[mon], int(day))
+                except (KeyError, ValueError):
+                    continue
+                if d0 <= d <= d1:
+                    rows.append({"date": d.isoformat(), "event": name, "source": src + " (FRED)",
+                                 "time_et": t_et, "certainty": "exact"})
+                    got += 1
+        if sup and got:
+            superseded.add(sup)
+    return rows, superseded
+
+
 # ---------------------------------------------------------------- build
 
 def build(weeks):
@@ -171,7 +212,14 @@ def build(weeks):
             print("  FRED     : %d tanggal rilis PASTI (%d aturan perkiraan digantikan)"
                   % (len(fr), len(superseded)))
     else:
-        print("  FRED     : dilewati — tanpa FRED_API_KEY, CPI/PPI/PCE tetap PERKIRAAN")
+        res, err = _safe(fetch_fred_calendar_html, today.isoformat(), end.isoformat())
+        if err:
+            print("  ! FRED kalender publik: %s — CPI/PPI/PCE tetap PERKIRAAN" % err, file=sys.stderr)
+        else:
+            fr, superseded = res
+            rows += fr
+            print("  FRED     : %d tanggal rilis PASTI dari kalender publik (tanpa kunci; %d aturan perkiraan digantikan)"
+                  % (len(fr), len(superseded)))
 
     y, m = today.year, today.month
     for _ in range(weeks // 4 + 3):
