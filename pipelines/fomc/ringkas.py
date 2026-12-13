@@ -79,7 +79,7 @@ def tanggal_rapat(bulan, hari, tahun):
 # ------------------------------------------------------------ selisih pernyataan
 
 def norm(t):
-    t = re.sub(r"[   ]", " ", t)
+    t = re.sub(r"[^\S\n]", " ", t)  # NBSP/U+202F/thin space -> spasi biasa (pola ASCII saja)
     return t.replace("’", "'").replace("“", '"').replace("”", '"')
 
 
