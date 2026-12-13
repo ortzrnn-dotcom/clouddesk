@@ -23,7 +23,7 @@ Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
 | 3 | Sel 15 Des | **macrodesk**: kurva Treasury T+0, breakeven, NY Fed, ZQ/policy_now | ✅ maju ke 13 Des; Yahoo tidak diblokir dari IP Actions |
 | 4 | Rab 16 Des | **econ** (FRED via Secrets, BLS, H.15) + kalender rilis 7 hari | ✅ maju ke 13 Des; FRED lewat CSV publik selama Secret belum ada |
 | 5 | Kam 17 Des | **fomcdesk** (cek perubahan pernyataan/notulen) + recap harga dari Yahoo | ✅ maju ke 13 Des; panel FOMC (selisih pernyataan, SEP, dot) + panel Harga |
-| 6 | Jum 18 Des | Dashboard lengkap: tab per divisi, grafik, tanda "data basi", notifikasi gagal | ⏳ |
+| 6 | Jum 18 Des | Dashboard lengkap: tab per divisi, grafik, tanda "data basi", notifikasi gagal | ✅ maju ke 13 Des; tab Ringkasan + status run, workflow jaga membuka/menutup issue |
 | 7 | Sab 19 Des | Audit: bandingkan angka cloud vs lokal; matikan launchd yang sudah pindah | ⏳ |
 
 ## Yang TIDAK pindah ke cloud (tetap di Mac)
@@ -48,3 +48,4 @@ Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
 | fomc | `0 23 * * 1-5` | 06.00 Sel–Sab | cadangan, dan rilis 14.00 ET saat EDT (03.00 WIB) |
 | harga | `15 22 * * 1-5` | 05.15 Sel–Sab | setelah penutupan New York 17.00 ET |
 | harga | `0 9 * * 1-5` | 16.00 Sen–Jum | potret sesi Asia–London |
+| jaga | `0 2 * * *` | 09.00 tiap hari | + otomatis setelah tiap workflow data selesai |
