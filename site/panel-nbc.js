@@ -23,7 +23,7 @@ RENDER.nbc = function (isi, d) {
   g.append(k1);
 
   const k2 = el("section", { class: "kartu lebar" });
-  const saring = el("div", { style: "display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px", role: "group", "aria-label": "Saring kategori" });
+  const saring = el("div", { style: "display:flex;gap:.4rem;flex-wrap:wrap;margin:0 0 .8rem", role: "group", "aria-label": "Saring kategori" });
   const pilihan = [{ nama: "Semua", n: d.artikel.length }, ...d.kategori];
   const daftar = el("div");
   let aktif = "Semua";
