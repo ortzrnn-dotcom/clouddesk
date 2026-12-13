@@ -55,7 +55,7 @@ RENDER.econ = function (isi, d) {
   const k4 = el("section", { class: "kartu lebar" });
   k4.innerHTML = `<h2>Ekspektasi, kredit, likuiditas (FRED)</h2>` +
     (d.fred_aktif || d.indikator.length
-      ? `<p class="ket">Δ terhadap observasi sebelumnya · persentil terhadap riwayat yang ditarik (harian ±1 tahun, mingguan ±2 tahun, bulanan 3 tahun) · T$ = triliun dolar, M$ = miliar dolar</p>` +
+      ? `<p class="ket">${d.fred_sumber === "csv" ? "Lewat CSV publik FRED (tanpa kunci API; tanggal rilis di kalender tetap perkiraan) · " : "Lewat API FRED · "}Δ terhadap observasi sebelumnya · persentil terhadap riwayat yang ditarik (harian ±1 tahun, mingguan ±2 tahun, bulanan 3 tahun) · T$ = triliun dolar, M$ = miliar dolar</p>` +
         `<div style="overflow-x:auto"><table><thead><tr><th>Seri</th><th>Per</th><th class="n">Nilai</th><th class="n">Δ</th><th class="n">Persentil</th></tr></thead><tbody>` +
         d.indikator.map((r) => `<tr><td>${esc(r.nama)} <small style="color:var(--text-secondary)">${r.sid}</small></td><td>${tglPendek(r.tanggal)}</td><td class="n">${fmtInd(r)}</td><td class="n">${fmtUbah(r)}</td><td class="n">${r.persentil == null ? "–" : f0(r.persentil)}</td></tr>`).join("") +
         `</tbody></table></div>`
