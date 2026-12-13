@@ -52,3 +52,5 @@ Hanya JSON ringkas (`site/data/*.json`) yang di-commit, jadi repo tetap kecil.
 | jaga | `0 2 * * *` | 09.00 tiap hari | + otomatis setelah tiap workflow data selesai |
 | wef | `0 23 * * *` + `0 11 * * *` | 06.00 + 18.00 tiap hari | ditambah 13 Des: judul WEF lewat Google News RSS |
 | nbc | `20 */3 * * *` | tiap 3 jam (xx.20 UTC) | ditambah 13 Des: berita NBC News per kategori |
+| bls | `45 13,15 * * 1-5` + `10 23 * * *` | 20.45 + 22.45 Sen–Jum, 06.10 tiap hari | ditambah 13 Des: rilis BLS per kategori + PDF |
+| resmi | `35 */2 * * *` | tiap 2 jam (xx.35 UTC) | ditambah 13 Des: rilis The Fed + White House |
