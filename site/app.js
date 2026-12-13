@@ -52,15 +52,13 @@ function pil(p, data, err, run) {
 // ------------------------------------------------------------ grafik garis (satu seri, satu sumbu)
 
 function grafikGaris(wadah, { x, y, judul, satuan, nol = false, yMin, yMax, fmtY = f0 }) {
-  const W = 640, H = 220, m = { l: 56, r: 12, t: 10, b: 24 };
+  // Digambar dalam piksel asli (viewBox = ukuran tampil) dan digambar ulang saat lebar berubah,
+  // jadi teks sumbu tidak melar di layar lebar.
   const pts = x.map((t, i) => [t, y[i]]).filter((p) => p[1] != null);
   if (pts.length < 2) { wadah.append(el("p", { class: "kosong" }, "Data belum cukup")); return; }
   const ys = pts.map((p) => p[1]);
   let lo = yMin ?? Math.min(...ys, nol ? 0 : Infinity), hi = yMax ?? Math.max(...ys, nol ? 0 : -Infinity);
   if (yMin == null || yMax == null) { const pad = (hi - lo) * 0.06 || 1; if (yMin == null) lo -= pad; if (yMax == null) hi += pad; }
-  const sx = (i) => m.l + (i / (pts.length - 1)) * (W - m.l - m.r);
-  const sy = (v) => m.t + (1 - (v - lo) / (hi - lo)) * (H - m.t - m.b);
-
   // tick bulat (1/2/5 × 10^n), sumbu diperluas ke kelipatan tick
   const kasar = (hi - lo) / 4, p10 = Math.pow(10, Math.floor(Math.log10(kasar)));
   const step = [1, 2, 2.5, 5, 10].map((k) => k * p10).find((k) => k >= kasar);
@@ -71,29 +69,43 @@ function grafikGaris(wadah, { x, y, judul, satuan, nol = false, yMin, yMax, fmtY
   const tahun = []; let last = "";
   pts.forEach((p, i) => { const yr = p[0].slice(0, 4); if (yr !== last) { tahun.push([i, yr]); last = yr; } });
 
-  let s = `<svg class="grafik" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(judul)}">`;
-  ticks.forEach((v) => { s += `<line class="gridln" x1="${m.l}" x2="${W - m.r}" y1="${sy(v)}" y2="${sy(v)}"/><text x="${m.l - 6}" y="${sy(v) + 4}" text-anchor="end">${fmtY(v)}</text>`; });
-  if (nol && lo < 0 && hi > 0) s += `<line class="nol" x1="${m.l}" x2="${W - m.r}" y1="${sy(0)}" y2="${sy(0)}"/>`;
-  tahun.forEach(([i, yr], k) => { if (k > 0 || i > 8) s += `<text x="${sx(i)}" y="${H - 6}" text-anchor="middle">${yr}</text>`; });
-  s += `<path class="garis" d="${pts.map((p, i) => (i ? "L" : "M") + sx(i).toFixed(1) + " " + sy(p[1]).toFixed(1)).join("")}"/>`;
-  s += `<line class="silang" y1="${m.t}" y2="${H - m.b}" x1="-10" x2="-10"/><circle class="titik" r="4" cx="-10" cy="-10"/>`;
-  s += `<rect x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent"/></svg>`;
-  wadah.insertAdjacentHTML("beforeend", s);
-
-  const svg = wadah.lastElementChild, garis = svg.querySelector(".silang"), titik = svg.querySelector(".titik"), tip = document.getElementById("tip");
-  const sembunyi = () => { tip.hidden = true; garis.setAttribute("x1", -10); garis.setAttribute("x2", -10); titik.setAttribute("cx", -10); };
-  svg.addEventListener("pointermove", (ev) => {
-    const r = svg.getBoundingClientRect();
-    const vx = ((ev.clientX - r.left) / r.width) * W;
-    const i = Math.max(0, Math.min(pts.length - 1, Math.round(((vx - m.l) / (W - m.l - m.r)) * (pts.length - 1))));
-    const X = sx(i), Y = sy(pts[i][1]);
-    garis.setAttribute("x1", X); garis.setAttribute("x2", X); titik.setAttribute("cx", X); titik.setAttribute("cy", Y);
-    tip.innerHTML = `${tglPendek(pts[i][0])}<br><b>${fmtY(pts[i][1])}</b> ${esc(satuan)}`;
-    tip.hidden = false;
-    const tx = Math.min(ev.clientX + 12, window.innerWidth - tip.offsetWidth - 8);
-    tip.style.left = tx + "px"; tip.style.top = ev.clientY - tip.offsetHeight - 10 + "px";
-  });
-  svg.addEventListener("pointerleave", sembunyi);
+  const kotak = el("div", { class: "grafik-wadah" });
+  wadah.append(kotak);
+  const tip = document.getElementById("tip");
+  let lebarLalu = 0;
+  const gambar = () => {
+    const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 14;
+    const W = Math.max(280, Math.round(kotak.clientWidth || 640)), H = Math.round(rem * 16);
+    const m = { l: Math.round(rem * 4.2), r: 12, t: 10, b: Math.round(rem * 1.9) };
+    const sx = (i) => m.l + (i / (pts.length - 1)) * (W - m.l - m.r);
+    const sy = (v) => m.t + (1 - (v - lo) / (hi - lo)) * (H - m.t - m.b);
+    let s = `<svg class="grafik" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(judul)}">`;
+    ticks.forEach((v) => { s += `<line class="gridln" x1="${m.l}" x2="${W - m.r}" y1="${sy(v)}" y2="${sy(v)}"/><text x="${m.l - 6}" y="${sy(v) + 4}" text-anchor="end">${fmtY(v)}</text>`; });
+    if (nol && lo < 0 && hi > 0) s += `<line class="nol" x1="${m.l}" x2="${W - m.r}" y1="${sy(0)}" y2="${sy(0)}"/>`;
+    tahun.forEach(([i, yr], k) => { if (k > 0 || i > 8) s += `<text x="${sx(i)}" y="${H - 6}" text-anchor="middle">${yr}</text>`; });
+    s += `<path class="garis" d="${pts.map((p, i) => (i ? "L" : "M") + sx(i).toFixed(1) + " " + sy(p[1]).toFixed(1)).join("")}"/>`;
+    s += `<line class="silang" y1="${m.t}" y2="${H - m.b}" x1="-10" x2="-10"/><circle class="titik" r="4" cx="-10" cy="-10"/>`;
+    s += `<rect x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent"/></svg>`;
+    kotak.innerHTML = s;
+    const svg = kotak.firstElementChild, garis = svg.querySelector(".silang"), titik = svg.querySelector(".titik");
+    svg.addEventListener("pointermove", (ev) => {
+      const r = svg.getBoundingClientRect();
+      const vx = ((ev.clientX - r.left) / r.width) * W;
+      const i = Math.max(0, Math.min(pts.length - 1, Math.round(((vx - m.l) / (W - m.l - m.r)) * (pts.length - 1))));
+      const X = sx(i), Y = sy(pts[i][1]);
+      garis.setAttribute("x1", X); garis.setAttribute("x2", X); titik.setAttribute("cx", X); titik.setAttribute("cy", Y);
+      tip.innerHTML = `${tglPendek(pts[i][0])}<br><b>${fmtY(pts[i][1])}</b> ${esc(satuan)}`;
+      tip.hidden = false;
+      const tx = Math.min(ev.clientX + 12, window.innerWidth - tip.offsetWidth - 8);
+      tip.style.left = tx + "px"; tip.style.top = ev.clientY - tip.offsetHeight - 10 + "px";
+    });
+    svg.addEventListener("pointerleave", () => { tip.hidden = true; garis.setAttribute("x1", -10); garis.setAttribute("x2", -10); titik.setAttribute("cx", -10); });
+  };
+  gambar();
+  new ResizeObserver(() => {
+    const w = kotak.clientWidth;
+    if (w && Math.abs(w - lebarLalu) > 4) { lebarLalu = w; gambar(); }
+  }).observe(kotak);
 
   // tampilan tabel untuk aksesibilitas
   const det = el("details", { class: "tabel" }, `<summary>Lihat sebagai tabel</summary>`);
