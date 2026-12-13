@@ -39,7 +39,10 @@ Kalau cache hilang (tidak dipakai 7 hari), run berikutnya menarik ulang seluruh 
 ## Peta live (tab Ringkasan)
 
 Embed resmi yang dibuka langsung di browser, tanpa pipeline, semuanya difokuskan ke Selat Hormuz–Iran:
-kapal (VesselFinder, 26,5 U 56,3 T zoom 6), pesawat (globe.adsb.lol, 29 U 54 T zoom 5), ombak
+- **Investing.com** (tab Kalender Investing): situsnya memblokir skrip (403), jadi dipakai widget resmi
+  dari investing.com/webmaster-tools/economic-calendar (syaratnya disetujui pemilik repo 13 Des 2026).
+  Tiga iframe `sslecal2.investing.com` (hari ini, minggu ini AS, minggu ini negara utama; `timeZone=27` =
+  WIB). Tanpa pipeline dan tidak ada data yang disimpan. Baris atribusi Investing.com wajib tetap ada.
 (Windy, 26,6 U 56,3 T zoom 6), iklim titik 27,35 U 55,20 T (climate-maps.com, rata-rata 1981–2010)
 + cuaca sekarang di titik itu (Open-Meteo). MarineTraffic dan PlaneFinder menolak dipasang di situs
 lain (X-Frame-Options SAMEORIGIN, dicek 13 Des 2026), jadi hanya ditautkan. Data peta ini tidak
