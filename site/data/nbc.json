@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-13T16:23:14Z",
+ "dibuat_utc": "2026-12-13T19:31:30Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 199,
- "jumlah_24j": 25,
+ "jumlah": 204,
+ "jumlah_24j": 28,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 45
+   "n": 46
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 37
+   "n": 38
   },
   {
    "nama": "Suku bunga",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 41
+   "n": 43
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 40
+   "n": 41
   },
   {
    "nama": "Partai & Kongres",
@@ -48,16 +48,79 @@
   },
   {
    "nama": "Lainnya",
-   "n": 36
+   "n": 37
   }
  ],
  "artikel": [
+  {
+   "judul": "Thom Tillis: President Trump ‘made a bad bet early’ with Putin",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1N5ZkFNd0FyV3NpY0QwUC1CejdjMHc5cjJjQnFMaXQ5aTIzc3d1Y2lJTFQyM2dsYXNtc2RDa3h0OUdiSThLUkJvT2l0RzFFaVpjWG5hNXJDOTcyc2JyTktlSXdxTUpGeUpiSXFTTy1ucmZCa211R2pVa1d1ZFVQRkwycldPMU41S01VZlBiNE9qMTZlcWJ3aDZQVTE2SDBYUUY0LWJCZjZaMXlJYkh2dS1TeHBWZXh3?oc=5",
+   "terbit_utc": "2026-12-13T17:34:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump suggests U.S. could intervene in Cuba before end of his term",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSGtYUTJpSXktMS10SGVTbXZfSVZsYlRDdHZqYjRiQVBseUFGRkw1WjlnQVA0WDZkSXFRNlN2Q2M1VHFQM29ETXpEUHZIaWJRUXR4ZXZadkRKcVB2dkxJYi1VUlJKb2U5Ni05ZTlJa2dXeVQzR05lX1hBc1hrTU9tYkVMQ2huVFFOWFpXWklZREFCR3lKRHY1aC1pMDJDN1l1a0h3OEpEcWs4N2R6WHJGeVgyeXFVZHVmTDNvMA?oc=5",
+   "terbit_utc": "2026-12-13T16:32:19Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Thom Tillis says ‘all roads lead to Lutnick’ in Nvidia scandal: Full interview",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRkNtRTNtY2lza3IxTUhpZ2ljbnA4NUpKWGV1V0Q1eUFwUDRnRzNyWWpCWHRab2VEMk05VjRuMUFfb21KclpaTXNGMDZfWGRWTmk0SlRPOUFUV3pGUDZtSUNPUWFXZWdxN3lTWUxEbHpvR0ZjUV9kOHRsUHhObW1BNHRDQm44aTBkNjdGUmFYRzBBZ2ExTjNtRGdrTHl0LWdVT0g5di1ma0l1NlA0c3dHcGxxYy1BVkpoVXlXV1FrMGFrOHVSZlpTWGJZREVzUQ?oc=5",
+   "terbit_utc": "2026-12-13T16:28:32Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "San Francisco woman fatally shot by off-duty CBP officer identified by family",
+   "ringkas": "A family member has identified the woman who San Francisco police say was shot and killed by an off-duty U.S.",
+   "link": "https://www.nbcnews.com/news/us-news/san-francisco-woman-shot-killed-duty-cbp-officer-identified-family-rcna614314",
+   "terbit_utc": "2026-12-13T16:21:13Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
    "ringkas": "Israel’s new foreign minister has signaled a major diplomatic reset with its Western allies and prominent critics, just days after Prime Minister Gadi Eisenkot took power.",
    "link": "https://www.nbcnews.com/world/israel/israel-seeks-diplomatic-reset-west-eisenkot-continues-gaza-strikes-rcna614297",
    "terbit_utc": "2026-12-13T15:44:34Z",
    "feed": [
+    "Google News",
     "Top stories",
     "World"
    ],
@@ -74,6 +137,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/post-game-while-harris-leads-2028-polls-the-polls-don-t-matter-275193925619",
    "terbit_utc": "2026-12-13T15:36:07Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
@@ -157,6 +221,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767",
    "terbit_utc": "2026-12-13T14:00:07Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -238,7 +303,7 @@
   },
   {
    "judul": "Serbia mourns victims of devastating blasts that killed 13 and injured 1,700",
-   "ringkas": "Serbia began three days of national mourning on Sunday after a series of huge blasts at an explosives factory killed at least 13 people and injured more than 1,700, a tragedy that has rattled the Balkan state.",
+   "ringkas": "Serbia began three days of national mourning on Sunday after a series of huge blasts at an explosives factory killed at least 14 people and injured more than 1,700, a tragedy that has rattled the Balkan state.",
    "link": "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291",
    "terbit_utc": "2026-12-13T12:10:03Z",
    "feed": [
@@ -256,7 +321,7 @@
    "judul": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5",
-   "terbit_utc": "2026-12-13T07:51:00Z",
+   "terbit_utc": "2026-12-13T07:51:41Z",
    "feed": [
     "Google News"
    ],
@@ -317,7 +382,7 @@
   },
   {
    "judul": "Republicans win two House runoffs in Louisiana",
-   "ringkas": "Republicans won a pair of House runoffs in Louisiana Saturday, NBC News projects, flipping a seat they redrew earlier this year in redistricting and staving off any potential upset after a disappointing midterm cycle.",
+   "ringkas": "Republicans won a pair of House runoffs in Louisiana on Saturday, NBC News projects, flipping a seat they redrew earlier this year and staving off any potential upset after a disappointing midterm cycle.",
    "link": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
    "terbit_utc": "2026-12-13T02:53:32Z",
    "feed": [
@@ -349,7 +414,7 @@
   },
   {
    "judul": "Family of slain Brooklyn chef arrives for funeral after joint effort by Trump and Mamdani",
-   "ringkas": "The family of Liang “Jacky” Jie Cai, who died after being beaten at a Brooklyn subway station, has arrived in New York City from China after President Donald Trump approved a request for their visas from Mayor Zohran Mamdani.",
+   "ringkas": "The family of Liang Jie Cai, who died after being beaten at a Brooklyn subway station, has arrived in New York City from China after President Donald Trump approved a request for their visas from Mayor Zohran Mamdani.",
    "link": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263",
    "terbit_utc": "2026-12-13T01:05:12Z",
    "feed": [
@@ -2995,6 +3060,21 @@
    "seksi": "world/israel"
   },
   {
+   "judul": "No. 10 Indiana takes playoff spot with 31-21 win over No. 15 UCLA in Big Ten title game",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVS1NVWRFOU5fa21xU3NudS1zVzBJc0l2eXh4S0NuRzFuRG1vdmJqQjktNXpSRVE0dV9XQjQyY01xSnlabFRtczVBaUp1cHZsN2hwSUxxNnVhOXc4ajRhOXYwN3o4dlFvUHpVYjRjdjNRVzlZakZpbHpXM2RNMjhTRHBBTmI0LW9QWUlXVXJscFpFMXZfcXhpTGQtdmlYMzVCVmxDbThPbVdPeW95bHc2N1dRUQ?oc=5",
+   "terbit_utc": "2026-12-06T06:14:38Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "CIA director: By end of month, Iran will have no more oil revenue",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmN5UW5GZ3JEcUNoWnphSTR6YVdYV0hVcWszdDlabVZ5ODNaNGpWMDRSdGxZbTBhU2JtZ2E4bk9BdlhpOE9lSUdvSVA0cHRlZ2hENEpjWEotaDRaTUhxd08zelMwVWE2NXpuOFA3S0pqdDZLVXV6WWNSZGJ0VkRWelpRUzNPY0pxNGgzaUtMMWxScjdCRmFRdEk0UG5OeTVFZW9WRmhrZElOOW4ySkE?oc=5",
@@ -3029,7 +3109,7 @@
    "judul": "Tracking U.S., state and county gas prices, in maps and charts. Updated daily.",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWgwSVltbkxJVmRPeHZtbUNLb0wwcEFVUnpnc0MzdEsxSTVTd3NnVGI3TGQ5Y2t2RHVad05VZmF2UmlIZFhFSS00Q05xTEpJSW9nbnJXMndOLVU1bmFLUkJCeGtnSE9uODE0NnFWUmU2YS1rM2FfbjgzNDRObmZpYk9DMWoyUTlUMkZBMU04THAxTFFLdEJockxn?oc=5",
-   "terbit_utc": "2026-12-05T11:31:00Z",
+   "terbit_utc": "2026-12-05T08:00:00Z",
    "feed": [
     "Google News"
    ],
