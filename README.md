@@ -32,6 +32,14 @@ Kalau cache hilang (tidak dipakai 7 hari), run berikutnya menarik ulang seluruh 
 | fomc (keputusan, selisih pernyataan, SEP, dot plot, rilis pers Fed) | `fomc.yml` | 02.30 + 06.00 Sel–Sab | ✅ |
 | harga (recap Yahoo: emas GC=F, perak, DXY, UST 10Y, S&P 500, WTI) | `harga.yml` | 05.15 Sel–Sab + 16.00 Sen–Jum | ✅ |
 
+## Notifikasi gagal
+
+Workflow `jaga` (`alat/jaga.py`) jalan setelah tiap workflow data selesai, plus 09.00 WIB tiap hari.
+Kalau run terakhir gagal, data melewati `basiJam`, atau ada sumber yang gagal (`errors` di JSON),
+ia membuka issue berlabel `jaga` (satu per pipeline). Issue itu masuk notifikasi GitHub (web, app,
+email). Issue ditutup otomatis saat pipeline pulih. Uji: Actions → jaga → Run workflow → centang
+"Buka issue uji", lalu jalankan sekali lagi tanpa centang untuk menutupnya.
+
 Rencana lengkap seminggu: [ROADMAP.md](ROADMAP.md).
 
 ## Jalankan lokal
@@ -50,8 +58,9 @@ python3 -m http.server 8773 --directory site    # buka http://localhost:8773
 1. Salin skrip ke `pipelines/<nama>/`, tambah `ringkas.py` yang menulis `site/data/<nama>.json`
    dengan field `dibuat_utc`.
 2. Salin `cotdesk.yml` jadi `<nama>.yml`, ganti langkah jalankan + cron.
-3. Tambah satu baris di `site/panels.js`, buat `site/panel-<nama>.js` yang mengisi `RENDER.<nama>`,
-   dan tambah `<script>` di `index.html` (naikkan `?v=`).
+3. Tambah satu baris di `site/panels.js` (dengan `wf` dan `basiJam`), buat `site/panel-<nama>.js`
+   yang mengisi `RENDER.<nama>`, dan tambah `<script>` di `index.html` (naikkan `?v=`).
+   Tambahkan juga nama workflow-nya ke daftar `workflows:` di `jaga.yml`.
 4. Kunci API → GitHub Secrets, dibaca lewat `env:` di workflow. Jangan di-commit.
 
 ## Aturan
