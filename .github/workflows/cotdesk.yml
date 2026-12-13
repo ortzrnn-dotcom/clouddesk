@@ -1,6 +1,6 @@
 name: cotdesk
 
-# COT CFTC emas. Jalan tiap hari 08.30 WIB: cot.py hanya menarik ulang kalau ada
+# COT CFTC emas + 8 mata uang (EUR GBP JPY AUD NZD CHF CAD, indeks USD). Jalan tiap hari 08.30 WIB: cot.py hanya menarik ulang kalau ada
 # report_date baru (CFTC kadang geser rilis Jumat ke Senin saat libur AS).
 on:
   schedule:
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   tarik:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     outputs:
       berubah: ${{ steps.commit.outputs.berubah }}
     steps:
@@ -32,7 +32,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      # cot_long.csv (±25 MB) disimpan di cache, bukan di-commit.
+      # cot_long.csv (±100 MB) disimpan di cache, bukan di-commit.
       - name: Ambil riwayat dari cache
         uses: actions/cache/restore@v4
         with:
