@@ -33,14 +33,35 @@ Kalau cache hilang (tidak dipakai 7 hari), run berikutnya menarik ulang seluruh 
 | harga (recap Yahoo: emas GC=F, perak, DXY, UST 10Y, S&P 500, WTI) | `harga.yml` | 05.15 Sel–Sab + 16.00 Sen–Jum | ✅ |
 | wef (judul World Economic Forum 30 hari lewat Google News RSS; weforum.org tanpa RSS/API dan memblokir bot) | `wef.yml` | 06.00 + 18.00 tiap hari | ✅ |
 | nbc (berita NBC News 14 hari: RSS resmi feeds.nbcnews.com + Google News site:nbcnews.com; saring perang, Iran, minyak, emas, ekonomi, suku bunga, Fed, presiden AS, pemerintahan, partai) | `nbc.yml` | tiap 3 jam | ✅ |
+| bls (12 rilis BLS per kategori: sudah rilis + PDF, akan rilis, angka utama; BLS API v1 + kalender FRED + `jadwal_bls.json`) | `bls.yml` | 20.45 + 22.45 Sen–Jum + 06.10 tiap hari | ✅ |
+| resmi (rilis The Fed + White House dari RSS resmi; kategori resmi + topik kata kunci) | `resmi.yml` | tiap 2 jam | ✅ |
 
 ## Peta live (tab Ringkasan)
 
-Embed resmi yang dibuka langsung di browser, tanpa pipeline: kapal (VesselFinder), pesawat
-(globe.adsb.lol, Teluk Persia–Hormuz), ombak (Windy), iklim titik 27,35 U 55,20 T (climate-maps.com,
-rata-rata 1981–2010) + cuaca sekarang di titik itu (Open-Meteo). MarineTraffic dan PlaneFinder
-menolak dipasang di situs lain (X-Frame-Options SAMEORIGIN, dicek 13 Des 2026), jadi hanya ditautkan.
-Data peta ini tidak disimpan di repo.
+Embed resmi yang dibuka langsung di browser, tanpa pipeline, semuanya difokuskan ke Selat Hormuz–Iran:
+kapal (VesselFinder, 26,5 U 56,3 T zoom 6), pesawat (globe.adsb.lol, 29 U 54 T zoom 5), ombak
+(Windy, 26,6 U 56,3 T zoom 6), iklim titik 27,35 U 55,20 T (climate-maps.com, rata-rata 1981–2010)
++ cuaca sekarang di titik itu (Open-Meteo). MarineTraffic dan PlaneFinder menolak dipasang di situs
+lain (X-Frame-Options SAMEORIGIN, dicek 13 Des 2026), jadi hanya ditautkan. Data peta ini tidak
+disimpan di repo.
+
+## BLS, The Fed, White House
+
+- **BLS**: www.bls.gov menolak skrip (403) dan syarat BLS melarang scraping, jadi angka diambil dari
+  BLS API v1 (`api.bls.gov`, tanpa kunci; secret `BLS_API_KEY` opsional untuk kuota v2) dan tanggal
+  dari kalender FRED + `pipelines/bls/jadwal_bls.json`. PDF hanya ditautkan, tidak diunduh.
+  **Tiap Desember**: salin jadwal tahun berikutnya dari bls.gov/schedule/<tahun>/ ke `jadwal_bls.json`.
+- **The Fed / White House**: RSS resmi (`federalreserve.gov/feeds`, `whitehouse.gov/news/feed/`,
+  `whitehouse.gov/presidential-actions/feed/`). Feed hanya memuat item terbaru, jadi riwayat disimpan
+  di JSON (Fed 120 hari, WH 60 hari). Topik ditebak dari kata kunci, hanya untuk menyaring.
+- **Investing.com**: kalender ekonominya memblokir skrip (403) dan hanya boleh dipasang lewat widget
+  resmi yang mensyaratkan persetujuan syarat penggunaannya; belum dipasang.
+
+## Tata letak
+
+Dashboard memakai seluruh lebar layar (ukuran dalam rem, ikut zoom browser). Kartu disusun flex-wrap,
+daftar berita/rilis memakai kolom otomatis (`.daftar-berita`, minimal 28rem per kolom: 1 kolom di
+ponsel, 4–5 kolom di monitor lebar). Grafik digambar ulang saat lebar berubah (ResizeObserver).
 
 ## Notifikasi gagal
 
@@ -63,6 +84,8 @@ python3 pipelines/fomc/ringkas.py    # unduh pertama ±16 MB dokumen Fed; PyMuPD
 python3 pipelines/harga/ringkas.py
 python3 pipelines/wef/ringkas.py
 python3 pipelines/nbc/ringkas.py
+python3 pipelines/bls/ringkas.py    # BLS_API_KEY opsional
+python3 pipelines/resmi/ringkas.py
 python3 -m http.server 8773 --directory site    # buka http://localhost:8773
 ```
 
