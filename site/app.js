@@ -124,36 +124,80 @@ function tileIndex(lab, v) {
     `<div class="dlt">${nada}</div><div class="meter"><i style="left:20%"></i><i style="left:80%"></i><span style="width:${v ?? 0}%"></span></div></div>`;
 }
 
-function renderCot(isi, d) {
-  const g = el("div", { class: "grid" });
-  for (const key of ["disagg_combined", "legacy_combined"]) {
-    const L = d.laporan[key];
+// Satu pasar: kartu tiap laporan (utama dulu) + grafik kelompok utama.
+function kartuPasar(g, P) {
+  for (const key of [P.utama, "legacy_combined"]) {
+    const L = P.laporan[key];
     if (!L) continue;
-    const utama = L.tabel[0];
-    const k = el("section", { class: "kartu" + (key === "disagg_combined" ? " lebar" : "") });
-    k.innerHTML = `<h2>${esc(d.kontrak)} · ${esc(L.judul)}</h2>` +
-      `<p class="ket">Posisi per Selasa ${tglPendek(L.report_date)} · ${f0(L.minggu_riwayat)} minggu riwayat sejak ${L.mulai.slice(0, 4)}</p>` +
+    const utama = L.tabel[0], isUtama = key === P.utama;
+    const k = el("section", { class: "kartu" + (isUtama ? " lebar" : "") });
+    k.innerHTML = `<h2>${esc(P.kontrak)} · ${esc(L.judul)}</h2>` +
+      `<p class="ket">Posisi per Selasa ${tglPendek(L.report_date)} · ${f0(L.minggu_riwayat)} minggu riwayat sejak ${L.mulai.slice(0, 4)} · ${esc(P.arah)}</p>` +
       `<div class="tile-baris">` +
         `<div class="tile"><div class="lab">${esc(utama.nama)} net</div><div class="hero">${sg(utama.net)}</div><div class="dlt">w/w ${sg(utama.chg_net)} kontrak</div></div>` +
         `<div class="tile"><div class="lab">Open interest</div><div class="hero">${f0(L.oi)}</div><div class="dlt">w/w ${sg(L.chg_oi)}</div></div>` +
         tileIndex("1 tahun", L.index_1y) + tileIndex("3 tahun", L.index_3y) +
       `</div>` +
-      `<table><thead><tr><th>Kategori</th><th class="n">Long</th><th class="n">Short</th><th class="n">Net</th><th class="n">% OI</th><th class="n">Δ net w/w</th></tr></thead><tbody>` +
+      `<div class="gulir"><table><thead><tr><th>Kategori</th><th class="n">Long</th><th class="n">Short</th><th class="n">Net</th><th class="n">% OI</th><th class="n">Δ net w/w</th></tr></thead><tbody>` +
       L.tabel.map((r) => `<tr><td>${esc(r.nama)}</td><td class="n">${f0(r.long)}</td><td class="n">${f0(r.short)}</td><td class="n">${sg(r.net)}</td><td class="n">${r.pct_oi == null ? "–" : f1(r.pct_oi) + "%"}</td><td class="n">${sg(r.chg_net)}</td></tr>`).join("") +
-      `</tbody></table>`;
+      `</tbody></table></div>`;
     g.append(k);
 
-    if (key === "disagg_combined") {
-      const c1 = el("section", { class: "kartu" }, `<h2>Managed money net · 3 tahun</h2><p class="ket">kontrak, mingguan</p>`);
-      grafikGaris(c1, { x: L.seri.tanggal, y: L.seri[L.index_on], judul: "Managed money net", satuan: "kontrak", nol: true });
-      const c2 = el("section", { class: "kartu" }, `<h2>COT index 1 tahun · managed money</h2><p class="ket">0–100; di atas 80 crowded long, di bawah 20 crowded short</p>`);
-      grafikGaris(c2, { x: L.seri.tanggal, y: L.seri[L.index_on + "_index_1y"], judul: "COT index 1 tahun", satuan: "indeks", yMin: 0, yMax: 100, fmtY: f1 });
+    if (isUtama && L.seri) {
+      const c1 = el("section", { class: "kartu" }, `<h2>${esc(utama.nama)} net · ${esc(P.label)} · 3 tahun</h2><p class="ket">kontrak, mingguan · ${esc(P.arah)}</p>`);
+      grafikGaris(c1, { x: L.seri.tanggal, y: L.seri[L.index_on], judul: utama.nama + " net " + P.label, satuan: "kontrak", nol: true });
+      const c2 = el("section", { class: "kartu" }, `<h2>COT index 1 tahun · ${esc(utama.nama.toLowerCase())} · ${esc(P.label)}</h2><p class="ket">0–100; di atas 80 crowded long, di bawah 20 crowded short</p>`);
+      grafikGaris(c2, { x: L.seri.tanggal, y: L.seri[L.index_on + "_index_1y"], judul: "COT index 1 tahun " + P.label, satuan: "indeks", yMin: 0, yMax: 100, fmtY: f1 });
       g.append(c1, c2);
     }
   }
-  const cat = el("section", { class: "kartu lebar" }, `<p class="ket" style="margin:0">${esc(d.catatan)} Sumber: ${esc(d.sumber)} · dibuat ${jamWIB(d.dibuat_utc)}.</p>`);
-  g.append(cat);
+}
+
+function renderCot(isi, d) {
+  // cot.json lama (emas saja) belum punya `pasar`: bungkus jadi satu pasar.
+  const pasar = d.pasar || [{ id: "gold", label: "Emas", kontrak: d.kontrak, utama: "disagg_combined", arah: "net positif = long emas", laporan: d.laporan }];
+  const g = el("div", { class: "grid" });
+
+  // Ringkasan semua pasar: kelompok spekulan utama (managed money untuk emas, leveraged funds untuk mata uang).
+  const kr = el("section", { class: "kartu lebar" });
+  const nada = (v) => (v == null ? "–" : v >= 80 ? "crowded long" : v <= 20 ? "crowded short" : "netral");
+  kr.innerHTML = `<h2>Semua pasar · spekulan utama</h2>` +
+    `<p class="ket">Emas: managed money (Disaggregated). Mata uang: leveraged funds (TFF). Klik baris untuk membuka rinciannya.</p>` +
+    `<div class="gulir"><table><thead><tr><th>Pasar</th><th>Kelompok</th><th class="n">Net</th><th class="n">Δ net w/w</th><th class="n">% OI</th><th class="n">Index 1 th</th><th class="n">Index 3 th</th><th>Status 3 th</th><th>Posisi per</th></tr></thead><tbody>` +
+    pasar.map((P) => {
+      const L = P.laporan[P.utama], u = L.tabel[0];
+      return `<tr data-id="${esc(P.id)}" style="cursor:pointer"><td><b>${esc(P.label)}</b></td><td>${esc(u.nama)}</td><td class="n">${sg(u.net)}</td><td class="n">${sg(u.chg_net)}</td>` +
+        `<td class="n">${u.pct_oi == null ? "–" : f1(u.pct_oi) + "%"}</td><td class="n">${f1(L.index_1y)}</td><td class="n">${f1(L.index_3y)}</td><td>${nada(L.index_3y)}</td><td>${tglPendek(L.report_date)}</td></tr>`;
+    }).join("") + `</tbody></table></div>`;
+  g.append(kr);
+
+  const kp = el("section", { class: "kartu lebar" }, `<h2>Rincian pasar</h2>`);
+  const baris = el("div", { class: "saring", role: "group", "aria-label": "Pilih pasar" });
+  kp.append(baris);
+  g.append(kp);
+  const rinci = el("div", { class: "grid lebar" });
+  g.append(rinci);
+
+  let pilih = sessionStorage.getItem("cot-pasar");
+  if (!pasar.some((P) => P.id === pilih)) pilih = pasar[0].id;
+  const gambar = () => {
+    sessionStorage.setItem("cot-pasar", pilih);
+    for (const b of baris.children) { const on = b.dataset.id === pilih; b.setAttribute("aria-pressed", on); b.style.borderColor = on ? "var(--accent)" : ""; }
+    for (const tr of kr.querySelectorAll("tr[data-id]")) tr.style.background = tr.dataset.id === pilih ? "var(--surface-2)" : "";
+    rinci.innerHTML = "";
+    kartuPasar(rinci, pasar.find((P) => P.id === pilih));
+  };
+  for (const P of pasar) {
+    const b = el("button", { class: "pil", type: "button", "data-id": P.id }, `<b>${esc(P.label)}</b>`);
+    b.onclick = () => { pilih = P.id; gambar(); };
+    baris.append(b);
+  }
+  for (const tr of kr.querySelectorAll("tr[data-id]")) tr.onclick = () => { pilih = tr.dataset.id; gambar(); kp.scrollIntoView({ behavior: "smooth", block: "start" }); };
+
+  const cat = el("section", { class: "kartu lebar" }, `<p class="ket" style="margin:0">${esc(d.catatan)} Kontrak mata uang CME dihargai dalam USD per unit mata uang itu, jadi net positif = long mata uang itu terhadap USD; indeks USD sebaliknya. Sumber: ${esc(d.sumber)} · dibuat ${jamWIB(d.dibuat_utc)}.</p>`);
   isi.append(g);
+  gambar();
+  g.append(cat);
 }
 RENDER.cot = renderCot;
 
