@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-13T21:31:49Z",
+ "dibuat_utc": "2026-12-13T23:28:40Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 52,
- "jumlah_24j": 0,
+ "jumlah": 53,
+ "jumlah_24j": 1,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -28,7 +28,7 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 8
+   "n": 9
   },
   {
    "nama": "Rilis",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 6
+   "n": 7
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,20 @@
   }
  ],
  "item": [
+  {
+   "judul": "Presidential Message on the 390th Birthday of the National Guard",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
+   "terbit_utc": "2026-12-13T21:43:23Z",
+   "ringkas": "For nearly four centuries, the men and women of the National Guard have embodied the courage, devotion, and unshakeable sense of duty that represent the very best of America’s Armed Forces. Today, as we celebrate the Guard’s 390th anniversary, we honor its proud legacy as…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T23:28:40Z"
+  },
   {
    "judul": "Congressional Bill H.R. 1520 Signed into Law",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
