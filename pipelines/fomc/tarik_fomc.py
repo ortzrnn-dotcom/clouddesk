@@ -229,7 +229,7 @@ def main():
             (teks / f"{d}_tujuan_jangka_panjang.txt").write_text(
                 page_text(raw / f"monetary{d}b.htm", ["The Federal Open Market Committee, at its annual"]), encoding="utf8")
 
-        stmt = re.sub(r"[   ]", " ", stmt)   # spasi khusus (Des 2026:  ) → spasi biasa
+        stmt = re.sub(r"[^\S\n]", " ", stmt)   # spasi khusus (Des 2026: U+202F) -> spasi biasa; pola ASCII saja
         low, high = target_range(first(r"(?:target range for the federal funds rate (?:at|by 1/4 percentage point to|by \S+ percentage point to) )([^.]*percent)", stmt))
         vote = first(r"by a (\d+ ?[–-] ?\d+) vote", stmt)
         v_for = first(r"Voting for this action\s*:\s*(.*?)\.\n", mins)
