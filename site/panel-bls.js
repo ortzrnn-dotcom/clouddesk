@@ -36,7 +36,7 @@ RENDER.bls = function (isi, d) {
 
   // saring kategori + kartu per rilis
   const kp = el("section", { class: "kartu lebar" });
-  const saring = el("div", { style: "display:flex;gap:.4rem;flex-wrap:wrap;margin:0 0 .8rem", role: "group", "aria-label": "Saring kategori" });
+  const saring = el("div", { class: "saring", role: "group", "aria-label": "Saring kategori" });
   const daftar = el("div", { class: "grid" });
   let aktif = "Semua";
   const kartuRilis = (r) => {
@@ -64,7 +64,7 @@ RENDER.bls = function (isi, d) {
   };
   for (const k of ["Semua", ...d.kategori]) {
     const n = k === "Semua" ? d.rilis.length : d.rilis.filter((r) => r.kategori === k).length;
-    const b = el("button", { class: "pil", "data-t": k, type: "button", style: "cursor:pointer;font:inherit" }, `<b>${esc(k)}</b> ${f0(n)}`);
+    const b = el("button", { class: "pil", "data-t": k, type: "button" }, `<b>${esc(k)}</b> ${f0(n)}`);
     b.onclick = () => { aktif = k; gambar(); };
     saring.append(b);
   }
