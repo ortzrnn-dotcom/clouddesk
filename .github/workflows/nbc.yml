@@ -1,0 +1,44 @@
+name: nbc
+
+# Berita NBC News: RSS resmi feeds.nbcnews.com + Google News RSS site:nbcnews.com. Feed hanya 25 item, jadi tiap 3 jam.
+on:
+  schedule:
+    - cron: "20 */3 * * *"   # tiap 3 jam (xx.20 UTC = 01.20, 04.20, 07.20 ... WIB)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  tarik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      berubah: ${{ steps.commit.outputs.berubah }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Tarik + ringkas
+        run: python pipelines/nbc/ringkas.py
+
+      - name: Commit data
+        id: commit
+        run: |
+          bash alat/commit_data.sh "nbc: data $(date -u +%FT%H%MZ)" site/data/nbc.json
+
+  terbit:
+    needs: tarik
+    if: needs.tarik.outputs.berubah == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
