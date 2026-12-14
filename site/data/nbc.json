@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-14T05:05:11Z",
+ "dibuat_utc": "2026-12-14T08:49:32Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 227,
- "jumlah_24j": 35,
+ "jumlah": 229,
+ "jumlah_24j": 34,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 48
+   "n": 49
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -44,7 +44,7 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 66
+   "n": 68
   },
   {
    "nama": "Lainnya",
@@ -105,6 +105,7 @@
    "terbit_utc": "2026-12-14T01:36:44Z",
    "feed": [
     "Politics",
+    "Top stories",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
@@ -305,6 +306,21 @@
    "kategori": [
     "Presiden AS",
     "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Rahm Emanuel: Alexandria Ocasio-Cortez will ‘of course’ get his support, if she wins senate primary",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM1hsX2lUYk8yNXFOM0tOSUs1dEtHNDBMck8zTXF5MTczd2ZWWEw5MndiOVhEWFNaN2ZwdUNSaUZBbUtnUlJjb3RNem43bmMwTlVqRFo0T0dZeVRGUnYzWUFtSzREWndGNHluT3JZZFFmVkVlemloRG1RN0U4aDJMbnhDZVFUSWpudmpuUGY3NXpNSXhYQlZaSnZMODBQT3d0bklpdm83NkVDZUZsRWZIS193cDlEQnFuNVB3eVAtVlZrb1c3NGVmX2FHSERnT0pVUlVseFVteHR3RW5BNzM5WWktUldqRTh2?oc=5",
+   "terbit_utc": "2026-12-13T17:34:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T08:49:32Z",
+   "kategori": [
+    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -911,6 +927,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-12T07:31:52Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
    "ringkas": "A powerful explosion ripped through an ​area housing a chemical ‌industrial compound that includes an explosives factory in Belgrade ​early on Saturday, with ​the blast heard for ⁠kilometres around.",
    "link": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184",
@@ -942,21 +973,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-12T03:35:34Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "‘Unusual’ cyber activity disrupts health insurance marketplaces in multiple states",
@@ -1615,6 +1631,7 @@
    "link": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781",
    "terbit_utc": "2026-12-10T20:23:01Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-10T20:23:01Z",
@@ -3385,21 +3402,6 @@
    "seksi": "world/israel"
   },
   {
-   "judul": "No. 10 Indiana takes playoff spot with 31-21 win over No. 15 UCLA in Big Ten title game",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVS1NVWRFOU5fa21xU3NudS1zVzBJc0l2eXh4S0NuRzFuRG1vdmJqQjktNXpSRVE0dV9XQjQyY01xSnlabFRtczVBaUp1cHZsN2hwSUxxNnVhOXc4ajRhOXYwN3o4dlFvUHpVYjRjdjNRVzlZakZpbHpXM2RNMjhTRHBBTmI0LW9QWUlXVXJscFpFMXZfcXhpTGQtdmlYMzVCVmxDbThPbVdPeW95bHc2N1dRUQ?oc=5",
-   "terbit_utc": "2026-12-06T06:14:38Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
    "ringkas": "Dramatic footage captured from the southeastern Ukrainian city of Zaporizhzhia on Saturday appeared to show a drone blast hitting a number of people gathered by a large Christmas tree.",
    "link": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
@@ -3413,6 +3415,21 @@
    ],
    "jenis": "artikel",
    "seksi": "world/ukraine"
+  },
+  {
+   "judul": "No. 10 Indiana takes playoff spot with 31-21 win over No. 15 UCLA in Big Ten title game",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVS1NVWRFOU5fa21xU3NudS1zVzBJc0l2eXh4S0NuRzFuRG1vdmJqQjktNXpSRVE0dV9XQjQyY01xSnlabFRtczVBaUp1cHZsN2hwSUxxNnVhOXc4ajRhOXYwN3o4dlFvUHpVYjRjdjNRVzlZakZpbHpXM2RNMjhTRHBBTmI0LW9QWUlXVXJscFpFMXZfcXhpTGQtdmlYMzVCVmxDbThPbVdPeW95bHc2N1dRUQ?oc=5",
+   "terbit_utc": "2026-12-05T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
@@ -3608,6 +3625,22 @@
    "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Meredith O’Rourke, a top Trump fundraiser, solicited Nvidia’s $25 million White House ballroom donation",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUG96TjNlVEV3cmpKVFJmclU0aDFfMUhYOHFhemZqdC1ORWNVZU1SNDVya2ZWRFNiay1JMERLVXJjdlZfOEFVMElhTVA5cnZrVWN5cW54TV9YUl9Xb0pCcEhXQklhblJOMjZDV0RLVEk4OElhTDVGaTQ0R3RjRVEwMUZzU056ZHFaa2RodDJWb3JSbFhNT2xDQ1Z3MV9jV0NPYmtneGMwOC1BNEQ4VnRpdFFnbC1mdkFmLWc?oc=5",
+   "terbit_utc": "2026-12-02T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T08:49:32Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
