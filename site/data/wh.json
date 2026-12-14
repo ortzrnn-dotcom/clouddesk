@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-14T17:58:39Z",
+ "dibuat_utc": "2026-12-14T19:53:45Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 53,
- "jumlah_24j": 1,
+ "jumlah": 55,
+ "jumlah_24j": 3,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -28,11 +28,11 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 9
+   "n": 10
   },
   {
    "nama": "Rilis",
-   "n": 11
+   "n": 12
   },
   {
    "nama": "Artikel",
@@ -54,7 +54,7 @@
   },
   {
    "nama": "Energi & minyak",
-   "n": 3
+   "n": 4
   },
   {
    "nama": "Iran & Timur Tengah",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 7
+   "n": 8
   },
   {
    "nama": "Suku bunga & moneter",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 7
+   "n": 8
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,35 @@
   }
  ],
  "item": [
+  {
+   "judul": "President Trump’s Strong Leadership Delivers Historic Red Tape Cuts and Extraordinary Growth",
+   "link": "https://www.whitehouse.gov/releases/2026/12/president-trumps-strong-leadership-delivers-historic-red-tape-cuts-and-extraordinary-growth/",
+   "terbit_utc": "2026-12-14T18:57:13Z",
+   "ringkas": "President Donald J. Trump’s strong leadership has slashed burdensome red tape, unleashing record-setting American growth. As a result, America’s strong economy is growing faster than any other nation, American businesses have a level playing field to compete, and the ingenuity…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T19:53:45Z"
+  },
+  {
+   "judul": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
+   "terbit_utc": "2026-12-14T18:07:04Z",
+   "ringkas": "First Lady Melania Trump and International Atomic Energy Agency (IAEA) Director General Rafael Mariano Grossi today announced a new global educational initiative, Fostering the Future Together’s Atoms for the Next Generation, with the goal of inspiring young people in America…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [
+    "Energi & minyak",
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T19:53:45Z"
+  },
   {
    "judul": "Presidential Message on the 390th Birthday of the National Guard",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
