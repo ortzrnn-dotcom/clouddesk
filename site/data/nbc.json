@@ -1,9 +1,9 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-14T02:02:13Z",
+ "dibuat_utc": "2026-12-14T05:05:11Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 222,
+ "jumlah": 227,
  "jumlah_24j": 35,
  "kategori": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 40
+   "n": 41
   },
   {
    "nama": "Suku bunga",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 46
+   "n": 48
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 46
+   "n": 47
   },
   {
    "nama": "Partai & Kongres",
-   "n": 64
+   "n": 66
   },
   {
    "nama": "Lainnya",
@@ -52,6 +52,52 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "San Francisco woman fatally shot by off-duty CBP officer",
+   "ringkas": "A family member has identified 50-year-old Olivia Kim Quinn as the woman who San Francisco police say was shot and killed by an off-duty U.S. Customs and Border Protection officer in a “road rage incident.” SFPD said the CBP officer is...",
+   "link": "https://www.nbcnews.com/video/san-francisco-woman-fatally-shot-by-off-duty-cbp-officer-275214405559",
+   "terbit_utc": "2026-12-14T04:19:39Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Jake Reiner speaks out 1 year after Rob and Michele Reiner’s deaths",
+   "ringkas": "One year after Rob and Michele Reiner were killed in their Los Angeles home, their son Jake is speaking out about one of the most painful moments of his life. It comes as he has taken up a cause that his parents cared deeply about: the...",
+   "link": "https://www.nbcnews.com/nightly-news/video/jake-reiner-speaks-out-1-year-after-rob-and-michele-reiner-s-deaths-275213381553",
+   "terbit_utc": "2026-12-14T02:16:59Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Democratic socialist Nithya Raman sworn in as mayor of Los Angeles",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFJtaGl1bDRFZk03WWg5eTVwaDFSem1UZFIwN2tneGlPLU44TWxfazBzaHQ2WWJ5NzFVckxvdTlsQ19zV0xla0hoaDRMcjRwcXJCMVN6Q2ltdERxVWxYaDFkQ3JEbHY2cTJOLVE3VjJGd24xNklkOVhmQU9EaTV3VTVWX3BwTHJBejFPZC1ZdGNpOFlncWFKTVphc3N3bDBVeC02YjgySFY?oc=5",
+   "terbit_utc": "2026-12-14T01:55:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Nithya Raman sworn in as L.A. mayor, urges Angelenos to raise expectations",
    "ringkas": "Nithya Raman was sworn in as Los Angeles’ 44th mayor. Her children administered the oath as she became the city’s first Democratic socialist to hold the office. In her inauguration address, Raman urged Angelenos to raise their...",
@@ -69,19 +115,19 @@
    "seksi": "video"
   },
   {
-   "judul": "Jake Reiner speaks out 1 year after Rob and Michele Reiner’s deaths",
-   "ringkas": "One year after Rob and Michele Reiner were killed in their Los Angeles home, their son Jake is speaking out about one of the most painful moments of his life. It comes as he has taken up a cause that his parents cared deeply about: the...",
-   "link": "https://www.nbcnews.com/nightly-news/video/jake-reiner-speaks-out-1-year-after-rob-and-michele-reiner-s-deaths-275204165758",
-   "terbit_utc": "2026-12-14T00:17:34Z",
+   "judul": "U.S.-China relations face new strains as Trump and Xi meet in Florida",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVZWei1ETzJhR25PSnRMWGZYZnVEMXZ3ZlRTWVdEUlN3QklOd0F5elQzR1BZWHZSRFlIQ2R1NTdObkFUNnpyMld2akNsc0FpNHBqZWMyZHEtemRXb3JxZUI5eGRla09kYV9peGZNQklnQ1pOT01XY0tsb3doMF9vY0NiNXRnLWl2RFJRWktDcGlOUVY0XzNFSjFwRmFyXzdTWmc5X0N3?oc=5",
+   "terbit_utc": "2026-12-14T01:00:00Z",
    "feed": [
-    "Top stories"
+    "Google News"
    ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
    "kategori": [
-    "Lainnya"
+    "Presiden AS"
    ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Oklahoma police chief and all officers resign amid backlash over elderly woman’s arrest",
@@ -116,11 +162,28 @@
    "seksi": "nightly-news/video"
   },
   {
+   "judul": "President Trump to host world leaders for G20 summit",
+   "ringkas": "President Trump is preparing to welcome world leaders, including Chinese President Xi Jinping, at his golf resort in Florida for the high-stakes G20 summit. NBC News’ Yamiche Alcindor reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/president-trump-to-host-world-leaders-for-g20-summit-275204677600",
+   "terbit_utc": "2026-12-13T23:44:54Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
    "judul": "Violent protests in Israel over new government",
    "ringkas": "Violent protests broke out in Israel as thousands of demonstrators rallied against Gadi Eisenkot’s new government. The new Israeli prime minister who ousted Benjamin Netanyahu is now set to travel to the U.S. for a first-ever meeting...",
    "link": "https://www.nbcnews.com/nightly-news/video/violent-protests-in-israel-over-new-government-275204165604",
    "terbit_utc": "2026-12-13T23:43:46Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
@@ -881,6 +944,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-12T03:35:34Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "‘Unusual’ cyber activity disrupts health insurance marketplaces in multiple states",
    "ringkas": "A cybersecurity issue disrupted the health insurance marketplace websites across multiple states, leading to an outage that for some continued into a third day.",
    "link": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
@@ -919,6 +997,7 @@
    "link": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164",
    "terbit_utc": "2026-12-12T01:57:09Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-12T01:57:09Z",
@@ -1200,21 +1279,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-11T15:59:24Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "26 states delay Medicaid work requirements, pushing enforcement to July",
@@ -2698,6 +2762,22 @@
    "seksi": "world/syria"
   },
   {
+   "judul": "Lawmakers keep ‘as many options on the table’ to avert shutdown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZjM5SG9DYXBKQXRJTmsxS1NOY2FZVEJ3RnNFeEFZajBkdkVzTEpzYWdxelcwLXNtcGNZT3U5MzdWcUpXNWtZMmpmU0VWTlMtcWtUWmF1SXgtUU9tUWRJWW1tZU9fN3ZkWjhIeUJISG8xNl9jSzhqeFJnaDVwdFI2X3d0NVZJN0JJaFhQaWY3Q2R1TlRIWVhmcEhxY3VRQjJXc3BaRUpEc2FXak1BMnJYS0IzdldfRGxLaUtz?oc=5",
+   "terbit_utc": "2026-12-08T21:26:15Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
+   "kategori": [
+    "Ekonomi",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Supreme Court wrestles with Arizona law targeting alleged noncitizen voters",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUJHSTJwdHJPTE0tQjB2Ri1MeExTbnJORDFrd1M5R0hKcmpPRWNzR3R0V0RDOTR4V0d6SVluYWVCNlpyWEFnU240MVVqWnVRZHc0My1qQVZsZ2lyVzA2aHNnX3pkZE0wQXQ1cy1JMk9YaUthbmxMWlc4UWRwbWNjRzByWTBuV04wZEl0TnBUWGZtWWprWWMzUkh1QjNpVDlMWk9sUmRab3QySnFkdUktN2NPRDlXQXBrQ0E?oc=5",
@@ -3338,7 +3418,7 @@
    "judul": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTkyRkJXUU5kUm5tMVBSV000M1BMdXV5WEdfSlJmcTA2UVVjZGp6V3hLYWNCMWlOZm1odmhUbWV2aVFmbXI4Ny04Z2l6VGFiUnBWSERRaFE4eFoxMHp0Ty1PcGV4bnhaVWJxSU1SMXNyU2txTEh4QUVNdGFXOTEtbV9HNURuMzFJS205T2JCUURFRHZxekNFVVR1NUhrWnFQZllPSjBIdkVUcDQ?oc=5",
-   "terbit_utc": "2026-12-05T15:27:59Z",
+   "terbit_utc": "2026-12-05T08:00:00Z",
    "feed": [
     "Google News"
    ],
