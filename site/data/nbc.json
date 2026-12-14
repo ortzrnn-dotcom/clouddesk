@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-14T11:13:49Z",
+ "dibuat_utc": "2026-12-14T14:12:33Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 229,
- "jumlah_24j": 34,
+ "jumlah": 236,
+ "jumlah_24j": 33,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 47
+   "n": 51
   },
   {
    "nama": "Iran",
-   "n": 6
+   "n": 7
   },
   {
    "nama": "Minyak",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 41
+   "n": 42
   },
   {
    "nama": "Suku bunga",
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 49
+   "n": 53
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -48,10 +48,111 @@
   },
   {
    "nama": "Lainnya",
-   "n": 43
+   "n": 44
   }
  ],
  "artikel": [
+  {
+   "judul": "Sen. Blumenthal calls for AI toymakers to implement safeguards for children",
+   "ringkas": "In an interview with Morning News NOW, Sen. Richard Blumenthal, D-Conn., discussed his concerns about toys that incorporate artificial intelligence and the safeguards he is calling on manufacturers to implement to protect children.",
+   "link": "https://www.nbcnews.com/now/video/sen-blumenthal-calls-for-ai-toymakers-to-implement-safeguards-for-children-275224133870",
+   "terbit_utc": "2026-12-14T13:53:52Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Trump praises 'brave' security guard at Milwaukee mosque attack",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3AwT3hSdl9KajJTTzRhUU1tQXlSOF9aZGRYVllKSWNYRGE1N3lmYUdCSFUwS2V3aWNwUE5tLUdaemMxRVJVTUhwZ3lZQm0zSER3SE9iUHEwSFJ1WkViMHl0MUNfUDdUTTdwU1BiZ2xjYUhPdmRTSUNJMjJxMF9sZGVOWUQwRlBqeFVKcHFROGtNdmhfNFA1OVBDd01xRlZtUXVOM1E2dHdBNHpJWnBsQw?oc=5",
+   "terbit_utc": "2026-12-14T13:51:47Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Iran Claims Attack on Kuwaiti Air Base Used by US Military",
+   "ringkas": "Kuwait is condemning an Iranian missile and drone attack at an air base used by the U.S. military. Iran is claiming responsibility for the attack, saying it was targeting a U.S. communications control center. There is no word on any...",
+   "link": "https://www.today.com/video/iran-claims-attack-on-kuwaiti-air-base-used-by-us-military-275224645534",
+   "terbit_utc": "2026-12-14T13:37:46Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Perang",
+    "Iran"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump Hosts G20 Summit in Florida: Who’s Invited and Who’s Not",
+   "ringkas": "President Donald Trump is hosting this year’s gathering of leaders from the world’s largest economies at his own properties in South Florida. Included in the G20 summit is Xi Jinping amid questions over China’s role in the Nvidia...",
+   "link": "https://www.today.com/video/trump-hosts-g20-summit-in-florida-who-s-invited-and-who-s-not-275222597605",
+   "terbit_utc": "2026-12-14T13:14:18Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump urges respect for Putin at G20 and powerful earthquake kills more than 60 in rural China: Morning Rundown",
+   "ringkas": "The Trump-Xi relationship will face new strains at the G20 summit in Florida.",
+   "link": "https://www.nbcnews.com/news/us-news/trump-urges-respect-putin-g20-powerful-earthquake-kills-60-rural-china-rcna614290",
+   "terbit_utc": "2026-12-14T12:07:59Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
+   "ringkas": "The mood in Miami is likely to take a frosty turn when Russian President Vladimir Putin dials in to the G20 summit Monday, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
+   "link": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
+   "terbit_utc": "2026-12-14T11:23:53Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/russia"
+  },
   {
    "judul": "San Francisco woman fatally shot by off-duty CBP officer",
    "ringkas": "A family member has identified 50-year-old Olivia Kim Quinn as the woman who San Francisco police say was shot and killed by an off-duty U.S. Customs and Border Protection officer in a “road rage incident.” SFPD said the CBP officer is...",
@@ -75,6 +176,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/jake-reiner-speaks-out-1-year-after-rob-and-michele-reiner-s-deaths-275213381553",
    "terbit_utc": "2026-12-14T02:16:59Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
@@ -513,6 +615,24 @@
    "seksi": "politics/2028-election"
   },
   {
+   "judul": "Poll: Americans split on top priorities for the next Congress after big Democratic wins",
+   "ringkas": "Americans want the new Congress to bring change and a greater willingness to compromise to Washington, but disagree on what policies matter most, according to a new national NBC News Decision Desk Poll powered by SurveyMonkey.",
+   "link": "https://www.nbcnews.com/politics/politics-news/poll-americans-split-top-priorities-congress-big-democratic-wins-rcna613281",
+   "terbit_utc": "2026-12-13T14:00:40Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:00:00Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
    "judul": "Mamdani says Milwaukee mosque shooting raised a ‘sense of fear’ among Muslims: Full interview",
    "ringkas": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city and calls out what he describes as the “normalization...",
    "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-says-milwaukee-mosque-shooting-raised-a-sense-of-fear-among-muslims-full-interview-275189317772",
@@ -579,24 +699,6 @@
    "seksi": "meet-the-press/video"
   },
   {
-   "judul": "Poll: Americans split on top priorities for the next Congress after big Democratic wins",
-   "ringkas": "Americans want the new Congress to bring change and a greater willingness to compromise to Washington, but disagree on what policies matter most, according to a new national NBC News Decision Desk Poll powered by SurveyMonkey.",
-   "link": "https://www.nbcnews.com/politics/politics-news/poll-americans-split-top-priorities-congress-big-democratic-wins-rcna613281",
-   "terbit_utc": "2026-12-13T14:00:00Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T14:00:00Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/politics-news"
-  },
-  {
    "judul": "Serbia mourns victims of devastating blasts that killed 13 and injured 1,700",
    "ringkas": "Serbia began three days of national mourning on Sunday after a series of huge blasts at an explosives factory killed at least 14 people and injured more than 1,700, a tragedy that has rattled the Balkan state.",
    "link": "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291",
@@ -616,7 +718,7 @@
    "judul": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5",
-   "terbit_utc": "2026-12-13T07:51:41Z",
+   "terbit_utc": "2026-12-13T07:51:00Z",
    "feed": [
     "Google News"
    ],
@@ -883,6 +985,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-12T11:32:20Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Trump’s immigration policies are leading to population decline and leaving jobs unfilled, industry leaders say",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjNQZ0hneS1DejRJMmFLdjlHb1M0ZWdlemZyaTlIdWFQTVY1TTRJc2E1NnJxa0Q3RGNpQmtuLVJuZ204am84SjNfeEU5SUZKSWtxRG9BVEJIeGVraUN6UGtWazlLU3VaRzktalM3TDdSQWNLQWpzV0N4U0JfQWNReTlLQ0htR0ZDMl82LU1FOGdaRmhGdVJMV0RYczdmRm9Sc3lBVXdfVFlCdzdQSFcwSzF2b0lvRVV1QXc?oc=5",
@@ -929,21 +1046,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-12T09:32:26Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
    "ringkas": "A powerful explosion ripped through an ​area housing a chemical ‌industrial compound that includes an explosives factory in Belgrade ​early on Saturday, with ​the blast heard for ⁠kilometres around.",
    "link": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184",
@@ -959,6 +1061,21 @@
    ],
    "jenis": "artikel",
    "seksi": "world/europe"
+  },
+  {
+   "judul": "National Security News: Latest News and Investigations on Homeland Security, Military, Foreign Intelligence & More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jTW91QTU0NXlINU5JUDVVNGpZc080OGFiQ0R6Mi1oMXppUG1jZTdhU2xNdG5PM05xSzhEVm1nMTJULTVkS3BjOVgtcl95dmlaazJqMThOYmttbGh4M3lr?oc=5",
+   "terbit_utc": "2026-12-12T06:28:30Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Man killed in Islamic center shooting was a volunteer at the mosque",
