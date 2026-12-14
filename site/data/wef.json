@@ -1,18 +1,18 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-13T23:51:51Z",
+ "dibuat_utc": "2026-12-14T12:36:58Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 100,
- "jumlah_7h": 60,
+ "jumlah": 106,
+ "jumlah_7h": 63,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 45
+   "n": 47
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 6
+   "n": 7
   },
   {
    "nama": "AI & teknologi",
@@ -20,7 +20,7 @@
   },
   {
    "nama": "Iklim & energi",
-   "n": 19
+   "n": 20
   },
   {
    "nama": "Davos",
@@ -32,10 +32,32 @@
   },
   {
    "nama": "Lainnya",
-   "n": 20
+   "n": 24
   }
  ],
  "artikel": [
+  {
+   "judul": "Water reuse for industry: How to make it less costly",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOTVpMU5tU3lOZTB1UTREV0hHQlc2Zkt1ZmdSa3JTWGhTbTdNUk56SExRWEtjX0t3dC03ZjU3MmJnY2pvNGtFMnZ1czFXUmQxNldPckVyMDJ2eWtSSVo2c3llMV9DZ19jNmVPMC1kelRUNjNqSHY2eTZtTjN2T1dPaW84WHNPRWlUNkYtcWVpMDZzMElCRlBvRWpoQlpVckF5V2ljMm9OWWw2d1F3UmNZb0VzWjIyWEly?oc=5",
+   "terbit_utc": "2026-12-14T10:27:25Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
+  },
+  {
+   "judul": "China's Economy: Consumer Growth & Economic Transition",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0R1RVVfUFM1cEp0bXYwWC01S3dzOU51ZzhuYUNIWTNVdlBCZDlYcEQ1c1JmMUo1dlNNQ1dLXy1icXdtMGZlVnJRUzZmSEtGb093UHRhY0xSeWVidzJZN2VMQVhTT212aFNiY1Y2MWJmRDNBZzEwdjF5TkNoTUJjYVZIRjBzMUJXMDJpNnNfZlBUdWRNVEE?oc=5",
+   "terbit_utc": "2026-12-14T09:13:01Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
+  },
   {
    "judul": "GPAP at the Annual Meeting 2026",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfaGhSc2hfNkRNdlNWNGY5bExFZE9QRHdHQVM0cFd2VlBELTZxazYxZDN5NTZOZ25HVmlKcUhBV21EVHUyMmZabW1MNFd2T00taFpMNFd6N2ZjQnp1OHBuUHowanA3NDEwUk9J?oc=5",
@@ -186,6 +208,16 @@
    "pertama_dilihat_utc": "2026-12-10T17:09:12Z"
   },
   {
+   "judul": "Youth action on pollution: Lessons from Dakar 2026 Olympics",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV0NUb3pnYXlWdEMzVVBRdE55T2JBMm1OeC10ZGlYcGd6dkNKS2NvZHZBY0NfVVpGVHNNZHNLQy1FNnA0TmZvTDR1NzY4ZkhJOF9IYmlwdGRIVU9JMUp1dGhtTGtFWFhzMl9PUS05clJXZFdrRXlacldRUDV1WXpsemNXcXVveF80TFMwNktNbExSTm1DZzF3RXFsd09mUGZxYjFhVlJaeFhsM2JpemlDOWc0eUprcjNBWFZpWA?oc=5",
+   "terbit_utc": "2026-12-10T15:48:35Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
+  },
+  {
    "judul": "The missing investment: How independent journalism protects economies from disinformation",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb044T3dmNG9zVGpVUjM0d0xrUDJfRWV6dlhaLWR5c3daM3VGM3QwZWNZUzRMT0NUaVBfcGRodGstWjc2dHB6bFRleDlBVFgxTkxCazhXc3dOWnlwTkdYaWtCMFFFM3RxVXl1MXBBYUdNc3JRdk9oTjJIeFE1WFE4enFQYzM5YnM1aUtwbXRUUkxtY0drLXNyLTU5dklzTzg0NGQ5MURKSHNQcFBIbGN3M0tENE8?oc=5",
    "terbit_utc": "2026-12-10T13:11:35Z",
@@ -248,6 +280,16 @@
    "pertama_dilihat_utc": "2026-12-10T08:04:21Z"
   },
   {
+   "judul": "Resources - Global Plastic Action Partnership - Benefit 3: Minerals and megawatts Europe can count on",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMGNrbU41TG15SUZqX243WVF6NmdSckpmQU9hcVRRNmM2R21jbjRoeGZqbWREYldXTS1Pcnh1NEM3VHM3SFNWdDNhNFduWjlGM3huS3g5MG1hSmx4Z2haSWpTM3lDXy1yb0FTSE9KUERSejV4OFZ3OEYxM1VWb1NSVHUyTFBkN2dMY01BRTNmRldMN0Y2ZUg2SUFWS0RPeEpHOTJmbTlfMmtVV09VNXlYZTVDVnBSS0dyZ0tBQ3dWRHBrQlYzM0g4UDNyVk9pM0J3N2JQVDU3THhINXp3UVk5RjNyakFIQUlONXNoY0VlY3d1d3RIcDV3UGxDWWk4Y1k5?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
+  },
+  {
    "judul": "Smart lessons from Japan on AI and an ageing workforce",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREpWc1I2Mjk1c0R5OUNNUHhIRjZOTmdMNjN1dHJ5VDhPcnpMejNxS2hPdnk4VFItRzBNRFNWdGRMTjROQklmbUNUVFZ5eURDcEhqZXkxLTJIb25LSDI2WmNJSEtzbG1LdThfcWVMSUFKaHliRjhCNmszall1Y2lNLW0ybXlLWXUyM0JoMVNSWGxaNTlnWlZHQjBHYVI5OWRNNzJIcExPQ3VDU21IU3NZOA?oc=5",
    "terbit_utc": "2026-12-10T05:37:29Z",
@@ -267,6 +309,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-09T23:01:32Z"
+  },
+  {
+   "judul": "This is the surprising impact of starting school in the afternoon",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblJIUnUzYW5LS2xuTW13LXhpYnZxVGs5QXk3eFZVZnJDVmRfY2xRVEZDN3h4QlRrMmlDM2oxVnpUTDRHdnBTZW5kc0V3QWoyN2lXYjNmYzBnUkNxVmpXYWh2aGIxUmI3dTJSMEE2YWU4blpyMzNGWWRXajdoQzN6WGdoN1dNRy14RGNHbDR0SzdCUnVVSHJSQ09jdDJuUzhKZUs3MGFxYTluV2ctMWxwUF9LZmxabE9TbDRqdklIWDY0Zw?oc=5",
+   "terbit_utc": "2026-12-09T22:57:24Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
   },
   {
    "judul": "People are dying because they can't access life-saving drugs. That has to change",
@@ -955,6 +1007,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-11-29T08:00:00Z"
+  },
+  {
+   "judul": "Strait of Hormuz Food Crisis: Fertilizer Supply Impact",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQlJVWmZ2T1VsSFN2RWdDMENPb3p2QUFjNGt3X3E1NVRKc2VsVjZPZ1ZYSzNCVExKdVRlUVg5ejZtcml4UXpBTmZpSWxwSjNvVUV3OXlaZ3ptMVlyWjh1bWRKODhtc0NrNDkxNmd4cWR5MG9faDhRZm5jQk9CV3VReC1MVzNac0hQM0FrcEtmVE9KTlJUamc?oc=5",
+   "terbit_utc": "2026-11-29T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
   },
   {
    "judul": "Energy Transition Geopolitics: 5 Charts Show Key Shifts",
