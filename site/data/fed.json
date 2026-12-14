@@ -1,10 +1,10 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-14T19:53:45Z",
+ "dibuat_utc": "2026-12-14T21:36:28Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 72,
- "jumlah_24j": 0,
+ "jumlah": 73,
+ "jumlah_24j": 1,
  "kategori": [
   {
    "nama": "Kebijakan moneter",
@@ -12,7 +12,7 @@
   },
   {
    "nama": "Kesaksian di Kongres",
-   "n": 1
+   "n": 2
   },
   {
    "nama": "Pidato",
@@ -70,6 +70,16 @@
   }
  ],
  "item": [
+  {
+   "judul": "Bowman, Supervision and Regulation",
+   "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm",
+   "terbit_utc": "2026-12-14T21:00:00Z",
+   "ringkas": "Testimony Before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate, Washington, D.C.",
+   "kategori": "Kesaksian di Kongres",
+   "feed": "testimony",
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-14T21:36:28Z"
+  },
   {
    "judul": "Cook, Continuous Improvement in Financial Stability Analysis",
    "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
