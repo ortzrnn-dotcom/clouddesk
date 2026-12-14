@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-14T14:12:33Z",
+ "dibuat_utc": "2026-12-14T16:55:57Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 236,
- "jumlah_24j": 33,
+ "jumlah": 241,
+ "jumlah_24j": 26,
  "kategori": [
   {
    "nama": "Perang",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 42
+   "n": 43
   },
   {
    "nama": "Suku bunga",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 53
+   "n": 54
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 47
+   "n": 49
   },
   {
    "nama": "Partai & Kongres",
@@ -48,10 +48,73 @@
   },
   {
    "nama": "Lainnya",
-   "n": 44
+   "n": 46
   }
  ],
  "artikel": [
+  {
+   "judul": "Tears flow in court as judge rules teen will be tried as adult in Jacky Liang killing",
+   "ringkas": "Spectators wept in court as prosecutors showed footage of Liang Jie Cai’s fatal beating before a Brooklyn judge decided the oldest suspect will be tried as an adult.",
+   "link": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099",
+   "terbit_utc": "2026-12-14T16:46:37Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T16:55:57Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
+   "ringkas": "The Supreme Court declined to hear challenges to laws in Texas and Louisiana requiring public schools to display the Ten Commandments in classrooms.",
+   "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509",
+   "terbit_utc": "2026-12-14T16:00:47Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T16:55:57Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/supreme-court"
+  },
+  {
+   "judul": "Trump praises 'brave' security guard at Milwaukee mosque attack",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3AwT3hSdl9KajJTTzRhUU1tQXlSOF9aZGRYVllKSWNYRGE1N3lmYUdCSFUwS2V3aWNwUE5tLUdaemMxRVJVTUhwZ3lZQm0zSER3SE9iUHEwSFJ1WkViMHl0MUNfUDdUTTdwU1BiZ2xjYUhPdmRTSUNJMjJxMF9sZGVOWUQwRlBqeFVKcHFROGtNdmhfNFA1OVBDd01xRlZtUXVOM1E2dHdBNHpJWnBsQw?oc=5",
+   "terbit_utc": "2026-12-14T15:21:47Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Money Moves to Make Now That’ll Pay off at Tax Time",
+   "ringkas": "Tax Day may not be on the top of minds right now but there are some moves to consider before the end of the year that could pay off in a few months. Money expert and certified financial planner, Ted Jenkin, joins TODAY to share some...",
+   "link": "https://www.today.com/video/end-of-the-year-tax-moves-you-should-be-doing-right-now-275227205573",
+   "terbit_utc": "2026-12-14T14:38:40Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T16:55:57Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
   {
    "judul": "Sen. Blumenthal calls for AI toymakers to implement safeguards for children",
    "ringkas": "In an interview with Morning News NOW, Sen. Richard Blumenthal, D-Conn., discussed his concerns about toys that incorporate artificial intelligence and the safeguards he is calling on manufacturers to implement to protect children.",
@@ -67,21 +130,6 @@
    ],
    "jenis": "video",
    "seksi": "now/video"
-  },
-  {
-   "judul": "Trump praises 'brave' security guard at Milwaukee mosque attack",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3AwT3hSdl9KajJTTzRhUU1tQXlSOF9aZGRYVllKSWNYRGE1N3lmYUdCSFUwS2V3aWNwUE5tLUdaemMxRVJVTUhwZ3lZQm0zSER3SE9iUHEwSFJ1WkViMHl0MUNfUDdUTTdwU1BiZ2xjYUhPdmRTSUNJMjJxMF9sZGVOWUQwRlBqeFVKcHFROGtNdmhfNFA1OVBDd01xRlZtUXVOM1E2dHdBNHpJWnBsQw?oc=5",
-   "terbit_utc": "2026-12-14T13:51:47Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Iran Claims Attack on Kuwaiti Air Base Used by US Military",
@@ -1215,6 +1263,22 @@
    "kategori": [
     "Perang",
     "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump administration’s new warning to Cuban regime",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeWRzcFBoTHRiSEpBZG1TTk9sbzdKVzhTa3MyenhDZW9wSl95U0hhRWhHQjliM1VSUjAyanNaVmU5c25yZU5ncVpFOWRWYVNNc3VCN2I0TERVbXZaX1JlcXdKRVRfZGZmcGtjVzJuYkZVbkZJaGNwMi15ZkRGV1JSdEZJcC1KSWxjTlN5NnlhMzRUakdOUDlfTk5ua0ozT21vandMNmwtZWlKdw?oc=5",
+   "terbit_utc": "2026-12-12T00:09:23Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T16:55:57Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -2550,6 +2614,21 @@
    ],
    "jenis": "artikel",
    "seksi": "tech/tech-news"
+  },
+  {
+   "judul": "How L.A.’s ‘most tasteful’ burglar brazenly swindled art galleries",
+   "ringkas": "A man exposed for stealing mid-century modern furniture in Los Angeles had his eye on another hustle. In a follow-up investigation, NBC News uncovers the story behind stolen artwork tied to the same discerning bandit.",
+   "link": "https://www.nbcnews.com/video/how-l-a-s-most-tasteful-burglar-brazenly-swindled-art-galleries-274960965597",
+   "terbit_utc": "2026-12-09T18:20:29Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T16:55:57Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
   },
   {
    "judul": "Supreme Court weighs policy that deports migrants to third-party countries",
