@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-14T16:55:57Z",
+ "dibuat_utc": "2026-12-14T19:43:58Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 241,
- "jumlah_24j": 26,
+ "jumlah": 247,
+ "jumlah_24j": 30,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 51
+   "n": 53
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 43
+   "n": 44
   },
   {
    "nama": "Suku bunga",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 54
+   "n": 55
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 49
+   "n": 50
   },
   {
    "nama": "Partai & Kongres",
@@ -48,10 +48,56 @@
   },
   {
    "nama": "Lainnya",
-   "n": 46
+   "n": 48
   }
  ],
  "artikel": [
+  {
+   "judul": "Trump praises 'brave' security guard at Milwaukee mosque attack",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3AwT3hSdl9KajJTTzRhUU1tQXlSOF9aZGRYVllKSWNYRGE1N3lmYUdCSFUwS2V3aWNwUE5tLUdaemMxRVJVTUhwZ3lZQm0zSER3SE9iUHEwSFJ1WkViMHl0MUNfUDdUTTdwU1BiZ2xjYUhPdmRTSUNJMjJxMF9sZGVOWUQwRlBqeFVKcHFROGtNdmhfNFA1OVBDd01xRlZtUXVOM1E2dHdBNHpJWnBsQw?oc=5",
+   "terbit_utc": "2026-12-14T18:34:15Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Louisiana House District 6 General Election Runoff 2026 Live Results",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzJfQkFvamUzVEZHQnlLSGRoMTRJbGRzRkVjVUdJc3NpV1NDUWRKX3p6RnVldUVPaFZzN2ZBdC1ELVRfOElYc2JWdzQtVTVMcHNqQm5SSHNUQzR2d0N3SmxVY2RPOVltXzlTZ1lQRzdlbXEyM29LVHFqXzI0ZkpIMFM1Nm9MZmp5ZEFtcUxBVU1QUVJWcEdB?oc=5",
+   "terbit_utc": "2026-12-14T17:59:42Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T04:34:41Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Teen defendant in deadly New York subway beating to be tried as an adult",
+   "ringkas": "A Brooklyn judge has decided that the oldest suspect in Jackie Liang's fatal beating will be tried as an adult. The 17-year-old entered a not guilty plea. NBC News' Steven Romo reports on the courtroom scene.",
+   "link": "https://www.nbcnews.com/now/video/teen-defendant-in-deadly-new-york-subway-beating-to-be-tried-as-an-adult-275238981613",
+   "terbit_utc": "2026-12-14T17:24:13Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T19:43:58Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
   {
    "judul": "Tears flow in court as judge rules teen will be tried as adult in Jacky Liang killing",
    "ringkas": "Spectators wept in court as prosecutors showed footage of Liang Jie Cai’s fatal beating before a Brooklyn judge decided the oldest suspect will be tried as an adult.",
@@ -62,6 +108,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-14T16:55:57Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules as tears flow in court",
+   "ringkas": "Spectators wept in court as prosecutors showed footage of Liang Jie Cai’s fatal beating before a Brooklyn judge decided the oldest suspect will be tried as an adult.",
+   "link": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099",
+   "terbit_utc": "2026-12-14T16:46:37Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T19:43:58Z",
    "kategori": [
     "Lainnya"
    ],
@@ -86,16 +148,16 @@
    "seksi": "politics/supreme-court"
   },
   {
-   "judul": "Trump praises 'brave' security guard at Milwaukee mosque attack",
+   "judul": "Robot wolves and stealth jets: Inside China’s massive military air show",
    "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3AwT3hSdl9KajJTTzRhUU1tQXlSOF9aZGRYVllKSWNYRGE1N3lmYUdCSFUwS2V3aWNwUE5tLUdaemMxRVJVTUhwZ3lZQm0zSER3SE9iUHEwSFJ1WkViMHl0MUNfUDdUTTdwU1BiZ2xjYUhPdmRTSUNJMjJxMF9sZGVOWUQwRlBqeFVKcHFROGtNdmhfNFA1OVBDd01xRlZtUXVOM1E2dHdBNHpJWnBsQw?oc=5",
-   "terbit_utc": "2026-12-14T15:21:47Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNk9qZ0ZTeXZlYUduLTNZXy1XdEZtTmozakNyM3p2c2FwODZvZ2FOaXRqMVk5X2FVb08yTkxCS0dJcV9hbVFFSGFQdzVXQ0ZtS3B2bnMtYzNaRy1LckEyalQwcTJvTXhkckdkYm1fMGR2aGFRbGZ0c3czcEtLa0pKaTZQNEl0anJKc1JCOGt0cmVmeGp1YmVfdGh5LTJyMHBYUWJDRHY5RUpBbU1yOWxRRnRNSWE?oc=5",
+   "terbit_utc": "2026-12-14T15:00:42Z",
    "feed": [
     "Google News"
    ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "pertama_dilihat_utc": "2026-12-14T19:43:58Z",
    "kategori": [
-    "Presiden AS"
+    "Perang"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -130,6 +192,21 @@
    ],
    "jenis": "video",
    "seksi": "now/video"
+  },
+  {
+   "judul": "Internet freedom under threat: inside the global surge in shutdowns",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDRDTGJqbEFlR2hHM016WWlobFFfRDJHWUV0akt1NXNPSWg0SkRYVEJMVFlEREFYdlp5Y0ZCbmhLOWZEWHd6ZHN1NUpMV2F0WHlvTUdoVGNRMjAyUndmSVVMWngzQUpKb0hrRldMWFEwZWpDYVdaUk10cG8xdjdyOHVmWVJ2MnNqZnF1VUZ4WnhZbXJURHB3SzdwUXlTMk5BSHA2dmt4c3JydWFCa1E?oc=5",
+   "terbit_utc": "2026-12-14T13:39:18Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T19:43:58Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Iran Claims Attack on Kuwaiti Air Base Used by US Military",
@@ -200,6 +277,40 @@
    ],
    "jenis": "artikel",
    "seksi": "world/russia"
+  },
+  {
+   "judul": "Putin’s virtual return to G20 fuels tensions as Trump urges respect and leaves out Zelenskyy",
+   "ringkas": "The mood in Miami took a frosty turn Monday when Russian President Vladimir Putin dialed in to the G20 summit, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
+   "link": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
+   "terbit_utc": "2026-12-14T11:23:53Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T19:43:58Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/russia"
+  },
+  {
+   "judul": "Merriam-Webster declares ‘agency’ its word of the year",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkQ5V3JBMzBXT01EQXNQTjZLOVdUMlIzSkR1U2lvdUlFWXZaZ05hOFp4cWswMGQxcjY4NVRqZ2QycG9ObWlSb05sb1RoREc0RGJzNDQ0ZFcwelFNX2JnekJCWUNaMWt5YllsbDdXWWdjdVp0cXhPaHlqSno4ODloc3gxXzNJMEdmc1k4cDZONEg3S2s?oc=5",
+   "terbit_utc": "2026-12-14T08:30:37Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T19:43:58Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "San Francisco woman fatally shot by off-duty CBP officer",
@@ -795,21 +906,6 @@
    "seksi": "politics/trump-administration"
   },
   {
-   "judul": "Louisiana House District 6 General Election Runoff 2026 Live Results",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzJfQkFvamUzVEZHQnlLSGRoMTRJbGRzRkVjVUdJc3NpV1NDUWRKX3p6RnVldUVPaFZzN2ZBdC1ELVRfOElYc2JWdzQtVTVMcHNqQm5SSHNUQzR2d0N3SmxVY2RPOVltXzlTZ1lQRzdlbXEyM29LVHFqXzI0ZkpIMFM1Nm9MZmp5ZEFtcUxBVU1QUVJWcEdB?oc=5",
-   "terbit_utc": "2026-12-13T04:34:41Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T04:34:41Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Republicans win two House runoffs in Louisiana, NBC News projects",
    "ringkas": "Republicans Gabe Firment and Blake Miguez are projected to win the Louisiana runoff elections for House seats in the 5th and 6th Congressional Districts, finalizing the balance of power in Congress.",
    "link": "https://www.nbcnews.com/now/video/republicans-win-two-house-runoffs-in-louisiana-nbc-news-projects-275181637711",
@@ -1162,7 +1258,7 @@
    "judul": "Senate passes funding bill to avoid government shutdown",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWRlTVJZNFVjWTZ5WGUtNFNMdkUtbTZxNmZmUWFLLWlDNnBXME11OWZSd013ZTN2SWFpMFNReVl6S0FmTGF3YkFQV2tGdDJNXzhyUnZXVFRkdzNiNDNjWnZXZVN5VlppVUVNSzJDTnNWTFNfNFJITFprVnJqSHpkbDBZUTdzNFFZVkUwVWUyNVRSbGdsNC16M0tzVHZuUV9oTUNXNQ?oc=5",
-   "terbit_utc": "2026-12-12T02:20:41Z",
+   "terbit_utc": "2026-12-12T02:19:19Z",
    "feed": [
     "Google News"
    ],
@@ -1284,21 +1380,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "China shows new military tech at Zhuhai Airshow",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlFNRUoxVU9hSVlUOHo3ajRiQ3FVcGVYcUZ0UW9RTzk1OHI0S3JjblZJN1FHTnQ3Ym1pVEhMN19SRjN5NC1uTXhZOG5ETUNTcnhuREhRbWlEZU5Qd2pXakMwN0cyTFlyWTQyWTFRWThocE9ONjFnRmNFd1gwSTRIRVFBU1BoZmN4YWdkSGJ3UHlkMzY0N1ZkVUxIWlBJdw?oc=5",
-   "terbit_utc": "2026-12-11T21:02:02Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T21:02:02Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Supreme Court to hear Trump appeal over U.S. attorney appointments",
    "ringkas": "WASHINGTON — The Supreme Court on Friday agreed to consider the Trump administration’s attempt to circumvent the Senate in appointing U.S. attorneys.",
    "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290",
@@ -1315,6 +1396,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/supreme-court"
+  },
+  {
+   "judul": "China shows new military tech at Zhuhai Airshow",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlFNRUoxVU9hSVlUOHo3ajRiQ3FVcGVYcUZ0UW9RTzk1OHI0S3JjblZJN1FHTnQ3Ym1pVEhMN19SRjN5NC1uTXhZOG5ETUNTcnhuREhRbWlEZU5Qd2pXakMwN0cyTFlyWTQyWTFRWThocE9ONjFnRmNFd1gwSTRIRVFBU1BoZmN4YWdkSGJ3UHlkMzY0N1ZkVUxIWlBJdw?oc=5",
+   "terbit_utc": "2026-12-11T20:46:07Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T21:02:02Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll",
