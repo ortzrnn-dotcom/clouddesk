@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-13T22:27:29Z",
+ "dibuat_utc": "2026-12-14T02:02:13Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 210,
- "jumlah_24j": 31,
+ "jumlah": 222,
+ "jumlah_24j": 35,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 46
+   "n": 47
   },
   {
    "nama": "Iran",
@@ -36,29 +36,157 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 45
+   "n": 46
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 43
+   "n": 46
   },
   {
    "nama": "Partai & Kongres",
-   "n": 59
+   "n": 64
   },
   {
    "nama": "Lainnya",
-   "n": 38
+   "n": 43
   }
  ],
  "artikel": [
+  {
+   "judul": "Nithya Raman sworn in as L.A. mayor, urges Angelenos to raise expectations",
+   "ringkas": "Nithya Raman was sworn in as Los Angeles’ 44th mayor. Her children administered the oath as she became the city’s first Democratic socialist to hold the office. In her inauguration address, Raman urged Angelenos to raise their...",
+   "link": "https://www.nbcnews.com/video/nithya-raman-sworn-in-as-l-a-mayor-urges-angelenos-to-raise-expectations-275210309999",
+   "terbit_utc": "2026-12-14T01:36:44Z",
+   "feed": [
+    "Politics",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Jake Reiner speaks out 1 year after Rob and Michele Reiner’s deaths",
+   "ringkas": "One year after Rob and Michele Reiner were killed in their Los Angeles home, their son Jake is speaking out about one of the most painful moments of his life. It comes as he has taken up a cause that his parents cared deeply about: the...",
+   "link": "https://www.nbcnews.com/nightly-news/video/jake-reiner-speaks-out-1-year-after-rob-and-michele-reiner-s-deaths-275204165758",
+   "terbit_utc": "2026-12-14T00:17:34Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Oklahoma police chief and all officers resign amid backlash over elderly woman’s arrest",
+   "ringkas": "A small Oklahoma town is without a police force after its police chief and all of its officers resigned amid backlash over body camera footage showing an officer pepper-spraying a 70-year-old woman and using a Taser on her three times.",
+   "link": "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
+   "terbit_utc": "2026-12-13T23:55:27Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Bodycam video captures officer tasing 70-year-old woman at traffic stop",
+   "ringkas": "Bodycam video captured an Oklahoma officer pepper spraying and tasing a 70-year-old woman during a traffic stop. The incident prompted the entire police force in the town to resign, according to town officials. NBC News’ Dana Griffin...",
+   "link": "https://www.nbcnews.com/nightly-news/video/bodycam-video-captures-officer-tasing-70-year-old-woman-at-traffic-stop-275203653914",
+   "terbit_utc": "2026-12-13T23:53:49Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Violent protests in Israel over new government",
+   "ringkas": "Violent protests broke out in Israel as thousands of demonstrators rallied against Gadi Eisenkot’s new government. The new Israeli prime minister who ousted Benjamin Netanyahu is now set to travel to the U.S. for a first-ever meeting...",
+   "link": "https://www.nbcnews.com/nightly-news/video/violent-protests-in-israel-over-new-government-275204165604",
+   "terbit_utc": "2026-12-13T23:43:46Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Here’s the biggest news you missed this weekend",
+   "ringkas": "Americans want the new Congress to focus on change and a greater willingness to compromise, but disagree on what policies matter most, an NBC News Decision Desk Poll finds.",
+   "link": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-13-rcna614090",
+   "terbit_utc": "2026-12-13T23:00:00Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "What America wants from the new Congress, and thousands march for slain NYC chef: Weekend Rundown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRE1RalhxRUxOMkdURGs5eHpqalFUUXdJaE5UZjZ0Q3RTQmpNZFNBUk9fRUtsWjZyRU1VNWRJOEZYQURJc0VEbHc3ZXJSb1FlSERPLVBtTTBKZ3pBWkpWbWlzVmVlQ0dRdk1LRzZwbGdLMnFiUUl2X0NVV3czb3JjdA?oc=5",
+   "terbit_utc": "2026-12-13T23:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Democrats choose Philadelphia to host 2028 national convention",
+   "ringkas": "The 2028 Democratic National Convention will take place in Philadelphia, the party announced Sunday.",
+   "link": "https://www.nbcnews.com/politics/2028-election/democrats-choose-philadelphia-host-2028-national-convention-rcna614390",
+   "terbit_utc": "2026-12-13T22:54:00Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/2028-election"
+  },
   {
    "judul": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
    "ringkas": "Lee Majors, the action star who captivated television audiences in “The Six Million Dollar Man” and “The Fall Guy,” died Saturday at the age of 87, The Associated Press reported, citing a statement from his wife.",
    "link": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302",
    "terbit_utc": "2026-12-13T22:15:01Z",
    "feed": [
-    "Top stories"
+    "Top stories",
+    "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
    "kategori": [
@@ -233,6 +361,25 @@
    "seksi": "politics/congress"
   },
   {
+   "judul": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
+   "ringkas": "Sen. John Kennedy, R-La., said the Senate may plan to ask Secretary of State Marco Rubio and Treasury Secretary Scott Bessent to testify about the ongoing fallout from the scandal surrounding Nvidia CEO Jensen Huang.",
+   "link": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+   "terbit_utc": "2026-12-13T14:30:09Z",
+   "feed": [
+    "Business",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
    "judul": "NYC mayor says there’s been ‘no evidence’ to suggest subway attack on chef was a hate crime",
    "ringkas": "New York City Mayor Zohran Mamdani said Sunday there was “no evidence” that the deadly subway attack on Liang “Jacky” Jie Cai was a hate crime.",
    "link": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
@@ -249,6 +396,40 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "Mamdani says there’s been ‘no evidence’ to suggest NYC subway attack was a hate crime",
+   "ringkas": "New York City Mayor Zohran Mamdani said Sunday there was “no evidence” that the deadly subway attack on Liang “Jacky” Jie Cai was a hate crime.",
+   "link": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
+   "terbit_utc": "2026-12-13T14:15:09Z",
+   "feed": [
+    "Politics",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "Poll: Who’s ahead in the 2028 Democratic presidential primary? It depends how you ask",
+   "ringkas": "Former Vice President Kamala Harris is either the early front-runner for the 2028 Democratic presidential nomination, or one of a handful of possible contenders polling neck and neck in a wide-open primary.",
+   "link": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
+   "terbit_utc": "2026-12-13T14:00:40Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T14:00:00Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/2028-election"
   },
   {
    "judul": "Mamdani says Milwaukee mosque shooting raised a ‘sense of fear’ among Muslims: Full interview",
@@ -333,23 +514,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "Poll: Who’s ahead in the 2028 Democratic presidential primary? It depends how you ask.",
-   "ringkas": "Former Vice President Kamala Harris is either the early front-runner for the 2028 Democratic presidential nomination, or one of a handful of possible contenders polling neck and neck in a wide-open primary.",
-   "link": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
-   "terbit_utc": "2026-12-13T14:00:00Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T14:00:00Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/2028-election"
   },
   {
    "judul": "Serbia mourns victims of devastating blasts that killed 13 and injured 1,700",
@@ -519,6 +683,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/masked-thieves-burglarize-la-mansions-275176005833",
    "terbit_utc": "2026-12-12T23:58:40Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -538,23 +703,6 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-12T23:45:11Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
-   "ringkas": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing evacuations, officials said. It was not immediately clear what...",
-   "link": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819",
-   "terbit_utc": "2026-12-12T23:38:58Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T23:38:58Z",
    "kategori": [
     "Lainnya"
    ],
@@ -698,6 +846,23 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
+  },
+  {
+   "judul": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+   "ringkas": "A powerful explosion ripped through an ​area housing a chemical ‌industrial compound that includes an explosives factory in Belgrade ​early on Saturday, with ​the blast heard for ⁠kilometres around.",
+   "link": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184",
+   "terbit_utc": "2026-12-12T07:16:52Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T23:38:58Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/europe"
   },
   {
    "judul": "Man killed in Islamic center shooting was a volunteer at the mosque",
@@ -3155,22 +3320,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "CIA director: By end of month, Iran will have no more oil revenue",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmN5UW5GZ3JEcUNoWnphSTR6YVdYV0hVcWszdDlabVZ5ODNaNGpWMDRSdGxZbTBhU2JtZ2E4bk9BdlhpOE9lSUdvSVA0cHRlZ2hENEpjWEotaDRaTUhxd08zelMwVWE2NXpuOFA3S0pqdDZLVXV6WWNSZGJ0VkRWelpRUzNPY0pxNGgzaUtMMWxScjdCRmFRdEk0UG5OeTVFZW9WRmhrZElOOW4ySkE?oc=5",
-   "terbit_utc": "2026-12-06T02:21:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T02:21:00Z",
-   "kategori": [
-    "Iran",
-    "Minyak"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
    "ringkas": "Dramatic footage captured from the southeastern Ukrainian city of Zaporizhzhia on Saturday appeared to show a drone blast hitting a number of people gathered by a large Christmas tree.",
    "link": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
@@ -3186,6 +3335,37 @@
    "seksi": "world/ukraine"
   },
   {
+   "judul": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTkyRkJXUU5kUm5tMVBSV000M1BMdXV5WEdfSlJmcTA2UVVjZGp6V3hLYWNCMWlOZm1odmhUbWV2aVFmbXI4Ny04Z2l6VGFiUnBWSERRaFE4eFoxMHp0Ty1PcGV4bnhaVWJxSU1SMXNyU2txTEh4QUVNdGFXOTEtbV9HNURuMzFJS205T2JCUURFRHZxekNFVVR1NUhrWnFQZllPSjBIdkVUcDQ?oc=5",
+   "terbit_utc": "2026-12-05T15:27:59Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "CIA director: By end of month, Iran will have no more oil revenue",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmN5UW5GZ3JEcUNoWnphSTR6YVdYV0hVcWszdDlabVZ5ODNaNGpWMDRSdGxZbTBhU2JtZ2E4bk9BdlhpOE9lSUdvSVA0cHRlZ2hENEpjWEotaDRaTUhxd08zelMwVWE2NXpuOFA3S0pqdDZLVXV6WWNSZGJ0VkRWelpRUzNPY0pxNGgzaUtMMWxScjdCRmFRdEk0UG5OeTVFZW9WRmhrZElOOW4ySkE?oc=5",
+   "terbit_utc": "2026-12-05T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T02:21:00Z",
+   "kategori": [
+    "Iran",
+    "Minyak"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Tracking U.S., state and county gas prices, in maps and charts. Updated daily.",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWgwSVltbkxJVmRPeHZtbUNLb0wwcEFVUnpnc0MzdEsxSTVTd3NnVGI3TGQ5Y2t2RHVad05VZmF2UmlIZFhFSS00Q05xTEpJSW9nbnJXMndOLVU1bmFLUkJCeGtnSE9uODE0NnFWUmU2YS1rM2FfbjgzNDRObmZpYk9DMWoyUTlUMkZBMU04THAxTFFLdEJockxn?oc=5",
@@ -3197,6 +3377,21 @@
    "kategori": [
     "Minyak",
     "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "ICE officer shoots man near a San Antonio strip mall after traffic stop",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmpQRlBkR2VtOVRXNFh4a2d5MkhTNEktaWRlMjBrb04xVXNLT3VxQUk3XzE5RmJ2cDgzVlBkblZCOWtoRHN4MW5JRnp0NkdaeE1TektOWUh4QzFHU1N2elFtc2hwT3prTVd2WVkxenl0bU5zbkRLbHhtbFVxbUs4b196Q2F2d1M1R3k1bldRcmVIaXZWX2hSeDV3bWQtR1VYanVVWWlyT1RIdw?oc=5",
+   "terbit_utc": "2026-12-05T03:24:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
