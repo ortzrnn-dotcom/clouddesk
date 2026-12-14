@@ -1,6 +1,6 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-14T08:49:32Z",
+ "dibuat_utc": "2026-12-14T11:13:49Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 229,
@@ -59,6 +59,7 @@
    "terbit_utc": "2026-12-14T04:19:39Z",
    "feed": [
     "Google News",
+    "Top stories",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
@@ -249,6 +250,7 @@
    "link": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302",
    "terbit_utc": "2026-12-13T22:15:01Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -614,7 +616,7 @@
    "judul": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5",
-   "terbit_utc": "2026-12-13T07:51:00Z",
+   "terbit_utc": "2026-12-13T07:51:41Z",
    "feed": [
     "Google News"
    ],
@@ -930,7 +932,7 @@
    "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-12T07:31:52Z",
+   "terbit_utc": "2026-12-12T09:32:26Z",
    "feed": [
     "Google News"
    ],
@@ -1220,7 +1222,8 @@
    "terbit_utc": "2026-12-11T18:04:45Z",
    "feed": [
     "Google News",
-    "Politics"
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-11T18:04:45Z",
    "kategori": [
