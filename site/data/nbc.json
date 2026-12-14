@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-14T19:43:58Z",
+ "dibuat_utc": "2026-12-14T22:31:05Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 247,
- "jumlah_24j": 30,
+ "jumlah": 261,
+ "jumlah_24j": 42,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 53
+   "n": 56
   },
   {
    "nama": "Iran",
-   "n": 7
+   "n": 8
   },
   {
    "nama": "Minyak",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 44
+   "n": 45
   },
   {
    "nama": "Suku bunga",
@@ -36,36 +36,216 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 55
+   "n": 60
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 50
+   "n": 57
   },
   {
    "nama": "Partai & Kongres",
-   "n": 68
+   "n": 71
   },
   {
    "nama": "Lainnya",
-   "n": 48
+   "n": 50
   }
  ],
  "artikel": [
   {
-   "judul": "Trump praises 'brave' security guard at Milwaukee mosque attack",
+   "judul": "Judge dismisses D.C. criminal case against Comey alleging he helped leak classified information",
+   "ringkas": "A federal judge dismissed a Trump administration case against former FBI Director James Comey, whom officials had accused of transmitting national defense information more than 10 years ago. NBC News' Gary Grumbach reports.",
+   "link": "https://www.nbcnews.com/video/judge-dismisses-d-c-criminal-case-against-comey-alleging-he-helped-leak-classified-information-275255365682",
+   "terbit_utc": "2026-12-14T22:27:33Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
+   "ringkas": "Ohio reported its first measles-related death in decades this weekend, as the state approaches 500 cases, the highest count since 1990.",
+   "link": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607",
+   "terbit_utc": "2026-12-14T22:07:39Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/health-news"
+  },
+  {
+   "judul": "Microsoft president on AI safeguards: ‘We need to wake up before it’s too late’",
+   "ringkas": "Microsoft’s President and Vice Chair Brad Smith calls on Congress to pass AI regulations in the first half of 2027. Meet the Press moderator Kristen Welker speaks with Smith about his dire AI warnings.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/microsoft-president-on-ai-safeguards-we-need-to-wake-up-before-it-s-too-late-275253829864",
+   "terbit_utc": "2026-12-14T22:01:42Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Kornacki: Poll shows ‘double-digit’ decline by Republicans on whether U.S. is on the right track",
+   "ringkas": "NBC News’ Steve Kornacki breaks down the last NBC News Decision Desk poll and the race for 2028.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/kornacki-poll-shows-double-digit-decline-by-republicans-on-whether-u-s-is-on-the-right-track-275252293724",
+   "terbit_utc": "2026-12-14T21:43:19Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "European leaders ‘obviously’ critical of Putin as he virtually addressed G20: Foreign policy expert",
+   "ringkas": "President Trump hosts the G20 summit at his resort in Doral, Florida where European leaders blasted Russian President Putin and the ongoing war in Ukraine. NBC News’ Monica Alba and Dan De Luce report on the summit. Richard Haass,...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/european-leaders-obviously-critical-of-putin-as-he-virtually-addressed-g20-foreign-policy-expert-275253317640",
+   "terbit_utc": "2026-12-14T21:39:38Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "What happened to the ‘golden era’ lame-duck session promised by Republicans?",
+   "ringkas": "Lawmakers face a packed agenda in the final week of the 119th Congress before handing over control to Democrats. NBC News’ Sahil Kapur analyzes their remaining priorities ahead of a major shift in power in January.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/what-happened-to-the-golden-era-lame-duck-session-promised-by-republicans-275250757824",
+   "terbit_utc": "2026-12-14T21:30:49Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Trump administration and federal worker unions reach settlement over DOGE cuts",
+   "ringkas": "The parties in a landmark lawsuit over federal workers who were forced out of their jobs by the Trump administration have reached a settlement agreement.",
+   "link": "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
+   "terbit_utc": "2026-12-14T21:20:51Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/doge"
+  },
+  {
+   "judul": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
    "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3AwT3hSdl9KajJTTzRhUU1tQXlSOF9aZGRYVllKSWNYRGE1N3lmYUdCSFUwS2V3aWNwUE5tLUdaemMxRVJVTUhwZ3lZQm0zSER3SE9iUHEwSFJ1WkViMHl0MUNfUDdUTTdwU1BiZ2xjYUhPdmRTSUNJMjJxMF9sZGVOWUQwRlBqeFVKcHFROGtNdmhfNFA1OVBDd01xRlZtUXVOM1E2dHdBNHpJWnBsQw?oc=5",
-   "terbit_utc": "2026-12-14T18:34:15Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXRZdXIxQ0pVbFN1eXU5cXgwYWN0ekZNVlBobHlqSTZiWXdhSlMxTjVscGR3TjRSZXlHZUJNWFAyLXVkem5YUjZWbkpjQnNiWHliRkVQUkFpSkFWc2l5OEFqVnJDZUwzc2h3T1dzcERxMmVuQzhxMEZQSzNiTUp5ZUZmSXRDVTRBSUR5RzJlZUJUZm5lc1RxYTh2OUxqUXp0MHY3bTlqUkF4MFZKdGZrX3V4OXlaVE5GcFpfdTNYMkpXZw?oc=5",
+   "terbit_utc": "2026-12-14T21:15:07Z",
    "feed": [
     "Google News"
    ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
    "kategori": [
-    "Presiden AS"
+    "Perang",
+    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
+  },
+  {
+   "judul": "Judge tosses another Trump administration effort to charge James Comey",
+   "ringkas": "A federal judge on Monday dismissed a Trump administration case against former FBI Director James Comey.",
+   "link": "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601",
+   "terbit_utc": "2026-12-14T20:49:37Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/justice-department"
+  },
+  {
+   "judul": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life",
+   "ringkas": "In letters calling for a federal judge to sentence Luigi Mangione to life in prison, the widow and sons of the slain UnitedHealthcare CEO Brian Thompson described him as an affectionate and thoughtful father who would always show up for...",
+   "link": "https://www.nbcnews.com/news/us-news/brian-thompson-family-letters-widow-sons-unitedhealthcare-ceo-want-lif-rcna614494",
+   "terbit_utc": "2026-12-14T20:25:07Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Vatican shares Pope Leo’s concerns about Middle East in call with Iran’s president",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHdSZWhSczQxTmxYUlhqSk9rajF4SzBqRmhiRjgwMklld0prZlI0eTdxSjd1bFRCZ1RjUXpQQzJkVXJaaHBTQkRBNl9MbGNLSTRmdGI2NzlJazRjOWNpMVNyZFBYWHdrSlY3Z1BqcVJuTzZfOEpqU3poSHJYdzF4LUI5YmlYdXpSWFBBYS1MdmpDZDduWVd1blJLRTBzTTA2SmoxUGN6S21wdE1Ybm1ZUTQzTG4?oc=5",
+   "terbit_utc": "2026-12-14T20:05:20Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
+   "ringkas": "The Supreme Court allowed laws requiring public schools to display the Ten Commandments in classrooms in Texas and Louisiana to stay in place. Groups of families had challenged them in court, arguing the measures violate the First...",
+   "link": "https://www.nbcnews.com/now/video/supreme-court-rejects-challenge-to-ten-commandments-laws-in-texas-and-louisiana-275244613984",
+   "terbit_utc": "2026-12-14T19:44:00Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
   },
   {
    "judul": "Louisiana House District 6 General Election Runoff 2026 Live Results",
@@ -120,6 +300,7 @@
    "link": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099",
    "terbit_utc": "2026-12-14T16:46:37Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -175,6 +356,21 @@
     "Ekonomi"
    ],
    "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "National Security News: Latest News and Investigations on Homeland Security, Military, Foreign Intelligence & More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jTW91QTU0NXlINU5JUDVVNGpZc080OGFiQ0R6Mi1oMXppUG1jZTdhU2xNdG5PM05xSzhEVm1nMTJULTVkS3BjOVgtcl95dmlaazJqMThOYmttbGh4M3lr?oc=5",
+   "terbit_utc": "2026-12-14T13:57:23Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
    "seksi": "google-news"
   },
   {
@@ -298,6 +494,23 @@
    "seksi": "world/russia"
   },
   {
+   "judul": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
+   "ringkas": "The mood in Miami took a frosty turn Monday when Russian President Vladimir Putin dialed in to the G20 summit, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
+   "link": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
+   "terbit_utc": "2026-12-14T11:23:53Z",
+   "feed": [
+    "Politics",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/russia"
+  },
+  {
    "judul": "Merriam-Webster declares ‘agency’ its word of the year",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkQ5V3JBMzBXT01EQXNQTjZLOVdUMlIzSkR1U2lvdUlFWXZaZ05hOFp4cWswMGQxcjY4NVRqZ2QycG9ObWlSb05sb1RoREc0RGJzNDQ0ZFcwelFNX2JnekJCWUNaMWt5YllsbDdXWWdjdVp0cXhPaHlqSno4ODloc3gxXzNJMEdmc1k4cDZONEg3S2s?oc=5",
@@ -366,6 +579,7 @@
    "link": "https://www.nbcnews.com/video/nithya-raman-sworn-in-as-l-a-mayor-urges-angelenos-to-raise-expectations-275210309999",
    "terbit_utc": "2026-12-14T01:36:44Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories",
     "U.S. news"
@@ -402,6 +616,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Oklahoma police chief and all officers resign amid backlash over 70-year-old woman’s arrest",
+   "ringkas": "A small Oklahoma town is without a police force after its police chief and all of its officers resigned amid backlash over body camera footage showing an officer pepper-spraying a 70-year-old woman and using a Taser on her three times.",
+   "link": "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
+   "terbit_utc": "2026-12-13T23:55:27Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
    "kategori": [
     "Lainnya"
    ],
@@ -994,6 +1224,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708",
    "terbit_utc": "2026-12-13T00:13:42Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -1035,6 +1266,21 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Trump praises 'brave' security guard at Milwaukee mosque attack",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3AwT3hSdl9KajJTTzRhUU1tQXlSOF9aZGRYVllKSWNYRGE1N3lmYUdCSFUwS2V3aWNwUE5tLUdaemMxRVJVTUhwZ3lZQm0zSER3SE9iUHEwSFJ1WkViMHl0MUNfUDdUTTdwU1BiZ2xjYUhPdmRTSUNJMjJxMF9sZGVOWUQwRlBqeFVKcHFROGtNdmhfNFA1OVBDd01xRlZtUXVOM1E2dHdBNHpJWnBsQw?oc=5",
+   "terbit_utc": "2026-12-12T20:29:59Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
@@ -1205,21 +1451,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/europe"
-  },
-  {
-   "judul": "National Security News: Latest News and Investigations on Homeland Security, Military, Foreign Intelligence & More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jTW91QTU0NXlINU5JUDVVNGpZc080OGFiQ0R6Mi1oMXppUG1jZTdhU2xNdG5PM05xSzhEVm1nMTJULTVkS3BjOVgtcl95dmlaazJqMThOYmttbGh4M3lr?oc=5",
-   "terbit_utc": "2026-12-12T06:28:30Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Man killed in Islamic center shooting was a volunteer at the mosque",
