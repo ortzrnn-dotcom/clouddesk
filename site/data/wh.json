@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-15T19:55:49Z",
+ "dibuat_utc": "2026-12-15T21:43:08Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 63,
- "jumlah_24j": 8,
+ "jumlah": 66,
+ "jumlah_24j": 6,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -24,11 +24,11 @@
   },
   {
    "nama": "Fact sheet",
-   "n": 4
+   "n": 5
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 11
+   "n": 13
   },
   {
    "nama": "Rilis",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 8
+   "n": 9
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,30 @@
   }
  ],
  "item": [
+  {
+   "judul": "Presidential Message on Bill of Rights Day",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
+   "terbit_utc": "2026-12-15T20:13:33Z",
+   "ringkas": "Throughout most of human history, the liberties of a people extended only as far as their rulers would permit, until a new Nation was built upon the truth that our rights come from God alone and that no earthly authority may take them away. The Bill of Rights enshrined that…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-15T21:43:08Z"
+  },
+  {
+   "judul": "First Lady Melania Trump’s Fostering the Future Together’s G20 Leaders’ Summit Features Private Sector Tech Companies: Google, Zoom, Intel",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
+   "terbit_utc": "2026-12-15T20:07:44Z",
+   "ringkas": "First Lady Melania Trump’s Fostering the Future Together’s global coalition of 60 Member Nations reconvened for its second session at the G20 Leaders’ Summit in Miami today. Private-sector technology companies took the stage on day two, aligned with Mrs. Trump’s mission to…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-15T21:43:08Z"
+  },
   {
    "judul": "Doral Declaration",
    "link": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
@@ -260,6 +284,20 @@
    ],
    "topik": [],
    "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Strengthens American Cybersecurity in the Era of Super Intelligence",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/",
+   "terbit_utc": "2026-12-11T22:34:00Z",
+   "ringkas": "STRENGTHENING CRITICAL INFRASTRUCTURE: Today, President Donald J. Trump signed a National Security Presidential Memorandum (NSPM) to make Americans safer by enhancing ongoing efforts to strengthen U.S government and private-sector critical infrastructure systems. SECURING…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T21:43:08Z"
   },
   {
    "judul": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
