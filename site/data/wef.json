@@ -1,14 +1,14 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-14T12:36:58Z",
+ "dibuat_utc": "2026-12-15T00:00:24Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 106,
- "jumlah_7h": 63,
+ "jumlah": 118,
+ "jumlah_7h": 73,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 47
+   "n": 49
   },
   {
    "nama": "Geopolitik & perdagangan",
@@ -16,11 +16,11 @@
   },
   {
    "nama": "AI & teknologi",
-   "n": 21
+   "n": 23
   },
   {
    "nama": "Iklim & energi",
-   "n": 20
+   "n": 21
   },
   {
    "nama": "Davos",
@@ -28,14 +28,35 @@
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 22
+   "n": 25
   },
   {
    "nama": "Lainnya",
-   "n": 24
+   "n": 30
   }
  ],
  "artikel": [
+  {
+   "judul": "The AI-electrotech feedback loop shaping global economies",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWW9MZmZsZ1NxMzRpRUxBZEVSXzVwNkVqUUpEbV91LTcxV0wxQmIwLVFhZ1JGaTNSM05rclE4dGJkYTZVOWw1QmZOWnNJN3VjNGhZa3FqUmNPcW5JbkdrZVI5dDNHdjZqQXFvMWhGQlFlNVc5NU9hS09fUmJPLXhEX25yYWM0bFpVd3FwdFhBdGM3SzZLdG50enF4bnhCSEhNMy1RUmtDdTZXZw?oc=5",
+   "terbit_utc": "2026-12-14T17:54:06Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
+  },
+  {
+   "judul": "From purpose to practice: How can corporate social innovation become business as usual?",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWlV0em5SdWt0aENBUDlNSTJDNnUyclJjVm5QVTg1UzdvUW1jMG5kbUU1NGJFR2xJYVhSSm5PX3dUWEp0MEpYTDNJRnV5LUR5cENYQ3U3OHlaV0l0V2p3NG9GSXlrOXJxR3ZvNGtETGh3UTJRMld4VVM0RU9TOUd1cEkwQXdGT0RjekpYQl95YVVJVUlESFY3ZjVGQlF0cm5xaTNPaUgyaw?oc=5",
+   "terbit_utc": "2026-12-14T15:39:13Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
+  },
   {
    "judul": "Water reuse for industry: How to make it less costly",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOTVpMU5tU3lOZTB1UTREV0hHQlc2Zkt1ZmdSa3JTWGhTbTdNUk56SExRWEtjX0t3dC03ZjU3MmJnY2pvNGtFMnZ1czFXUmQxNldPckVyMDJ2eWtSSVo2c3llMV9DZ19jNmVPMC1kelRUNjNqSHY2eTZtTjN2T1dPaW84WHNPRWlUNkYtcWVpMDZzMElCRlBvRWpoQlpVckF5V2ljMm9OWWw2d1F3UmNZb0VzWjIyWEly?oc=5",
@@ -57,6 +78,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
+  },
+  {
+   "judul": "Ingka Group CEO: How to simplify and focus on what matters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEJZbUNpRjF5S0I3SGJ5dHJfakY0eVFrUEh3STZfQVF4RExqWTZYNDE3aEs2eXM1b1FycHZkRWhPTmo1cDJyQ0FkMzNTa1ZPUTNHUFRnVTNSU0RRZ01LVXFSN0V1ZW1QREVYTTNQNjFhbk1pbDEzZk1waTdfQ1VpUlVManVaNzdOWDJSNElCVkJaaXlFUWRwMlMyMk1BbWdoMVVoRDU3NTYzTS1MMFlz?oc=5",
+   "terbit_utc": "2026-12-14T09:10:43Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
   },
   {
    "judul": "GPAP at the Annual Meeting 2026",
@@ -142,6 +173,36 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-08T07:58:02Z"
+  },
+  {
+   "judul": "Trophy hunting is legal in at least 129 countries and territories – here’s what we know about its impact on wildlife",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNSDBVNTNNMTdYcXZJVlhiRXJuWEdpZ3RUQkNLVzdVLTRPbUdCMXB5MzhhQ2l2aFRGc3pNRVpiQkRMOWxGTmJwRy1XV2FGM3lFN2g3RTZtd2Q5NnBzbmVobVI0bXNZZzJxQy1GVk50N04xV2VJcmNtWFB1cTBtenNnRUpRZ2RoRkZwdHAtTWNUUTdQUW9OdzR4anIzMHJuN2dqalc1WjY2dEh5NEhsNzdZQXl0bzNZaDM4QmlObnRHUWhhcUdQaUNldFZzZzZ6SXJRS1pqeThaLUF0YnpMVzhVeUxIV1V6bWM2MWFFQzJyRmpyYjhEU0lYSlFpQUlDM1h6a2NieFNFcHR2Rm5pVDZ1d1RIc2VNUlJIajNleF8tQ2NaZTRreWs5TlVId1MyUkQ2ZWJEZ21vZHc2TnlfVVljU2E4V2NNY1VZc085bWVUT2pqczZnZ1liRUcyWVRIZUVUYlZMYXdNWUxsZw?oc=5",
+   "terbit_utc": "2026-12-11T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
+  },
+  {
+   "judul": "Inequality is shortening lives and costing the UK billions of pounds a year. It’s time for a new approach",
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQUS1uZDRqWmZ6UzF1bk1idl9vOVh4MkVaU01IV2RjSnY2SG1wbFI3LTJWSUEyUkNsS012cnE1cWxla3V6TTU2emR4d1ktTl9mMlBrU01rVnN0Q080MHo2SGpsa0FZWkl1U1c1cHlYeUxqTXJfLWxvWlhpN2RmM2MyMlRoR0ktQlZGaEpBemF2OVkxNzdVdTF1eXNPQVdOenV2djNRaGNNcm4zblFOcHlRbFY3TVpJV2xxTDJ2N0RCZXZoaHJnQ2x0YjA4WTJZNmlXRm1qVXM3eDdzQ2tFMlA0Ni1ISC1jWmtNa2RmTjRldkU0bjg0ekFDTHJXVXFEVFZQdUZFWGo0WUpUb2owNXNSd0wtbjBFQ1VxOHVrU0RMRzZad1VxV1NRRklMS2hzU25HdWV1RWcwQkNyMHJXeFZqOWtHeFN5aFNYTDl3U3J1OGc?oc=5",
+   "terbit_utc": "2026-12-11T08:00:00Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - Shock treatment: What Europeans should tell Xi in Miami",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeFNrYzJxM3AzM01iWFVMcldPc2ttbGUwcFQxQzEyLVhERm1iYUdKUWhoTlE1RFpjZUdOMTdnTGpLYl9BUjF6dVVXWFp5Qk5vQlF1MXZTRkprZ054NGtJaDA5a2ZwLWVpTE54eTdObWlPNWZaNkJjc3RNM1A3UXBsUDc5cTcwRS1HYmdhR0lrNVA0Tjl1Ymo3QVFGQlUzWEVVYWFpa0VLSmQwems1azZtT2tlUHk3ei02Y21ZSmliVXhWVDNmVHJlb3F1RmJWSXZIbmFZbzNyUUxZR2lnT2xnaHJDLTk3a2NFUHZVeGRtbFVkaGtOMUFhdWpiOTcwc0hfU1ZZ?oc=5",
+   "terbit_utc": "2026-12-11T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
   },
   {
    "judul": "Agricultural Water Savings: Can Innovation Deliver Results?",
@@ -288,6 +349,56 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
+  },
+  {
+   "judul": "A natural health service: how national parks can improve health and wellbeing",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONmRuSWVkTU9nZzU3TjFmRDBnaW5vZWhOWWZqeE4zNlJObmtsWGJ3TWVJdV9PQzdHUDQyLWRKRFpQNDFGZmlhMDlHaTk2ZDlLYjJxX0JiTm1PR2JzNmF3bUNBTnBjU3owWjd3cUdNQ2JrYnhGOVd6dlowUlYwcjl4TTQzRm9pS29ELTNYSUM0Mm9tVlctSUpLUXgtN0tJS1U0NWFzckxaLXZxQlBZZGFGRGppRXBiV2tkR21PRGVhRGdPNlJjaUZTa1VCRGNsd2RWQ2tWd285NHMzRklXQ1pDRUh3cERfTkt1aU5ZMlIzaGZDR3cwUlVQNVVQR2VpajVrbWJhT1lIWkFjSjVabEJqU2hlZVZ1UDNZcFlubmk2RE8?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
+  },
+  {
+   "judul": "How long does it take for a tree to become ‘native’? Nature restoration in Devon pushes boundaries",
+   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNU2hkdG1aWVo5R2Uya1RuaDJGY3E5bTlkejQ2NnpIREtiYnB4ZW16YXVoa0h4Y0k4YVUzUnozX016V0VIUndWNWtTVVNBSFYtR1QydzFhNmVic0lPUmlQUXlDaWk2a0ViOTI0M3Z1MmplZGRLbTJKTDh6NkhsWmdKWjhVdklWc0VETGhMOTJpR0Q4S2FIbTZaR05mNk44anh5VG5Cc3FpX2VzVTdNY2RRejhGaF83SXZaOGxhTjU5RUx5TVpiQWsybmVlNV9YWEw0MHF1dGlxcTZQNXZNd2c2aWt4bi1Hbmc3UEdJbHNaOWtFeXI2WmVfZEU0SUxWNk9qZC12MWJobnlrN19Fd2RwMm0yaE8wcnB0UEFLdVdjaEdmQ3BvUUhKYXQxUlFibm1mQ0ZDNl8tUDd3cjBPS2VhUEpnRU5HOFh1YWlWS1FqZlBNbDJk?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "topik": [
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - How the EU can get enlargement right",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeF9Oa1dPV1hELTdCUkZYLVNXV3p4VWZsc2lZeGs2d3FqWU1nWnBEbUo5ckpoRnkwR193QVpXMXhNWVJmM1ZDUXUwLVR2X3pYWExMNlY1cjRKNFdXTURVeXgyLTdVR3lHOEF5UUFyalk2QTkxaG5temMweE5ybUp4OExDRGZMb2t4cktLakxCSlhzalFiMFVXSWk5UmlXQ1Y2ajhOQi1EcmlaS3ZGVzRiMkJYbktTOFJCTXdyallXMGprM1ZxcWpYUjFteDZqLTBSbjFoRUduVjRjeWxFVkRYSml0V2drMUx2Z2c?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - Growing food on the Moon and Mars could be harder than expected",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOd2tpcGd3azR6OUR1SGZMT0MwbmxOaXdpZzVScmJCRXdJdnZYa2F4ZkV2OHlQcDU4RURETnV4dWR5cjdPSHlRZjdRS1F5bndLOHNoZ1lfSXNRa084cXZRYkg0c2VWUjUtOWVnRWR4c2Z5WkdOSEhvbWVYcnhVUjhvLXJSQW4teE5vaGtXcndTZ0tRSHh2alluV1lPcnY5SHlrS0RNQzZ1MUVHdm9Lb204VXByUUtCUFFBTVlfci1melFMbGpaRHBnREd4Z3lkTmMta3hfUURXOHBObFhST1FUdzV3aUxjTmgwd1ZuVGJsek02U1A0VnkxLWlnai03T045VzJPUFp1M1ZHLXR2WVE?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
+  },
+  {
+   "judul": "The dog that did not bark – why Central and Eastern Europe never drifted away from the EU",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOc3JWVjhNWm1VWGhDTG0tbkJwLUJtN0Rmek5VZExUWWlmZGRPUW1YbHdmOHBSMXg2ZDlJYkxzdkxpTVJIblB0cXMwbEstbEJEMzROMHNIMGRrVjl2Nnp4b3RNQmpiY0IwdEMweTlpRXg2bHZud05nRklOZThabF80LS01cE1fOFJKMHNkZVBlQTBZcUdjZXVldUNOVUhGZVY1NF84VWdTZ3duWU5DSkhZSzF4R3E5Q1cxQ0NZRGV4a0x4Wjd6cl8tcDJPUjBDZjJBMGhDb3ZUZm10eW1oWXI4ZnRxNUNRRjJIWERBd20xWnNZWm9KS3hpelN4Z3cxb2lCbTlSZzhPTk5PU3o2V0N2akV0Ui15NHhoekxiXzBPU0M3WmNQMmZ0Q3dsUXByRVhOSmlvdFkwUW5PU0E?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
   },
   {
    "judul": "Smart lessons from Japan on AI and an ageing workforce",
@@ -893,6 +1004,17 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-03T08:00:00Z"
+  },
+  {
+   "judul": "AI's impact on junior roles: Why not to cut entry-level jobs",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHExajQ1MjdjREhIZnp6NlBpVlZTelY3R1M4eGpOelJnVU5XSVVIZEdsMzlFaEtJd1l6dUhVY21Ld00ySnFiNDduRWhvckg4Mm9DR0ROaEZuTE9RcWY1ZklkRnBQdHpXQVJ3ZVM2Wlpha2JrbTUtNTRsRFk4akpCamFkUTF2bDhaa0hzSlFIRWV0OTVlLWZVbms2cEZzbGREY3AxYTQ4Xy1EcnN4Y1ZBaXVrQVdWTV9yS0dkbw?oc=5",
+   "terbit_utc": "2026-12-03T08:00:00Z",
+   "topik": [
+    "AI & teknologi",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
   },
   {
    "judul": "Infographics | The Future of Jobs Report 2027",
