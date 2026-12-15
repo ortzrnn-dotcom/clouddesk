@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-15T16:02:58Z",
+ "dibuat_utc": "2026-12-15T17:55:31Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 59,
- "jumlah_24j": 6,
+ "jumlah": 60,
+ "jumlah_24j": 7,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -16,7 +16,7 @@
   },
   {
    "nama": "Proklamasi",
-   "n": 11
+   "n": 12
   },
   {
    "nama": "Nominasi & penunjukan",
@@ -82,6 +82,19 @@
   }
  ],
  "item": [
+  {
+   "judul": "The Trump Route for International Peace and Prosperity Accords Declaration",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+   "terbit_utc": "2026-12-15T16:07:33Z",
+   "ringkas": "We, the undersigned, recognize the importance of building lasting peace, cooperation, and prosperity across the South Caucasus and Central Asia, and between Asia and Europe. We honor the courage of Armenia and Azerbaijan in choosing peace, which has made this moment possible.…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-15T17:55:31Z"
+  },
   {
    "judul": "Winning on Every Front: President Trump Secures the Border, Drains the Swamp, and Delivers Relief at the Pump",
    "link": "https://www.whitehouse.gov/releases/2026/12/winning-on-every-front-president-trump-secures-the-border-drains-the-swamp-and-delivers-relief-at-the-pump/",
