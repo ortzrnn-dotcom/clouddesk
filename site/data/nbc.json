@@ -1,9 +1,9 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-15T01:59:11Z",
+ "dibuat_utc": "2026-12-15T04:57:15Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 273,
+ "jumlah": 276,
  "jumlah_24j": 42,
  "kategori": [
   {
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 61
+   "n": 62
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -44,14 +44,29 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 73
+   "n": 74
   },
   {
    "nama": "Lainnya",
-   "n": 54
+   "n": 55
   }
  ],
  "artikel": [
+  {
+   "judul": "Fire traps residents in Jerusalem high-rise",
+   "ringkas": "NBC News’ Matt Bradley reports from Israel on the fire that broke out in the middle of the night at a 20 story building in the heart of Jerusalem.",
+   "link": "https://www.nbcnews.com/nightly-news/video/fire-traps-residents-in-jerusalem-high-rise-275275845782",
+   "terbit_utc": "2026-12-15T01:43:25Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T04:57:15Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
   {
    "judul": "New Jersey town faces $3.3 million loss after cyber scam",
    "ringkas": "A New Jersey borough is grappling with a $3.3 million loss after cybercriminals allegedly used fake emails to divert a payment intended for its school district. Now taxpayers could face higher property taxes as officials confront...",
@@ -88,6 +103,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/trump-hosts-high-stakes-g-20-summit-in-florida-275262533999",
    "terbit_utc": "2026-12-15T00:14:33Z",
    "feed": [
+    "Google News",
     "Politics",
     "World"
    ],
@@ -251,6 +267,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/kornacki-poll-shows-double-digit-decline-by-republicans-on-whether-u-s-is-on-the-right-track-275252293724",
    "terbit_utc": "2026-12-14T21:43:19Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
@@ -360,6 +377,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "With just days left in power, Republican Congress limps to the finish line",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1VYcDc2Smt6dlJWa1ZIS2JtbjV4WnVhZ2hIcFkyemttZ0dwT1J1UzZqczhPMnRBT01OZS1pMFhfS1hTcldxa0NzbU82RzVpZXJoQmUxV0xBUlBkOXVEMWZhQWFVRWtEMUhQMzNpYkJxcGtkamloR09pdjV3QjVJWE1kQ3k5VmJXQWgycVhxT2ZKOEZCM1ZTWmtjUENSb29XYW5TR1FjQ2xyem5RTEh6dG91U1RxOHR4SjRkMUFB?oc=5",
+   "terbit_utc": "2026-12-14T20:36:56Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T04:57:15Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life",
    "ringkas": "In letters calling for a federal judge to sentence Luigi Mangione to life in prison, the widow and sons of the slain UnitedHealthcare CEO Brian Thompson described him as an affectionate and thoughtful father who would always show up for...",
    "link": "https://www.nbcnews.com/news/us-news/brian-thompson-family-letters-widow-sons-unitedhealthcare-ceo-want-lif-rcna614494",
@@ -374,6 +406,21 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "Melania Trump unveils nuclear education initiative",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjE1OEtxRVFuR0hPRVl6aFc5QWhqYld6Y0RSVm5Zck8zaGp5QlkyYVY1ZlkzVDZsMThLdVlUZlpDcGhNTmRTNDlHTkFkc2pIb0l6cVAxa3dLOTdwSzY0bXdNRWRJUTRfSVJDdm1EdTFiYm5HMTBQT2FMV3ZSREJuOFlDYVZRS0lWY3llcGRjdlh1MG84eTJFLU5ILW5uWEQ3WkE?oc=5",
+   "terbit_utc": "2026-12-14T20:22:53Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T04:57:15Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Vatican shares Pope Leo’s concerns about Middle East in call with Iran’s president",
@@ -437,21 +484,6 @@
    ],
    "jenis": "video",
    "seksi": "now/video"
-  },
-  {
-   "judul": "National Security News: Latest News and Investigations on Homeland Security, Military, Foreign Intelligence & More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jTW91QTU0NXlINU5JUDVVNGpZc080OGFiQ0R6Mi1oMXppUG1jZTdhU2xNdG5PM05xSzhEVm1nMTJULTVkS3BjOVgtcl95dmlaazJqMThOYmttbGh4M3lr?oc=5",
-   "terbit_utc": "2026-12-14T16:57:24Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Tears flow in court as judge rules teen will be tried as adult in Jacky Liang killing",
@@ -716,6 +748,36 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-14T03:31:32Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "National Security News: Latest News and Investigations on Homeland Security, Military, Foreign Intelligence & More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jTW91QTU0NXlINU5JUDVVNGpZc080OGFiQ0R6Mi1oMXppUG1jZTdhU2xNdG5PM05xSzhEVm1nMTJULTVkS3BjOVgtcl95dmlaazJqMThOYmttbGh4M3lr?oc=5",
+   "terbit_utc": "2026-12-14T02:57:27Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Jake Reiner speaks out 1 year after Rob and Michele Reiner’s deaths",
@@ -1548,21 +1610,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-12T11:32:20Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Trump’s immigration policies are leading to population decline and leaving jobs unfilled, industry leaders say",
