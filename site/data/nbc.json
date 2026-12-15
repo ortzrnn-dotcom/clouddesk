@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-15T16:53:36Z",
+ "dibuat_utc": "2026-12-15T19:45:59Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 291,
- "jumlah_24j": 46,
+ "jumlah": 297,
+ "jumlah_24j": 48,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 63
+   "n": 64
   },
   {
    "nama": "Iran",
@@ -36,28 +36,108 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 70
+   "n": 71
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 59
+   "n": 61
   },
   {
    "nama": "Partai & Kongres",
-   "n": 78
+   "n": 80
   },
   {
    "nama": "Lainnya",
-   "n": 58
+   "n": 59
   }
  ],
  "artikel": [
+  {
+   "judul": "FBI investigating tasing incident involving 70-year-old Native American",
+   "ringkas": "The FBI is investigating a traffic stop in which an Oklahoma police officer tased a 70-year-old woman three times, a spokesperson for the agency’s Oklahoma City field office confirmed Tuesday.",
+   "link": "https://www.nbcnews.com/news/us-news/fbi-investigating-tasing-incident-involving-70-year-old-native-america-rcna614750",
+   "terbit_utc": "2026-12-15T19:34:11Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "House Democrats plan to continue Epstein investigation while in control of Congress",
+   "ringkas": "Democrats on the House Oversight Committee have previewed their plans to continue their investigation into Jeffrey Epstein when they assume control of Congress in the coming year.",
+   "link": "https://www.nbcnews.com/now/video/house-democrats-plan-to-continue-epstein-investigation-while-in-control-of-congress-275319877866",
+   "terbit_utc": "2026-12-15T19:10:56Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Rep. Mike Johnson delivers final floor speech as House speaker",
+   "ringkas": "Rep. Mike Johnson, R-La., delivered his final floor speech as speaker of the House of Representatives, thanking his colleagues, family and staff. He also addressed his hopes for the future of the country and what lawmakers were able to...",
+   "link": "https://www.nbcnews.com/video/rep-mike-johnson-delivers-final-floor-speech-as-house-speaker-275314245542",
+   "terbit_utc": "2026-12-15T17:36:08Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Pet raccoon mauls 4-month-old girl to death at Florida daycare",
+   "ringkas": "A 4-month-old girl was mauled to death by a pet raccoon that was allowed to roam freely in a Florida home where an apparently unlicensed daycare facility was being operated, the local sheriff said.",
+   "link": "https://www.nbcnews.com/news/us-news/pet-raccoon-mauls-4-month-old-girl-death-florida-daycare-rcna614721",
+   "terbit_utc": "2026-12-15T17:04:49Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Prison companies race to sell private facilities for Trump’s immigration agenda",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkNBT0hEemlubmRfSHdLUW1WSDNBRlM1bW9oNU5Ec0pHRFBfdnktQlFoRi03bmdKUDZBOG5ZWk1FaXBwYktDRnZIRW9TMENGV1VoV2N0aFFGS1d6VVlrclpGVV92ckZFb1pHcnZEc1hVVEFhV2U4dV9lOHZoWTNreFJhOE91Um1Odm9XRzgydGFDanRCWVhIeXdUcHBIMkFRaWJGVTFobWsyZTVXWlU1eUt5UnpVeHVHRlE?oc=5",
+   "terbit_utc": "2026-12-15T16:52:27Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’",
    "ringkas": "The Justice Department is arguing in court papers that President Donald Trump’s planned triumphal arch is an absolute national security necessity, and if it’s not built, the public will face “dramatic risks of harm and death.”",
    "link": "https://www.nbcnews.com/politics/justice-department/doj-argues-trumps-arch-isnt-built-public-risk-harm-death-rcna614713",
    "terbit_utc": "2026-12-15T16:35:50Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -68,6 +148,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/justice-department"
+  },
+  {
+   "judul": "Ukraine and Russia swap 1,000 POWs in first day of U.S.-brokered exchange",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGxwZWRqODluV1ZrbktUckVNNXJlM2FBSjlDWGVyVXFrOUVSczlkTDdzVnRqZVN3dE0zU1BjSEZIRmtBWlpPa3o2ODMwV0trem9qWGh3NXJ6akZlUmRwNW9UU0U3LXpRUEhHYzNIS1FDbF95Wk9JWVB3TjdPcnpWSVIyOWN0U2tsWms3Y0xCYWFqZnoxLWxqRUF6aGh4Rl96WTVDTzN1TWt6M005MVhfUGh3TQ?oc=5",
+   "terbit_utc": "2026-12-15T16:33:32Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Gov. Kathy Hochul boosts subway security amid concerns of NYC violence",
@@ -314,7 +409,7 @@
   },
   {
    "judul": "Three passengers injured after planes collide on JFK airport tarmac",
-   "ringkas": "Two planes collided on a runway at New ‌York City’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
+   "ringkas": "Two planes collided on a terminal ramp at New ‌York City’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
    "link": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
    "terbit_utc": "2026-12-15T09:05:43Z",
    "feed": [
@@ -366,6 +461,7 @@
    "link": "https://www.nbcnews.com/video/new-jersey-town-faces-3-3-million-loss-after-cyber-scam-275275845512",
    "terbit_utc": "2026-12-15T01:35:27Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
@@ -2562,21 +2658,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Trump says there are ‘always limits’ to his support for Jensen Huang",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYk5CenhZa0VHNU5hbFI2c0Z1cnJOQWp3RXlxTHhUeVBPS1lkMFI1RmdxT0lCUVRWdkZHZFpNbGlxX3ktVE5zRlR0WlRqSzd1NVVOemQzQnI1c2VqdHJOS2h0MUJuZllZWWJrc2Nzd1pPQmlVb3k0d3ZpQ1lqRDNzR1NGOTdiWllCeGFmTS1aUkU3WmNZOWNHU1V2XzZRZlV0Sms4UzZUSjdKSGtUYWdMRFZMSEZacmJTcU9ZdzVsVnpJUQ?oc=5",
-   "terbit_utc": "2026-12-10T22:12:35Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T22:12:35Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "The 2028 Democratic field could be dominated by men: From the Politics Desk",
    "ringkas": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
    "link": "https://www.nbcnews.com/politics/politics-news/2028-democratic-field-dominated-men-politics-desk-rcna613946",
@@ -2592,6 +2673,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "Trump says there are ‘always limits’ to his support for Jensen Huang",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYk5CenhZa0VHNU5hbFI2c0Z1cnJOQWp3RXlxTHhUeVBPS1lkMFI1RmdxT0lCUVRWdkZHZFpNbGlxX3ktVE5zRlR0WlRqSzd1NVVOemQzQnI1c2VqdHJOS2h0MUJuZllZWWJrc2Nzd1pPQmlVb3k0d3ZpQ1lqRDNzR1NGOTdiWllCeGFmTS1aUkU3WmNZOWNHU1V2XzZRZlV0Sms4UzZUSjdKSGtUYWdMRFZMSEZacmJTcU9ZdzVsVnpJUQ?oc=5",
+   "terbit_utc": "2026-12-10T21:35:10Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T22:12:35Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Northwestern ignored warnings about student with history of sexual misconduct, lawsuit says",
@@ -4706,5 +4802,7 @@
    "seksi": "google-news"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (komoditas): HTTP Error 429: Too Many Requests"
+ ]
 }
