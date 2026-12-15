@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-15T21:43:08Z",
+ "dibuat_utc": "2026-12-15T23:46:59Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 66,
- "jumlah_24j": 6,
+ "jumlah": 67,
+ "jumlah_24j": 7,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Rilis",
-   "n": 16
+   "n": 17
   },
   {
    "nama": "Artikel",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 9
+   "n": 10
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,20 @@
   }
  ],
  "item": [
+  {
+   "judul": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now",
+   "link": "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now/",
+   "terbit_utc": "2026-12-15T23:17:19Z",
+   "ringkas": "FISA Section 702 is a vital national security tool that has helped thwart terrorist plots, dismantle fentanyl trafficking, and protect American troops overseas. It has unequivocally saved thousands of lives and remains an indispensable tool to identify and disrupt threats…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T23:46:59Z"
+  },
   {
    "judul": "Presidential Message on Bill of Rights Day",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
