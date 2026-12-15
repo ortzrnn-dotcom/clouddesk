@@ -1,22 +1,22 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-15T04:57:15Z",
+ "dibuat_utc": "2026-12-15T08:18:00Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 276,
+ "jumlah": 274,
  "jumlah_24j": 42,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 59
+   "n": 58
   },
   {
    "nama": "Iran",
-   "n": 8
+   "n": 6
   },
   {
    "nama": "Minyak",
-   "n": 7
+   "n": 5
   },
   {
    "nama": "Emas",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 48
+   "n": 47
   },
   {
    "nama": "Suku bunga",
@@ -58,6 +58,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/fire-traps-residents-in-jerusalem-high-rise-275275845782",
    "terbit_utc": "2026-12-15T01:43:25Z",
    "feed": [
+    "Google News",
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-15T04:57:15Z",
@@ -283,6 +284,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/european-leaders-obviously-critical-of-putin-as-he-virtually-addressed-g20-foreign-policy-expert-275253317640",
    "terbit_utc": "2026-12-14T21:39:38Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
@@ -300,6 +302,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/what-happened-to-the-golden-era-lame-duck-session-promised-by-republicans-275250757824",
    "terbit_utc": "2026-12-14T21:30:49Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
@@ -733,6 +736,36 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-14T06:17:08Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "National Security News: Latest News and Investigations on Homeland Security, Military, Foreign Intelligence & More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jTW91QTU0NXlINU5JUDVVNGpZc080OGFiQ0R6Mi1oMXppUG1jZTdhU2xNdG5PM05xSzhEVm1nMTJULTVkS3BjOVgtcl95dmlaazJqMThOYmttbGh4M3lr?oc=5",
+   "terbit_utc": "2026-12-14T05:57:28Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "San Francisco woman fatally shot by off-duty CBP officer",
    "ringkas": "A family member has identified 50-year-old Olivia Kim Quinn as the woman who San Francisco police say was shot and killed by an off-duty U.S. Customs and Border Protection officer in a “road rage incident.” SFPD said the CBP officer is...",
    "link": "https://www.nbcnews.com/video/san-francisco-woman-fatally-shot-by-off-duty-cbp-officer-275214405559",
@@ -748,36 +781,6 @@
    ],
    "jenis": "video",
    "seksi": "video"
-  },
-  {
-   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-14T03:31:32Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "National Security News: Latest News and Investigations on Homeland Security, Military, Foreign Intelligence & More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jTW91QTU0NXlINU5JUDVVNGpZc080OGFiQ0R6Mi1oMXppUG1jZTdhU2xNdG5PM05xSzhEVm1nMTJULTVkS3BjOVgtcl95dmlaazJqMThOYmttbGh4M3lr?oc=5",
-   "terbit_utc": "2026-12-14T02:57:27Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Jake Reiner speaks out 1 year after Rob and Michele Reiner’s deaths",
@@ -4242,6 +4245,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Trump fires back with executive actions after John Wayne’s name removed from airport",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVlRGT3BmRGpZaGFaalJJRmhROFpzbWd4aWhfMXM2X1lyNjhZR0pMamR0bjdMWXlTV1gyTE16VFZNaXQzZHJQNHh4RkxpdldxZDJ4cUxodnF4ZlQ2WldUdUF6NFh1TVgzQTRZME1vYWp0cUZlLWNQV2FqOGR5LWduQ1p6dEtjMW5DczV4ZVFXZ25YSjBZalRJQl9SanN6UjJHLUs3MjBfOEtRdUVWSVJOUzQzTXpaOTk4WkRHTkliN0FyZzBUUmZDcVN4SUhFOXJZ?oc=5",
+   "terbit_utc": "2026-12-05T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T08:18:00Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "ICE officer shoots man near a San Antonio strip mall after traffic stop",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmpQRlBkR2VtOVRXNFh4a2d5MkhTNEktaWRlMjBrb04xVXNLT3VxQUk3XzE5RmJ2cDgzVlBkblZCOWtoRHN4MW5JRnp0NkdaeE1TektOWUh4QzFHU1N2elFtc2hwT3prTVd2WVkxenl0bU5zbkRLbHhtbFVxbUs4b196Q2F2d1M1R3k1bldRcmVIaXZWX2hSeDV3bWQtR1VYanVVWWlyT1RIdw?oc=5",
@@ -4404,55 +4422,6 @@
    "kategori": [
     "Presiden AS",
     "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "A guide to major U.S. sanctions imposed during Trump’s second term",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWQta2toTUllZEdlQnYzaXlSSjcya09aN3lnYVpEUFJBd1JGVkgxcTA0VDhrSGY3MW95NVNNUEpVTENvbHJob3FLVm8xS1Q1WFFZci1UTzlLWFhmZlFneGM1UF9vc2lUQ1B2dEl3OWEtcW5kSVRFOUhKT0p5R3F6UDkyUlpGaVZFaElaWE5PdmE1ZGozREVZSVlzbXJmOTJp?oc=5",
-   "terbit_utc": "2026-12-01T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-01T08:00:00Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Gas prices fall below $3.50 for the first time since early days of Iran war",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalY3dWlqbGlnOWlidzlUSy02Ym1BaV81VmNJVERCTnJxVmMySVhIQllGMDd3RS1TbDc4TTJ3di1zeGdLcV9Jb09uazJLWmc5OEVwQzVZMHZncTZIaHVaaTJ1MmNUNjR1R2tpY3lfMWtLblR0THcxUVlVWnl4X2R5UUh4c2ctTVh6WldvQzZfWQ?oc=5",
-   "terbit_utc": "2026-12-01T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-01T08:00:00Z",
-   "kategori": [
-    "Perang",
-    "Iran",
-    "Minyak",
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Tracking ship traffic through the Strait of Hormuz. Updated regularly.",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkdJWTU0VkQwQ1ZGMTlhS2ZoY0ExeXo4X25UX1k2NnFwdXgybTFtNEtoNlVMSHRlUFExVVZIX1FFelBMMk9jZkEzWmprZEktcTByZUJVcWsxVVE1WG92QjZ3dkhjX25DNFlqS3ZTRXFLSUVjRWpGNHhtdmtlMVdJWEFFZXJoM1RYU2JLS2F5emRFX0w2cVlmRWFZOGlzUQ?oc=5",
-   "terbit_utc": "2026-12-01T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-01T08:00:00Z",
-   "kategori": [
-    "Iran",
-    "Minyak"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
