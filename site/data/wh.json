@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-15T17:55:31Z",
+ "dibuat_utc": "2026-12-15T19:55:49Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 60,
- "jumlah_24j": 7,
+ "jumlah": 63,
+ "jumlah_24j": 8,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -16,7 +16,7 @@
   },
   {
    "nama": "Proklamasi",
-   "n": 12
+   "n": 13
   },
   {
    "nama": "Nominasi & penunjukan",
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Rilis",
-   "n": 14
+   "n": 16
   },
   {
    "nama": "Artikel",
@@ -54,7 +54,7 @@
   },
   {
    "nama": "Energi & minyak",
-   "n": 4
+   "n": 6
   },
   {
    "nama": "Iran & Timur Tengah",
@@ -82,6 +82,47 @@
   }
  ],
  "item": [
+  {
+   "judul": "Doral Declaration",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+   "terbit_utc": "2026-12-15T19:34:10Z",
+   "ringkas": "We, Leaders of the G20 who assembled in Miami, Florida, for a historic summit hosted by President Donald J. Trump in the 250th year of the United States’ independence, discussed ways to promote prosperity and development through regulatory modernization, energy abundance,…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [
+    "Energi & minyak"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T19:55:49Z"
+  },
+  {
+   "judul": "Newsom’s Gutless Mercy-for-Killers Scheme Rebuked by California Supreme Court",
+   "link": "https://www.whitehouse.gov/releases/2026/12/newsoms-gutless-mercy-for-killers-scheme-rebuked-by-california-supreme-court/",
+   "terbit_utc": "2026-12-15T19:01:01Z",
+   "ringkas": "Gavin Newscum’s sick crusade to spare California’s most depraved killers just hit a brick wall. Yesterday, the California Supreme Court refused Newsom the votes he needs to wipe out the death sentences of 382 condemned child murderers, serial killers, and cop killers — a…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-15T19:55:49Z"
+  },
+  {
+   "judul": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation",
+   "link": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/",
+   "terbit_utc": "2026-12-15T17:58:10Z",
+   "ringkas": "President Donald J. Trump’s energy dominance policies are strengthening Americans and powering the Golden Age of Innovation. Today, the United States is the world’s leading supplier to energy, the largest producer and exporter of oil and natural gas, and is driving…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Energi & minyak"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T19:55:49Z"
+  },
   {
    "judul": "The Trump Route for International Peace and Prosperity Accords Declaration",
    "link": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
