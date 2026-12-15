@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-15T19:45:59Z",
+ "dibuat_utc": "2026-12-15T22:35:50Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 297,
- "jumlah_24j": 48,
+ "jumlah": 309,
+ "jumlah_24j": 44,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 64
+   "n": 65
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 49
+   "n": 51
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,154 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 71
+   "n": 75
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 61
+   "n": 64
   },
   {
    "nama": "Partai & Kongres",
-   "n": 80
+   "n": 84
   },
   {
    "nama": "Lainnya",
-   "n": 59
+   "n": 60
   }
  ],
  "artikel": [
+  {
+   "judul": "GOP leaders pull foreign spy program bill as conservatives demand warrant provision",
+   "ringkas": "House Republican leaders on Tuesday yanked a bill off the floor that would have reauthorized a critical foreign surveillance program, potentially punting the issue to January when Democrats take control of Congress.",
+   "link": "https://www.nbcnews.com/politics/congress/gop-leaders-pull-foreign-spy-program-bill-conservatives-demand-warrant-rcna614795",
+   "terbit_utc": "2026-12-15T22:23:57Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Minnesota official announces murder charges against immigration officer in shooting of Alex Pretti",
+   "ringkas": "Hennepin County Attorney Mary Moriarty describes the circumstances of the shooting of Alex Pretti and the charges brought against former Border Patrol agent Jesus Ochoa.",
+   "link": "https://www.nbcnews.com/video/minnesota-official-announces-murder-charges-against-immigration-officer-275329605959",
+   "terbit_utc": "2026-12-15T21:55:37Z",
+   "feed": [
+    "Politics",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "U.K. investigates leaked memo saying Trump’s ‘friendship’ with Putin is blocking Ukraine peace",
+   "ringkas": "Britain’s ambassador to the United States said President Donald Trump’s friendship with Russia’s Vladimir Putin was blocking peace in Ukraine.",
+   "link": "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769",
+   "terbit_utc": "2026-12-15T21:35:20Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/united-kingdom"
+  },
+  {
+   "judul": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program",
+   "ringkas": "Pennsylvania Gov. Josh Shapiro said Tuesday that he would direct his state to opt in to a controversial federal scholarship program, breaking with several of his fellow Democratic governors.",
+   "link": "https://www.nbcnews.com/politics/politics-news/pennsylvania-gov-josh-shapiro-opts-out-trump-school-tax-credit-rcna614770",
+   "terbit_utc": "2026-12-15T20:47:54Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "Hundreds of sick, oil-covered birds appear on California coast",
+   "ringkas": "Veterinary teams are working nonstop to help save hundreds of oil-covered birds that have appeared along the California coast, believed to be impacted by a shipwreck from decades ago that was disturbed by recent storms in the Pacific.",
+   "link": "https://www.nbcnews.com/video/hundreds-of-sick-oil-covered-birds-appear-on-california-coast-275325509532",
+   "terbit_utc": "2026-12-15T20:21:02Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Minnesota prosecutors charge immigration agent in Alex Pretti shooting",
+   "ringkas": "A federal immigration agent was charged with murder in the fatal shooting of Alex Pretti in Minneapolis earlier this year. State officials filed a complaint charging Jesus Ochoa of two counts of second-degree murder in the shooting of...",
+   "link": "https://www.nbcnews.com/now/video/minnesota-prosecutors-charge-immigration-agent-in-alex-pretti-shooting-275324485938",
+   "terbit_utc": "2026-12-15T20:16:10Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Police provide details about deadly attack by pet raccoon at Florida daycare",
+   "ringkas": "Florida police provide details about an attack by a pet raccoon at a Florida daycare that left a four-month-old girl dead. Police say the infant was left alone, and the animal allowed to roam the house before the attack took place. Two...",
+   "link": "https://www.nbcnews.com/video/police-provide-details-about-deadly-attack-by-pet-raccoon-at-florida-daycare-275322949713",
+   "terbit_utc": "2026-12-15T20:15:20Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
+   "ringkas": "A federal immigration agent was charged with murder in the fatal shooting of Alex Pretti in Minneapolis earlier this year.",
+   "link": "https://www.nbcnews.com/news/us-news/minnesota-prosecutors-charge-immigration-agent-alex-pretti-shooting-rcna614781",
+   "terbit_utc": "2026-12-15T20:00:04Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "FBI investigating tasing incident involving 70-year-old Native American",
    "ringkas": "The FBI is investigating a traffic stop in which an Oklahoma police officer tased a 70-year-old woman three times, a spokesperson for the agency’s Oklahoma City field office confirmed Tuesday.",
@@ -101,7 +233,7 @@
   },
   {
    "judul": "Pet raccoon mauls 4-month-old girl to death at Florida daycare",
-   "ringkas": "A 4-month-old girl was mauled to death by a pet raccoon that was allowed to roam freely in a Florida home where an apparently unlicensed daycare facility was being operated, the local sheriff said.",
+   "ringkas": "The pet raccoon that mauled a 4-month-old girl to death at an unlicensed daycare facility in Florida had bitten another child last month, the local sheriff said Tuesday.",
    "link": "https://www.nbcnews.com/news/us-news/pet-raccoon-mauls-4-month-old-girl-death-florida-daycare-rcna614721",
    "terbit_utc": "2026-12-15T17:04:49Z",
    "feed": [
@@ -180,6 +312,36 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump holds a press conference at G20 Summit",
+   "ringkas": "Watch live coverage as President Trump holds a press conference at the G20 Summit in Florida.",
+   "link": "https://www.nbcnews.com/video/watch-live-trump-holds-a-press-conference-at-g20-summit-275299909562",
+   "terbit_utc": "2026-12-15T14:02:31Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Child safety advocates hoped TikTok settlement money would help kids. Trump is using it to remake D.C.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWlmUzBGNWZpTGJzOGFfSlJpbmR6aGxnM1VTQ01FbkpFZi1lYnFYVk5WcVRCZVpBMm1obEhOeW5HbjFBdF9BSGpnUlVwaTE5VmVlc1p0dWhCMFc4djItZXZnNldBM0RwTEdmdm45V0xCeVRwMjNSTG9pTERyM0pLQWtQSHBQb3ZtMEgzLUZFZjdWeWNiWGRUdGtYMGtEQ3c1OERaVXM4dGdfaHFUdTRwd3YzMUU0bnJIYnc?oc=5",
+   "terbit_utc": "2026-12-15T14:00:17Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "House Democrats release ‘road map’ of how they’ll continue the Epstein investigation",
@@ -543,6 +705,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/entire-police-force-resigns-after-70-year-old-woman-is-tasered-275262533924",
    "terbit_utc": "2026-12-14T23:56:35Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
@@ -1990,6 +2153,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "The NFL’s preseason Super Bowl favorite is playing for its playoff life",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXJYTUp5amVya19IWDNiZkcyN3p5alhObnpvNnEzRlRTT0gyelloQURMWnBkblNhUkwzM1RHN1RacngxT1VzOXlDRUJ6c3lxTWtTa29YX0RSQklncjRLanF1RXJwYVBXSjJ6M3FYVE5oVDZhcVAxQ0RQTm1mT0hQY29DVkx6Mk1TMXRUZFRGazB0T0Jmc29Na2t5R0xOZw?oc=5",
+   "terbit_utc": "2026-12-12T11:09:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Trump’s immigration policies are leading to population decline and leaving jobs unfilled, industry leaders say",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjNQZ0hneS1DejRJMmFLdjlHb1M0ZWdlemZyaTlIdWFQTVY1TTRJc2E1NnJxa0Q3RGNpQmtuLVJuZ204am84SjNfeEU5SUZKSWtxRG9BVEJIeGVraUN6UGtWazlLU3VaRzktalM3TDdSQWNLQWpzV0N4U0JfQWNReTlLQ0htR0ZDMl82LU1FOGdaRmhGdVJMV0RYczdmRm9Sc3lBVXdfVFlCdzdQSFcwSzF2b0lvRVV1QXc?oc=5",
@@ -2131,21 +2309,6 @@
    ],
    "jenis": "video",
    "seksi": "video"
-  },
-  {
-   "judul": "House passes farm bill that includes two-year delay to SNAP cuts",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzlTVXZJdkpkT1lBZnFJalZRbE1LdVNKOUhwUkZNcGV1OEdDTVJXbFlkY1NteTRWZ1l1eFlaU0F4OFd6QUFiYlRnNFRIQk1vNERnN0VzM1lYY3FTYllfWWdMbS1qT01ybFNzNU1xM3RFSUczWTZHU3RlaWxTUWNqajlYYWhVbzlOMnlUQnBPeXNZa0k4SFZQbEJlc2phaXZrUDFCSDAteVlDRGM?oc=5",
-   "terbit_utc": "2026-12-12T01:16:08Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T01:16:08Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation",
@@ -2390,6 +2553,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/elections"
+  },
+  {
+   "judul": "House passes farm bill that includes two-year delay to SNAP cuts",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzlTVXZJdkpkT1lBZnFJalZRbE1LdVNKOUhwUkZNcGV1OEdDTVJXbFlkY1NteTRWZ1l1eFlaU0F4OFd6QUFiYlRnNFRIQk1vNERnN0VzM1lYY3FTYllfWWdMbS1qT01ybFNzNU1xM3RFSUczWTZHU3RlaWxTUWNqajlYYWhVbzlOMnlUQnBPeXNZa0k4SFZQbEJlc2phaXZrUDFCSDAteVlDRGM?oc=5",
+   "terbit_utc": "2026-12-11T16:45:53Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T01:16:08Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Arkansas man accused of murdering missing wife",
@@ -3548,6 +3726,7 @@
    "link": "https://www.nbcnews.com/video/how-l-a-s-most-tasteful-burglar-brazenly-swindled-art-galleries-274960965597",
    "terbit_utc": "2026-12-09T18:20:29Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-14T16:55:57Z",
@@ -3967,6 +4146,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "How Rep. Alexandria Ocasio-Cortez’s Senate run will affect the presidential field",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSjU0b2VWa05zelAtRjdGSVhtaTVBZkk2TndQbVp5MGIwNXhCcTAyZ2J1TVZ4N25GYUwwTnR6aHh1YkhVQk94R3VudTVuNU9lZDdDNFFhVGJ1TkExTF9xOEJSdzNBZWNiUWFid1lRZ1ViOTUtZ1RLQmpvSWtVX2tIQ3BLUnhSZTdFeHFnVEpKRzEwOEFPcTNNb3J0N1ZGQ2dQbUpNS19Ca1ptZ1IyNWQ5M0hEb1VHb2xudGlYNENjZHo?oc=5",
+   "terbit_utc": "2026-12-08T15:30:34Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Rep. Alexandria Ocasio-Cortez says she’s running for Senate, forgoing a presidential run",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUm4xekgtTnZLbGQ3aGdUV3hVVllpcTFpX25qWGE3QzBvX2d5dTc2a045VTZyaWx1WTFzeWJjbkIwR2xpN3gzWGNCZlJ6N0N3SFZmREtrbW9sRjc1VXh3NV9weWg0STJFTnMzdWZuc1dtM19HdEYzdFl3NzJKN3lnVkM2RjJUMWlJZTFreTloMWIwbzYzeTdVc1hfOUZ1LUZJcDBqeGJETWhqdXVHQjF1eFZETHRjZzRoYmViUXkxMlA?oc=5",
@@ -4091,21 +4285,6 @@
    "pertama_dilihat_utc": "2026-12-08T02:31:00Z",
    "kategori": [
     "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "San Antonio man shot by ICE is intubated and sedated but expected to recover, his attorney says",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXpyS2l3TGt6OHFrbHF5M3ZkcDV0UmkyNl80RE1oN2hnMTlGdkdiZEtmREpDWTMtQm5JSmZBQUpHajlVSFlVU1dLc2FHdkZtbmlsUl9HZDF5UDM1dDZ2R2RHNXJwWFdkNHRpcGFFNHIySV9NbEFPZHJHWmhxYnFYZHVCdXV4MTdpZlNFelB4Vng5cTlhZ3A1NnJNY2E0Q0g5ZGdtR2dLVDRaM29LVGU4OW0xajVqQm5jNnc?oc=5",
-   "terbit_utc": "2026-12-08T01:07:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T01:07:00Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -4326,6 +4505,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "San Antonio man shot by ICE is intubated and sedated but expected to recover, his attorney says",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXpyS2l3TGt6OHFrbHF5M3ZkcDV0UmkyNl80RE1oN2hnMTlGdkdiZEtmREpDWTMtQm5JSmZBQUpHajlVSFlVU1dLc2FHdkZtbmlsUl9HZDF5UDM1dDZ2R2RHNXJwWFdkNHRpcGFFNHIySV9NbEFPZHJHWmhxYnFYZHVCdXV4MTdpZlNFelB4Vng5cTlhZ3A1NnJNY2E0Q0g5ZGdtR2dLVDRaM29LVGU4OW0xajVqQm5jNnc?oc=5",
+   "terbit_utc": "2026-12-07T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T01:07:00Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "China touts new era of military capability at Zhuhai air show as U.S. officers look on",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFQwZmpBNjNTVmItelRsdWtpODdOU0gtQnlIQmlCNFpvejF4UV81dGJmN002OWpySm9xbUlHLVptR2RvVWtlY0N1ZDVpMTdiSEN4cUJlcnVoUEo0d2xfMzd5d0U4TGdrT19pWmY3UUlZWUNYeWl0NVhNRTNBVVlCTHZwb2NPT3BRRjgxbFAxRXRUNW9UdzRHQWRTWTY4elZSYTBB?oc=5",
@@ -4366,21 +4560,6 @@
    "pertama_dilihat_utc": "2026-12-06T23:00:47Z",
    "kategori": [
     "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Fort Hood shooter executed and Sen. Chuck Schumer to retire in 2028: Weekend Rundown",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DaVNNUDROWmt5Q29KMVB4T2tDbEItb2M0eVV2R041ZTd3TGJPQ0t1WlBEb25rZFFzSUtqWnJmOFkzekNxbVYweE11OHFybmRkS0E3MVNYSkRkN05QU295SzQ0RHUwS1JSUEpnNEdFRDEtR190U3RaNXpkRWFlYkE?oc=5",
-   "terbit_utc": "2026-12-06T23:00:43Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T23:00:43Z",
-   "kategori": [
-    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -4435,21 +4614,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/iran"
-  },
-  {
-   "judul": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcGxYTmR3d0FIb0N0YURHM3hfUTVkWmVMc2gzdVRWYmo0bkhtcTRkN3dEUklBbFJxVzJuSGJLQjRCYWNLaEhFX3ZHWEhCSm5lMTZ6VHZlUVhFQzlWVmIzSHBWa1BtcTVKNUVIMHphbFNEOWwwRjBFdkM2SGZsLVdqTHVfREU4ZVl0cGRJLVYwTFBYTDR0NXhXeEstdzFpdnN2ZjZlNEtSa1p2OWh6ZFUtYmlQSlZ4cFZjMnNjSw?oc=5",
-   "terbit_utc": "2026-12-06T15:50:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T15:50:00Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Todd Blanche says he doesn’t believe Jensen Huang broke any laws",
@@ -4526,6 +4690,36 @@
    ],
    "jenis": "artikel",
    "seksi": "world/israel"
+  },
+  {
+   "judul": "Fort Hood shooter executed and Sen. Chuck Schumer to retire in 2028: Weekend Rundown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DaVNNUDROWmt5Q29KMVB4T2tDbEItb2M0eVV2R041ZTd3TGJPQ0t1WlBEb25rZFFzSUtqWnJmOFkzekNxbVYweE11OHFybmRkS0E3MVNYSkRkN05QU295SzQ0RHUwS1JSUEpnNEdFRDEtR190U3RaNXpkRWFlYkE?oc=5",
+   "terbit_utc": "2026-12-06T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T23:00:43Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcGxYTmR3d0FIb0N0YURHM3hfUTVkWmVMc2gzdVRWYmo0bkhtcTRkN3dEUklBbFJxVzJuSGJLQjRCYWNLaEhFX3ZHWEhCSm5lMTZ6VHZlUVhFQzlWVmIzSHBWa1BtcTVKNUVIMHphbFNEOWwwRjBFdkM2SGZsLVdqTHVfREU4ZVl0cGRJLVYwTFBYTDR0NXhXeEstdzFpdnN2ZjZlNEtSa1p2OWh6ZFUtYmlQSlZ4cFZjMnNjSw?oc=5",
+   "terbit_utc": "2026-12-06T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T15:50:00Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Republicans confront depleted battleground benches after midterm wipeout",
@@ -4802,7 +4996,5 @@
    "seksi": "google-news"
   }
  ],
- "errors": [
-  "Google News RSS (komoditas): HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
