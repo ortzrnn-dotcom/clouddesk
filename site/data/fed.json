@@ -1,10 +1,10 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-15T08:37:19Z",
+ "dibuat_utc": "2026-12-15T12:02:16Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 73,
- "jumlah_24j": 1,
+ "jumlah": 74,
+ "jumlah_24j": 2,
  "kategori": [
   {
    "nama": "Kebijakan moneter",
@@ -16,7 +16,7 @@
   },
   {
    "nama": "Pidato",
-   "n": 15
+   "n": 16
   },
   {
    "nama": "Regulasi & pengawasan bank",
@@ -70,6 +70,16 @@
   }
  ],
  "item": [
+  {
+   "judul": "Bowman, Introductory Remarks",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+   "terbit_utc": "2026-12-15T12:00:00Z",
+   "ringkas": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
+   "kategori": "Pidato",
+   "feed": "speeches",
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-15T12:02:16Z"
+  },
   {
    "judul": "Bowman, Supervision and Regulation",
    "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm",
