@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-14T22:31:05Z",
+ "dibuat_utc": "2026-12-15T01:59:11Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 261,
+ "jumlah": 273,
  "jumlah_24j": 42,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 56
+   "n": 59
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 45
+   "n": 48
   },
   {
    "nama": "Suku bunga",
@@ -36,29 +36,173 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 60
+   "n": 61
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 57
+   "n": 58
   },
   {
    "nama": "Partai & Kongres",
-   "n": 71
+   "n": 73
   },
   {
    "nama": "Lainnya",
-   "n": 50
+   "n": 54
   }
  ],
  "artikel": [
+  {
+   "judul": "New Jersey town faces $3.3 million loss after cyber scam",
+   "ringkas": "A New Jersey borough is grappling with a $3.3 million loss after cybercriminals allegedly used fake emails to divert a payment intended for its school district. Now taxpayers could face higher property taxes as officials confront...",
+   "link": "https://www.nbcnews.com/video/new-jersey-town-faces-3-3-million-loss-after-cyber-scam-275275845512",
+   "terbit_utc": "2026-12-15T01:35:27Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
+   "ringkas": "A massive blast at an explosives factory outside Belgrade has killed more than a dozen people, injured hundreds, and destroyed large parts of a residential area. Residents are now picking up the pieces and looking for answers. NBC News’...",
+   "link": "https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946",
+   "terbit_utc": "2026-12-15T01:32:51Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Trump hosts high-stakes G-20 Summit in Florida",
+   "ringkas": "President Trump announced new trade deals, as world leaders pressed Russia’s Vladimir Putin who appeared by video. NBC News’ Garrett Haake reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/trump-hosts-high-stakes-g-20-summit-in-florida-275262533999",
+   "terbit_utc": "2026-12-15T00:14:33Z",
+   "feed": [
+    "Politics",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Perang",
+    "Ekonomi",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "New video of New York subway attack",
+   "ringkas": "Chilling new video shows the teens charged with Jackie Liang’s brutal murder. The suspects appeared in court today. A judge ruled that the 17-year-old will be tried for murder as an adult. NBC News’ Sam Brock has the story.",
+   "link": "https://www.nbcnews.com/nightly-news/video/new-video-of-new-york-subway-attack-275263557505",
+   "terbit_utc": "2026-12-15T00:07:50Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Parents speak out on hero security guard in Milwaukee mosque shooting",
+   "ringkas": "The volunteer security guard who confronted a shooter Friday afternoon at a mosque in Milwaukee is being hailed as a hero for his actions including by his parents. NBC News’ Shaquille Brewster reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/parents-speak-out-on-hero-security-guard-in-milwaukee-mosque-shooting-275263045624",
+   "terbit_utc": "2026-12-15T00:04:27Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Entire police force resigns after 70-year-old woman is tasered",
+   "ringkas": "Body camera video shows a Howe, Oklahoma, police officer repeatedly tasing and pepper-spraying 70-year-old Linda Mattox during a traffic stop. NBC News’ Dana Griffin reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/entire-police-force-resigns-after-70-year-old-woman-is-tasered-275262533924",
+   "terbit_utc": "2026-12-14T23:56:35Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "StubHub changes its terms to make it harder for customers to dispute policies",
+   "ringkas": "StubHub has changed its terms of service to make it harder to dispute its policies amid mounting legal costs in the wake of a World Cup ticket scam debacle.",
+   "link": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599",
+   "terbit_utc": "2026-12-14T23:20:58Z",
+   "feed": [
+    "Business",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/consumer"
+  },
+  {
+   "judul": "An unaffordable holiday season — including for middle-income households",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHZZR2dOdlNTR3hGRDBsWTlOUHpaZEQ0dFVmcVE5ZzFEMFdhbGl2VHhrUnJKS3hpMnd1bU8tUUtfVTJBMUtid2I2RVJ3RGFxYVFjVGtPd0lWZWsxNmxXT29hUVNDSTVYZlo4NnVsdG1od0tqaHBmZW5MU0RtWjRfSEFxNjlKZjVnQ2VKT01fX3hTdFNUUFVVN0JWOE1YOHY1eHc?oc=5",
+   "terbit_utc": "2026-12-14T23:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "The math of the new Congress: From the Politics Desk",
+   "ringkas": "In today’s data-heavy edition, Sahil Kapur digs into the new dividing lines in the House and the Senate, while Scott Bland zooms in on the key numbers to know from the latest NBC News Decision Desk Poll.",
+   "link": "https://www.nbcnews.com/politics/politics-news/math-new-congress-politics-desk-rcna614617",
+   "terbit_utc": "2026-12-14T22:46:08Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
   {
    "judul": "Judge dismisses D.C. criminal case against Comey alleging he helped leak classified information",
    "ringkas": "A federal judge dismissed a Trump administration case against former FBI Director James Comey, whom officials had accused of transmitting national defense information more than 10 years ago. NBC News' Gary Grumbach reports.",
    "link": "https://www.nbcnews.com/video/judge-dismisses-d-c-criminal-case-against-comey-alleging-he-helped-leak-classified-information-275255365682",
    "terbit_utc": "2026-12-14T22:27:33Z",
    "feed": [
-    "Politics"
+    "Google News",
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
    "kategori": [
@@ -74,6 +218,7 @@
    "link": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607",
    "terbit_utc": "2026-12-14T22:07:39Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -200,6 +345,21 @@
    "seksi": "politics/justice-department"
   },
   {
+   "judul": "Pro-Hezbollah protesters block roads near Lebanon’s central bank as rallies spread",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ00wckZoYWxKXzZWWlg3eGhJcnhxX0hITjMyY3BuaGZlc0FfYk9zenJiZGFyeFY5RFdBOTBia3lpT3Z6Z1BqYVRoeWJpWW1BNTN6cUhtMVltMkNGS2ZmeUVYODlBRzdSZWJrdGRGZlZDeFIxZEpVeTZseGswQnBLem5WYkdaakw1UnMxLXlMLUhnVlRSRWdoY3lfTjctVVdGREhYeHlLVzlkSEZFZk5iZWFmTzFRdUVZcGVN?oc=5",
+   "terbit_utc": "2026-12-14T20:38:40Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life",
    "ringkas": "In letters calling for a federal judge to sentence Luigi Mangione to life in prison, the widow and sons of the slain UnitedHealthcare CEO Brian Thompson described him as an affectionate and thoughtful father who would always show up for...",
    "link": "https://www.nbcnews.com/news/us-news/brian-thompson-family-letters-widow-sons-unitedhealthcare-ceo-want-lif-rcna614494",
@@ -279,6 +439,21 @@
    "seksi": "now/video"
   },
   {
+   "judul": "National Security News: Latest News and Investigations on Homeland Security, Military, Foreign Intelligence & More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jTW91QTU0NXlINU5JUDVVNGpZc080OGFiQ0R6Mi1oMXppUG1jZTdhU2xNdG5PM05xSzhEVm1nMTJULTVkS3BjOVgtcl95dmlaazJqMThOYmttbGh4M3lr?oc=5",
+   "terbit_utc": "2026-12-14T16:57:24Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Tears flow in court as judge rules teen will be tried as adult in Jacky Liang killing",
    "ringkas": "Spectators wept in court as prosecutors showed footage of Liang Jie Cai’s fatal beating before a Brooklyn judge decided the oldest suspect will be tried as an adult.",
    "link": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099",
@@ -310,6 +485,21 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "Drone warfare surged in 2026, hitting a quarter of the world’s countries",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1M1Tk4yU3R0ZlpvSkNkYjVEcG1VVG0tLXNFbWJVZzM3VjFubC1ORUFQOUhKaFEteEpTaE9ITWdtVWlOX2hzRFBYQmpsTzhIYTI4cTZkb1FnVUVDdGdBUUN0TUlabC1td0ktVTdDVzV5X1lpZWhybGdjZnk1NnlEaW90cnlDeVFwT1V2RXV4ZGYwTE0wSXBPVV9iMmxyMmptU2lVd2ZRLVl2WWFwM2xWWG53?oc=5",
+   "terbit_utc": "2026-12-14T16:03:43Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
@@ -356,21 +546,6 @@
     "Ekonomi"
    ],
    "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "National Security News: Latest News and Investigations on Homeland Security, Military, Foreign Intelligence & More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jTW91QTU0NXlINU5JUDVVNGpZc080OGFiQ0R6Mi1oMXppUG1jZTdhU2xNdG5PM05xSzhEVm1nMTJULTVkS3BjOVgtcl95dmlaazJqMThOYmttbGh4M3lr?oc=5",
-   "terbit_utc": "2026-12-14T13:57:23Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
    "seksi": "google-news"
   },
   {
@@ -804,21 +979,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Rahm Emanuel: Alexandria Ocasio-Cortez will ‘of course’ get his support, if she wins senate primary",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM1hsX2lUYk8yNXFOM0tOSUs1dEtHNDBMck8zTXF5MTczd2ZWWEw5MndiOVhEWFNaN2ZwdUNSaUZBbUtnUlJjb3RNem43bmMwTlVqRFo0T0dZeVRGUnYzWUFtSzREWndGNHluT3JZZFFmVkVlemloRG1RN0U4aDJMbnhDZVFUSWpudmpuUGY3NXpNSXhYQlZaSnZMODBQT3d0bklpdm83NkVDZUZsRWZIS193cDlEQnFuNVB3eVAtVlZrb1c3NGVmX2FHSERnT0pVUlVseFVteHR3RW5BNzM5WWktUldqRTh2?oc=5",
-   "terbit_utc": "2026-12-13T17:34:46Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T08:49:32Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Trump suggests U.S. could intervene in Cuba before end of his term",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSGtYUTJpSXktMS10SGVTbXZfSVZsYlRDdHZqYjRiQVBseUFGRkw1WjlnQVA0WDZkSXFRNlN2Q2M1VHFQM29ETXpEUHZIaWJRUXR4ZXZadkRKcVB2dkxJYi1VUlJKb2U5Ni05ZTlJa2dXeVQzR05lX1hBc1hrTU9tYkVMQ2huVFFOWFpXWklZREFCR3lKRHY1aC1pMDJDN1l1a0h3OEpEcWs4N2R6WHJGeVgyeXFVZHVmTDNvMA?oc=5",
@@ -910,6 +1070,21 @@
     "Perang"
    ],
    "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Rahm Emanuel: Alexandria Ocasio-Cortez will ‘of course’ get his support, if she wins senate primary",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM1hsX2lUYk8yNXFOM0tOSUs1dEtHNDBMck8zTXF5MTczd2ZWWEw5MndiOVhEWFNaN2ZwdUNSaUZBbUtnUlJjb3RNem43bmMwTlVqRFo0T0dZeVRGUnYzWUFtSzREWndGNHluT3JZZFFmVkVlemloRG1RN0U4aDJMbnhDZVFUSWpudmpuUGY3NXpNSXhYQlZaSnZMODBQT3d0bklpdm83NkVDZUZsRWZIS193cDlEQnFuNVB3eVAtVlZrb1c3NGVmX2FHSERnT0pVUlVseFVteHR3RW5BNzM5WWktUldqRTh2?oc=5",
+   "terbit_utc": "2026-12-13T14:42:41Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T08:49:32Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
    "seksi": "google-news"
   },
   {
@@ -3511,6 +3686,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Where Americans found consensus in midterm elections",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzI2VkltVXBqWXZDQ1FvcFJOVVJYaFA4MzJkUTZ4bFVVZE1IeXN0QWZOcTI5alJkaDl2WWlxaUFHVVRSRjZjbjBMTTN3YVJ1c1hMTkRvU3pFVF9Xc0tvdFZ1YW82blZ0QUw5dE11S0FOejlOYk4yc2p5MXFhN3ZldXEwejZYRU9VMk5GbHhlVlJmZm9NdFBaekJXaWFDZGlqSmxkYg?oc=5",
+   "terbit_utc": "2026-12-08T00:36:02Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGNIcjlQWmJrU0lhb0h2QU8wZmVrUlVwcTRndGk0UnlhZ20zUG1EOFN3SEcxdGtoT2x0bjZ1TTdxZ0RGbHpZWGczQ202OXBSNXN2YjFYUllaNW9jSWtFS0NXNldhX0tDTzJPdnA4bFFJVDlwdnk5c1dVS1B3cTQ2WnFmdmpnc0dVNFNfMXNrTWpHbk53ZmI2TGN0bXFMbHpNeV9SLXp6VnM?oc=5",
@@ -3898,21 +4088,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Republicans confront depleted battleground benches after midterm wipeout",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa1ZNekktWEtJcWwtY0laaUZJYTdUQXg3bnN2OG01YXBlWjYxLTA5RW1xUndsb3p2UDRnYlo3bGppREh4WjMyLUlSMEFhRzUxZnFSNXNrNnU5MGVfRWoyamlCbmtLQnkxWHVYeWFMcDkxMG1FeGZrbXYxOHROczNJVEF4bEMwS2tDMjNIMGRBWng5MDhTMDBvYlpTR1c0RjI1dmZ0dDRwd1gyM09DeHNYYTNhUWZOdExfVUxNdA?oc=5",
-   "terbit_utc": "2026-12-06T12:00:40Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T12:00:40Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
    "ringkas": "Israel was on tenterhooks Sunday to see if a former general had secured enough support to finally oust Prime Minister Benjamin Netanyahu by an evening deadline.",
    "link": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
@@ -3926,6 +4101,21 @@
    ],
    "jenis": "artikel",
    "seksi": "world/israel"
+  },
+  {
+   "judul": "Republicans confront depleted battleground benches after midterm wipeout",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa1ZNekktWEtJcWwtY0laaUZJYTdUQXg3bnN2OG01YXBlWjYxLTA5RW1xUndsb3p2UDRnYlo3bGppREh4WjMyLUlSMEFhRzUxZnFSNXNrNnU5MGVfRWoyamlCbmtLQnkxWHVYeWFMcDkxMG1FeGZrbXYxOHROczNJVEF4bEMwS2tDMjNIMGRBWng5MDhTMDBvYlpTR1c0RjI1dmZ0dDRwd1gyM09DeHNYYTNhUWZOdExfVUxNdA?oc=5",
+   "terbit_utc": "2026-12-06T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-06T12:00:40Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
