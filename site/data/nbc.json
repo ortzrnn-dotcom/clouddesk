@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-15T14:00:17Z",
+ "dibuat_utc": "2026-12-15T16:53:36Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 286,
- "jumlah_24j": 47,
+ "jumlah": 291,
+ "jumlah_24j": 46,
  "kategori": [
   {
    "nama": "Perang",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 48
+   "n": 49
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,56 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 69
+   "n": 70
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 58
+   "n": 59
   },
   {
    "nama": "Partai & Kongres",
-   "n": 77
+   "n": 78
   },
   {
    "nama": "Lainnya",
-   "n": 56
+   "n": 58
   }
  ],
  "artikel": [
+  {
+   "judul": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’",
+   "ringkas": "The Justice Department is arguing in court papers that President Donald Trump’s planned triumphal arch is an absolute national security necessity, and if it’s not built, the public will face “dramatic risks of harm and death.”",
+   "link": "https://www.nbcnews.com/politics/justice-department/doj-argues-trumps-arch-isnt-built-public-risk-harm-death-rcna614713",
+   "terbit_utc": "2026-12-15T16:35:50Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/justice-department"
+  },
+  {
+   "judul": "Gov. Kathy Hochul boosts subway security amid concerns of NYC violence",
+   "ringkas": "New York state will invest $350 million to beef up city subway security, officials said Tuesday, amid growing safety fears following the brutal death of Brooklyn cook Jacky Liang who was attacked while riding the train home.",
+   "link": "https://www.nbcnews.com/news/us-news/gov-kathy-hochul-boosts-subway-security-concerns-nyc-violence-rcna614709",
+   "terbit_utc": "2026-12-15T15:50:08Z",
+   "feed": [
+    "Politics",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "House Democrats release ‘road map’ of how they’ll continue the Epstein investigation",
    "ringkas": "House Oversight Democrats released a roadmap of how they will continue the Jeffrey Epstein investigation when they take control of Congress.",
@@ -69,20 +103,21 @@
    "seksi": "politics/congress"
   },
   {
-   "judul": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO?oc=5",
-   "terbit_utc": "2026-12-15T12:35:23Z",
+   "judul": "House Democrats release a road map of how they’ll continue the Epstein investigation",
+   "ringkas": "House Oversight Democrats released a roadmap of how they will continue the Jeffrey Epstein investigation when they take control of Congress.",
+   "link": "https://www.nbcnews.com/politics/congress/house-democrats-roadmap-investigate-jeffrey-epstein-congress-rcna614635",
+   "terbit_utc": "2026-12-15T13:00:40Z",
    "feed": [
-    "Google News"
+    "Google News",
+    "Politics",
+    "Top stories"
    ],
-   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
+   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
    "kategori": [
-    "Perang",
-    "Presiden AS"
+    "Partai & Kongres"
    ],
    "jenis": "artikel",
-   "seksi": "google-news"
+   "seksi": "politics/congress"
   },
   {
    "judul": "Ukraine and Russia to execute largest prisoner swap of the war in U.S.-brokered deal",
@@ -151,6 +186,24 @@
    "seksi": "politics/donald-trump"
   },
   {
+   "judul": "U.S. officials share drinks with Putin’s top diplomat as Trump chides world leaders",
+   "ringkas": "After an opening day that highlighted global divisions, President Donald Trump welcomed world leaders at the G20 summit for a group dinner — and declared he neither liked nor respected some of them.",
+   "link": "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
+   "terbit_utc": "2026-12-15T11:38:35Z",
+   "feed": [
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/donald-trump"
+  },
+  {
    "judul": "Russian court jails U.S. citizen for 7.5 years in drug smuggling case",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1hsamM0OEdJU0pZbHdBdTN3bmxHSGhTMWxmRm1UUGplWURvbml4TlQxb04ydnZaRU54b2wyNC1fNDQ0NHFMTFBWcEZHTWlzSUJ5RVZVT2g4ZExYREMwN1lER2pHQ1NTRzA1bkpBRVpZXzd4M1NvRkxWTllQYVItRnZSNXNHQVp2WWFTUFBhSXJ0M2NPWTVHeHdMVzBZU1lweU1xWGtveVRFZw?oc=5",
@@ -212,6 +265,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "China’s economy limps towards year-end as trade risks mount",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnRxUHJBMmhxWFNSc3Y0UEswWW9LSUJpSy10QnQzUE5ubEFldmFYeUVDc0tZelZiVU45N3J6OUdEM1UtZVpCWTF5WG5lWDlKNTFGdFBQV3IxV1RzejU3bzU5bmNVbUxzQzdXTmNKbkFWMm96VVhJMnVRZ0dMSjZ5b2VCRlM2UUdZUnRuUnlNM1VfRVYzSzg3b2pB?oc=5",
+   "terbit_utc": "2026-12-15T09:58:11Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Venezuela releases prisoners after issuing pardons for more than 1,000 people",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1RPYkREWTQtbzA3Mlp1eWxXSFc0Sjh0S044NUdjWlBwUXRmc1VrVmpMdkFfNk8yNXdZZlV0RUpFZzNrNF9zUzhMam9GLXFlemVRNVh6MWdnYlZwN3hXQTB3SGNMdEY2dTZlb2daYm1pbnVlbjNlRG94Y2pQc0VVbDkycHQ2MElQVll6c281ZzN2eWVHM0E4b3RzQ0MwbVpqdDdHWGV5Ti05ZVU?oc=5",
@@ -238,6 +306,23 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-15T10:58:37Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Three passengers injured after planes collide on JFK airport tarmac",
+   "ringkas": "Two planes collided on a runway at New ‌York City’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
+   "link": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
+   "terbit_utc": "2026-12-15T09:05:43Z",
+   "feed": [
+    "Business",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
    "kategori": [
     "Lainnya"
    ],
