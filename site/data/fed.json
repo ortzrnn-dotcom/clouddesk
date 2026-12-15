@@ -1,10 +1,10 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-15T14:21:35Z",
+ "dibuat_utc": "2026-12-15T16:02:58Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 74,
- "jumlah_24j": 2,
+ "jumlah": 75,
+ "jumlah_24j": 3,
  "kategori": [
   {
    "nama": "Kebijakan moneter",
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Riset (FEDS Notes)",
-   "n": 15
+   "n": 16
   }
  ],
  "topik": [
@@ -70,6 +70,16 @@
   }
  ],
  "item": [
+  {
+   "judul": "FEDS Note: The evolution of short-term wholesale funding used by U.S. GSIBs",
+   "link": "https://www.federalreserve.gov/econres/notes/feds-notes/the-evolution-of-short-term-wholesale-funding-use-by-u-s-gsibs-20261215.html",
+   "terbit_utc": "2026-12-15T15:35:00Z",
+   "ringkas": "Akos Horvath and Jay Im We investigate the evolution of the short-term wholesale funding (STWF) of U.S. Global Systemically Important Banks (GSIBs) over the past decade. GSIBs rely on various STWF sources, including secured funding transactions, such as repurchase agreements…",
+   "kategori": "Riset (FEDS Notes)",
+   "feed": "feds_notes",
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-15T16:02:58Z"
+  },
   {
    "judul": "Bowman, Introductory Remarks",
    "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
