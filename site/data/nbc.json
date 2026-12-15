@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-15T10:58:37Z",
+ "dibuat_utc": "2026-12-15T14:00:17Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 276,
- "jumlah_24j": 45,
+ "jumlah": 286,
+ "jumlah_24j": 47,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 59
+   "n": 63
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 47
+   "n": 48
   },
   {
    "nama": "Suku bunga",
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 63
+   "n": 69
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -44,7 +44,7 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 74
+   "n": 77
   },
   {
    "nama": "Lainnya",
@@ -53,10 +53,123 @@
  ],
  "artikel": [
   {
+   "judul": "House Democrats release ‘road map’ of how they’ll continue the Epstein investigation",
+   "ringkas": "House Oversight Democrats released a roadmap of how they will continue the Jeffrey Epstein investigation when they take control of Congress.",
+   "link": "https://www.nbcnews.com/politics/congress/house-democrats-roadmap-investigate-jeffrey-epstein-congress-rcna614635",
+   "terbit_utc": "2026-12-15T13:00:40Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO?oc=5",
+   "terbit_utc": "2026-12-15T12:35:23Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Ukraine and Russia to execute largest prisoner swap of the war in U.S.-brokered deal",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGxwZWRqODluV1ZrbktUckVNNXJlM2FBSjlDWGVyVXFrOUVSczlkTDdzVnRqZVN3dE0zU1BjSEZIRmtBWlpPa3o2ODMwV0trem9qWGh3NXJ6akZlUmRwNW9UU0U3LXpRUEhHYzNIS1FDbF95Wk9JWVB3TjdPcnpWSVIyOWN0U2tsWms3Y0xCYWFqZnoxLWxqRUF6aGh4Rl96WTVDTzN1TWt6M005MVhfUGh3TQ?oc=5",
+   "terbit_utc": "2026-12-15T12:32:21Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Putin’s Controversial Return to G20 Summit Fuels Tensions",
+   "ringkas": "President Donald Trump will meet with Western political and tech leaders Tuesday for the final day of the G20 Summit after facing criticism from allies for inviting Russian President Vladimir Putin to speak via video call Monday amid...",
+   "link": "https://www.today.com/video/russia-s-putin-makes-speech-via-videoconference-at-g20-275292229518",
+   "terbit_utc": "2026-12-15T12:29:07Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump chides world leaders at G20 dinner and 2 planes collide at JFK: Morning Rundown",
+   "ringkas": "Congressional Republicans race to tackle the farm bill and other priorities before Democrats take over.",
+   "link": "https://www.nbcnews.com/news/us-news/republican-congress-priorities-james-comey-case-dropped-morning-rundow-rcna614668",
+   "terbit_utc": "2026-12-15T12:12:24Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "I don’t like or respect some of you, Trump tells world leaders at G20",
+   "ringkas": "After an opening day that highlighted global divisions, President Donald Trump welcomed world leaders at the G20 summit for a group dinner — and declared he neither liked nor respected some of them.",
+   "link": "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
+   "terbit_utc": "2026-12-15T11:38:35Z",
+   "feed": [
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/donald-trump"
+  },
+  {
+   "judul": "Russian court jails U.S. citizen for 7.5 years in drug smuggling case",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1hsamM0OEdJU0pZbHdBdTN3bmxHSGhTMWxmRm1UUGplWURvbml4TlQxb04ydnZaRU54b2wyNC1fNDQ0NHFMTFBWcEZHTWlzSUJ5RVZVT2g4ZExYREMwN1lER2pHQ1NTRzA1bkpBRVpZXzd4M1NvRkxWTllQYVItRnZSNXNHQVp2WWFTUFBhSXJ0M2NPWTVHeHdMVzBZU1lweU1xWGtveVRFZw?oc=5",
+   "terbit_utc": "2026-12-15T11:05:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-15T09:17:12Z",
+   "terbit_utc": "2026-12-15T10:47:12Z",
    "feed": [
     "Google News"
    ],
@@ -68,8 +181,54 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Two planes collide on JFK airport tarmac; minor injuries reported",
-   "ringkas": "Two planes collided on a runway at New ‌York’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
+   "judul": "India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZldJakdlZFRyOWpRMWotUG5hbFVWV2ktNmtyZWxHYnRnak9LeXJwTXk1akVnR1Bnc3BnYUIxS2dhQnVHZW96a3B1SmdXQjFMQ3RCZlpWLXp4alNjUFpFWHJUTG5VOEc1Tmluck1pNXlOYUQ2OEJzTm9HSnVISnN3cjlNVTRGaWpQRFlPVHhBMmkycVNRVEpWSzJGWHhsMGRVLXVRNVVETWpfY001YUxmZ2VyTzRtaGk0?oc=5",
+   "terbit_utc": "2026-12-15T10:18:20Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Democrats with newfound power vow to speed up ballot counting in key battleground states",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNEVGZjE1dGJwTXBjQXBBSUZVamxqM1c4VW5QelhjcVhuU2hpVEdLYWVwR1dQN01hSUxqVEZqU2FsNzNRZXlRb2dDX2ZIY29sSnRSbkZQbVlzczRkX00zVUxld3p2SlRWY0x5NkthdHJucWlzVlZGaVQ0Y1prbG1ZOGFJMEYyeE1kRUpUZWpYZGhSSXp1YmdWd25mVmdRa21aN0pPRy0zVHFEVW5xd3JUakhPYw?oc=5",
+   "terbit_utc": "2026-12-15T10:00:41Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Venezuela releases prisoners after issuing pardons for more than 1,000 people",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1RPYkREWTQtbzA3Mlp1eWxXSFc0Sjh0S044NUdjWlBwUXRmc1VrVmpMdkFfNk8yNXdZZlV0RUpFZzNrNF9zUzhMam9GLXFlemVRNVh6MWdnYlZwN3hXQTB3SGNMdEY2dTZlb2daYm1pbnVlbjNlRG94Y2pQc0VVbDkycHQ2MElQVll6c281ZzN2eWVHM0E4b3RzQ0MwbVpqdDdHWGV5Ti05ZVU?oc=5",
+   "terbit_utc": "2026-12-15T09:24:16Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Two planes collide on JFK airport tarmac, minor injuries reported",
+   "ringkas": "Two planes collided on a runway at New ‌York City’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
    "link": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
    "terbit_utc": "2026-12-15T09:05:43Z",
    "feed": [
@@ -186,6 +345,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/parents-speak-out-on-hero-security-guard-in-milwaukee-mosque-shooting-275263045624",
    "terbit_utc": "2026-12-15T00:04:27Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -1652,7 +1812,7 @@
    "judul": "Trump’s immigration policies are leading to population decline and leaving jobs unfilled, industry leaders say",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjNQZ0hneS1DejRJMmFLdjlHb1M0ZWdlemZyaTlIdWFQTVY1TTRJc2E1NnJxa0Q3RGNpQmtuLVJuZ204am84SjNfeEU5SUZKSWtxRG9BVEJIeGVraUN6UGtWazlLU3VaRzktalM3TDdSQWNLQWpzV0N4U0JfQWNReTlLQ0htR0ZDMl82LU1FOGdaRmhGdVJMV0RYczdmRm9Sc3lBVXdfVFlCdzdQSFcwSzF2b0lvRVV1QXc?oc=5",
-   "terbit_utc": "2026-12-12T11:00:00Z",
+   "terbit_utc": "2026-12-12T11:00:40Z",
    "feed": [
     "Google News"
    ],
