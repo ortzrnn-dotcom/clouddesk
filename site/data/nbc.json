@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-15T22:35:50Z",
+ "dibuat_utc": "2026-12-16T01:28:25Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 309,
- "jumlah_24j": 44,
+ "jumlah": 325,
+ "jumlah_24j": 52,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 65
+   "n": 67
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 51
+   "n": 54
   },
   {
    "nama": "Suku bunga",
@@ -36,28 +36,271 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 75
+   "n": 80
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 64
+   "n": 68
   },
   {
    "nama": "Partai & Kongres",
-   "n": 84
+   "n": 85
   },
   {
    "nama": "Lainnya",
-   "n": 60
+   "n": 65
   }
  ],
  "artikel": [
+  {
+   "judul": "Dash cam shows San Francisco woman threaten off-duty CPB officer before shooting",
+   "ringkas": "Dash cam video released by San Francisco police shows school teacher Olivia Kim Quinn driving erratically and threatening to kill an off-duty federal officer before he fatally shoots her. NBC News’ Andres Gutierrez reports.",
+   "link": "https://www.nbcnews.com/video/dash-cam-shows-san-francisco-woman-threaten-off-duty-cpb-officer-before-shooting-275345989656",
+   "terbit_utc": "2026-12-16T01:08:56Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "IUD placement can be painful. There isn’t an easy answer.",
+   "ringkas": "IUD placement,” she said.",
+   "link": "https://www.nbcnews.com/health/womens-health/iud-placement-can-painful-isnt-easy-answer-rcna614792",
+   "terbit_utc": "2026-12-16T01:00:00Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/womens-health"
+  },
+  {
+   "judul": "Australia’s largest grocery store faces some empty shelves after cyberattack",
+   "ringkas": "Australia’s largest supermarket chain Woolworths was hacked earlier this month, leaking the personal information of roughly 14 million customers. Australia’s government is calling on companies to strengthen cybersecurity as hacks...",
+   "link": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
+   "terbit_utc": "2026-12-16T00:41:55Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Dangerous winter weather across the country",
+   "ringkas": "A powerful storm system is impacting much of the country. We’re already seeing a deadly pile-up in the Midwest and flooding rains in the South. NBC News’ Jesse Kirsch reports from the storm zone.",
+   "link": "https://www.nbcnews.com/nightly-news/video/dangerous-winter-weather-across-the-country-275338309945",
+   "terbit_utc": "2026-12-16T00:14:11Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Trump’s high-stakes meeting with Xi",
+   "ringkas": "President Trump is having a high-stakes dinner with China’s President Xi at the G20 summit in Florida. NBC News’ Garrett Haake reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/trump-s-high-stakes-meeting-with-xi-275338309905",
+   "terbit_utc": "2026-12-16T00:12:20Z",
+   "feed": [
+    "Politics",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Planes collide on JFK tarmac",
+   "ringkas": "Three people were injured when two jets collided on the tarmac at New York’s JFK airport. NBC News’ Erin McLaughlin reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/planes-collide-on-jfk-tarmac-275337797817",
+   "terbit_utc": "2026-12-16T00:01:26Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "NBC News exclusive: U.S. military plans to send troops to Guantanamo Bay in Cuba",
+   "ringkas": "The Pentagon is planning to move potentially hundreds of troops to the military base at Guantanamo Bay to conduct training exercises, as President Trump ratchets up pressure on Cuban leaders to give up power and weighs potential action...",
+   "link": "https://www.nbcnews.com/video/u-s-military-plans-to-send-troops-to-guantanamo-bay-in-cuba-275338309714",
+   "terbit_utc": "2026-12-16T00:00:30Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
+   "ringkas": "In Minnesota, prosecutors charged federal agent Jesus Ochoa with second-degree murder in the shooting death of ICU nurse Alex Pretti. Pretti had approached agents during an immigration enforcement operation in Minneapolis in January....",
+   "link": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
+   "terbit_utc": "2026-12-15T23:45:58Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Supreme Court rejects challenge to Washington state’s transgender-inclusive sports policy",
+   "ringkas": "The Supreme Court declined to weigh for now whether states can allow transgender girls to participate in girls’ sports in a case involving a high school wrestler in Washington state.",
+   "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-transgender-girls-sports-rcna603263",
+   "terbit_utc": "2026-12-15T23:35:52Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/supreme-court"
+  },
+  {
+   "judul": "Amazon continues to invest in sustainable packaging",
+   "ringkas": "This holiday season, Amazon shoppers may be noticing more paper pouches and less plastic from the consumer giant. NBC News' Vicky Nguyen got an exclusive look inside Amazon's innovation lab.",
+   "link": "https://www.nbcnews.com/now/video/amazon-continues-to-invest-in-sustainable-packaging-275336261897",
+   "terbit_utc": "2026-12-15T23:35:38Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Chipotle to remove nonstick grill covers after consumer backlash on social media",
+   "ringkas": "Chipotle Mexican Grill is removing a Teflon grill top coating after consumers on social media raised concerns about the material’s safety.",
+   "link": "https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761",
+   "terbit_utc": "2026-12-15T23:24:44Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/consumer"
+  },
+  {
+   "judul": "San Francisco teacher threatened to kill federal officer in fatal road rage confrontation",
+   "ringkas": "Dashcam video released Tuesday by San Francisco police shows school teacher Olivia Kim Quinn driving erratically and threatening to kill an off-duty federal officer before he fatally shoots her. The shooter is a Customs and Border...",
+   "link": "https://www.nbcnews.com/news/us-news/san-francisco-teacher-threatened-kill-federal-officer-fatal-road-rage-rcna614773",
+   "terbit_utc": "2026-12-15T23:15:14Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump says his relationship with Putin is a 'positive' for geopolitics",
+   "ringkas": "President Trump says his relationship with Russia's President Vladimir Putin is a \"positive\" for geopolitics, and that there could be \"a WWIII\" if it wasn't for him. Trump says Putin has the capacity to do \"really terrible\" things to...",
+   "link": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
+   "terbit_utc": "2026-12-15T22:47:44Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Why 2028 Democrats are grappling with how to approach Trump: From the Politics Desk",
+   "ringkas": "In today’s edition, Natasha Korecki explores an early dividing line in the nascent Democratic presidential primary.",
+   "link": "https://www.nbcnews.com/politics/politics-news/2028-democrats-are-grappling-approach-trump-politics-desk-rcna614808",
+   "terbit_utc": "2026-12-15T22:35:11Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
+   "ringkas": "WASHINGTON — A federal grand jury in the nation’s capital refused to indict James Comey on Friday over what the Trump administration claimed was an illegal leak to the press when Comey was FBI director in 2016, an official revealed in...",
+   "link": "https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804",
+   "terbit_utc": "2026-12-15T22:32:32Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/justice-department"
+  },
   {
    "judul": "GOP leaders pull foreign spy program bill as conservatives demand warrant provision",
    "ringkas": "House Republican leaders on Tuesday yanked a bill off the floor that would have reauthorized a critical foreign surveillance program, potentially punting the issue to January when Democrats take control of Congress.",
    "link": "https://www.nbcnews.com/politics/congress/gop-leaders-pull-foreign-spy-program-bill-conservatives-demand-warrant-rcna614795",
    "terbit_utc": "2026-12-15T22:23:57Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -128,6 +371,7 @@
    "terbit_utc": "2026-12-15T20:21:02Z",
    "feed": [
     "Google News",
+    "Top stories",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
@@ -170,7 +414,7 @@
   },
   {
    "judul": "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
-   "ringkas": "A federal immigration agent was charged with murder in the fatal shooting of Alex Pretti in Minneapolis earlier this year.",
+   "ringkas": "A federal immigration agent has beeen charged with murder in the fatal shooting of Alex Pretti in Minneapolis earlier this year.",
    "link": "https://www.nbcnews.com/news/us-news/minnesota-prosecutors-charge-immigration-agent-alex-pretti-shooting-rcna614781",
    "terbit_utc": "2026-12-15T20:00:04Z",
    "feed": [
@@ -271,7 +515,8 @@
    "feed": [
     "Google News",
     "Politics",
-    "Top stories"
+    "Top stories",
+    "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
    "kategori": [
@@ -1299,6 +1544,21 @@
    "pertama_dilihat_utc": "2026-12-14T19:43:58Z",
    "kategori": [
     "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "OpenAI chief economist shares how user behavior is evolving: Full interview",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPejRTUWF1OHdMVlNNMUVxRnAyck5ieGg3VC1CWVBfd3JHRlNjTnZENjQ0dDlVcjBNeF92NGx5NlRFeTdXQ2VobUxWbVl2czM1VGFBMVVsa01QZ1p4Y1BCcl85bHF6THhsMmcyXzRvaTlINXpzel9KU3lHVTNwS0EzZWdLTFVmb29uVEVITEZib3k4LTR2cEg2Y05sUGUza3ZPMHRfY3Zmd3BmX1UtSTlKNnFySS1pdExr?oc=5",
+   "terbit_utc": "2026-12-14T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
