@@ -1,22 +1,22 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-16T00:03:33Z",
+ "dibuat_utc": "2026-12-16T11:40:10Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 147,
- "jumlah_7h": 82,
+ "jumlah": 156,
+ "jumlah_7h": 75,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 63
+   "n": 67
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 10
+   "n": 11
   },
   {
    "nama": "AI & teknologi",
-   "n": 26
+   "n": 27
   },
   {
    "nama": "Iklim & energi",
@@ -28,14 +28,25 @@
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 31
+   "n": 33
   },
   {
    "nama": "Lainnya",
-   "n": 36
+   "n": 39
   }
  ],
  "artikel": [
+  {
+   "judul": "The New Corporate Diplomacy: How Companies Can Shape the Geopolitics of Trade and Investment",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEw0c1A5ajlBZm1zQnFJTF9SS1pjOW9Sb1RFTjI4SmlYRkMzQWxld0RkRGFobW5DWkFBVmcyejhKRUlVdk1ma0p0cDlaMHcwRUhVNXdPaThxV3VZWjJ1Qy1CUFlJS1I5ZVpHNElCU0k5aUU3MTRVNkdlZlM2X2tmNzM3Q19KYmUwc3BTbDUyRTNiVEMwblI3X1dCTGxyNGpRT1B0U3lHb1hBMFVkZEZEUm41YVc0WXd2ZjBfSHBUQi1ZRm8?oc=5",
+   "terbit_utc": "2026-12-16T09:02:30Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T11:40:10Z"
+  },
   {
    "judul": "Why grid infrastructure is the key to renewable energy in emerging markets",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN2hGUkRWV29oeVBGYXp6M1BaRUI1ZXVvTFotZTdLNzNJMWtQaWUyVEtzVmU0UkZqZU9xajl3UkFXVDFVTldBb09rTkdVdlcwWU1HTkI1TS0wVGZVWlpxMkhua1o0Z2ZPSldvSGZGMnRxcGsxdUN0T0ZJNXJvcTlvYXR2TlYxYktmcHRCcWpfRVFCTHl1YVV5MUVNRnhWSThsV2loTzM3dExiOHM?oc=5",
@@ -89,6 +100,16 @@
    "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
+   "judul": "Future-Proofing Global Value Chains: Country Preparedness and Beyond - Organizations",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV05WZzlhMWNUeUwzeHRWYW04WXE4OTZmeUJQck90VkJZaWdiTFhYMmJZNzA0amdDWjdId2trSTBPajIwaHdXMzRHUTZlVDhqYko1Q2Q2OTU1S3JybDJhVkxBd0V4Z1ZCbVdjel9NTkNUbXY5R2U1ZE9oQ20yd3QtQk5tazU4RWxP?oc=5",
+   "terbit_utc": "2026-12-15T12:55:28Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T11:40:10Z"
+  },
+  {
    "judul": "Infrastructure Investment: Why Operators Matter Most",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFpROUVzSTI4WnNZRWdvNFQ3b1dfSEdoRkRKSndXek42bjJVSV9VNUc0aVZVYzRBcko5bFJXcHdNRkFFN2JvOXpKNzBDa2JUblhfc2s4YnQxQmpPeFBnZkdUcUNiTmo3alcyOWJmS2FJNlhqTnJ5aC1zcVZuZnhJQThud3dfcmpqZVNNcFJxWkFUR0tkVUJrM21qclJmcnhBLWsyLUxfYzZfNWt6ZUV5VXN6aVZUd0pPZngxNmdQb2htWFlTRzhzb3VuY21BbUtMQXhBOQ?oc=5",
    "terbit_utc": "2026-12-15T12:31:16Z",
@@ -97,6 +118,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
+  },
+  {
+   "judul": "Baby seals, vaccine refuseniks and the trouble with empathy",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWdfMldnc2NYYmFvVEZsRHU4WWUyMU1QZEdHdkNveUgwbS1ZMWhpbFRSQk9Oci1uZHBtSmN1ZXY0OVpKcGhjd0w4Q3RFVE8yMzcwZjZwbnBaVGpmZWdScGhJeTg1Ti1uMTMyb2J3djZYOGVFd0ZpV2xOSTFRbVdnX2dIMW1UWlVLWU1kSWs4XzBwQmRtMUx4MTF2WWRNMFhKNmRDZXN4YWZVdnFyNnp2MQ?oc=5",
+   "terbit_utc": "2026-12-15T12:28:56Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T11:40:10Z"
   },
   {
    "judul": "Resources - Global Plastic Action Partnership - Why Christmas veg needs new genes",
@@ -127,6 +158,26 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-15T12:25:11Z"
+  },
+  {
+   "judul": "How new technology is giving more Africans access to electricity",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQk91ZlVmb1hvSUUtQUJON01qeDN2MGpuMFlXZ1hYZmNzS1lLcFB3UHRTNjh3SEd0Vm1ndzY2RXUwUENfNm0yZHFCQjhNY1FCSHBkc0JRNWNyQzV5cXZ1X1A5NC1WR2JKeDBweG9kbFlyMzRodFd4YXpCZnFkTHZGNWt2Tkd2R1RFeXpmaXdVWG9SNkFyY291eEdkQmlJdlNXOFJhVGZDUkdheU9BTHBWcTJONA?oc=5",
+   "terbit_utc": "2026-12-15T10:21:31Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T11:40:10Z"
+  },
+  {
+   "judul": "Clinton claims nomination, Brussels bargains to solve migrant crisis and | World Economic Forum",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUkw4UUlKNmptaEZvY3JQUU5vcHNYcjZSTGFkdHJuMUxkVGE0MmhvY3B2VGotMmRadVBwaVBLaDBETkdfUWJ5dVNuS2ZJb281a0dXNnNMRU1PQ0tKLUVhbmg1RE03Sk9lWko2XzVnZ0ctZnh2bW1QelhIUmQ3WjhtXzZvNVhMbU0wT2xNM2YyR0RYRWxkczdUalF2ZVVLRnJqaG5ZWWxraXQ4b19zQ1ZJTE0tSkY0cl9ubHpTb1VWZTVHMjVvN0xBeURPN19pb1dNekgxcGhUb3JjQQ?oc=5",
+   "terbit_utc": "2026-12-15T06:49:53Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T11:40:10Z"
   },
   {
    "judul": "The Unit of Governance: Mapping Accountability for Agentic AI",
@@ -169,6 +220,17 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-15T12:25:11Z"
+  },
+  {
+   "judul": "How has the COVID-19 pandemic affected working mothers? | World Economic Forum",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT0dSM3Z1VlRaaUxDSTcyeXhHNHprWHI4WV83UjNVQURoa0xib3NyTE9MVWVRLUxONGt3Sm4xY3pCMFZudkRQZEVSV001Sm5QekxBSm4xWG1fSjFaV1QtRm5UQVE3T1VidkhsMmtzUFhjeDNGRDFxc245YU5WelREZWVCWUlxaDlyd2hCQ3RybExwbGpCZEkzMDQ3WjEyZmFlQXFQOXFNSldUMHlGbkhER1JpOXV1Ykw2ZHc?oc=5",
+   "terbit_utc": "2026-12-14T23:19:15Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T11:40:10Z"
   },
   {
    "judul": "5 climate and nature developments that shaped 2026",
@@ -606,6 +668,16 @@
    "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
+   "judul": "Building Capacity for Poverty and Inequality Research in Asia and the Pacific",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQdXpaV1pSOEFHX19mU3VpOFN2Q01GaXBzVGUwSXAxTEFhVGJJa3l6VDEzQVJzMlhhS3pYRmRtZGxiNi1meEw2N1hrZXVhV3ZiM2duTFYybjRCRFBmWnEyZ3dDeW1HRjFyYWkxZzB3Qkgtb0k1Y242M0ZybW5RcWVWN3BwNnNiRWVUUkp2X2hfalJOR2k5aXI1enBOUHNQSkpXUFZWZXVRSHVDTmpUaC0tLWpkazIyWXcwTkxzR04wdjc2emRFYW9iVGQtLTR3N1BNNHJ4ZU5fNVpyaWFYYVZaMVZfbV9VdXNPV3lmcjEtdVBuRnQ4NjRteTBKb2JpOHNiZHBNTTdPMGZadzFhZmxqODFhU01RWVVMTWlzaWNpckM?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T11:40:10Z"
+  },
+  {
    "judul": "Smart lessons from Japan on AI and an ageing workforce",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREpWc1I2Mjk1c0R5OUNNUHhIRjZOTmdMNjN1dHJ5VDhPcnpMejNxS2hPdnk4VFItRzBNRFNWdGRMTjROQklmbUNUVFZ5eURDcEhqZXkxLTJIb25LSDI2WmNJSEtzbG1LdThfcWVMSUFKaHliRjhCNmszall1Y2lNLW0ybXlLWXUyM0JoMVNSWGxaNTlnWlZHQjBHYVI5OWRNNzJIcExPQ3VDU21IU3NZOA?oc=5",
    "terbit_utc": "2026-12-10T05:37:29Z",
@@ -770,6 +842,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-09T10:34:33Z"
+  },
+  {
+   "judul": "Anti-Corruption Funding: 3 Hidden Sources to Tap Into",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQldNS3hiSVZ2OFJtYjE3WnhLdHFWXzhfRnhnOE1UakhvanFKSDhkc05IUzJwZTVnRnRKbEhRbFBCTWhheGU0NktGdlpoNXNZSTBPT2oyOGE5cElnM091UjdIbE5vYms4b09wZ0drVTVSbUxxcTMxaFNXLWl4OVVoR0VJdWN2T2x4SURKemhXUQ?oc=5",
+   "terbit_utc": "2026-12-09T10:22:51Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T11:40:10Z"
   },
   {
    "judul": "Good Governance: Building Trust & Competitive Integrity",
@@ -1312,6 +1394,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-02T18:00:42Z"
+  },
+  {
+   "judul": "ASEAN Summit: Regional Solidarity and Global Influence",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFV6WFNxWWE4SEhwRGZ1LUR3bVEzSHpCSVlUV2dZb3BxN2dSNWNPc2Y0QkZ4R3d3UDlEMC1QUVMzdG5QNlg1aUEwUGY1YkJadXI5TnZFZ0tLMHNMVTBrMHVwcUNhOHItYTNPeXkxOUNHbkwxZWhqSGRZbkpQUUxvV1dNZjAwVTY0OU5lRmFON1lrcnJSczlrWTY5aFd2RV9lUVE?oc=5",
+   "terbit_utc": "2026-12-02T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T11:40:10Z"
   },
   {
    "judul": "Neurotechnology Trust: NeuroTrust Commitments & Index | WEF",
