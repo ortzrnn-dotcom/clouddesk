@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-16T19:13:40Z",
+ "dibuat_utc": "2026-12-16T21:10:36Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 71,
- "jumlah_24j": 8,
+ "jumlah": 72,
+ "jumlah_24j": 6,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Fact sheet",
-   "n": 5
+   "n": 6
   },
   {
    "nama": "Briefing & pernyataan",
@@ -50,7 +50,7 @@
  "topik": [
   {
    "nama": "Tarif & dagang",
-   "n": 6
+   "n": 7
   },
   {
    "nama": "Energi & minyak",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 11
+   "n": 12
   },
   {
    "nama": "Suku bunga & moneter",
@@ -82,6 +82,21 @@
   }
  ],
  "item": [
+  {
+   "judul": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
+   "terbit_utc": "2026-12-16T20:30:00Z",
+   "ringkas": "DELIVERING EXTRAORDINARY DEALS TO STRENGTHEN AMERICAN JOBS AND U.S. LEADERSHIP: President Donald J. Trump concluded G20 Miami, where he completed historic trade deals to increase American exports and remove barriers to market access; secured nearly $700 billion in new…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:10:36Z"
+  },
   {
    "judul": "“Time Has Now Run Out” – DNI Jay Clayton Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool",
    "link": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
