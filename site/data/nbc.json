@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-16T18:59:28Z",
+ "dibuat_utc": "2026-12-16T21:54:15Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 361,
- "jumlah_24j": 64,
+ "jumlah": 374,
+ "jumlah_24j": 67,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 75
+   "n": 76
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 56
+   "n": 57
   },
   {
    "nama": "Suku bunga",
@@ -32,37 +32,268 @@
   },
   {
    "nama": "The Fed",
-   "n": 13
+   "n": 14
   },
   {
    "nama": "Presiden AS",
-   "n": 91
+   "n": 94
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 81
+   "n": 84
   },
   {
    "nama": "Partai & Kongres",
-   "n": 91
+   "n": 95
   },
   {
    "nama": "Lainnya",
-   "n": 73
+   "n": 78
   }
  ],
  "artikel": [
   {
+   "judul": "Resy reports major outage of computer systems due to ‘suspicious activity’",
+   "ringkas": "Reservation app Resy said Wednesday it was experiencing a major outage of its computer systems after detecting “suspicious activity” earlier in the day, leaving restaurants and diners frozen out of the systems during a busy holiday period.",
+   "link": "https://www.nbcnews.com/tech/security/resy-reports-major-outage-computer-systems-due-suspicious-activity-rcna615045",
+   "terbit_utc": "2026-12-16T21:44:02Z",
+   "feed": [
+    "Business",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "tech/security"
+  },
+  {
+   "judul": "Louisiana House District 6 General Election Runoff 2026 Live Results",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzJfQkFvamUzVEZHQnlLSGRoMTRJbGRzRkVjVUdJc3NpV1NDUWRKX3p6RnVldUVPaFZzN2ZBdC1ELVRfOElYc2JWdzQtVTVMcHNqQm5SSHNUQzR2d0N3SmxVY2RPOVltXzlTZ1lQRzdlbXEyM29LVHFqXzI0ZkpIMFM1Nm9MZmp5ZEFtcUxBVU1QUVJWcEdB?oc=5",
+   "terbit_utc": "2026-12-16T21:39:21Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Alaska authorities end probe into Senate race finding no criminal wrongdoing",
+   "ringkas": "Weeks after President Donald Trump and members of his administration accused Democratic candidate Mary Peltola and her allies of unfairly meddling in Alaska’s Senate race, a state investigation into the saga concluded on Wednesday with...",
+   "link": "https://www.nbcnews.com/politics/2026-election/alaska-authorities-end-probe-senate-race-no-crime-evidence-peltola-rcna615013",
+   "terbit_utc": "2026-12-16T21:35:18Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/2026-election"
+  },
+  {
+   "judul": "House Intel Dem: Nvidia’s Jensen Huang is ‘walking, talking national security risk’",
+   "ringkas": "Rep. Raja Krishnamoorthi (D-Ill.), a member of the House Intelligence Committee who questioned Nvidia CEO Jensen Huang, joined Meet the Press NOW to discuss his call for a wider investigation around the AI chip scandal. Krishnamoorthi...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/house-intel-dem-nvidia-s-jensen-huang-is-walking-talking-national-security-risk-275394117717",
+   "terbit_utc": "2026-12-16T21:32:31Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Police cars burglarized in Oklahoma town where 70-year-old woman was pepper-sprayed and tased",
+   "ringkas": "Authorities are investigating a reported burglary of police vehicles in the town of Howe, Oklahoma, following backlash over a 70-year-old woman being tased and pepper-sprayed during a traffic stop.",
+   "link": "https://www.nbcnews.com/news/us-news/police-cars-burglarized-oklahoma-town-70-year-old-woman-tased-rcna615032",
+   "terbit_utc": "2026-12-16T21:12:19Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "How Edible Arrangements is dealing with the cost of tariffs",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR?oc=5",
+   "terbit_utc": "2026-12-16T21:08:25Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "New Epstein files bill set to become law, despite Trump inaction",
+   "ringkas": "The newly passed Epstein Files Transparency Act II is set to become law at midnight on Thursday, even if President Donald Trump declines to sign the legislation.",
+   "link": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+   "terbit_utc": "2026-12-16T20:57:44Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/justice-department"
+  },
+  {
+   "judul": "House ethics panel recommends censure or $600,000 fine for Rep. Henry Cuellar over ‘impermissible gifts’",
+   "ringkas": "An investigative group within the House Ethics Committee recommended that Rep.",
+   "link": "https://www.nbcnews.com/politics/congress/house-ethics-panel-recommends-censure-fine-henry-cuellar-rcna615007",
+   "terbit_utc": "2026-12-16T20:44:27Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Florida carjacker said he was so drunk he thought he was still playing ‘GTA VI,’ police say",
+   "ringkas": "A drunken Florida man was caught by police allegedly attempting to carjack another person’s vehicle and later told authorities that he was doing so in an effort to re-enact “Grand Theft Auto VI.”",
+   "link": "https://www.nbcnews.com/news/us-news/florida-carjacker-said-was-drunk-thought-was-still-playing-gta-vi-poli-rcna615000",
+   "terbit_utc": "2026-12-16T20:18:44Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "How Vance is charting a course to stand on his own without alienating Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjM0NXdqaDdlcnFvbEh2bjlzSmhXN2xZNU16UUdSUWo4U3J6Z0Rqb0lsaXlRNGxfVV83WHJoeWkxQTdmeTQ0YWxtVW9kdVZFUDFDWGpHYlBRcDJyMUwwbEtCYnFiM182RzZOckZnSkhiY3pfN3U1R1NkLWxxem1iamdpaWZqMUtqc0RVSUlzSGd6SzdRX2c?oc=5",
+   "terbit_utc": "2026-12-16T20:04:24Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Fed’s bank regulator says preventing AI cyber attacks is ‘top of our focus’",
+   "ringkas": "Federal Reserve regulator Michelle Bowman said combatting AI-driven cyberattacks is now one of the central bank’s top issues.",
+   "link": "https://www.nbcnews.com/business/economy/fed-bowman-preventing-ai-cyber-attacks-top-focus-rcna614908",
+   "terbit_utc": "2026-12-16T19:45:23Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Ekonomi",
+    "The Fed",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
+   "judul": "Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ family says",
+   "ringkas": "Loved ones of a San Francisco educator who was fatally shot by an off-duty law enforcement officer during a road rage confrontation acknowledged Tuesday that she struggled with her mental health — but insisted that what she needed was...",
+   "link": "https://www.nbcnews.com/news/us-news/victim-road-rage-shooting-struggled-psychological-challenges-rcna614977",
+   "terbit_utc": "2026-12-16T19:20:08Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "New York Attorney General Letitia James opens investigation into Nvidia",
+   "ringkas": "According to a source familiar with the matter, New York Attorney General Letitia James’ office sent a subpoena to Nvidia in November, seeking information about what its board and senior leadership knew about Jensen Huang’s dealings...",
+   "link": "https://www.nbcnews.com/now/video/new-york-attorney-general-letitia-james-opens-investigation-into-nvidia-275384389787",
+   "terbit_utc": "2026-12-16T19:13:50Z",
+   "feed": [
+    "Business",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "‘I started wailing’: Ukrainian mother reunites with son after historic POW swap",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0JTN194VHdjR2xVX3A5N3lWRWwwd2lEU3lzZnJ6OEtJX0xOVnFlQTczR0o0bjI5TFIzU2pZb3FIV2hsT09VaHAyVC1IYmRuMk9sZUNibUlMQVkxTEtOenE5bjU4eVp6OElXZVdlNU5oSHlOcDZKb3RWblVPNGExaG93VjEzLW9HU2xHRTBGZFRlemtPUXdVZHJwUE1WVThJdjRHMENaVlg?oc=5",
+   "terbit_utc": "2026-12-16T19:11:48Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Sen. Jon Ossoff says ‘coward’ Ron DeSantis must answer for ‘human rights abuses’ at Alligator Alcatraz",
-   "ringkas": "Sen. Jon Ossoff, D-Ga., is demanding that Florida Governor Ron DeSantis respond to new findings of “shocking and severe human rights abuses” at Florida’s former “Alligator Alcatraz” immigration detention center.",
+   "ringkas": "WASHINGTON — Sen. Jon Ossoff, D-Ga., is demanding that Florida Gov.",
    "link": "https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
    "terbit_utc": "2026-12-16T18:55:05Z",
    "feed": [
+    "Google News",
+    "Politics",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
    "kategori": [
-    "Pemerintahan & kebijakan",
     "Partai & Kongres"
    ],
    "jenis": "artikel",
@@ -87,7 +318,7 @@
   },
   {
    "judul": "Google backs down on forcing AI search on student devices",
-   "ringkas": "Google must let schools switch to a version of its search engine without AI features under a $1 billion settlement with the Federal Trade Commission, the company said Wednesday.",
+   "ringkas": "Google must let schools switch to a version of its search engine without AI features under a record $1 billion settlement with the Federal Trade Commission.",
    "link": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970",
    "terbit_utc": "2026-12-16T17:42:15Z",
    "feed": [
@@ -202,21 +433,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/asia"
-  },
-  {
-   "judul": "How Edible Arrangements is dealing with the cost of tariffs",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR?oc=5",
-   "terbit_utc": "2026-12-16T14:05:41Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
@@ -669,25 +885,6 @@
    "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
    "kategori": [
     "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’",
-   "ringkas": "The Justice Department is arguing in court papers that President Trump’s planned triumphal arch is an absolute national security necessity, and if it’s not built, the public will face “dramatic risks of harm and death.” NBC News' Gary...",
-   "link": "https://www.nbcnews.com/video/doj-argues-if-trump-s-arch-isn-t-built-the-public-is-at-risk-of-harm-and-death-275340869614",
-   "terbit_utc": "2026-12-16T00:26:28Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
    ],
    "jenis": "video",
    "seksi": "video"
@@ -1153,6 +1350,25 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
+  },
+  {
+   "judul": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’",
+   "ringkas": "The Justice Department is arguing in court papers that President Donald Trump’s planned triumphal arch is an absolute national security necessity, and if it’s not built, the public will face “dramatic risks of harm and death.”",
+   "link": "https://www.nbcnews.com/politics/justice-department/doj-argues-trumps-arch-isnt-built-public-risk-harm-death-rcna614713",
+   "terbit_utc": "2026-12-15T16:35:50Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/justice-department"
   },
   {
    "judul": "Ukraine and Russia swap 1,000 POWs in first day of U.S.-brokered exchange",
@@ -2441,22 +2657,6 @@
    "seksi": "politics/trump-administration"
   },
   {
-   "judul": "Thom Tillis: President Trump ‘made a bad bet early’ with Putin",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1N5ZkFNd0FyV3NpY0QwUC1CejdjMHc5cjJjQnFMaXQ5aTIzc3d1Y2lJTFQyM2dsYXNtc2RDa3h0OUdiSThLUkJvT2l0RzFFaVpjWG5hNXJDOTcyc2JyTktlSXdxTUpGeUpiSXFTTy1ucmZCa211R2pVa1d1ZFVQRkwycldPMU41S01VZlBiNE9qMTZlcWJ3aDZQVTE2SDBYUUY0LWJCZjZaMXlJYkh2dS1TeHBWZXh3?oc=5",
-   "terbit_utc": "2026-12-13T17:34:46Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Thom Tillis says JD Vance can’t ‘recreate that magic’ of ‘what President Trump did’",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTE02RkN2cmFadWpnOXJSNF9YLTVwUWdtcjNPUF9paVk1cXFlb2FlSDJSbjRtNnNqMHBJR1EwanFabVFFeW1nZ0FOZWNiVW16U2JCRWxCWjlrTzZQRTdEbjVHNVpja2Q0QzJrRGNWR1ctOFp6b3VtNWFCOUdFUmVLWjRZSXFwaEhmMjBpQl9OS3BqdThvTzVSWF9pZkNnV2hBT01KV19DeTNuWlFMU2djLVFFclU5c3h5VTlPc2tsMGZvaGR4ZVo0RERkV3VtSWloaFpr?oc=5",
@@ -2562,6 +2762,22 @@
    "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
    "kategori": [
     "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Thom Tillis: President Trump ‘made a bad bet early’ with Putin",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1N5ZkFNd0FyV3NpY0QwUC1CejdjMHc5cjJjQnFMaXQ5aTIzc3d1Y2lJTFQyM2dsYXNtc2RDa3h0OUdiSThLUkJvT2l0RzFFaVpjWG5hNXJDOTcyc2JyTktlSXdxTUpGeUpiSXFTTy1ucmZCa211R2pVa1d1ZFVQRkwycldPMU41S01VZlBiNE9qMTZlcWJ3aDZQVTE2SDBYUUY0LWJCZjZaMXlJYkh2dS1TeHBWZXh3?oc=5",
+   "terbit_utc": "2026-12-13T14:57:38Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -5198,22 +5414,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGNIcjlQWmJrU0lhb0h2QU8wZmVrUlVwcTRndGk0UnlhZ20zUG1EOFN3SEcxdGtoT2x0bjZ1TTdxZ0RGbHpZWGczQ202OXBSNXN2YjFYUllaNW9jSWtFS0NXNldhX0tDTzJPdnA4bFFJVDlwdnk5c1dVS1B3cTQ2WnFmdmpnc0dVNFNfMXNrTWpHbk53ZmI2TGN0bXFMbHpNeV9SLXp6VnM?oc=5",
-   "terbit_utc": "2026-12-07T23:23:57Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T23:23:57Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
    "ringkas": "LONDON — Britain will supply Kyiv with a “significant package” of long-range cruise missiles starting next month, Prime Minister Andy Burnham said Monday as visiting Ukrainian President Volodymyr Zelenskyy called for tougher sanctions...",
    "link": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
@@ -5378,6 +5578,22 @@
    "kategori": [
     "Presiden AS",
     "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGNIcjlQWmJrU0lhb0h2QU8wZmVrUlVwcTRndGk0UnlhZ20zUG1EOFN3SEcxdGtoT2x0bjZ1TTdxZ0RGbHpZWGczQ202OXBSNXN2YjFYUllaNW9jSWtFS0NXNldhX0tDTzJPdnA4bFFJVDlwdnk5c1dVS1B3cTQ2WnFmdmpnc0dVNFNfMXNrTWpHbk53ZmI2TGN0bXFMbHpNeV9SLXp6VnM?oc=5",
+   "terbit_utc": "2026-12-07T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T23:23:57Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
