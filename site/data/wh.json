@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-16T03:10:06Z",
+ "dibuat_utc": "2026-12-16T05:10:41Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 67,
- "jumlah_24j": 7,
+ "jumlah": 68,
+ "jumlah_24j": 8,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Rilis",
-   "n": 17
+   "n": 18
   },
   {
    "nama": "Artikel",
@@ -50,11 +50,11 @@
  "topik": [
   {
    "nama": "Tarif & dagang",
-   "n": 4
+   "n": 5
   },
   {
    "nama": "Energi & minyak",
-   "n": 6
+   "n": 7
   },
   {
    "nama": "Iran & Timur Tengah",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 9
+   "n": 10
   },
   {
    "nama": "Suku bunga & moneter",
@@ -82,6 +82,22 @@
   }
  ],
  "item": [
+  {
+   "judul": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
+   "link": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
+   "terbit_utc": "2026-12-16T03:20:42Z",
+   "ringkas": "President Donald J. Trump hosted the world’s most powerful leaders on American soil for a G20 Summit unlike any before it: no climate extremism or anti-growth agendas, just a relentless focus on jobs, energy, trade, and innovation. In two days, President Trump locked in…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Energi & minyak",
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T05:10:41Z"
+  },
   {
    "judul": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now",
    "link": "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now/",
