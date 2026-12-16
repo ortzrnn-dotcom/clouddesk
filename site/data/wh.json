@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-16T11:19:37Z",
+ "dibuat_utc": "2026-12-16T13:29:53Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 68,
- "jumlah_24j": 8,
+ "jumlah": 69,
+ "jumlah_24j": 9,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -28,7 +28,7 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 13
+   "n": 14
   },
   {
    "nama": "Rilis",
@@ -82,6 +82,18 @@
   }
  ],
  "item": [
+  {
+   "judul": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
+   "terbit_utc": "2026-12-16T12:12:03Z",
+   "ringkas": "The United States Senate passed the Fostering the Future Act, marking a significant legislative achievement after months of determined advocacy by First Lady Melania Trump on behalf of America’s foster youth. “Congress put America’s children above politics, acknowledging our…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-16T13:29:53Z"
+  },
   {
    "judul": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
    "link": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
