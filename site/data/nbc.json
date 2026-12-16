@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-16T07:18:41Z",
+ "dibuat_utc": "2026-12-16T10:06:22Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 335,
- "jumlah_24j": 59,
+ "jumlah": 334,
+ "jumlah_24j": 54,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 70
+   "n": 69
   },
   {
    "nama": "Iran",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 82
+   "n": 81
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 70
+   "n": 71
   },
   {
    "nama": "Partai & Kongres",
-   "n": 85
+   "n": 84
   },
   {
    "nama": "Lainnya",
@@ -58,6 +58,7 @@
    "link": "https://www.nbcnews.com/video/l-a-model-sentenced-to-4-years-for-stealing-from-wealthy-people-using-dating-apps-275351109624",
    "terbit_utc": "2026-12-16T04:32:09Z",
    "feed": [
+    "Top stories",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-16T07:18:41Z",
@@ -368,6 +369,22 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/supreme-court"
+  },
+  {
+   "judul": "Supreme Court rejects challenge to Washington state’s trans-inclusive sports policy",
+   "ringkas": "The Supreme Court declined to weigh for now whether states can allow transgender girls to participate in girls’ sports in a case involving a high school wrestler in Washington state.",
+   "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-transgender-girls-sports-rcna603263",
+   "terbit_utc": "2026-12-15T23:35:52Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T10:06:22Z",
    "kategori": [
     "Pemerintahan & kebijakan"
    ],
@@ -2738,6 +2755,21 @@
    "seksi": "video"
   },
   {
+   "judul": "House passes farm bill that includes two-year delay to SNAP cuts",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzlTVXZJdkpkT1lBZnFJalZRbE1LdVNKOUhwUkZNcGV1OEdDTVJXbFlkY1NteTRWZ1l1eFlaU0F4OFd6QUFiYlRnNFRIQk1vNERnN0VzM1lYY3FTYllfWWdMbS1qT01ybFNzNU1xM3RFSUczWTZHU3RlaWxTUWNqajlYYWhVbzlOMnlUQnBPeXNZa0k4SFZQbEJlc2phaXZrUDFCSDAteVlDRGM?oc=5",
+   "terbit_utc": "2026-12-12T01:16:08Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T01:16:08Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5",
@@ -2980,21 +3012,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/elections"
-  },
-  {
-   "judul": "House passes farm bill that includes two-year delay to SNAP cuts",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzlTVXZJdkpkT1lBZnFJalZRbE1LdVNKOUhwUkZNcGV1OEdDTVJXbFlkY1NteTRWZ1l1eFlaU0F4OFd6QUFiYlRnNFRIQk1vNERnN0VzM1lYY3FTYllfWWdMbS1qT01ybFNzNU1xM3RFSUczWTZHU3RlaWxTUWNqajlYYWhVbzlOMnlUQnBPeXNZa0k4SFZQbEJlc2phaXZrUDFCSDAteVlDRGM?oc=5",
-   "terbit_utc": "2026-12-11T16:45:53Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T01:16:08Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Arkansas man accused of murdering missing wife",
@@ -4542,22 +4559,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "House releases short-term bill to avert a holiday shutdown",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTlDQzlXTm5rSDYxd0N5S0JFVURFRnhHcVdYT1UtZERMeWN5c3hwRF9IaTNfd09zNlYtOC1IMXFyanZ6UFlvNGhtZ3Jsczg2TlZ4QnpxYlRWdWVXdUxOM3I2ampqLWVnUzI5bEFIYXljbkJORHJCUFc5bzVkcmJGYXFZM2M1cDBRenB5cURHMlBqMGE3RGtNZ1hWeEJXN1I4WEFWNjBheENPaC10cW1ISlRnenNkWFdx?oc=5",
-   "terbit_utc": "2026-12-08T18:31:23Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T18:31:23Z",
-   "kategori": [
-    "Ekonomi",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Zohran Mamdani pitches tax hikes on the wealthy to fund childcare and free buses",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbGUwYUpLVVNNdGN3VG9GZkZWV1Q1bzZIYWwxMjJycG1qR2dvUjNlY180Qi1GaTdGZ1dzOHVJSG5FbTlsX0lhZTd1bDRuSy1RenU4R2JBdm5kQVlYbEE4WW9Hc2x3TUJ4YmZjU0xkS1ZQQ19FSHJNc2NCM3hwaVRYSTBCZmVTMHdTaE5hdG1yQldBTlJ4NHRHRHdDZy1VZG1idzBPa1J3alZXdWtNNHFjc1NRbjkyaGF2XzVKN2VLNkNHUQ?oc=5",
@@ -4684,6 +4685,22 @@
    ],
    "jenis": "artikel",
    "seksi": "world/france"
+  },
+  {
+   "judul": "House releases short-term bill to avert a holiday shutdown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTlDQzlXTm5rSDYxd0N5S0JFVURFRnhHcVdYT1UtZERMeWN5c3hwRF9IaTNfd09zNlYtOC1IMXFyanZ6UFlvNGhtZ3Jsczg2TlZ4QnpxYlRWdWVXdUxOM3I2ampqLWVnUzI5bEFIYXljbkJORHJCUFc5bzVkcmJGYXFZM2M1cDBRenB5cURHMlBqMGE3RGtNZ1hWeEJXN1I4WEFWNjBheENPaC10cW1ISlRnenNkWFdx?oc=5",
+   "terbit_utc": "2026-12-08T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-08T18:31:23Z",
+   "kategori": [
+    "Ekonomi",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Trump defends administration plans to finance D.C. projects with TikTok settlement funds",
@@ -5390,38 +5407,9 @@
    ],
    "jenis": "artikel",
    "seksi": "business/corporations"
-  },
-  {
-   "judul": "EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVF9iZ3M0clRQcEN1LTQ1MTBiNDNEdkRIeERSLV9vNDBoWk1zcWtQMy1IQzhDR2RKdFlSeThIa2pSMEtLbXRFQkc1UW1qZGg2M2xwbEFfX09WR2NmT203N0JKX18xNUU4TmxwV3ZKREpNNWgxV1FBQTJfUm1pXzRybTRCZ0R6NDd4cGRMRDdUd2RycW93TXNfQTBPcGMwRFdZMUQwX2I0bFUwcWNJVUN2UFg0STI0YmJOMFE?oc=5",
-   "terbit_utc": "2026-12-02T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Meredith O’Rourke, a top Trump fundraiser, solicited Nvidia’s $25 million White House ballroom donation",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUG96TjNlVEV3cmpKVFJmclU0aDFfMUhYOHFhemZqdC1ORWNVZU1SNDVya2ZWRFNiay1JMERLVXJjdlZfOEFVMElhTVA5cnZrVWN5cW54TV9YUl9Xb0pCcEhXQklhblJOMjZDV0RLVEk4OElhTDVGaTQ0R3RjRVEwMUZzU056ZHFaa2RodDJWb3JSbFhNT2xDQ1Z3MV9jV0NPYmtneGMwOC1BNEQ4VnRpdFFnbC1mdkFmLWc?oc=5",
-   "terbit_utc": "2026-12-02T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T08:49:32Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (perang): HTTP Error 429: Too Many Requests"
+ ]
 }
