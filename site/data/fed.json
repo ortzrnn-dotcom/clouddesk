@@ -1,10 +1,10 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-16T13:29:53Z",
+ "dibuat_utc": "2026-12-16T15:15:13Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 75,
- "jumlah_24j": 1,
+ "jumlah": 76,
+ "jumlah_24j": 2,
  "kategori": [
   {
    "nama": "Kebijakan moneter",
@@ -16,7 +16,7 @@
   },
   {
    "nama": "Pidato",
-   "n": 16
+   "n": 17
   },
   {
    "nama": "Regulasi & pengawasan bank",
@@ -50,11 +50,11 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 19
+   "n": 20
   },
   {
    "nama": "Suku bunga & moneter",
-   "n": 14
+   "n": 15
   },
   {
    "nama": "Pertahanan & keamanan",
@@ -70,6 +70,19 @@
   }
  ],
  "item": [
+  {
+   "judul": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "terbit_utc": "2026-12-16T14:00:00Z",
+   "ringkas": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
+   "kategori": "Pidato",
+   "feed": "speeches",
+   "topik": [
+    "Ekonomi & fiskal",
+    "Suku bunga & moneter"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:15:13Z"
+  },
   {
    "judul": "FEDS Note: The evolution of short-term wholesale funding used by U.S. GSIBs",
    "link": "https://www.federalreserve.gov/econres/notes/feds-notes/the-evolution-of-short-term-wholesale-funding-use-by-u-s-gsibs-20261215.html",
