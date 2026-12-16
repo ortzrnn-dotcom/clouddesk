@@ -1,18 +1,18 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-15T12:25:11Z",
+ "dibuat_utc": "2026-12-16T00:03:33Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 133,
- "jumlah_7h": 72,
+ "jumlah": 147,
+ "jumlah_7h": 82,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 55
+   "n": 63
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 8
+   "n": 10
   },
   {
    "nama": "AI & teknologi",
@@ -20,7 +20,7 @@
   },
   {
    "nama": "Iklim & energi",
-   "n": 23
+   "n": 25
   },
   {
    "nama": "Davos",
@@ -28,14 +28,86 @@
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 29
+   "n": 31
   },
   {
    "nama": "Lainnya",
-   "n": 32
+   "n": 36
   }
  ],
  "artikel": [
+  {
+   "judul": "Why grid infrastructure is the key to renewable energy in emerging markets",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN2hGUkRWV29oeVBGYXp6M1BaRUI1ZXVvTFotZTdLNzNJMWtQaWUyVEtzVmU0UkZqZU9xajl3UkFXVDFVTldBb09rTkdVdlcwWU1HTkI1TS0wVGZVWlpxMkhua1o0Z2ZPSldvSGZGMnRxcGsxdUN0T0ZJNXJvcTlvYXR2TlYxYktmcHRCcWpfRVFCTHl1YVV5MUVNRnhWSThsV2loTzM3dExiOHM?oc=5",
+   "terbit_utc": "2026-12-15T19:21:46Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
+  },
+  {
+   "judul": "Why tackling the wealth gap needs a billion owners",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnphMERPdkdDOWV6R1NlZVlGNG1Wc2EtbXdJT1VESzJfdTV4TlE3MzFUcUxDSTBINnVRZHhJbENJRVJXOUYyWklEVThQSnNWRmsyMWlObDJyNWVFTFQyeXExcHlpZEJmNUdJYTJKQUxGNGlWU2tKemxfQXVHWkJlazBvX1AxUWhBcU92MkRwSVBSSXdDLVZUczVyUWhMWHU2N2haZlpSVVZkY25KNUlZZEJB?oc=5",
+   "terbit_utc": "2026-12-15T17:27:14Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
+  },
+  {
+   "judul": "UN Human Rights Protection: How the United Nations Works",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15U3BuMUcxbDUtdGpPR0V6U1g4ZlNZWGxfMGZveFYtVVFaVlg4WjRkcEQ0LTdxclNNNzRLWG42Vlg0dGtqcnVfQXNWcXdrZTVNelR5ZUJ5R0RYT2tJalA1WloyLVk?oc=5",
+   "terbit_utc": "2026-12-15T15:35:18Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
+  },
+  {
+   "judul": "Industrial resilience amid geopolitical fragmentation",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFYwN05SUENFellTNWsxbWtXVzdVcF9LNzE4TDVTTHc4UmdIRDhkY21yV0NCak1JUVhZX04tQ09tUnhfUXEzYTBSMzZaQnJsR0xPdm5uaTFGZlc5c3o4NWVzTHlxcmEtdTl2TmlKT3B2eU1EQk1sQTZiTTFXMXh6dDFkdlFqWnNNZE81UUpBNHZoNHRUUG1qT2JwRG9sWEhNWkFPMlRBWlpMV2hQNVU5bW9rNVd4UQ?oc=5",
+   "terbit_utc": "2026-12-15T13:24:43Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
+  },
+  {
+   "judul": "Future-Proofing Global Value Chains: Country Preparedness and Beyond - Case Studies",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOalRDVnVfQXY3a2lFX0RrRExSS0RPYXZBak9iVWNzU0hJZmg1c2NrdUhEVVIxSENqcWJfdlVXNFB1R2VWcWpFdFJWTFBZMTZCZGlTSG84b0JFeEI5TThRV3RkN2lXbFdUVXRhcXJFQjdxRFBIOWd0VmdnckdsLVdicmZ6dmVHRGM?oc=5",
+   "terbit_utc": "2026-12-15T12:55:28Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
+  },
+  {
+   "judul": "Infrastructure Investment: Why Operators Matter Most",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFpROUVzSTI4WnNZRWdvNFQ3b1dfSEdoRkRKSndXek42bjJVSV9VNUc0aVZVYzRBcko5bFJXcHdNRkFFN2JvOXpKNzBDa2JUblhfc2s4YnQxQmpPeFBnZkdUcUNiTmo3alcyOWJmS2FJNlhqTnJ5aC1zcVZuZnhJQThud3dfcmpqZVNNcFJxWkFUR0tkVUJrM21qclJmcnhBLWsyLUxfYzZfNWt6ZUV5VXN6aVZUd0pPZngxNmdQb2htWFlTRzhzb3VuY21BbUtMQXhBOQ?oc=5",
+   "terbit_utc": "2026-12-15T12:31:16Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - Why Christmas veg needs new genes",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVHNlR0Q0bkgzdUFSdnZ0R3lPUW92dWJ3U1lZYzVDaGlyMnZ1QUF1WWRoTjlVUGdBWVg3cnNTSExpV0htUFFKMFJyVmVFWDEtTlQ4VWtkSk9WcGNWdHN4RmtUNHNSalk2b1Z0Rm1CVE9uSWdNa3hOa0hLSUk5WW56VHZUV1FUUXYyODJ3eHVsaVc3S2lwNFN3LXhNVEhNR1otUTI1YVF6d0RuUFhIRW4tU3lYbTFsSVFQSEJfVGh2bGg4aDNNQkhlVjAxYW81Zmd5eG1nOXNWWWtlaXFvVkR4WG5fSXdodw?oc=5",
+   "terbit_utc": "2026-12-15T11:48:54Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
+  },
   {
    "judul": "Built to last: how manufacturers can lead resilience across society",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekYxdVZXSGUzRG9iWElLNzJ4X0VNRG5GUFF4RFVMenQySHRQdzd4UmtxbUw0Q2JRUW5sV254RXlrVWhCNDFkdkRSdHhjSWZ4X2prVV8wUW5teE55UWNNT05MNWFicmpHNnZRQmU2bE5fVXIwM2FSVHMyakJfZUphT1JlMlYxVjNkTjk0LTVkZ0FtYmtOcUxHSWNWNllOMEU5TkhWRFBEMFZZRG9NUFJ6MnZTU28xTnBXcTdnaGdCZw?oc=5",
@@ -65,6 +137,27 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-15T12:25:11Z"
+  },
+  {
+   "judul": "When will India have more people than China? | World Economic Forum",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3FRaVlWMGFPaDFzRHV4TFJpVDdFd0RBRVFzZS1EeFNyQ1Z4WFNoTzlXQnpoeDg2SGdiUkVzbUV0TG9ZOTBtZndmNHFoWDhBSHBtLVVMTUIxMkwyamFrdTUyYzdhS2piRTdFS194YzBFNXhtWW1nYzRobG5sYktxbDJZcnRQMm9XQ2RzR1JXM1VOUEhZSUZCYVV5dw?oc=5",
+   "terbit_utc": "2026-12-15T04:19:37Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
+  },
+  {
+   "judul": "How do aerosols affect the chance of rain?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeVBFbW1MaFRmME55ZTY4NTBSRV9ndEg2dDBkNVgwTVVzaVBoc04xTGxQWUpUSGR0MFNqeV9tSFZWcUo1bzdrODV4WFpZUVBSVDliVmlmdDlLTlpVbng3X1JibGRKM3NFVDFqM1VSNUZGRTYxTWZvVTh4OEYwd1RRcU16WllSV0NIU0x3ZWxyYlpZbThsdjFqV1BXRUZ1Z1pPN0N1aU5CYzF4ejA?oc=5",
+   "terbit_utc": "2026-12-15T03:32:17Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
    "judul": "Three ways telecom must embrace the digital revolution | World Economic Forum",
@@ -169,6 +262,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
+  },
+  {
+   "judul": "Building Development: Construction, Structural Change, and the Relative Price of Investment",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPSERxVkVQSnRYZGN6ZW93VWhnMURMZl9mMEp2eWtmUm14VzBNYklqWjhleHRfWUxMR2otTmZjOTZXZmxoM3Q4MVZLVlNhWEpTMC1ISXVCY2JvM3B4amFNRVlrVC1scjZ0NEVNa2MzTURYMWZYdVZnN19PT3NidWloZklTcmhwTHM4RnFMSy1RSlFSQk9DRk5uOUdsZWRXS0QzcFB2RFE4TGtGaDJ1Y0lNdlJjU2tacXlYUVhCeFFBLXc2Yk9wdVJLeno1Z294b2ZWSWNKc3dIekppUXQ0c1Ixb0x4TTd0LWtnX1hqVEZZTEZ1NlpHbU1rNE13MVlhX3pWX3FCc2JTV2ZLdWFzVkNJWkhCcDBhdjN5QzZtYThTaFVDWEU1TzhrUkpNcHVGeml0UExV?oc=5",
+   "terbit_utc": "2026-12-13T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
    "judul": "GPAP at the Annual Meeting 2026",
@@ -284,6 +387,17 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
+  },
+  {
+   "judul": "Development Asia: Financing Long-Term Care for Universal Health and Care Coverage",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPc3dzb0l4TGlzbmFRd3VHZmEybWRJVmhBcEJUanQtVDY5Z1UxZjhaMkdvNHdHLWh1c2VYMDZiS2hjdWFCcUM1QVlTNDV3N1AyZ05Qb0N4T0h0akhMdUhzZVNlTUJXTE9vSFhfaWp0aW1EcnNzdnEtSE5meDhUVXE5QXZEblJxQzMxcnF0ZnpXOS14ZEdqZnpZRFYyN0hFVFNUdTJZTzQwLUNrZ2t0WGpkZFUwSlRZWHZha0VXQ3lpejJZcHBFekVTOUlaX1pHTzVaeW4wNXphS3JzSXhaWTZFNmdob0RnNTZtUldpcjYyUEttLVBLanBhMXpZWkFMbUJDbnRNcEFTaGM2QTQ0YWxrVzlFV2o3V01sMjNjVFZINzlpVWo0QWc?oc=5",
+   "terbit_utc": "2026-12-11T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
    "judul": "Agricultural Water Savings: Can Innovation Deliver Results?",
@@ -480,6 +594,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - Natural Capital Accounting for Sustainable Watershed Management",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTTJwYXI5WUJFbjBxNXQ2T2I5c0N3UUtsdGhoQWdydmtQSThqSmhKemtXVE5NUHl1Y2JSSFVSYnUxbGRad2JzQlBIVzdpR3BfLW5qdHJaZFRrM0V3XzlGX1ZkakJJWW10SDJzODRRT18tM1JKZHhTODdTcU45SjdNTU55ZkxERWRrQ3N2aHNhblcxSS1OeEZ0WWR5cEhvUEVvR2czMXNleGtES0kxNllseVdHT2hwYkVmTTBpUnRLd1BkQWhjRC02SF9zN0tLVjc5Rm5NcS1Zazk5Z19DRkFabjZHc0M5LTdDLW9jUFJTalRWUHdBYlhfRWNoUFY1WndPTlR3eEpIcWlaUy1aaUE?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "topik": [
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
    "judul": "Smart lessons from Japan on AI and an ageing workforce",
@@ -707,6 +831,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-13T23:51:51Z"
+  },
+  {
+   "judul": "Anti-Asian racism is on the rise. Here's how to combat it.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUptVEswbVlFc18tQnhkTjJpSy1EWkkzLWwtMVNSamZwWlJfRXE1OWtwbHhFMGU2RUdkOHc2YXB2R0VlZmxieS12OUxsRHdybExKZEg4ajFhcDVBT1NrWmQ2ME0tS3hFWWd6V1hsM2J5S1BWWGQ4cUctbUs0RWE0Q1NhVnV6NTI2R2J4T0lWQ1hobDJtdzNKNTRWUjFnbW0wX0V6QUpNaUEybmVQ?oc=5",
+   "terbit_utc": "2026-12-09T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
    "judul": "Four Futures for Competition: Technology and Markets",
@@ -1208,6 +1342,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-13T23:51:51Z"
+  },
+  {
+   "judul": "Trust in Capital Markets: Why It Matters for Investment",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzdKQ3R1OXVMUXZTRTZxdFFIRjFfQ3dhSjZvQzlRaHU4bFNOSkwtR3BnMTRIQ29TdHJkeUt3Q3ZjM01vR0lBTVd6c1ZydDZpaVZzSnVFMlpSbGx1V0ZCZmoyMkQwM014bnFkQVo2M2dBcGZkS1BTc1dfM1N1NUlwenNqN0w4MTI1UG9Lb1docHFZXzJraHdlamhONHY1WGxuLXpuQ3NwYko?oc=5",
+   "terbit_utc": "2026-12-01T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
    "judul": "From Readiness to Response: Accelerating Transformation of the Global Water Industry",
