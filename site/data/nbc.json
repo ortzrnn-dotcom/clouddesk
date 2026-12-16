@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-16T10:06:22Z",
+ "dibuat_utc": "2026-12-16T13:16:12Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 334,
- "jumlah_24j": 54,
+ "jumlah": 344,
+ "jumlah_24j": 55,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 69
+   "n": 72
   },
   {
    "nama": "Iran",
@@ -36,22 +36,184 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 81
+   "n": 86
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 71
+   "n": 74
   },
   {
    "nama": "Partai & Kongres",
-   "n": 84
+   "n": 86
   },
   {
    "nama": "Lainnya",
-   "n": 70
+   "n": 71
   }
  ],
  "artikel": [
+  {
+   "judul": "‘Racist’ violence targeting Arabs at Jerusalem protest tests Israel’s new government",
+   "ringkas": "Anti-government demonstrations in Jerusalem took a violent turn when hundreds of activists protesting against Israel’s new government fought with police.",
+   "link": "https://www.nbcnews.com/world/israel/israel-jerusalem-racist-protests-netanyahu-test-eisenkot-government-rcna614873",
+   "terbit_utc": "2026-12-16T12:59:11Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/israel"
+  },
+  {
+   "judul": "Four States Sue AI Giants to Stop Development of High-Risk Models",
+   "ringkas": "Major AI companies, including OpenAI, Anthropic, Google and Meta are facing a federal lawsuit in the wake of suspected AI-fueled cyberattacks on government agencies. Rhode Island, New Mexico, Kentucky and New Hampshire filed the suit on...",
+   "link": "https://www.today.com/video/4-states-sue-anthropic-openai-and-others-over-safety-concerns-275359813668",
+   "terbit_utc": "2026-12-16T12:56:47Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump announces new holiday ceasefire in Russia-Ukraine war",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E?oc=5",
+   "terbit_utc": "2026-12-16T12:32:57Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T10:58:37Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump Meets With China’s Xi Jinping as G20 Summit Wraps Up",
+   "ringkas": "President Donald Trump hosted Chinese President Xi Jinping Tuesday night for a private dinner in Florida, primarily to discuss managing the rapid growth of artificial intelligence. Their fourth high-stakes meeting of the year comes at...",
+   "link": "https://www.today.com/video/trump-meets-with-china-s-xi-jinping-as-g20-summit-wraps-up-275358277779",
+   "terbit_utc": "2026-12-16T12:22:52Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Jensen Huang Admits to More Affairs With Foreign Nationals",
+   "ringkas": "The New York Times is reporting that Nvidia CEO Jensen Huang admitted at a closed-door Congressional hearing last week to additional affairs with foreign nationals. The embattled chipmaker is now down 50% from its historic high, and is...",
+   "link": "https://www.today.com/video/jensen-huang-scandals-sends-nvidia-stock-plummeting-275358277770",
+   "terbit_utc": "2026-12-16T12:21:38Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Democrats’ bill calls for ban on electric shock gloves by ICE, other federal officers",
+   "ringkas": "Senators Cory Booker and Alex Padilla said ICE needs more training, “not a new tool for inflicting pain.”",
+   "link": "https://www.nbcnews.com/news/us-news/democrats-bill-calls-ban-electric-shock-gloves-ice-federal-officers-rcna614698",
+   "terbit_utc": "2026-12-16T12:05:40Z",
+   "feed": [
+    "Politics",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Takeaways from G20 summit and student loan bills spike under new Trump rules: Morning Rundown",
+   "ringkas": "Student loan borrowers struggle navigate changing Trump administration rules — and rising payments.",
+   "link": "https://www.nbcnews.com/news/us-news/student-loan-bills-trump-takeaways-g20-summit-morning-rundown-rcna614860",
+   "terbit_utc": "2026-12-16T12:01:07Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+   "ringkas": "President Donald Trump’s peace envoys traveled Wednesday to oversee the largest prisoner exchange of the war between Russia and Ukraine, in their latest effort to tout progress even as U.S. support for Moscow angers Kyiv and the Kremlin...",
+   "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871",
+   "terbit_utc": "2026-12-16T11:30:41Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
+   "ringkas": "More than $200 million worth of stolen Nvidia chips have been recovered in southern California, local police said.",
+   "link": "https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868",
+   "terbit_utc": "2026-12-16T10:09:57Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump’s student loan overhaul leaves borrowers with higher bills and grim choices",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0xONEhsblJfNmt0LTM2WS02MnQ5ZmJwTHhzb2xvZ3JiVWxheGNZSlFkUmM5Q09RbFBjc3g0QnRVZ19GNnpkUGF4NUs4V0lyZVJIaGFYQ0NjR0ZOdGI4ai1HLVA0Y3lYRElsbHlwNnhwOUtZNmVqdmh0aHNsTDZUTWdMVzN6eE84T2NQaHlvc2pzUVpaOU1OVFZwcEhCVk0tbGxLSEFGTzIwMXFqNVdNUllIbjd0b2Y1LUE?oc=5",
+   "terbit_utc": "2026-12-16T10:00:40Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "L.A. model sentenced to 4 years for stealing from wealthy people using dating apps",
    "ringkas": "Adva Lavie, a social media influencer who was also known as Mia Ventura, was sentenced to four years in prison after she pleaded no contest to several charges. Authorities say she stole money and other valuables from people she met on...",
@@ -70,10 +232,11 @@
   },
   {
    "judul": "Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’",
-   "ringkas": "A border patrol agent from Texas was charged Tuesday with the murder of Alex Pretti, one of two U.S. citizens killed during the Trump administration’s immigration crackdown in Minnesota earlier this year.",
+   "ringkas": "A Border Patrol agent from Texas was charged Tuesday with the murder of Alex Pretti, one of two U.S. citizens killed during the Trump administration’s immigration crackdown in Minnesota earlier this year.",
    "link": "https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837",
    "terbit_utc": "2026-12-16T03:33:56Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
@@ -217,7 +380,7 @@
    "judul": "IUD placement can be painful. There isn’t an easy answer.",
    "ringkas": "IUD placement,” she said.",
    "link": "https://www.nbcnews.com/health/womens-health/iud-placement-can-painful-isnt-easy-answer-rcna614792",
-   "terbit_utc": "2026-12-16T01:00:00Z",
+   "terbit_utc": "2026-12-16T01:00:41Z",
    "feed": [
     "Google News",
     "Top stories",
@@ -538,6 +701,22 @@
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/united-kingdom"
+  },
+  {
+   "judul": "‘Angry bird’ Trump’s friendship with Putin is blocking peace, according to leaked U.K. memo",
+   "ringkas": "Britain’s ambassador to the United States said President Donald Trump’s friendship with Russia’s Vladimir Putin was blocking peace in Ukraine.",
+   "link": "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769",
+   "terbit_utc": "2026-12-15T21:35:20Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
    "kategori": [
     "Perang",
     "Presiden AS"
@@ -1466,22 +1645,6 @@
    ],
    "jenis": "video",
    "seksi": "now/video"
-  },
-  {
-   "judul": "Trump announces new holiday ceasefire in Russia-Ukraine war",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E?oc=5",
-   "terbit_utc": "2026-12-14T17:14:57Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T10:58:37Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Tears flow in court as judge rules teen will be tried as adult in Jacky Liang killing",
@@ -5410,6 +5573,7 @@
   }
  ],
  "errors": [
-  "Google News RSS (perang): HTTP Error 429: Too Many Requests"
+  "Google News RSS (perang): HTTP Error 429: Too Many Requests",
+  "Google News RSS (komoditas): HTTP Error 429: Too Many Requests"
  ]
 }
