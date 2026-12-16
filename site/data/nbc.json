@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-16T03:57:18Z",
+ "dibuat_utc": "2026-12-16T07:18:41Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 333,
- "jumlah_24j": 57,
+ "jumlah": 335,
+ "jumlah_24j": 59,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 69
+   "n": 70
   },
   {
    "nama": "Iran",
-   "n": 6
+   "n": 7
   },
   {
    "nama": "Minyak",
@@ -40,7 +40,7 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 69
+   "n": 70
   },
   {
    "nama": "Partai & Kongres",
@@ -48,10 +48,25 @@
   },
   {
    "nama": "Lainnya",
-   "n": 69
+   "n": 70
   }
  ],
  "artikel": [
+  {
+   "judul": "L.A. model sentenced to 4 years for stealing from wealthy people using dating apps",
+   "ringkas": "Adva Lavie, a social media influencer who was also known as Mia Ventura, was sentenced to four years in prison after she pleaded no contest to several charges. Authorities say she stole money and other valuables from people she met on...",
+   "link": "https://www.nbcnews.com/video/l-a-model-sentenced-to-4-years-for-stealing-from-wealthy-people-using-dating-apps-275351109624",
+   "terbit_utc": "2026-12-16T04:32:09Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T07:18:41Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’",
    "ringkas": "A border patrol agent from Texas was charged Tuesday with the murder of Alex Pretti, one of two U.S. citizens killed during the Trump administration’s immigration crackdown in Minnesota earlier this year.",
@@ -75,7 +90,8 @@
    "terbit_utc": "2026-12-16T03:29:59Z",
    "feed": [
     "Business",
-    "Top stories"
+    "Top stories",
+    "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
    "kategori": [
@@ -114,6 +130,23 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "U.S. government presses forward with deportations to Iran amid ongoing war",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUGM2dzVLM2FBRktFQk1GZWdrbWpFRzZSRzhKOVlFMjdEZ1JXY1Q1LV9nZ1ZWbWpWVXVEcDRXRFBZQkF2TTlReUZnSHNQYjJJdEN6SGZEMU42RnQwUGlhVkNqdVJyTHZGaUhNSW52TGFmSUppbU1SWHZ6VC10bjRTX01PbHNNZFZmZXQtTjcyaTBUY0hwUEZCUG0wSXc3enNMTXhBZWtQOW0?oc=5",
+   "terbit_utc": "2026-12-16T01:50:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T07:18:41Z",
+   "kategori": [
+    "Perang",
+    "Iran",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Praise for Putin and MAGA goodie bags: Trump wraps hosting the G20 summit at his golf club",
@@ -169,6 +202,7 @@
    "link": "https://www.nbcnews.com/video/dash-cam-shows-san-francisco-woman-threaten-off-duty-cpb-officer-before-shooting-275345989656",
    "terbit_utc": "2026-12-16T01:08:56Z",
    "feed": [
+    "Top stories",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
@@ -250,6 +284,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/trump-s-high-stakes-meeting-with-xi-275338309905",
    "terbit_utc": "2026-12-16T00:12:20Z",
    "feed": [
+    "Google News",
     "Politics",
     "World"
    ],
@@ -394,6 +429,7 @@
    "link": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
    "terbit_utc": "2026-12-15T22:47:44Z",
    "feed": [
+    "Google News",
     "Top stories",
     "World"
    ],
@@ -1177,6 +1213,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/microsoft-president-on-ai-safeguards-we-need-to-wake-up-before-it-s-too-late-275253829864",
    "terbit_utc": "2026-12-14T22:01:42Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
@@ -2425,6 +2462,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832",
    "terbit_utc": "2026-12-12T23:45:11Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-12T23:45:11Z",
