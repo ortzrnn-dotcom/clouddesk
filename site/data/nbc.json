@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-16T13:16:12Z",
+ "dibuat_utc": "2026-12-16T15:55:08Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 344,
- "jumlah_24j": 55,
+ "jumlah": 354,
+ "jumlah_24j": 62,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 72
+   "n": 74
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 55
+   "n": 56
   },
   {
    "nama": "Suku bunga",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 86
+   "n": 90
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 74
+   "n": 78
   },
   {
    "nama": "Partai & Kongres",
-   "n": 86
+   "n": 89
   },
   {
    "nama": "Lainnya",
@@ -53,11 +53,147 @@
  ],
  "artikel": [
   {
-   "judul": "‘Racist’ violence targeting Arabs at Jerusalem protest tests Israel’s new government",
+   "judul": "Trump announces new holiday ceasefire in Russia-Ukraine war",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E?oc=5",
+   "terbit_utc": "2026-12-16T15:31:41Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T10:58:37Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Supreme Court to take up E. Jean Carroll case",
+   "ringkas": "The Supreme Court agreed to take up an appeal that could void an $83 million verdict against President Donald Trump for defaming writer E. Jean Carroll. NBC News’ Gary Grumbach explains what the justices will consider in this case.",
+   "link": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967",
+   "terbit_utc": "2026-12-16T15:06:36Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Supreme Court formally ends bitter Alabama redistricting fight",
+   "ringkas": "Ending a long-running saga that saw Republicans win in court but not at the ballot box, the Supreme Court on Wednesday formally terminated a legal challenge to congressional redistricting in Alabama.",
+   "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715",
+   "terbit_utc": "2026-12-16T14:56:53Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/supreme-court"
+  },
+  {
+   "judul": "Supreme Court agrees to hear Trump’s bid to toss $83 million E. Jean Carroll verdict",
+   "ringkas": "The Supreme Court on Wednesday took up an appeal that could void an $83 million verdict against President Donald Trump for defaming writer E. Jean Carroll.",
+   "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-agrees-hear-trump-e-jean-carroll-83-million-verdict-rcna610230",
+   "terbit_utc": "2026-12-16T14:39:13Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/supreme-court"
+  },
+  {
+   "judul": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
+   "ringkas": "President Donald Trump told Xi Jinping that the U.S. is willing to boost computing chip exports to China and does not support the “views and actions” of Taiwan’s leader.",
+   "link": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
+   "terbit_utc": "2026-12-16T14:19:19Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/asia"
+  },
+  {
+   "judul": "How Edible Arrangements is dealing with the cost of tariffs",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR?oc=5",
+   "terbit_utc": "2026-12-16T14:05:41Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
+   "ringkas": "Embattled Nvidia CEO Jensen Huang admitted to more extramarital relationships with foreign nationals in closed-door congressional testimony last week, two reports said.",
+   "link": "https://www.nbcnews.com/business/corporations/jensen-huang-admitted-sex-foreign-nationals-closed-testimony-rcna614878",
+   "terbit_utc": "2026-12-16T13:59:55Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "House passes revised college sports bill with limits on international athletes and coaches’ buyouts",
+   "ringkas": "The House passed a revised version of a college sports bill late Tuesday that includes new limits on international athletes and coaches’ contract buyouts, as lawmakers race to overhaul the industry by establishing national rules...",
+   "link": "https://www.nbcnews.com/politics/congress/house-passes-college-sports-bill-international-athletes-coach-buyouts-rcna614888",
+   "terbit_utc": "2026-12-16T13:21:09Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Racist violence targeting Arabs at Jerusalem protest tests Israel’s new government",
    "ringkas": "Anti-government demonstrations in Jerusalem took a violent turn when hundreds of activists protesting against Israel’s new government fought with police.",
    "link": "https://www.nbcnews.com/world/israel/israel-jerusalem-racist-protests-netanyahu-test-eisenkot-government-rcna614873",
    "terbit_utc": "2026-12-16T12:59:11Z",
    "feed": [
+    "Google News",
     "Top stories",
     "World"
    ],
@@ -81,22 +217,6 @@
     "Pemerintahan & kebijakan"
    ],
    "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump announces new holiday ceasefire in Russia-Ukraine war",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E?oc=5",
-   "terbit_utc": "2026-12-16T12:32:57Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T10:58:37Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
    "seksi": "google-news"
   },
   {
@@ -136,6 +256,7 @@
    "link": "https://www.nbcnews.com/news/us-news/democrats-bill-calls-ban-electric-shock-gloves-ice-federal-officers-rcna614698",
    "terbit_utc": "2026-12-16T12:05:40Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories",
     "U.S. news"
@@ -166,6 +287,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "False testimony, fabricated records: U.S. judges call out ICE for pattern of deception",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGxoMmZWVkhweGxaTXBySWR1MEpWbnNmQTZid2k2dGZVeTcxZEViMzJ4RDlNRjZuM2h4OHp2TzZZRG85V3NWWU1WdFJwandaUG5SZy1aUU9UTFNqNm8tUTFIQUx1eFlIOUtlNWNNc0hiZ2NNQzlwV3ZWM1ZvZFJNU3JHLUdPN1RiREhIUUZjSmJaNkdrRW10VExybFFGeno3SHFhLURMbENJTUpzODRNMGxZa3NIYUI1?oc=5",
+   "terbit_utc": "2026-12-16T11:59:35Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
    "ringkas": "President Donald Trump’s peace envoys traveled Wednesday to oversee the largest prisoner exchange of the war between Russia and Ukraine, in their latest effort to tout progress even as U.S. support for Moscow angers Kyiv and the Kremlin...",
    "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871",
@@ -182,6 +318,39 @@
    ],
    "jenis": "artikel",
    "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+   "ringkas": "President Donald Trump’s peace envoys oversaw the largest prisoner exchange of the war between Russia and Ukraine on Wednesday, in their latest effort to tout progress even as U.S. warmth toward Moscow angers Kyiv and the Kremlin...",
+   "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871",
+   "terbit_utc": "2026-12-16T11:30:41Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Sudanese mothers despair as hungry children die in a country upended by war",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0tGN25XOERmazlaZDh6NU5GSTZrTkQ3ZU11cUwteUJMa3MwVGtLOFRlWGxtdk1BNkcxUDhVcjkwaENXTTd5NXQyS1hjeWJXQnBQMVJOS2hoRUZ2QnFNSkhuNl9hQWtFVk9BYi1FaDdEdjVLVTdBa2NBOTl1RHBQd1BONmF0OFp0aTlVTnNzQkljenBmUlJDNEJUaFNyeVYxNDV5VkI3U2VCRlk5QmRxMmFB?oc=5",
+   "terbit_utc": "2026-12-16T11:03:14Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
@@ -270,6 +439,7 @@
    "link": "https://www.nbcnews.com/news/us-news/crew-member-sues-new-orleans-tanker-riverboat-crash-rcna614833",
    "terbit_utc": "2026-12-16T03:29:59Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
@@ -528,6 +698,7 @@
    "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-transgender-girls-sports-rcna603263",
    "terbit_utc": "2026-12-15T23:35:52Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -813,6 +984,7 @@
    "link": "https://www.nbcnews.com/news/us-news/fbi-investigating-tasing-incident-involving-70-year-old-native-america-rcna614750",
    "terbit_utc": "2026-12-15T19:34:11Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -860,6 +1032,7 @@
    "link": "https://www.nbcnews.com/news/us-news/pet-raccoon-mauls-4-month-old-girl-death-florida-daycare-rcna614721",
    "terbit_utc": "2026-12-15T17:04:49Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -1244,6 +1417,7 @@
    "link": "https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946",
    "terbit_utc": "2026-12-15T01:32:51Z",
    "feed": [
+    "Google News",
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
@@ -1327,6 +1501,7 @@
    "terbit_utc": "2026-12-14T23:20:58Z",
    "feed": [
     "Business",
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
@@ -1616,14 +1791,14 @@
    "seksi": "now/video"
   },
   {
-   "judul": "Louisiana House District 6 General Election Runoff 2026 Live Results",
+   "judul": "Louisiana House District 5 General Election Runoff 2026 Live Results",
    "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzJfQkFvamUzVEZHQnlLSGRoMTRJbGRzRkVjVUdJc3NpV1NDUWRKX3p6RnVldUVPaFZzN2ZBdC1ELVRfOElYc2JWdzQtVTVMcHNqQm5SSHNUQzR2d0N3SmxVY2RPOVltXzlTZ1lQRzdlbXEyM29LVHFqXzI0ZkpIMFM1Nm9MZmp5ZEFtcUxBVU1QUVJWcEdB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYTY5UlJTWS1FS2d2U25fbS1DSFpHVjNZV2FrV296VGtpaUpVemxpNWFRdmRsVmItQUpkNzBNN25iTk81NDZEWjRpRkNWS2tUWkJyc3QyV1JDcDFEMU5ERWhab2Mwd3VGcF9sSmh6d2Z5WlpQNFlIV3g0ZHdwT0hsRUZyQWdYV0dQcjFZdlpSc21DbWxGSWFZ?oc=5",
    "terbit_utc": "2026-12-14T17:59:42Z",
    "feed": [
     "Google News"
    ],
-   "pertama_dilihat_utc": "2026-12-13T04:34:41Z",
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
    "kategori": [
     "Partai & Kongres"
    ],
@@ -2202,21 +2377,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Thom Tillis says ‘all roads lead to Lutnick’ in Nvidia scandal: Full interview",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRkNtRTNtY2lza3IxTUhpZ2ljbnA4NUpKWGV1V0Q1eUFwUDRnRzNyWWpCWHRab2VEMk05VjRuMUFfb21KclpaTXNGMDZfWGRWTmk0SlRPOUFUV3pGUDZtSUNPUWFXZWdxN3lTWUxEbHpvR0ZjUV9kOHRsUHhObW1BNHRDQm44aTBkNjdGUmFYRzBBZ2ExTjNtRGdrTHl0LWdVT0g5di1ma0l1NlA0c3dHcGxxYy1BVkpoVXlXV1FrMGFrOHVSZlpTWGJZREVzUQ?oc=5",
-   "terbit_utc": "2026-12-13T16:28:32Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "San Francisco woman fatally shot by off-duty CBP officer identified by family",
    "ringkas": "A family member has identified the woman who San Francisco police say was shot and killed by an off-duty U.S.",
    "link": "https://www.nbcnews.com/news/us-news/san-francisco-woman-shot-killed-duty-cbp-officer-identified-family-rcna614314",
@@ -2278,6 +2438,21 @@
     "Perang"
    ],
    "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Thom Tillis says ‘all roads lead to Lutnick’ in Nvidia scandal: Full interview",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRkNtRTNtY2lza3IxTUhpZ2ljbnA4NUpKWGV1V0Q1eUFwUDRnRzNyWWpCWHRab2VEMk05VjRuMUFfb21KclpaTXNGMDZfWGRWTmk0SlRPOUFUV3pGUDZtSUNPUWFXZWdxN3lTWUxEbHpvR0ZjUV9kOHRsUHhObW1BNHRDQm44aTBkNjdGUmFYRzBBZ2ExTjNtRGdrTHl0LWdVT0g5di1ma0l1NlA0c3dHcGxxYy1BVkpoVXlXV1FrMGFrOHVSZlpTWGJZREVzUQ?oc=5",
+   "terbit_utc": "2026-12-13T15:02:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
    "seksi": "google-news"
   },
   {
@@ -5573,7 +5748,6 @@
   }
  ],
  "errors": [
-  "Google News RSS (perang): HTTP Error 429: Too Many Requests",
   "Google News RSS (komoditas): HTTP Error 429: Too Many Requests"
  ]
 }
