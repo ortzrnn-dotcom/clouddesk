@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-16T15:55:08Z",
+ "dibuat_utc": "2026-12-16T18:59:28Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 354,
- "jumlah_24j": 62,
+ "jumlah": 361,
+ "jumlah_24j": 64,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 74
+   "n": 75
   },
   {
    "nama": "Iran",
@@ -36,34 +36,81 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 90
+   "n": 91
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 78
+   "n": 81
   },
   {
    "nama": "Partai & Kongres",
-   "n": 89
+   "n": 91
   },
   {
    "nama": "Lainnya",
-   "n": 71
+   "n": 73
   }
  ],
  "artikel": [
   {
-   "judul": "Trump announces new holiday ceasefire in Russia-Ukraine war",
+   "judul": "Sen. Jon Ossoff says ‘coward’ Ron DeSantis must answer for ‘human rights abuses’ at Alligator Alcatraz",
+   "ringkas": "Sen. Jon Ossoff, D-Ga., is demanding that Florida Governor Ron DeSantis respond to new findings of “shocking and severe human rights abuses” at Florida’s former “Alligator Alcatraz” immigration detention center.",
+   "link": "https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
+   "terbit_utc": "2026-12-16T18:55:05Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "New York Attorney General Letitia James investigating Nvidia, source says",
+   "ringkas": "New York’s attorney general has opened an investigation into Nvidia, the chipmaking giant under growing scrutiny over Jensen Huang’s extramarital relationships.",
+   "link": "https://www.nbcnews.com/business/business-news/new-york-attorney-general-letitia-james-investigating-nvidia-source-sa-rcna614967",
+   "terbit_utc": "2026-12-16T18:09:34Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/business-news"
+  },
+  {
+   "judul": "Google backs down on forcing AI search on student devices",
+   "ringkas": "Google must let schools switch to a version of its search engine without AI features under a $1 billion settlement with the Federal Trade Commission, the company said Wednesday.",
+   "link": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970",
+   "terbit_utc": "2026-12-16T17:42:15Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "tech/tech-news"
+  },
+  {
+   "judul": "Supreme Court to weigh New Jersey gun magazine restrictions",
    "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E?oc=5",
-   "terbit_utc": "2026-12-16T15:31:41Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU3ExZ1hpMW1UZEVvaFJqMlROZjNEM0RYRmJHWWVDdTJjLWhoY3JBVXllM0pPN1dLZVhCUEpZXzEwaDFXRVpScXBtQjBIY3phZXF3MjhZc3kyVTQyZk0wUi1mWVl6QUthZWdFMDE0SEVxNFpPZEN3YVJicWZnQTFQelFDWFg3MEJFVlo4dkpQVGF3SU9MWVhwRERIR0RtMkhwNXFXdWNnbi03ZzZqMGlJZlQ2UkE?oc=5",
+   "terbit_utc": "2026-12-16T16:25:43Z",
    "feed": [
     "Google News"
    ],
-   "pertama_dilihat_utc": "2026-12-15T10:58:37Z",
+   "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
    "kategori": [
-    "Perang",
-    "Presiden AS"
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -74,6 +121,7 @@
    "link": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967",
    "terbit_utc": "2026-12-16T15:06:36Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -84,6 +132,23 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "Trump administration extends Obamacare enrollment period",
+   "ringkas": "The Trump administration has extended the enrollment period for ACA plans after insurers and insurance agents complained of technical glitches disrupting customer sign-up.",
+   "link": "https://www.nbcnews.com/health/health-care/trump-administration-extends-obamacare-enrollment-period-rcna614901",
+   "terbit_utc": "2026-12-16T14:58:21Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/health-care"
   },
   {
    "judul": "Supreme Court formally ends bitter Alabama redistricting fight",
@@ -169,6 +234,21 @@
    ],
    "jenis": "artikel",
    "seksi": "business/corporations"
+  },
+  {
+   "judul": "North Korea fires ballistic missile into sea in third weapons test this week",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTDd5MjA1Wnh4WmJ3bTlKamd0QUo2UWNBTl9aWDd4UlFZUFA1ZV8wYVBuRDNCSkItTy1rRkZfajNzdHZnUjNGU3BhdVdjNTdhT2pwSVFZQVNZaEZzV3pPWFNjcTlSVlRVc3N4OGJ3dW43c3NZckNLVTJIejFicm1oT1FJTDlmSlVWUENxUV92djBvTWVxZGdZdm9PdXlhdmtJWGdJcXg1ZjhLd0cyam1QSXVhQWFaZDg?oc=5",
+   "terbit_utc": "2026-12-16T13:46:51Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "House passes revised college sports bill with limits on international athletes and coaches’ buyouts",
@@ -384,6 +464,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Oxygen tank explodes as firefighters battle house fire",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWpSWnV0dnNuOTkzekEyV0J6T1drWEg5aTdzRWpJNjVwcEZiSUg5RzNDenVxalNJNmtxYmRLQXoybWx5czZMNUMxNmdCY2R1WlJ6aTNNQTU2NmJ2ck4zUlc1VGx5cENQOUdPeVFvUU9nRFItb1YtSUd6NVJydlBFRW5nWE1uR0dDZTZtZGFYZm5uUUVQX3Bkc28tOWZ2cGwyS2phbHJrdw?oc=5",
+   "terbit_utc": "2026-12-16T09:33:01Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "L.A. model sentenced to 4 years for stealing from wealthy people using dating apps",
    "ringkas": "Adva Lavie, a social media influencer who was also known as Mia Ventura, was sentenced to four years in prison after she pleaded no contest to several charges. Authorities say she stole money and other valuables from people she met on...",
    "link": "https://www.nbcnews.com/video/l-a-model-sentenced-to-4-years-for-stealing-from-wealthy-people-using-dating-apps-275351109624",
@@ -451,7 +546,7 @@
   },
   {
    "judul": "Stolen U-Haul with remains of 15 people inside found in Los Angeles area",
-   "ringkas": "LOS ANGELES — The stolen U-Haul truck didn’t have the predictable contents.",
+   "ringkas": "Investigators in Southern California on Tuesday were working to identify the remains of 15 people whose bodies were discovered in a stolen U-Haul truck found abandoned with the engine running four days earlier.",
    "link": "https://www.nbcnews.com/news/us-news/stolen-u-haul-remains-found-los-angeles-area-torrance-rcna614842",
    "terbit_utc": "2026-12-16T03:01:23Z",
    "feed": [
@@ -1820,6 +1915,22 @@
    ],
    "jenis": "video",
    "seksi": "now/video"
+  },
+  {
+   "judul": "Trump announces new holiday ceasefire in Russia-Ukraine war",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E?oc=5",
+   "terbit_utc": "2026-12-14T17:06:20Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T10:58:37Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Tears flow in court as judge rules teen will be tried as adult in Jacky Liang killing",
@@ -5747,7 +5858,5 @@
    "seksi": "business/corporations"
   }
  ],
- "errors": [
-  "Google News RSS (komoditas): HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
