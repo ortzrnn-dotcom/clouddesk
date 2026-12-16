@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-16T01:28:25Z",
+ "dibuat_utc": "2026-12-16T03:57:18Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 325,
- "jumlah_24j": 52,
+ "jumlah": 333,
+ "jumlah_24j": 57,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 67
+   "n": 69
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 54
+   "n": 55
   },
   {
    "nama": "Suku bunga",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 80
+   "n": 82
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 68
+   "n": 69
   },
   {
    "nama": "Partai & Kongres",
@@ -48,10 +48,121 @@
   },
   {
    "nama": "Lainnya",
-   "n": 65
+   "n": 69
   }
  ],
  "artikel": [
+  {
+   "judul": "Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’",
+   "ringkas": "A border patrol agent from Texas was charged Tuesday with the murder of Alex Pretti, one of two U.S. citizens killed during the Trump administration’s immigration crackdown in Minnesota earlier this year.",
+   "link": "https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837",
+   "terbit_utc": "2026-12-16T03:33:56Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Crew member sues for negligence after injury from New Orleans riverboat collision",
+   "ringkas": "A crew member who was on a river cruise boat in New Orleans when it was struck by a wayward tanker last month is suing the operators of both ships for negligence.",
+   "link": "https://www.nbcnews.com/news/us-news/crew-member-sues-new-orleans-tanker-riverboat-crash-rcna614833",
+   "terbit_utc": "2026-12-16T03:29:59Z",
+   "feed": [
+    "Business",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Crew member sues, says she had to jump to safety and was seriously hurt when tanker slammed into riverboat in New Orleans",
+   "ringkas": "A crew member who was on a river cruise boat in New Orleans when it was struck by a wayward tanker last month is suing the operators of both ships for negligence.",
+   "link": "https://www.nbcnews.com/news/us-news/crew-member-sues-new-orleans-tanker-riverboat-crash-rcna614833",
+   "terbit_utc": "2026-12-16T03:29:59Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Stolen U-Haul with remains of 15 people inside found in Los Angeles area",
+   "ringkas": "LOS ANGELES — The stolen U-Haul truck didn’t have the predictable contents.",
+   "link": "https://www.nbcnews.com/news/us-news/stolen-u-haul-remains-found-los-angeles-area-torrance-rcna614842",
+   "terbit_utc": "2026-12-16T03:01:23Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Praise for Putin and MAGA goodie bags: Trump wraps hosting the G20 summit at his golf club",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkVwbU9mRnRyOHV6UnFjVzRKeVZ2eGozRTctOW5EN3lrZ2xoYW1kUXZzSTFiMnh3TTZXTnBXeEswZm54NGZQTUhoLUt6Mjc3cElMWHFuc1dQRWpkUG0xS2hSc3VWczVUSXR0TmphcG1hNUJzc3JxLUtGNWVsdW5wNnQ4VGp1ZV83QU52ajI1QTdDdHllcjByUXUwc3VWeWwzdmNReHZnVnoxSFUtdXhMSVRzek9LN1pLb2dta29HLWNfaTVXbkE?oc=5",
+   "terbit_utc": "2026-12-16T01:30:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Russian missile attack kills seven in Kyiv, Zelenskyy says Moscow hurting peace efforts",
+   "ringkas": "Russian forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10, and President Volodymyr Zelenskyy said Moscow’s actions showed it was doing everything to hurt moves towards...",
+   "link": "https://www.nbcnews.com/world/ukraine/russian-missile-attack-kills-seven-kyiv-zelenskyy-says-moscow-hurting-rcna614830",
+   "terbit_utc": "2026-12-16T01:20:27Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Chipotle removes nonstick coating on grills after public outrage with unclear safety risks",
+   "ringkas": "Chipotle says it will remove grills using a nonstick coating in more than 2,000 of its restaurants. It’s all in response to public complaints over taste and safety. NBC News’ Allie Canal breaks down how serious those fears are and what...",
+   "link": "https://www.nbcnews.com/video/chipotle-removes-nonstick-coating-on-grills-after-public-outrage-275344965819",
+   "terbit_utc": "2026-12-16T01:16:04Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "Dash cam shows San Francisco woman threaten off-duty CPB officer before shooting",
    "ringkas": "Dash cam video released by San Francisco police shows school teacher Olivia Kim Quinn driving erratically and threatening to kill an off-duty federal officer before he fatally shoots her. NBC News’ Andres Gutierrez reports.",
@@ -73,6 +184,7 @@
    "link": "https://www.nbcnews.com/health/womens-health/iud-placement-can-painful-isnt-easy-answer-rcna614792",
    "terbit_utc": "2026-12-16T01:00:00Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -94,6 +206,25 @@
    "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
    "kategori": [
     "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’",
+   "ringkas": "The Justice Department is arguing in court papers that President Trump’s planned triumphal arch is an absolute national security necessity, and if it’s not built, the public will face “dramatic risks of harm and death.” NBC News' Gary...",
+   "link": "https://www.nbcnews.com/video/doj-argues-if-trump-s-arch-isn-t-built-the-public-is-at-risk-of-harm-and-death-275340869614",
+   "terbit_utc": "2026-12-16T00:26:28Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "video",
    "seksi": "video"
@@ -128,6 +259,21 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Dow Jones and Nasdaq wipe out gains for 2026 as inflation and AI fears loom",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOEt5TU9KSWVWN21ySmZqRFB6b0lKR0JIQXdlQ0RBS012dE5TaGtrRENUQjMzempPWW5xUmVPbjNsamxUZVpNM1hVWlFKZ1lWY3NReDF2NjdqQllSRUUwaC1LUzRpSjNFdkhUcGJnNkRIaXJkU1JSZ3ViNm1iQ3BfX2dKVjZPQXdyZmhCd1Y2OWxUSzNzRUZaMUN0LW42QVFwWmpJN1VJQXhvTEwyazUwN29iT3NjXzZtX2c?oc=5",
+   "terbit_utc": "2026-12-16T00:04:40Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Planes collide on JFK tarmac",
@@ -167,7 +313,8 @@
    "link": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
    "terbit_utc": "2026-12-15T23:45:58Z",
    "feed": [
-    "Politics"
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
    "kategori": [
@@ -414,7 +561,7 @@
   },
   {
    "judul": "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
-   "ringkas": "A federal immigration agent has beeen charged with murder in the fatal shooting of Alex Pretti in Minneapolis earlier this year.",
+   "ringkas": "A federal immigration agent has been charged with murder in the fatal shooting of Alex Pretti in Minneapolis earlier this year.",
    "link": "https://www.nbcnews.com/news/us-news/minnesota-prosecutors-charge-immigration-agent-alex-pretti-shooting-rcna614781",
    "terbit_utc": "2026-12-15T20:00:04Z",
    "feed": [
@@ -506,25 +653,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’",
-   "ringkas": "The Justice Department is arguing in court papers that President Donald Trump’s planned triumphal arch is an absolute national security necessity, and if it’s not built, the public will face “dramatic risks of harm and death.”",
-   "link": "https://www.nbcnews.com/politics/justice-department/doj-argues-trumps-arch-isnt-built-public-risk-harm-death-rcna614713",
-   "terbit_utc": "2026-12-15T16:35:50Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/justice-department"
   },
   {
    "judul": "Ukraine and Russia swap 1,000 POWs in first day of U.S.-brokered exchange",
@@ -2065,6 +2193,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-says-milwaukee-mosque-shooting-raised-a-sense-of-fear-among-muslims-full-interview-275189317772",
    "terbit_utc": "2026-12-13T14:00:10Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-13T14:00:10Z",
@@ -4704,21 +4833,6 @@
    "seksi": "world/asia"
   },
   {
-   "judul": "Trump to celebrate Kennedy Center Honors across town as the venue itself is closed for repairs",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWG1QZi1OdF9IUjQxNHRVU2NqWVFVd0dHcldsUFFtQVJ6RVpNenQwUS1maWh0SDlVcUUwTVdmdklvbkE0VmoyRll0bmxTYnd5bkg3NWtsdFZtTEFKd253Zl9GSUVXeHItZnk2M3M3TGR4bHpBcVdramZ2UzdqeDFqcWtCNjJVazNwQlpRc1VudU5YRTFJUm1FRG10MmFyOXhzakt5bi1EdDZlandEZEtCaG1TRQ?oc=5",
-   "terbit_utc": "2026-12-07T13:25:44Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T13:25:44Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Will AOC make a bid for Schumer's Senate seat?",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGZkSVcwbF83T01PZjhBX1RydlRuZHRhTUtxWE83cWgtblhaMkliNm9FVVZ2STVZUTlqd0ZmbmdGeFQxQ2dNZjUyUTljVzBEb2JUXzRFcW9KS19wUzlwejdmeXdvWHA4d2NEbDlqdjlGX1RSeDNvclhvNnhBbktPaTJjTU5wVGVJTlRNRGVmdjVvc24xNGlzWmstYw?oc=5",
@@ -4760,6 +4874,21 @@
    "kategori": [
     "Presiden AS",
     "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump to celebrate Kennedy Center Honors across town as the venue itself is closed for repairs",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWG1QZi1OdF9IUjQxNHRVU2NqWVFVd0dHcldsUFFtQVJ6RVpNenQwUS1maWh0SDlVcUUwTVdmdklvbkE0VmoyRll0bmxTYnd5bkg3NWtsdFZtTEFKd253Zl9GSUVXeHItZnk2M3M3TGR4bHpBcVdramZ2UzdqeDFqcWtCNjJVazNwQlpRc1VudU5YRTFJUm1FRG10MmFyOXhzakt5bi1EdDZlandEZEtCaG1TRQ?oc=5",
+   "terbit_utc": "2026-12-07T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T13:25:44Z",
+   "kategori": [
+    "Presiden AS"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
