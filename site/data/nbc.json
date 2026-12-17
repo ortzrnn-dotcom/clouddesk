@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-16T21:54:15Z",
+ "dibuat_utc": "2026-12-17T01:19:20Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 374,
- "jumlah_24j": 67,
+ "jumlah": 391,
+ "jumlah_24j": 65,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 76
+   "n": 78
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 57
+   "n": 59
   },
   {
    "nama": "Suku bunga",
@@ -32,26 +32,272 @@
   },
   {
    "nama": "The Fed",
-   "n": 14
+   "n": 15
   },
   {
    "nama": "Presiden AS",
-   "n": 94
+   "n": 98
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 84
+   "n": 89
   },
   {
    "nama": "Partai & Kongres",
-   "n": 95
+   "n": 99
   },
   {
    "nama": "Lainnya",
-   "n": 78
+   "n": 86
   }
  ],
  "artikel": [
+  {
+   "judul": "China shows off military robots, drones and fighter jets as U.S. tightens grip on chips",
+   "ringkas": "Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China’s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what’s inside the cutting-edge tech as...",
+   "link": "https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684",
+   "terbit_utc": "2026-12-17T00:43:28Z",
+   "feed": [
+    "Politics",
+    "U.S. news",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term",
+   "ringkas": "Howard Lutnick will answer questions about what role the White House played in the Nvidia AI chip scandal that threatens to engulf Trump’s second term.",
+   "link": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
+   "terbit_utc": "2026-12-17T00:37:34Z",
+   "feed": [
+    "Business",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
+   "judul": "Winter storms hit millions from coast to coast",
+   "ringkas": "A powerful series of sprawling winter systems are wreaking havoc from coast to coast. This as early forecasts indicate a significant storm could slam much of the country next week. NBC News’ Maggie Vespa reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/winter-storms-hit-millions-from-coast-to-coast-275407941792",
+   "terbit_utc": "2026-12-17T00:13:55Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "New details on Los Angeles home burglaries",
+   "ringkas": "Authorities in Los Angeles are dealing with a rash of burglaries targeting homes across the city. Police say this latest spike is even bringing multiple gangs together. NBC News’ Steve Patterson reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/new-details-on-los-angeles-home-burglaries-275407429892",
+   "terbit_utc": "2026-12-17T00:05:27Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Russia and Ukraine exchange prisoners in largest swap of war",
+   "ringkas": "Trump envoys Jared Kushner and Steve Witkoff were on hand to observe the exchange as hundreds held in captivity for years were finally released. NBC News’ Richard Engel reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/russia-and-ukraine-exchange-prisoners-in-largest-swap-of-war-275406917839",
+   "terbit_utc": "2026-12-16T23:52:23Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "No charges filed in teen shooting death",
+   "ringkas": "After a weeks-long investigation, Florida authorities say two men were shooting a gun and killed 19-year old Carey Vinson. Authorities cannot determine which man pulled the trigger. The growing outrage as officials say no one will face...",
+   "link": "https://www.nbcnews.com/nightly-news/video/no-charges-filed-in-teen-shooting-death-275407429602",
+   "terbit_utc": "2026-12-16T23:50:05Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Wisconsin hockey players had right gear to keep intruder in check until police arrived — stick tape",
+   "ringkas": "College athletes in Wisconsin detained an intruder in their home using an essential in their sport — hockey tape, officials said.",
+   "link": "https://www.nbcnews.com/news/us-news/wisconsin-hockey-players-right-gear-keep-intruder-check-police-arrived-rcna615068",
+   "terbit_utc": "2026-12-16T23:41:45Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Warrant issued for immigration agent charged in the killing of Alex Pretti",
+   "ringkas": "Minnesota officials have issued a nationwide arrest warrant for the Border Patrol agent who was charged with second degree murder in the death of Alex Pretti, after being unable to locate him.",
+   "link": "https://www.nbcnews.com/video/warrant-issued-for-immigration-agent-charged-in-the-killing-of-alex-pretti-275406917556",
+   "terbit_utc": "2026-12-16T23:39:49Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Italian influencer attacked by masked men who broke into her home",
+   "ringkas": "A viral video shows the moments masked men break into the home of an Italian influencer, attacked her, and held her husband at gunpoint. NBC News' Claudio Lavanga has the details.",
+   "link": "https://www.nbcnews.com/video/italian-influencer-attacked-by-masked-men-who-broke-into-her-home-275405381715",
+   "terbit_utc": "2026-12-16T23:39:34Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "How the G20 could be a tipping point for Trump on the world stage: From the Politics Desk",
+   "ringkas": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
+   "link": "https://www.nbcnews.com/politics/politics-news/g20-tipping-point-trump-world-stage-politics-desk-rcna615063",
+   "terbit_utc": "2026-12-16T23:11:35Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "National park visitors can now carry firearms into sites’ public facilities",
+   "ringkas": "Visitors to national parks can legally carry firearms in public areas of federal facilities, the National Park Service announced Wednesday.",
+   "link": "https://www.nbcnews.com/news/us-news/visitors-can-legally-carry-firearms-public-facilities-national-parks-n-rcna615036",
+   "terbit_utc": "2026-12-16T23:09:11Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Parents blame Brooklyn prep school in son’s overdose death years after alleged abuse",
+   "ringkas": "The parents of a former student of a prestigious Brooklyn prep school filed a lawsuit on Wednesday, accusing a former teacher of sexually assaulting their 13-year-old son two decades ago and alleging that the school ignored signs of the...",
+   "link": "https://www.nbcnews.com/news/us-news/parents-blame-brooklyn-prep-school-sons-overdose-death-years-alleged-a-rcna614983",
+   "terbit_utc": "2026-12-16T22:33:20Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Conservative launches last-minute Wisconsin Supreme Court bid",
+   "ringkas": "Next year’s state Supreme Court contest in battleground Wisconsin may end up being contested after all.",
+   "link": "https://www.nbcnews.com/politics/elections/conservative-launches-last-minute-wisconsin-supreme-court-bid-rcna615052",
+   "terbit_utc": "2026-12-16T22:31:22Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/elections"
+  },
+  {
+   "judul": "‘We can’t afford to wait’: State attorneys general ask federal court to halt rapid AI development",
+   "ringkas": "After attorneys general from Rhode Island, New Hampshire, New Mexico and Kentucky filed a lawsuit against the country’s largest AI companies, Attorneys General Raúl Torrez (D-N.M.) and Russell Coleman (R-Ky.) sit down with NBC News’...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/-we-can-t-afford-to-wait-state-attorneys-general-ask-federal-court-to-halt-rapid-ai-development-275396677686",
+   "terbit_utc": "2026-12-16T22:06:18Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Trump’s handpicked emissaries, Steve Witkoff and Jared Kushner, struggle to end the Russia-Ukraine war",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRXg0RWhsSHNsQ0JQVWhyTjh2d0VucDNBTzd6N0RLWnp0bWg1VlIzYzVKQ01obWxTX1M0TG12Z0FuMTZ3VHdDdGRCaGpuYXZCOG1wX1JpdUZLVUpLSDdxSldCa3lzcUxWbGZDUkdzUlRhWGhzbjV5QXA5V3UwVHloRHRudi1zRThFa25OUVVwaDIxTEZpa2plOFlXVjc0NmlsZVRsTEdCaW40aFZUeG5xV1NScGRKUlNnSUNQOGNjQVhVNGg4LVdtZHRDOTY?oc=5",
+   "terbit_utc": "2026-12-16T22:00:40Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Resy reports major outage of computer systems due to ‘suspicious activity’",
    "ringkas": "Reservation app Resy said Wednesday it was experiencing a major outage of its computer systems after detecting “suspicious activity” earlier in the day, leaving restaurants and diners frozen out of the systems during a busy holiday period.",
@@ -59,6 +305,7 @@
    "terbit_utc": "2026-12-16T21:44:02Z",
    "feed": [
     "Business",
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
@@ -89,6 +336,7 @@
    "link": "https://www.nbcnews.com/politics/2026-election/alaska-authorities-end-probe-senate-race-no-crime-evidence-peltola-rcna615013",
    "terbit_utc": "2026-12-16T21:35:18Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -133,6 +381,22 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Police cars burglarized in town where 70-year-old woman was pepper-sprayed and tased",
+   "ringkas": "Authorities are investigating a reported burglary of police vehicles in the town of Howe, Oklahoma, following backlash over a 70-year-old woman being tased and pepper-sprayed during a traffic stop.",
+   "link": "https://www.nbcnews.com/news/us-news/police-cars-burglarized-oklahoma-town-70-year-old-woman-tased-rcna615032",
+   "terbit_utc": "2026-12-16T21:12:19Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
    "judul": "How Edible Arrangements is dealing with the cost of tariffs",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR?oc=5",
@@ -166,6 +430,21 @@
    "seksi": "politics/justice-department"
   },
   {
+   "judul": "‘I started wailing’: Ukrainian mother reunites with son after historic POW swap",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0JTN194VHdjR2xVX3A5N3lWRWwwd2lEU3lzZnJ6OEtJX0xOVnFlQTczR0o0bjI5TFIzU2pZb3FIV2hsT09VaHAyVC1IYmRuMk9sZUNibUlMQVkxTEtOenE5bjU4eVp6OElXZVdlNU5oSHlOcDZKb3RWblVPNGExaG93VjEzLW9HU2xHRTBGZFRlemtPUXdVZHJwUE1WVThJdjRHMENaVlg?oc=5",
+   "terbit_utc": "2026-12-16T20:48:57Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "House ethics panel recommends censure or $600,000 fine for Rep. Henry Cuellar over ‘impermissible gifts’",
    "ringkas": "An investigative group within the House Ethics Committee recommended that Rep.",
    "link": "https://www.nbcnews.com/politics/congress/house-ethics-panel-recommends-censure-fine-henry-cuellar-rcna615007",
@@ -176,6 +455,21 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "House ethics panel recommends censure or $600,000 fine for Rep. Henry Cuellar over ‘gifts’",
+   "ringkas": "An investigative group within the House Ethics Committee recommended that Rep.",
+   "link": "https://www.nbcnews.com/politics/congress/house-ethics-panel-recommends-censure-fine-henry-cuellar-rcna615007",
+   "terbit_utc": "2026-12-16T20:44:27Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
    "kategori": [
     "Partai & Kongres"
    ],
@@ -235,6 +529,24 @@
    "seksi": "business/economy"
   },
   {
+   "judul": "Fed’s bank regulator says preventing AI cyberattacks is ‘top of our focus’",
+   "ringkas": "Federal Reserve regulator Michelle Bowman said combatting AI-driven cyberattacks is now one of the central bank’s top issues.",
+   "link": "https://www.nbcnews.com/business/economy/fed-bowman-preventing-ai-cyber-attacks-top-focus-rcna614908",
+   "terbit_utc": "2026-12-16T19:45:23Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Ekonomi",
+    "The Fed",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
    "judul": "Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ family says",
    "ringkas": "Loved ones of a San Francisco educator who was fatally shot by an off-duty law enforcement officer during a road rage confrontation acknowledged Tuesday that she struggled with her mental health — but insisted that what she needed was...",
    "link": "https://www.nbcnews.com/news/us-news/victim-road-rage-shooting-struggled-psychological-challenges-rcna614977",
@@ -268,22 +580,7 @@
    "seksi": "now/video"
   },
   {
-   "judul": "‘I started wailing’: Ukrainian mother reunites with son after historic POW swap",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0JTN194VHdjR2xVX3A5N3lWRWwwd2lEU3lzZnJ6OEtJX0xOVnFlQTczR0o0bjI5TFIzU2pZb3FIV2hsT09VaHAyVC1IYmRuMk9sZUNibUlMQVkxTEtOenE5bjU4eVp6OElXZVdlNU5oSHlOcDZKb3RWblVPNGExaG93VjEzLW9HU2xHRTBGZFRlemtPUXdVZHJwUE1WVThJdjRHMENaVlg?oc=5",
-   "terbit_utc": "2026-12-16T19:11:48Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Sen. Jon Ossoff says ‘coward’ Ron DeSantis must answer for ‘human rights abuses’ at Alligator Alcatraz",
+   "judul": "Sen. Jon Ossoff says ‘coward’ Ron DeSantis must answer for ‘human rights abuses’ at ‘Alligator Alcatraz’",
    "ringkas": "WASHINGTON — Sen. Jon Ossoff, D-Ga., is demanding that Florida Gov.",
    "link": "https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
    "terbit_utc": "2026-12-16T18:55:05Z",
@@ -1466,21 +1763,6 @@
    "seksi": "politics/congress"
   },
   {
-   "judul": "Ukraine and Russia to execute largest prisoner swap of the war in U.S.-brokered deal",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGxwZWRqODluV1ZrbktUckVNNXJlM2FBSjlDWGVyVXFrOUVSczlkTDdzVnRqZVN3dE0zU1BjSEZIRmtBWlpPa3o2ODMwV0trem9qWGh3NXJ6akZlUmRwNW9UU0U3LXpRUEhHYzNIS1FDbF95Wk9JWVB3TjdPcnpWSVIyOWN0U2tsWms3Y0xCYWFqZnoxLWxqRUF6aGh4Rl96WTVDTzN1TWt6M005MVhfUGh3TQ?oc=5",
-   "terbit_utc": "2026-12-15T12:32:21Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Putin’s Controversial Return to G20 Summit Fuels Tensions",
    "ringkas": "President Donald Trump will meet with Western political and tech leaders Tuesday for the final day of the G20 Summit after facing criticism from allies for inviting Russian President Vladimir Putin to speak via video call Monday amid...",
    "link": "https://www.today.com/video/russia-s-putin-makes-speech-via-videoconference-at-g20-275292229518",
@@ -2058,7 +2340,7 @@
    "judul": "Melania Trump unveils nuclear education initiative",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjE1OEtxRVFuR0hPRVl6aFc5QWhqYld6Y0RSVm5Zck8zaGp5QlkyYVY1ZlkzVDZsMThLdVlUZlpDcGhNTmRTNDlHTkFkc2pIb0l6cVAxa3dLOTdwSzY0bXdNRWRJUTRfSVJDdm1EdTFiYm5HMTBQT2FMV3ZSREJuOFlDYVZRS0lWY3llcGRjdlh1MG84eTJFLU5ILW5uWEQ3WkE?oc=5",
-   "terbit_utc": "2026-12-14T20:22:53Z",
+   "terbit_utc": "2026-12-14T20:11:41Z",
    "feed": [
     "Google News"
    ],
