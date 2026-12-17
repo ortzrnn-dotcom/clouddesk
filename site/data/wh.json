@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-17T15:15:26Z",
+ "dibuat_utc": "2026-12-17T17:12:02Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 74,
- "jumlah_24j": 4,
+ "jumlah": 75,
+ "jumlah_24j": 5,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -28,7 +28,7 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 16
+   "n": 17
   },
   {
    "nama": "Rilis",
@@ -82,6 +82,18 @@
   }
  ],
  "item": [
+  {
+   "judul": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+   "terbit_utc": "2026-12-17T16:02:05Z",
+   "ringkas": "President Donald J. Trump is calling on Congress to pass the Epstein Victims Bill of Rights, legislation that puts victims first, strengthens accountability, and protects the constitutional safeguards necessary for the Department of Justice (DOJ) to pursue justice. President…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-17T17:12:02Z"
+  },
   {
    "judul": "Congressional Bill H.R. 185 Vetoed",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",

@@ -1,10 +1,10 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-17T15:15:26Z",
+ "dibuat_utc": "2026-12-17T17:12:02Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 76,
- "jumlah_24j": 0,
+ "jumlah": 78,
+ "jumlah_24j": 2,
  "kategori": [
   {
    "nama": "Kebijakan moneter",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Penegakan hukum",
-   "n": 14
+   "n": 16
   },
   {
    "nama": "Rilis lain",
@@ -70,6 +70,26 @@
   }
  ],
  "item": [
+  {
+   "judul": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "terbit_utc": "2026-12-17T16:00:00Z",
+   "ringkas": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "kategori": "Penegakan hukum",
+   "feed": "press_enforcement",
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-17T17:12:02Z"
+  },
+  {
+   "judul": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "terbit_utc": "2026-12-17T16:00:00Z",
+   "ringkas": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "kategori": "Penegakan hukum",
+   "feed": "press_enforcement",
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-17T17:12:02Z"
+  },
   {
    "judul": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
    "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
