@@ -1,22 +1,22 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-16T23:23:45Z",
+ "dibuat_utc": "2026-12-17T11:31:50Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 170,
- "jumlah_7h": 75,
+ "jumlah": 177,
+ "jumlah_7h": 72,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 71
+   "n": 72
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 14
+   "n": 15
   },
   {
    "nama": "AI & teknologi",
-   "n": 32
+   "n": 34
   },
   {
    "nama": "Iklim & energi",
@@ -24,18 +24,91 @@
   },
   {
    "nama": "Davos",
-   "n": 4
+   "n": 6
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 34
+   "n": 37
   },
   {
    "nama": "Lainnya",
-   "n": 41
+   "n": 42
   }
  ],
  "artikel": [
+  {
+   "judul": "The impact of AI on jobs by 2032",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNkhPSWl3Y1U3ZDJwLTJhOHNDaE53SGpZdUVpVGRKMW8tWWJZZUxGSzk4UTY5eHdDbkNuZXVqSHpxZ0RScjdNQjR1OE9mbmQ3TFpodnVxa0Y0am9hUVNMRFJwLXQ1bkhKUVNVSE9nVHp3YlVTRFFhOTRld3oyUEQ1ZDltRURfdFRHY19YTllwcFM5clloWU45a1dqa2R3U1puR1dMNGJwN3F4UVk?oc=5",
+   "terbit_utc": "2026-12-17T08:46:40Z",
+   "topik": [
+    "AI & teknologi",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
+  {
+   "judul": "Cybersecurity Outlook 2027: Road to Davos Expert Insights",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUzB2STdSaUo5ejRiSHdLQlQ1LTBDeEpZUTMyend0akxOc0l5SjloTWFZNG50VlFfNXRZMWt1Nlo1TDlLYTIxdlpOMGpDRnJoR2N2TF84Vy1nNmNiQ2pGMmM3QXlmd25SSlFORXB5MG5udkp0WHlvUFN5NW9lcklzWm1oZEY2cDlYRk43S2x3?oc=5",
+   "terbit_utc": "2026-12-17T07:31:54Z",
+   "topik": [
+    "Geopolitik & perdagangan",
+    "AI & teknologi",
+    "Davos"
+   ],
+   "jenis": "laporan",
+   "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
+  {
+   "judul": "User Guide | The Future of Jobs Report 2027",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa29KQkpTNHBOcHVMUHRneW5ONnNyakpjTWlOelNLREQ4VUJ2VEtjZ0VILUMxdFJscnVfc1NLOUtQdVNoNHFBYV9ua1NDRWRPbDRkZFNJLUtscUFiTUc1NWVJbjNVcktJb1FhVEgzczBxV3ZhVnIzaGJEdzZaczQ2YkplTzc?oc=5",
+   "terbit_utc": "2026-12-17T01:04:58Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "laporan",
+   "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
+  {
+   "judul": "What's next after COP31 ended without consensus? 5 outcomes to build on at Davos and beyond",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORjNSMUZIVFJTVGxoUEs3Vm8yR0lfd1VKX2NaSVlXbkFqME5ROTYyQW9meUFvNFFXWExRdzloSEJ5bTZSbzVkdEN3MDBRbUxvZHg1cHhnMjBTOXlIbVBLTGlrelRqMmw1RG9FVVAxNVI2U2NHdWN0UVJJUkpNMG5YZzBfUDJHRWNaWGMzMzlVVWZZdUVraklPQW5aYUJGdWRuQjF3WFFtQWJlNndENXZFSmhJZmd4cjQ?oc=5",
+   "terbit_utc": "2026-12-16T23:20:32Z",
+   "topik": [
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
+  {
+   "judul": "Which African countries are battling the biggest food shortages?",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMmlGMEwzcWVIamlneVFlWWt0M1VtbnBHNWRxQlJMM0xjMGliQ2hmd2lpY1FzMWRyTnVLU2JIQWVvcWVuNi1GQmphNHowOWVNdjhXLUs1RnZHeE5CVEZ5aTNaR1ZJM0J5R3EwWUlsSURiWUFFakVXUlR1OW1sdXJLeXNpa3N5ZGNwSE1fY2ZHeHZ6R3hUWW9laWQtMV90MDk2bGp4bE9qOS1OYjFRaDRDZzY2UnZYUQ?oc=5",
+   "terbit_utc": "2026-12-16T20:44:42Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
+  {
+   "judul": "This is the type of intelligence that makes older workers valuable",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUtCUThqUVBkVENFR3lCZ0hRMXJfRnUzdkxpTUc4VXZfOE05WmpSVlhYNmthZnRkclVfWU9EMUZfTHZWeEFYWWZlNzQzT1AtdGVFYjBhQVpTUnI3Q09QSkhZanVHM2hWRDNHd2tpRTZIQXRHblJZcVplYVNJV1FaTWxrTWpWWW0zYkF1TFNFbUh6MWlMNEJxSUZsQTBmck1oYTlVYmZrbEpsRWlUTFRCRkhaRm5QcWptMVNr?oc=5",
+   "terbit_utc": "2026-12-16T20:36:02Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
+  {
+   "judul": "Trump and Clinton rack up wins, Europe’s border controls exact a toll and how to stay sane on business trips",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUmdnWUJ0cnZJc1BycXJJUmRUdW1XTUhzdE5oTnljS0txUUlJZkctUVpxUFFWa256aU05MEh1bTJhZFpfZXp3ZGVfSVJfSzN1ODdOOWxjRDltd09iemdvRHRRNGp1MkdwaE9sMkdGR19KUmlkMWhHdVNDbEJGd1l5dGNQZ3NKWXM2US1weHVqX1lJaV9QWnNLLTcyYTVRTndSaGxORF9XM3lWV0FkTkFNUnJVaV9QOTBXbzd5Y2xnWlY4eU00aTJUWmVSbU8ycUFaWm1tNzJhRGNaWnFrWnlXVERCdFdkcktVOHc?oc=5",
+   "terbit_utc": "2026-12-16T15:02:07Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
   {
    "judul": "AI ethics: Faith leaders unite on human dignity framework",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWxxTWdXTl8tbE1TTjJBV0ZqNDZUQnp1WncteDc3UGFieThQUnRpSU11UDY0M21OV3B2NngyU3ZXcV9EaTFmRXpwQ1hKT0dkU1R5OU9VdTRkc2RyWHZRcW9HSmdkRWxNdXVaRTNBNl9INnA5cnVqeC1OcGpRV1JhMm9YYnlsdnczQ3Jmcmk0NTVGLVRhRWFIcGJRNW5YOV9aQzQ3UmVn?oc=5",
@@ -388,17 +461,6 @@
    "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
   },
   {
-   "judul": "China's Economy: Consumer Growth & Economic Transition",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0R1RVVfUFM1cEp0bXYwWC01S3dzOU51ZzhuYUNIWTNVdlBCZDlYcEQ1c1JmMUo1dlNNQ1dLXy1icXdtMGZlVnJRUzZmSEtGb093UHRhY0xSeWVidzJZN2VMQVhTT212aFNiY1Y2MWJmRDNBZzEwdjF5TkNoTUJjYVZIRjBzMUJXMDJpNnNfZlBUdWRNVEE?oc=5",
-   "terbit_utc": "2026-12-14T09:13:01Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Geopolitik & perdagangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
-  },
-  {
    "judul": "Ingka Group CEO: How to simplify and focus on what matters",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEJZbUNpRjF5S0I3SGJ5dHJfakY0eVFrUEh3STZfQVF4RExqWTZYNDE3aEs2eXM1b1FycHZkRWhPTmo1cDJyQ0FkMzNTa1ZPUTNHUFRnVTNSU0RRZ01LVXFSN0V1ZW1QREVYTTNQNjFhbk1pbDEzZk1waTdfQ1VpUlVManVaNzdOWDJSNElCVkJaaXlFUWRwMlMyMk1BbWdoMVVoRDU3NTYzTS1MMFlz?oc=5",
    "terbit_utc": "2026-12-14T09:10:43Z",
@@ -438,6 +500,17 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-16T23:23:45Z"
+  },
+  {
+   "judul": "China's Economy: Consumer Growth & Economic Transition",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0R1RVVfUFM1cEp0bXYwWC01S3dzOU51ZzhuYUNIWTNVdlBCZDlYcEQ1c1JmMUo1dlNNQ1dLXy1icXdtMGZlVnJRUzZmSEtGb093UHRhY0xSeWVidzJZN2VMQVhTT212aFNiY1Y2MWJmRDNBZzEwdjF5TkNoTUJjYVZIRjBzMUJXMDJpNnNfZlBUdWRNVEE?oc=5",
+   "terbit_utc": "2026-12-14T06:10:08Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
   },
   {
    "judul": "Building Development: Construction, Structural Change, and the Relative Price of Investment",
@@ -1791,5 +1864,7 @@
    "pertama_dilihat_utc": "2026-12-13T23:51:51Z"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (makro): HTTP Error 429: Too Many Requests"
+ ]
 }
