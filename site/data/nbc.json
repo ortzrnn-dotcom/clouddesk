@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-17T01:19:20Z",
+ "dibuat_utc": "2026-12-17T03:56:19Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 391,
- "jumlah_24j": 65,
+ "jumlah": 396,
+ "jumlah_24j": 63,
  "kategori": [
   {
    "nama": "Perang",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 59
+   "n": 60
   },
   {
    "nama": "Suku bunga",
@@ -40,18 +40,97 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 89
+   "n": 90
   },
   {
    "nama": "Partai & Kongres",
-   "n": 99
+   "n": 101
   },
   {
    "nama": "Lainnya",
-   "n": 86
+   "n": 89
   }
  ],
  "artikel": [
+  {
+   "judul": "Christmas clash over holiday lights",
+   "ringkas": "In Florida, a family says they deck out their home every holiday season. This year, they received a letter from their homeowners association about the display. NBC News’ Jesse Kirsch reports on the heated battle over the lights.",
+   "link": "https://www.nbcnews.com/nightly-news/video/christmas-clash-over-holiday-lights-275414086001",
+   "terbit_utc": "2026-12-17T01:58:16Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T03:56:19Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "YouTuber brings Pixar’s ‘Up’ to life with a real flying house",
+   "ringkas": "A scene straight out of Pixar’s “Up” played out over Southern California as YouTuber Michelle Khare and her crew flew a house more than 82 miles using hundreds of helium balloons. NBC News’ George Solis reports.",
+   "link": "https://www.nbcnews.com/video/youtuber-brings-pixar-s-up-to-life-with-a-real-flying-house-275414085922",
+   "terbit_utc": "2026-12-17T01:52:11Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T03:56:19Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Netflix’s JonBenét Ramsey series reignites debate over true crime ethics",
+   "ringkas": "Netflix’s JonBenét Ramsey drama is a hit, but the family says they were never consulted. As scripted true crime surges, questions grow over when storytelling crosses into exploitation. NBC News’ Chloe Melas reports.",
+   "link": "https://www.nbcnews.com/video/netflix-s-jonbenet-ramsey-series-reignites-debate-over-true-crime-ethics-275417157730",
+   "terbit_utc": "2026-12-17T01:51:59Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T03:56:19Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Push to ban lawmakers and president from buying stocks stalls in Senate",
+   "ringkas": "WASHINGTON — The House overwhelmingly passed a bill last week banning members of Congress, the president, vice president and Supreme Court justices from buying individual stocks.",
+   "link": "https://www.nbcnews.com/politics/congress/push-ban-lawmakers-president-buying-stocks-stalls-senate-rcna614958",
+   "terbit_utc": "2026-12-17T01:35:34Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T03:56:19Z",
+   "kategori": [
+    "Ekonomi",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Star college quarterback fighting to stay on the field",
+   "ringkas": "Texas Tech star quarterback Thomas Castellanos is fighting to stay on the field, following NCAA rules regarding his fifth year on the team. Texas Tech billionaire megabooster and board chairman Cody Campbell has said Castellanos is...",
+   "link": "https://www.nbcnews.com/video/star-college-quarterback-fighting-to-stay-on-the-field-275413061842",
+   "terbit_utc": "2026-12-17T01:18:42Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T03:56:19Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "China shows off military robots, drones and fighter jets as U.S. tightens grip on chips",
    "ringkas": "Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China’s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what’s inside the cutting-edge tech as...",
@@ -1192,6 +1271,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/dangerous-winter-weather-across-the-country-275338309945",
    "terbit_utc": "2026-12-16T00:14:11Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
