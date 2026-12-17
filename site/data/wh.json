@@ -1,9 +1,9 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-17T21:07:45Z",
+ "dibuat_utc": "2026-12-17T22:58:35Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 76,
+ "jumlah": 77,
  "jumlah_24j": 4,
  "kategori": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Rilis",
-   "n": 20
+   "n": 21
   },
   {
    "nama": "Artikel",
@@ -50,11 +50,11 @@
  "topik": [
   {
    "nama": "Tarif & dagang",
-   "n": 8
+   "n": 9
   },
   {
    "nama": "Energi & minyak",
-   "n": 8
+   "n": 9
   },
   {
    "nama": "Iran & Timur Tengah",
@@ -82,6 +82,21 @@
   }
  ],
  "item": [
+  {
+   "judul": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
+   "link": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
+   "terbit_utc": "2026-12-17T21:17:16Z",
+   "ringkas": "Under President Donald J. Trump, the Administration is delivering results at a scale and speed unmatched by any previous White House. From securing hundreds of billions of dollars in new purchases of American goods and uniting nearly every G20 nation behind the pro-growth Doral…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Energi & minyak"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T22:58:35Z"
+  },
   {
    "judul": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
