@@ -1,9 +1,9 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-16T23:00:04Z",
+ "dibuat_utc": "2026-12-17T01:31:38Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 72,
+ "jumlah": 73,
  "jumlah_24j": 6,
  "kategori": [
   {
@@ -28,7 +28,7 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 14
+   "n": 15
   },
   {
    "nama": "Rilis",
@@ -50,7 +50,7 @@
  "topik": [
   {
    "nama": "Tarif & dagang",
-   "n": 7
+   "n": 8
   },
   {
    "nama": "Energi & minyak",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 12
+   "n": 13
   },
   {
    "nama": "Suku bunga & moneter",
@@ -82,6 +82,21 @@
   }
  ],
  "item": [
+  {
+   "judul": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
+   "terbit_utc": "2026-12-16T22:53:48Z",
+   "ringkas": "The United States of America (the United States) and the Republic of Colombia (Colombia) have substantially concluded negotiation of an Agreement on Reciprocal Trade (Agreement) that further strengthens our bilateral economic and security relationship. The Agreement will build…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T01:31:38Z"
+  },
   {
    "judul": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
    "link": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
