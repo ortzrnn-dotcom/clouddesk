@@ -1,6 +1,6 @@
 {
  "nama": "BLS",
- "dibuat_utc": "2026-12-16T23:37:23Z",
+ "dibuat_utc": "2026-12-17T14:29:29Z",
  "sumber": "BLS Public Data API (angka) + kalender rilis FRED dan jadwal resmi BLS (tanggal); PDF ditautkan ke bls.gov",
  "jadwal_disalin": "2026-12-13",
  "catatan": "www.bls.gov menolak pengambilan otomatis, jadi PDF tidak diunduh pipeline: tombol PDF membuka berkas resmi di bls.gov dari browser. Jam rilis ET dikonversi ke WIB.",
@@ -359,6 +359,13 @@
    "jam_et": "08:30",
    "sudah": [
     {
+     "tanggal": "2026-12-17",
+     "utc": "2026-12-17T13:30:00Z",
+     "wib": "2026-12-17 20:30",
+     "periode": "Nov 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/ximpim_12172026.pdf"
+    },
+    {
      "tanggal": "2026-11-17",
      "utc": "2026-11-17T13:30:00Z",
      "wib": "2026-11-17 20:30",
@@ -441,22 +448,9 @@
      "wib": "2026-01-15 20:30",
      "periode": null,
      "pdf": "https://www.bls.gov/news.release/archives/ximpim_01152026.pdf"
-    },
-    {
-     "tanggal": "2025-12-03",
-     "utc": "2025-12-03T13:30:00Z",
-     "wib": "2025-12-03 20:30",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/ximpim_12032025.pdf"
     }
    ],
    "akan": [
-    {
-     "tanggal": "2026-12-17",
-     "utc": "2026-12-17T13:30:00Z",
-     "wib": "2026-12-17 20:30",
-     "periode": "Nov 2026"
-    },
     {
      "tanggal": "2027-01-15",
      "utc": "2027-01-15T13:30:00Z",
@@ -486,6 +480,12 @@
      "utc": "2027-05-14T12:30:00Z",
      "wib": "2027-05-14 19:30",
      "periode": "Apr 2027"
+    },
+    {
+     "tanggal": "2027-06-16",
+     "utc": "2027-06-16T12:30:00Z",
+     "wib": "2027-06-16 19:30",
+     "periode": "Mei 2027"
     }
    ],
    "angka": [
@@ -493,17 +493,33 @@
      "seri": "EIUIR",
      "label": "Harga impor m/m",
      "cara": "mm",
-     "nilai": 1.051,
-     "sebelum": 1.062,
-     "periode": "Okt 2026"
+     "nilai": 0.781,
+     "sebelum": 1.052,
+     "periode": "Nov 2026"
+    },
+    {
+     "seri": "EIUIR",
+     "label": "Harga impor y/y",
+     "cara": "yy",
+     "nilai": 9.703,
+     "sebelum": null,
+     "periode": "Nov 2026"
     },
     {
      "seri": "EIUIQ",
      "label": "Harga ekspor m/m",
      "cara": "mm",
-     "nilai": 1.111,
-     "sebelum": 2.395,
-     "periode": "Okt 2026"
+     "nilai": -0.693,
+     "sebelum": 1.346,
+     "periode": "Nov 2026"
+    },
+    {
+     "seri": "EIUIQ",
+     "label": "Harga ekspor y/y",
+     "cara": "yy",
+     "nilai": 11.906,
+     "sebelum": null,
+     "periode": "Nov 2026"
     }
    ],
    "pdf_terbaru": "https://www.bls.gov/news.release/pdf/ximpim.pdf",
