@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-17T15:55:27Z",
+ "dibuat_utc": "2026-12-17T19:00:26Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 419,
- "jumlah_24j": 64,
+ "jumlah": 432,
+ "jumlah_24j": 70,
  "kategori": [
   {
    "nama": "Perang",
@@ -12,7 +12,7 @@
   },
   {
    "nama": "Iran",
-   "n": 7
+   "n": 8
   },
   {
    "nama": "Minyak",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 63
+   "n": 64
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,189 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 107
+   "n": 110
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 102
+   "n": 108
   },
   {
    "nama": "Partai & Kongres",
-   "n": 116
+   "n": 120
   },
   {
    "nama": "Lainnya",
-   "n": 92
+   "n": 95
   }
  ],
  "artikel": [
+  {
+   "judul": "5 charged in massive scheme to sell access to U.S. national security clearances",
+   "ringkas": "Federal prosecutors said Thursday they had unraveled a massive scheme to sell access to America’s national security clearance apparatus.",
+   "link": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
+   "terbit_utc": "2026-12-17T18:50:46Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/justice-department"
+  },
+  {
+   "judul": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+   "ringkas": "U.S. stocks surged Thursday after testimony from Commerce Secretary Howard Lutnick appeared to lessen some of the pressure on Nvidia and the scandal surrounding its CEO, Jensen Huang.",
+   "link": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+   "terbit_utc": "2026-12-17T18:50:11Z",
+   "feed": [
+    "Business",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Ekonomi",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/markets"
+  },
+  {
+   "judul": "Warren says Lutnick seems 'incredibly ignorant' about his agency's responsibilities",
+   "ringkas": "Sen. Elizabeth Warren, D-Mass., questioned Commerce Secretary Howard Lutnick about his role in oversight of Nvidia's AI chips being diverted to China and accused him of being \"ignorant\" of the responsibilities of his department.",
+   "link": "https://www.nbcnews.com/video/warren-says-lutnick-seems-incredibly-ignorant-about-his-agency-s-responsibilities-275460677573",
+   "terbit_utc": "2026-12-17T18:45:32Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "New procrastination research reveals why we do it — and how to prevent it",
+   "ringkas": "Researchers at NYU developed a mathematical model to explore why we procrastinate, how perfectionism can result in delayed tasks and why certain habits could help.",
+   "link": "https://www.nbcnews.com/health/mental-health/procrastination-study-instant-gratification-deadlines-how-improve-rcna615028",
+   "terbit_utc": "2026-12-17T18:05:40Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/mental-health"
+  },
+  {
+   "judul": "House votes to approve Chinese car ban, sends to Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaEdycVdXbUgxbEtlUm13cTFXZ3V0Vi1iUU9BenlLVUJXWVQ0QUN1QWNFTmpHa0w5b0dROUtnb0I0RUF6NzI4dWVYb3BHSkdZajRUTXI0V1N0cjZoTERiV0tfLTFkcHF1cHIzX2d2WlRJQm1CMlB1SHloaE5hUXN1LUVIV0Y4NDdlVzkzMm5rWHdlbld1clU2bHkyS293Zw?oc=5",
+   "terbit_utc": "2026-12-17T17:40:01Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "What senators learned from Lutnick's testimony on Nvidia AI chip exports",
+   "ringkas": "During a Senate Banking Committee hearing, lawmakers questioned Commerce Secretary Howard Lutnick on his handling and oversight of Nvidia chip exports that may have been diverted to China. NBC News' reporters have details on what...",
+   "link": "https://www.nbcnews.com/video/what-senators-learned-from-lutnick-s-testimony-on-nvidia-ai-chip-exports-275454021816",
+   "terbit_utc": "2026-12-17T17:34:58Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Lutnick says Alice Huang indictment coming ‘very soon’ but charges do not appear imminent",
+   "ringkas": "Commerce Secretary Howard Lutnick said Thursday he expected Alice Huang, the woman with whom Nvidia CEO Jensen Huang admitted to having a multiyear affair, to be indicted “very soon.”",
+   "link": "https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
+   "terbit_utc": "2026-12-17T17:22:34Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "New documentary raises scrutiny over then-Prince Andrew’s role in Jeffrey Epstein scandal",
+   "ringkas": "A new British documentary about Jeffrey Epstein is bringing fresh scrutiny to his relationship with the former Prince Andrew.",
+   "link": "https://www.nbcnews.com/world/united-kingdom/prince-andrew-jeffrey-epstein-files-documentary-scrutiny-royal-family-rcna615120",
+   "terbit_utc": "2026-12-17T17:04:57Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/united-kingdom"
+  },
+  {
+   "judul": "Key Democrat presses DOJ, FBI on impact of Nvidia’s donations to Trump projects",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDR2TzNoVkhvVG1xbGpCNEpGamplZ2RjTXV0LWdwYlVnZjRXZ0FpbmdESVVuSndYSWVQcHJXd0s4WFZwU3RpNWZqSjdSUXp5Z2FKTEtqMmplTUsxS2NaOEpYQzNXOU9pV3A4dTRhZl9icjdpeVhNN253dktIdDQ1MUJWRUx0RkVIdnVjWTVhdTBJUEVtTng3d2hLVm9WVUNWOUlOU2RpTEpreWZPdEpLMnVqVmFKS005TjdXSk53?oc=5",
+   "terbit_utc": "2026-12-17T17:04:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T15:55:27Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "House votes to override Trump’s veto on Epstein files bill",
+   "ringkas": "The House voted to override President Donald Trump’s veto of the Epstein Files Transparency Act II. The vote of 415-5 easily cleared the two-thirds majority required, sending the measure to the Senate. NBC News’ Gabe Gutierrez details...",
+   "link": "https://www.nbcnews.com/video/house-votes-to-override-trump-s-veto-on-epstein-files-bill-275448389649",
+   "terbit_utc": "2026-12-17T16:03:22Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "House votes to override Trump’s veto of the Epstein files enforcement bill",
    "ringkas": "The House voted Thursday to override President Donald Trump’s veto of the Epstein Files Transparency Act II, delivering another defeat to the president after the original legislation passed overwhelmingly.",
@@ -69,11 +236,45 @@
    "seksi": "politics/congress"
   },
   {
+   "judul": "House votes to override Trump’s veto of the Epstein files enforcement bill by a historic margin",
+   "ringkas": "The House voted Thursday to override President Donald Trump’s veto of the Epstein Files Transparency Act II, delivering another defeat to the president after the original legislation passed overwhelmingly.",
+   "link": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+   "terbit_utc": "2026-12-17T15:48:07Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
+   "terbit_utc": "2026-12-17T15:46:13Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Amid mountains of trash and frustrated residents, Cuba will charge for garbage collection",
    "ringkas": "Weary residents in Havana described their frustration at the rotting detritus on the streets and whether the new plan will make a difference.",
    "link": "https://www.nbcnews.com/world/latin-america/mountains-trash-frustrated-residents-cuba-will-charge-garbage-collecti-rcna614994",
    "terbit_utc": "2026-12-17T15:24:23Z",
    "feed": [
+    "Google News",
     "Top stories",
     "World"
    ],
@@ -90,6 +291,7 @@
    "link": "https://www.nbcnews.com/video/lutnick-expects-alice-huang-could-be-indicted-very-soon-275443781658",
    "terbit_utc": "2026-12-17T15:00:38Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-17T15:55:27Z",
@@ -105,6 +307,7 @@
    "link": "https://www.nbcnews.com/video/lutnick-delivers-opening-statement-at-senate-hearing-on-nvidia-chip-exports-275440197533",
    "terbit_utc": "2026-12-17T14:26:19Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-17T15:55:27Z",
@@ -123,6 +326,7 @@
    "link": "https://www.nbcnews.com/video/sen-warren-delivers-opening-statement-at-hearing-with-howard-lutnick-275437637773",
    "terbit_utc": "2026-12-17T14:20:17Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-17T15:55:27Z",
@@ -268,23 +472,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Key Democrat presses DOJ, FBI on impact of Nvidia’s donations to Trump projects",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDR2TzNoVkhvVG1xbGpCNEpGamplZ2RjTXV0LWdwYlVnZjRXZ0FpbmdESVVuSndYSWVQcHJXd0s4WFZwU3RpNWZqSjdSUXp5Z2FKTEtqMmplTUsxS2NaOEpYQzNXOU9pV3A4dTRhZl9icjdpeVhNN253dktIdDQ1MUJWRUx0RkVIdnVjWTVhdTBJUEVtTng3d2hLVm9WVUNWOUlOU2RpTEpreWZPdEpLMnVqVmFKS005TjdXSk53?oc=5",
-   "terbit_utc": "2026-12-17T09:45:40Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T15:55:27Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Trump sends message to House after vetoing Epstein Files Transparency Act II",
@@ -2169,6 +2356,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-15T15:14:53Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Trump holds a press conference at G20 Summit",
    "ringkas": "Watch live coverage as President Trump holds a press conference at the G20 Summit in Florida.",
    "link": "https://www.nbcnews.com/video/watch-live-trump-holds-a-press-conference-at-g20-summit-275299909562",
@@ -2440,6 +2642,21 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
+  },
+  {
+   "judul": "Havana residents decry mountains of rotting trash",
+   "ringkas": "As heaps of rotting garbage pile up, Cubans worry about the health hazards and are skeptical a new law that allows the government to charge a fee for garbage collection will bring them relief.",
+   "link": "https://www.nbcnews.com/video/havana-residents-decry-mountains-of-rotting-trash-275279941897",
+   "terbit_utc": "2026-12-15T04:24:20Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
   },
   {
    "judul": "Fire traps residents in Jerusalem high-rise",
@@ -3281,6 +3498,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/bodycam-video-captures-officer-tasing-70-year-old-woman-at-traffic-stop-275203653914",
    "terbit_utc": "2026-12-13T23:53:49Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -6228,21 +6446,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "DOJ seeks to close East Potomac golf course with new law despite judge’s temporary block",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZndPV1luSi1PQWpQUVZlOUJKeXB1VElyc3d2Y19laUl0R2xYUDdOYzFEaWgtQWY1S2pNVU1BVGhwQjBpRDY5bnlfVnlrREJWLVdKUEZ1Tl9OT0ZEUWMtYWhPVGhvb2kzR2ZCT3VjTlh3aHllS2M3STNPYUtZUUszOVRjYU9DRm5XbUtrdEJ0ZHFFVy1lY1N3U1JDS0o1djcyc0thN3VoYnN3cnZieW1DR3pBRkI?oc=5",
-   "terbit_utc": "2026-12-07T19:45:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T19:45:00Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Wall Street begins trading 23 hours a day, 5 days a week",
    "ringkas": "Overnight trading began on major U.S. markets for the first time in a bid to capture global investments.",
    "link": "https://www.nbcnews.com/business/markets/wall-street-begins-trading-23-hours-day-5-days-week-rcna613322",
@@ -6329,6 +6532,21 @@
    "pertama_dilihat_utc": "2026-12-07T10:10:23Z",
    "kategori": [
     "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "DOJ seeks to close East Potomac golf course with new law despite judge’s temporary block",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZndPV1luSi1PQWpQUVZlOUJKeXB1VElyc3d2Y19laUl0R2xYUDdOYzFEaWgtQWY1S2pNVU1BVGhwQjBpRDY5bnlfVnlrREJWLVdKUEZ1Tl9OT0ZEUWMtYWhPVGhvb2kzR2ZCT3VjTlh3aHllS2M3STNPYUtZUUszOVRjYU9DRm5XbUtrdEJ0ZHFFVy1lY1N3U1JDS0o1djcyc0thN3VoYnN3cnZieW1DR3pBRkI?oc=5",
+   "terbit_utc": "2026-12-07T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-07T19:45:00Z",
+   "kategori": [
     "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
