@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-17T07:19:29Z",
+ "dibuat_utc": "2026-12-17T10:00:31Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 400,
- "jumlah_24j": 66,
+ "jumlah_24j": 65,
  "kategori": [
   {
    "nama": "Perang",
@@ -58,6 +58,7 @@
    "link": "https://www.nbcnews.com/video/trump-sends-message-to-house-after-vetoing-epstein-files-transparency-act-ii-275426885580",
    "terbit_utc": "2026-12-17T06:37:36Z",
    "feed": [
+    "Google News",
     "Politics",
     "U.S. news"
    ],
@@ -557,7 +558,7 @@
   },
   {
    "judul": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
-   "ringkas": "With less than 20 minutes before it became law, President Donald Trump late Wednesday vetoed the newly passed Epstein Files Transparency Act II, setting up a possible override by Congress Thursday.",
+   "ringkas": "With less than 20 minutes before it became law, President Donald Trump late Wednesday vetoed a newly passed bill designed to compel his administration to release more files on Jeffrey Epstein, the late sex offender he was friends with...",
    "link": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
    "terbit_utc": "2026-12-16T20:57:44Z",
    "feed": [
@@ -1322,6 +1323,7 @@
    "link": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
    "terbit_utc": "2026-12-16T00:41:55Z",
    "feed": [
+    "Google News",
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
@@ -1736,6 +1738,7 @@
    "link": "https://www.nbcnews.com/now/video/house-democrats-plan-to-continue-epstein-investigation-while-in-control-of-congress-275319877866",
    "terbit_utc": "2026-12-15T19:10:56Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -2677,6 +2680,7 @@
    "link": "https://www.nbcnews.com/now/video/sen-blumenthal-calls-for-ai-toymakers-to-implement-safeguards-for-children-275224133870",
    "terbit_utc": "2026-12-14T13:53:52Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -3848,21 +3852,6 @@
    "seksi": "video"
   },
   {
-   "judul": "House passes farm bill that includes two-year delay to SNAP cuts",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzlTVXZJdkpkT1lBZnFJalZRbE1LdVNKOUhwUkZNcGV1OEdDTVJXbFlkY1NteTRWZ1l1eFlaU0F4OFd6QUFiYlRnNFRIQk1vNERnN0VzM1lYY3FTYllfWWdMbS1qT01ybFNzNU1xM3RFSUczWTZHU3RlaWxTUWNqajlYYWhVbzlOMnlUQnBPeXNZa0k4SFZQbEJlc2phaXZrUDFCSDAteVlDRGM?oc=5",
-   "terbit_utc": "2026-12-12T01:16:08Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T01:16:08Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5",
@@ -4105,6 +4094,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/elections"
+  },
+  {
+   "judul": "House passes farm bill that includes two-year delay to SNAP cuts",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzlTVXZJdkpkT1lBZnFJalZRbE1LdVNKOUhwUkZNcGV1OEdDTVJXbFlkY1NteTRWZ1l1eFlaU0F4OFd6QUFiYlRnNFRIQk1vNERnN0VzM1lYY3FTYllfWWdMbS1qT01ybFNzNU1xM3RFSUczWTZHU3RlaWxTUWNqajlYYWhVbzlOMnlUQnBPeXNZa0k4SFZQbEJlc2phaXZrUDFCSDAteVlDRGM?oc=5",
+   "terbit_utc": "2026-12-11T16:47:04Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T01:16:08Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Arkansas man accused of murdering missing wife",
