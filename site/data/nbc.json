@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-17T03:56:19Z",
+ "dibuat_utc": "2026-12-17T07:19:29Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 396,
- "jumlah_24j": 63,
+ "jumlah": 400,
+ "jumlah_24j": 66,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 78
+   "n": 79
   },
   {
    "nama": "Iran",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 98
+   "n": 100
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 90
+   "n": 91
   },
   {
    "nama": "Partai & Kongres",
-   "n": 101
+   "n": 104
   },
   {
    "nama": "Lainnya",
@@ -52,6 +52,38 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "Trump sends message to House after vetoing Epstein Files Transparency Act II",
+   "ringkas": "The House clerk read a message from President Trump explaining why he vetoed the Epstein Files Transparency Act II. The president called the bill unconstitutional and added he had been “fully exonerated.”",
+   "link": "https://www.nbcnews.com/video/trump-sends-message-to-house-after-vetoing-epstein-files-transparency-act-ii-275426885580",
+   "terbit_utc": "2026-12-17T06:37:36Z",
+   "feed": [
+    "Politics",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T07:19:29Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "House approves short-term extension of divisive national security surveillance measure",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzNhdTFaV3lrTDhiZUJpcnVzQW1rNlVkbVFFQm11b29GeXdTbmd6bWNHem1rZFNsM2NQUHFKVWgzNVpqei02RGFSVWcwc20zRWp0OG0zdm5ValhlekxtV1pTM2hQaDNOcWFMczU3RnZsVVBJaTlubU1IUVR3M0RGMkdfVlRlcWlDQmVvcHlUWWUxRXB1aWpkMnV5NS1fQXlxNGZOOFFNclYyckNzSF9teGlOMk0xSm9md3R1OGhiNmo?oc=5",
+   "terbit_utc": "2026-12-17T04:25:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T07:19:29Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Christmas clash over holiday lights",
    "ringkas": "In Florida, a family says they deck out their home every holiday season. This year, they received a letter from their homeowners association about the display. NBC News’ Jesse Kirsch reports on the heated battle over the lights.",
@@ -115,6 +147,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
+  },
+  {
+   "judul": "Pope in call with Israel president raises humanitarian crisis in Gaza, settler violence in West Bank",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSV9mT0REOEZTcmtjQ0pYRkZ2LU1xT3l1VU1fUExrYkY5U2s3OXYzdi1YMUVreEhURVp4QkVzMGFYa1l6czJ3SmdLUmRWbUotMExKdHMwV0FTU0RxSjllSGw3a1hjMjRxLVBzY0dXbUYzaF9vUjhPUW1tazZUc21iR3ZhYTQwNXB5S2ptZnM5ZUdaYmZ4ZWozek5QUE5relZXZmV1alZWT3lSWjVxaTdlRTc3VFp1SUV4ZjItSUREaFI4Zw?oc=5",
+   "terbit_utc": "2026-12-17T01:21:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T07:19:29Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Star college quarterback fighting to stay on the field",
@@ -504,6 +551,25 @@
    "kategori": [
     "Presiden AS",
     "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/justice-department"
+  },
+  {
+   "judul": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
+   "ringkas": "With less than 20 minutes before it became law, President Donald Trump late Wednesday vetoed the newly passed Epstein Files Transparency Act II, setting up a possible override by Congress Thursday.",
+   "link": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+   "terbit_utc": "2026-12-16T20:57:44Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T07:19:29Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "politics/justice-department"
