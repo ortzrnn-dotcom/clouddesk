@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-17T19:00:26Z",
+ "dibuat_utc": "2026-12-17T21:52:30Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 432,
- "jumlah_24j": 70,
+ "jumlah": 443,
+ "jumlah_24j": 60,
  "kategori": [
   {
    "nama": "Perang",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 64
+   "n": 65
   },
   {
    "nama": "Suku bunga",
@@ -36,30 +36,147 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 110
+   "n": 112
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 108
+   "n": 111
   },
   {
    "nama": "Partai & Kongres",
-   "n": 120
+   "n": 125
   },
   {
    "nama": "Lainnya",
-   "n": 95
+   "n": 99
   }
  ],
  "artikel": [
+  {
+   "judul": "‘No idea what he’s talking about’: Biden AI adviser reacts to Lutnick blaming Biden for chip exports",
+   "ringkas": "Former Biden AI adviser Ben Buchanan joins Meet the Press NOW as Commerce Secretary Howard Lutnick claims the Biden Administration may have been to blame for China accessing critical AI chips. NBC News’ Ryan Nobles, Kelly O’Donnell,...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/-no-idea-what-he-s-talking-about-biden-ai-adviser-reacts-to-lutnick-blaming-biden-for-chip-exports-275482181565",
+   "terbit_utc": "2026-12-17T21:45:41Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Why Burnham's plan to abolish the House of Lords would be 'a major change'",
+   "ringkas": "Prime Minister Andy Burnham unveiled a proposal to replace Parliament’s 700-year-old upper chamber by 2030 as part of his new 10-year vision for the country. NBC News' Raf Sanchez details the potential political implications.",
+   "link": "https://www.nbcnews.com/now/video/why-burnham-s-plan-to-abolish-the-house-of-lords-would-be-a-major-change-275479621587",
+   "terbit_utc": "2026-12-17T21:33:41Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating released",
+   "ringkas": "A 15-year-old girl charged in connection with Liang ‘Jacky’ Jie Cai’s fatal subway beating is being released to the custody of her mother, a judge ruled on Thursday.",
+   "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
+   "terbit_utc": "2026-12-17T21:15:48Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street relieved",
+   "ringkas": "Commerce Sec. Howard Lutnick struck a defiant tone at a Senate panel on Nvidia chip-smuggling, blaming Scott Bessent and Jamieson Greer for delaying key rules.",
+   "link": "https://www.nbcnews.com/business/economy/lutnick-senate-nvidia-bessent-greer-wall-street-rcna615190",
+   "terbit_utc": "2026-12-17T20:09:03Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
+   "kategori": [
+    "Ekonomi",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
+   "judul": "Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’",
+   "ringkas": "The parents of a 4-month-old who was mauled and killed by a raccoon at a Florida daycare on Monday said in a statement they are “heartbroken over losing our beautiful baby girl.”",
+   "link": "https://www.nbcnews.com/news/us-news/parents-baby-girl-killed-pet-raccoon-florida-daycare-say-are-heartbrok-rcna615213",
+   "terbit_utc": "2026-12-17T19:58:25Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Florida couple charged with manslaughter after pet raccoon kills baby at daycare",
+   "ringkas": "In the wake of a pet raccoon mauling a child to death at a Florida daycare, Ron Magill, conservation liaison at the Miami Zoo Foundation, joins NBC News NOW to emphasize the dangers of attempting to domesticate wild animals.",
+   "link": "https://www.nbcnews.com/now/video/florida-couple-charged-with-manslaughter-after-pet-raccoon-kills-baby-at-daycare-275464773949",
+   "terbit_utc": "2026-12-17T19:22:14Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Senate and House override Trump's veto of Epstein files bill",
+   "ringkas": "The Senate voted to override President Trump's veto of the Epstein Files Transparency Act II, assuring that the bill will become law now that both chambers of Congress have approved of it. NBC News' Ryan Nobles and Gabe Gutierrez report...",
+   "link": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714",
+   "terbit_utc": "2026-12-17T19:17:53Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "5 charged in massive scheme to sell access to U.S. national security clearances",
    "ringkas": "Federal prosecutors said Thursday they had unraveled a massive scheme to sell access to America’s national security clearance apparatus.",
    "link": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
    "terbit_utc": "2026-12-17T18:50:46Z",
    "feed": [
+    "Google News",
     "Politics",
-    "Top stories"
+    "Top stories",
+    "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
    "kategori": [
@@ -70,11 +187,12 @@
   },
   {
    "judul": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
-   "ringkas": "U.S. stocks surged Thursday after testimony from Commerce Secretary Howard Lutnick appeared to lessen some of the pressure on Nvidia and the scandal surrounding its CEO, Jensen Huang.",
+   "ringkas": "U.S. stocks surged Thursday after testimony from Commerce Secretary Howard Lutnick appeared to relieve some of the public pressure on Nvidia and its embattled CEO, Jensen Huang.",
    "link": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
    "terbit_utc": "2026-12-17T18:50:11Z",
    "feed": [
     "Business",
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
@@ -138,6 +256,7 @@
    "link": "https://www.nbcnews.com/video/what-senators-learned-from-lutnick-s-testimony-on-nvidia-ai-chip-exports-275454021816",
    "terbit_utc": "2026-12-17T17:34:58Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -246,6 +365,24 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Congress overrides Trump’s veto of the Epstein files enforcement bill",
+   "ringkas": "Congress voted overwhelmingly to override President Donald Trump’s veto of the Epstein Files Transparency Act II, making it law.",
+   "link": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+   "terbit_utc": "2026-12-17T15:48:07Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
    "kategori": [
     "Presiden AS",
     "Partai & Kongres"
@@ -392,7 +529,7 @@
   },
   {
    "judul": "Britain’s leader lays out plan to abolish House of Lords, sparking a rare King Charles intervention",
-   "ringkas": "Britain will abolish its 700-year-old House of Lords, Prime Minister Andy Burnham said Thursday, a radical step that would remove the unelected parliamentary chamber whose longheld traditions have come to symbolize the country’s rich...",
+   "ringkas": "Britain will abolish its 700-year-old House of Lords, Prime Minister Andy Burnham said Thursday, a radical step that would remove the unelected parliamentary chamber whose long-held traditions have come to symbolize the country’s rich...",
    "link": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128",
    "terbit_utc": "2026-12-17T12:59:28Z",
    "feed": [
@@ -472,6 +609,21 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "House Speaker Mike Johnson calls Epstein bill 'dangerous'",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3RSNkp6bm9qR0VneHRIMXF5QnNwMmpZRm5IeXk0Zi1hQnpEQnFzTlNma21IS3FMNVR5amE0VUV3dzdxbmdiYU1OZkxuaE15WDRRbE9OR2xBWi14SjNob29xZVRORllfeE1iWWctd1dyZjlSd1g1WHUwMnh3Nk4xVmlQQ1VySmQ2d2g4LTQwY0szbTJaMmNzR3ZqbV9sQ0lEUzUyNkxrWi0?oc=5",
+   "terbit_utc": "2026-12-17T09:14:16Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Trump sends message to House after vetoing Epstein Files Transparency Act II",
@@ -811,6 +963,21 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "National park visitors can now carry firearms into sites’ public areas",
+   "ringkas": "Visitors to national parks can legally carry firearms in public areas of federal facilities, the National Park Service announced Wednesday.",
+   "link": "https://www.nbcnews.com/news/us-news/visitors-can-legally-carry-firearms-public-facilities-national-parks-n-rcna615036",
+   "terbit_utc": "2026-12-16T23:09:11Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
    "kategori": [
     "Lainnya"
    ],
@@ -2396,6 +2563,21 @@
    "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
    "kategori": [
     "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "New German far-right leader pledges sweeping deportations in first 100 days",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX1h5SGUyTTRNamtkZ3RvdDUxZ3cxWktWWDh3Tko2WDNkamlfRXRjRTZIZm1DaTF2b0oza0ZoT2hPNDhMaUU2ZGRyUmljZU9zYkRjc29VTXBSUVQzT1cwbHpiTU5XNUFhZzItQl9ZZVktN0tuVlJxUVRac3VxZmEyeVBtd0dNeF9NanBzOWtsTjQ3X0FxOE5lQUpmUWNCTW1kMjlRYWJMaXFmeWs?oc=5",
+   "terbit_utc": "2026-12-15T13:13:27Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
