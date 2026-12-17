@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-17T10:00:31Z",
+ "dibuat_utc": "2026-12-17T13:15:40Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 400,
- "jumlah_24j": 65,
+ "jumlah": 409,
+ "jumlah_24j": 62,
  "kategori": [
   {
    "nama": "Perang",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 60
+   "n": 61
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,124 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 100
+   "n": 103
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 91
+   "n": 96
   },
   {
    "nama": "Partai & Kongres",
-   "n": 104
+   "n": 109
   },
   {
    "nama": "Lainnya",
-   "n": 89
+   "n": 90
   }
  ],
  "artikel": [
+  {
+   "judul": "U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner",
+   "ringkas": "There is no change to U.S. policy on Taiwan or chip exports to China, a U.S. official told NBC News, playing down any shift after Beijing’s account of the private dinner between President Donald Trump and Chinese President Xi Jinping.",
+   "link": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
+   "terbit_utc": "2026-12-17T13:03:17Z",
+   "feed": [
+    "Politics",
+    "Top stories",
+    "U.S. news",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T13:15:40Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/china"
+  },
+  {
+   "judul": "Britain’s leader lays out a plan to abolish the House of Lords",
+   "ringkas": "Britain will abolish its 700-year-old House of Lords, Prime Minister Andy Burnham said Thursday, a radical step that would remove the unelected parliamentary chamber whose longheld traditions have come to symbolize the country’s rich...",
+   "link": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128",
+   "terbit_utc": "2026-12-17T12:59:28Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T13:15:40Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/united-kingdom"
+  },
+  {
+   "judul": "Musicians Team up to Fight Sky High Concert Ticket Prices",
+   "ringkas": "Hundreds of musicians including Olivia Rodrigo and Billie Eilish are teaming up in support of legislation called The Great Divide Act that would cap the price of resale tickets for concerts and other live events. The legislation is...",
+   "link": "https://www.today.com/video/musicians-team-up-in-support-of-bill-fighting-high-ticket-prices-275429957932",
+   "terbit_utc": "2026-12-17T12:31:08Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T13:15:40Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Lutnick to Testify on Nvidia, Jensen Huang and Smuggled AI Chips",
+   "ringkas": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee amid mounting questions about Nvidia, how its powerful chips were smuggled into China and his own department’s policing of the AI giant. NBC’s Ryan...",
+   "link": "https://www.today.com/video/lutnick-to-face-grilling-over-nvidia-chips-smuggled-into-china-275430469708",
+   "terbit_utc": "2026-12-17T12:28:11Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T13:15:40Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump Vetoes Epstein Files Bill Minutes Before Deadline",
+   "ringkas": "President Donald Trump issued a last-minute veto just before midnight, blocking a bill calling for more transparency in the Epstein investigation. The move is sparking outrage from victims and lawmakers from both parties. NBC’s Monica...",
+   "link": "https://www.today.com/video/trump-s-last-minute-veto-of-epstein-bill-sparks-bipartisan-outrage-275429445728",
+   "terbit_utc": "2026-12-17T12:12:03Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T13:15:40Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump vetoes Epstein files bill and Lutnick to testify before Senate over Nvidia: Morning Rundown",
+   "ringkas": "Trump vetoes a new bill designed to force the Justice Department to release more Epstein files, minutes before it became law.",
+   "link": "https://www.nbcnews.com/news/us-news/trump-veto-epstein-files-lutnick-testify-morning-rundown-rcna615110",
+   "terbit_utc": "2026-12-17T12:01:10Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T13:15:40Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "Trump sends message to House after vetoing Epstein Files Transparency Act II",
    "ringkas": "The House clerk read a message from President Trump explaining why he vetoed the Epstein Files Transparency Act II. The president called the bill unconstitutional and added he had been “fully exonerated.”",
@@ -69,6 +171,22 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "House rejects defense policy bill, raising concern it may fail for the first time",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYzV6MHRCQzRDX0lxR25EbktmRnZtbXhRQnhyWTZSeTFkNHNraDBQUkVZUldCRkRkYkxUM1FHdndoQ2N3QkJuYjhJaDE0SGNLZzFtcGxObU1SdE1pME5KaElxS1d4elZ5WmRsVTBfdEdCaGQxcDRpYkxCM0kwdnUwN2pUWWlzMHpsc3hNS2ZBMnhnQ1ZmM3pGNVRLUTdabGRxdERfSWVJYXh2TVZGQ1phdUgyTlNFMHU3ZDRKSXRfaw?oc=5",
+   "terbit_utc": "2026-12-17T06:20:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T13:15:40Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "House approves short-term extension of divisive national security surveillance measure",
@@ -185,6 +303,7 @@
    "link": "https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684",
    "terbit_utc": "2026-12-17T00:43:28Z",
    "feed": [
+    "Google News",
     "Politics",
     "U.S. news",
     "World"
@@ -252,6 +371,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/russia-and-ukraine-exchange-prisoners-in-largest-swap-of-war-275406917839",
    "terbit_utc": "2026-12-16T23:52:23Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
@@ -524,6 +644,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Police cars burglarized in town where 70-year-old was pepper-sprayed and tased",
+   "ringkas": "Authorities are investigating a reported burglary of police vehicles in the town of Howe, Oklahoma, following backlash over a 70-year-old woman being tased and pepper-sprayed during a traffic stop.",
+   "link": "https://www.nbcnews.com/news/us-news/police-cars-burglarized-oklahoma-town-70-year-old-woman-tased-rcna615032",
+   "terbit_utc": "2026-12-16T21:12:19Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T13:15:40Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
    "judul": "How Edible Arrangements is dealing with the cost of tariffs",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR?oc=5",
@@ -558,7 +693,7 @@
   },
   {
    "judul": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
-   "ringkas": "With less than 20 minutes before it became law, President Donald Trump late Wednesday vetoed a newly passed bill designed to compel his administration to release more files on Jeffrey Epstein, the late sex offender he was friends with...",
+   "ringkas": "With less than 20 minutes before it became law, President Donald Trump late Wednesday night vetoed a newly passed bill designed to compel his administration to release more files on Jeffrey Epstein, the late sex offender he was friends...",
    "link": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
    "terbit_utc": "2026-12-16T20:57:44Z",
    "feed": [
@@ -574,6 +709,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/justice-department"
+  },
+  {
+   "judul": "Border Patrol agent charged in Alex Pretti’s killing changed after he joined agency, ex-wife says in court document",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEU3aTBSV0lSaHltdUtkT3ZZRzJJVExsem1PeDkzMjdVaDdzRjZpWjJxRFZfZmNxaTlEWUhqektlQzJ0YVV6VDFUTkl3a1lzaENETXVPZWV2bGhuY3ZZb1NsalFiTjk0VW5oVHdaRWZpT1dGY0JKNE9yRlNyckZCLVBSYTlnQXU3RWRKN1BaTjVIZmctWDhqaklFRTc2Nmt4VmxzVUdGSWVOWmRRSWlDV0g0cHJYUW56?oc=5",
+   "terbit_utc": "2026-12-16T20:55:53Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T13:15:40Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "‘I started wailing’: Ukrainian mother reunites with son after historic POW swap",
@@ -613,7 +763,8 @@
    "link": "https://www.nbcnews.com/politics/congress/house-ethics-panel-recommends-censure-fine-henry-cuellar-rcna615007",
    "terbit_utc": "2026-12-16T20:44:27Z",
    "feed": [
-    "Politics"
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
    "kategori": [
@@ -1755,6 +1906,7 @@
    "link": "https://www.nbcnews.com/video/rep-mike-johnson-delivers-final-floor-speech-as-house-speaker-275314245542",
    "terbit_utc": "2026-12-15T17:36:08Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
