@@ -1,10 +1,10 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-18T15:14:42Z",
+ "dibuat_utc": "2026-12-18T17:06:20Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 76,
- "jumlah_24j": 3,
+ "jumlah": 77,
+ "jumlah_24j": 2,
  "kategori": [
   {
    "nama": "Kebijakan moneter",
@@ -16,7 +16,7 @@
   },
   {
    "nama": "Pidato",
-   "n": 17
+   "n": 18
   },
   {
    "nama": "Regulasi & pengawasan bank",
@@ -70,6 +70,16 @@
   }
  ],
  "item": [
+  {
+   "judul": "Bowman, Opening Remarks",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+   "terbit_utc": "2026-12-18T16:00:00Z",
+   "ringkas": "Speech At the Policy Roundtable: A Discussion with Federal and State Financial Regulators and Industry Leaders, Little Rock, Arkansas",
+   "kategori": "Pidato",
+   "feed": "speeches",
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-18T17:06:20Z"
+  },
   {
    "judul": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
