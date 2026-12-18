@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-18T07:23:26Z",
+ "dibuat_utc": "2026-12-18T09:59:43Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 461,
- "jumlah_24j": 53,
+ "jumlah": 459,
+ "jumlah_24j": 54,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 79
+   "n": 78
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 65
+   "n": 64
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,37 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 118
+   "n": 117
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 119
+   "n": 118
   },
   {
    "nama": "Partai & Kongres",
-   "n": 131
+   "n": 132
   },
   {
    "nama": "Lainnya",
-   "n": 104
+   "n": 105
   }
  ],
  "artikel": [
+  {
+   "judul": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+   "ringkas": "Theranos founder Elizabeth Holmes is asking to vacate her conviction and be freed after accessing what her attorneys described as critical data that is central to her defense, according to court documents filed Thursday.",
+   "link": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
+   "terbit_utc": "2026-12-18T08:12:48Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T09:59:43Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "Texas governor-elect says she’d help extradite agent charged with Alex Pretti’s murder",
    "ringkas": "EDINBURG, Texas — Texas would “absolutely” assist in extraditing the federal immigration agent charged in Alex Pretti’s death if Minnesota requests the help, Gov.-elect Gina Hinojosa told NBC News in an interview Thursday.",
@@ -844,6 +859,21 @@
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-17T15:55:27Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/united-kingdom"
+  },
+  {
+   "judul": "U.K. prime minster vows to work with King Charles to replace historic House of Lords",
+   "ringkas": "Britain will abolish its 700-year-old House of Lords, Prime Minister Andy Burnham said Thursday, a radical step that would remove the unelected parliamentary chamber whose long-held traditions have come to symbolize the country’s rich...",
+   "link": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128",
+   "terbit_utc": "2026-12-17T12:59:28Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T09:59:43Z",
    "kategori": [
     "Partai & Kongres"
    ],
@@ -7460,66 +7490,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/lebanon"
-  },
-  {
-   "judul": "Blast at Russia’s main nuclear research center kills 5",
-   "ringkas": "A blast at Russia’s largest nuclear research center Thursday night killed five workers and sparked a fire that was quickly contained and put out, authorities said.",
-   "link": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
-   "terbit_utc": "2026-12-04T09:18:25Z",
-   "feed": [
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-04T09:18:25Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/russia"
-  },
-  {
-   "judul": "WHO research agency says smoking cannabis probably causes cancer",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGdjdC05S0laNzdRWWJWaGcwMmVYRkxMNGJRZWhzbU5RNWhhRWZEQjdDWnhldjNCU0dQYkpqZW1sTjJEMjFiTnVCM0VzWVk4dmVud0JBaktSS2dqMlNQWk5iN2d3cWVEUjhvU2pKR0YtYmRic1V4WmlMQVhnZTdlSDJrYjQ5cFpWS201UmNSaFZEMk1Gdkw5Y1JNTUhyV29EZkxCV25USkQ3Rzk2ZTFGamxibVM5dk91NXYw?oc=5",
-   "terbit_utc": "2026-12-04T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-04T08:00:00Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakIzd3hQTTYtZzNNNTZnYVN0bWptTXpibktYd2o4V3pYWDVNVk13RGJjb1hpRzJQTWQxd3VnRFlsSWtpUFpnTS1hMzFaa1Yxbjd3bnRlaWFqbGF3ODZfRExaYlEwUDM1SUJMLUpHR2ZoSXdzaXhxUmFEb2xtVUVSbFhvTE9wdlFmZ1dXUlVOZXlVT1lVaUdYSW9BbkROYk1pRFNVUEpEWks2TnhneFZ4MVRBTFJ2NF9tWndmQWZFdDl0c1k?oc=5",
-   "terbit_utc": "2026-12-04T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-04T08:00:00Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "The U.S. job market is terrible. But don’t panic — yet.",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZTZxcE5JamhQTkMzdlQ1X0ZuZjQ4N1NFMW16N0dvbU9wSllJa2U5bHNpanQtVG92V1FLOWtDMEUtUmpoZXNYenFjVGJtejBhVU0yVGVFRDUxdHYteENMeGh6MHFtUW5Ec0VhOUhRYnNsZ0ZtN2VmVGZWejRxQm96WlNVR1Fib0poU3c?oc=5",
-   "terbit_utc": "2026-12-04T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
