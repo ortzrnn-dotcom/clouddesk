@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-17T21:52:30Z",
+ "dibuat_utc": "2026-12-18T01:17:51Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 443,
- "jumlah_24j": 60,
+ "jumlah": 454,
+ "jumlah_24j": 56,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,22 +36,213 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 112
+   "n": 116
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 111
+   "n": 114
   },
   {
    "nama": "Partai & Kongres",
-   "n": 125
+   "n": 129
   },
   {
    "nama": "Lainnya",
-   "n": 99
+   "n": 104
   }
  ],
  "artikel": [
+  {
+   "judul": "Congress overrides Trump’s veto of Epstein files bill",
+   "ringkas": "Nearly every Republican joined Democrats to override the president’s veto of a bill intended to compel the release of more Jeffrey Epstein files. The bill will now become law. NBC News’ Hallie Jackson reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275489861852",
+   "terbit_utc": "2026-12-18T00:32:50Z",
+   "feed": [
+    "Politics",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Dangerous flash flooding across South Florida",
+   "ringkas": "A powerful system drenches South Florida with inches of rain and disrupts air travel just as the holiday rush begins. NBC News’ Jesse Kirsch reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/dangerous-flash-flooding-across-south-florida-275491397545",
+   "terbit_utc": "2026-12-18T00:28:04Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "New documentary raises scrutiny over then-Prince Andrew's ties to Epstein",
+   "ringkas": "As Congress overwhelmingly votes to override President Trump's veto of the Epstein files enforcement bill, a new documentary raises scrutiny over then Prince-Andrew's relationship to the late sex offender.",
+   "link": "https://www.nbcnews.com/video/new-documentary-raises-scrutiny-over-then-prince-andrew-s-ties-to-epstein-275489861795",
+   "terbit_utc": "2026-12-18T00:26:21Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Wheelchair users face months of delays when seeking repairs",
+   "ringkas": "As part of our series “The Cost of Denial,” NBC News’ Anne Thompson reports on what’s behind the months of delays when it comes to getting wheelchairs repaired.",
+   "link": "https://www.nbcnews.com/nightly-news/video/wheelchair-users-face-months-of-delays-when-seeking-repairs-275490373795",
+   "terbit_utc": "2026-12-18T00:24:10Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Teen released in deadly NYC subway attack case",
+   "ringkas": "The 15-year-old charged in connection with Jacky Liang’s death is now released. She is not accused of having directly participated in the beating that killed Liang but she’s been charged with attempted assault of the 42-year-old father....",
+   "link": "https://www.nbcnews.com/nightly-news/video/teen-released-in-deadly-nyc-subway-attack-case-275490373682",
+   "terbit_utc": "2026-12-18T00:17:53Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Commerce Secretary Howard Lutnick grilled over NVIDIA chip smuggling",
+   "ringkas": "Secretary Lutnick appeared before the Senate Banking Committee and was pressed repeatedly on why the Commerce Department didn’t add the company Megaspeed to its Entity list before last month given concerns that the company was diverting...",
+   "link": "https://www.nbcnews.com/nightly-news/video/commerce-secretary-howard-lutnick-grilled-over-nvidia-chip-smuggling-275490373600",
+   "terbit_utc": "2026-12-18T00:08:31Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Epstein survivor reacts to historic move by Congress to override Trump veto of Epstein bill",
+   "ringkas": "Epstein survivor Annie Farmer says that she was \"surprised\" when President Trump vetoed the Epstein files enforcement bill which was overwhelmingly passed by Congress. In a historic move, lawmakers in both the House and the Senate voted...",
+   "link": "https://www.nbcnews.com/video/epstein-survivor-reacts-to-historic-move-by-congress-to-override-trump-veto-of-epstein-bill-275489349631",
+   "terbit_utc": "2026-12-17T23:36:36Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "FDA approves new weekly weight loss drug produced by Novo Nordisk",
+   "ringkas": "The Food and Drug Administration has approved a new weekly weight loss drug produced by Novo Nordisk, which has shown to help people lose more weight than just with a GLP-1 drug alone.",
+   "link": "https://www.nbcnews.com/video/fda-approves-new-weekly-weight-loss-drug-produced-by-novo-nordisk-275487301789",
+   "terbit_utc": "2026-12-17T23:17:16Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "FDA approves new combination weight loss drug from Novo Nordisk",
+   "ringkas": "A next-generation GLP-1 weight loss drug from drugmaker Novo Nordisk has been approved in the U.S.",
+   "link": "https://www.nbcnews.com/health/health-news/fda-new-weight-loss-glp-1-novo-nordisk-segmaglutide-cagrilintide-rcna615209",
+   "terbit_utc": "2026-12-17T22:55:45Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/health-news"
+  },
+  {
+   "judul": "Republicans break with Trump in historic fashion: From the Politics Desk",
+   "ringkas": "In today’s edition, we dig into what Congress’ override of President Donald Trump’s veto on an Epstein bill reveals about his grip on the GOP.",
+   "link": "https://www.nbcnews.com/politics/politics-news/republicans-break-trump-historic-fashion-politics-desk-rcna615249",
+   "terbit_utc": "2026-12-17T22:06:17Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "Gov.-elect Hinojosa says Texas will ‘cooperate’ with extradition of Ochoa in Alex Pretti murder case",
+   "ringkas": "Texas Gov.-elect Gina Hinojosa tells NBC News her administration will continue allocating state resources to border security in some form, but maintains that Texas “will not facilitate” ICE immigration enforcement that brings “chaos to...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/gov-elect-hinojosa-says-texas-will-cooperate-with-extradition-of-ochoa-in-alex-pretti-murder-case-275483205882",
+   "terbit_utc": "2026-12-17T22:05:44Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-17T22:03:08Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "‘No idea what he’s talking about’: Biden AI adviser reacts to Lutnick blaming Biden for chip exports",
    "ringkas": "Former Biden AI adviser Ben Buchanan joins Meet the Press NOW as Commerce Secretary Howard Lutnick claims the Biden Administration may have been to blame for China accessing critical AI chips. NBC News’ Ryan Nobles, Kelly O’Donnell,...",
@@ -83,6 +274,21 @@
    "seksi": "now/video"
   },
   {
+   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
+   "terbit_utc": "2026-12-17T21:16:36Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating released",
    "ringkas": "A 15-year-old girl charged in connection with Liang ‘Jacky’ Jie Cai’s fatal subway beating is being released to the custody of her mother, a judge ruled on Thursday.",
    "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
@@ -92,6 +298,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating is released",
+   "ringkas": "A 15-year-old girl charged in connection with Liang “Jacky” Jie Cai’s fatal subway beating was released to the custody of her mother after a judge’s ruling Thursday.",
+   "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
+   "terbit_utc": "2026-12-17T21:15:48Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
    "kategori": [
     "Lainnya"
    ],
@@ -209,6 +431,7 @@
    "link": "https://www.nbcnews.com/video/warren-says-lutnick-seems-incredibly-ignorant-about-his-agency-s-responsibilities-275460677573",
    "terbit_utc": "2026-12-17T18:45:32Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
@@ -389,21 +612,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
-  },
-  {
-   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
-   "terbit_utc": "2026-12-17T15:46:13Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Amid mountains of trash and frustrated residents, Cuba will charge for garbage collection",
@@ -1164,21 +1372,6 @@
    "seksi": "news/us-news"
   },
   {
-   "judul": "How Edible Arrangements is dealing with the cost of tariffs",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR?oc=5",
-   "terbit_utc": "2026-12-16T21:08:25Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "New Epstein files bill set to become law, despite Trump inaction",
    "ringkas": "The newly passed Epstein Files Transparency Act II is set to become law at midnight on Thursday, even if President Donald Trump declines to sign the legislation.",
    "link": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
@@ -1548,6 +1741,21 @@
    ],
    "jenis": "artikel",
    "seksi": "world/asia"
+  },
+  {
+   "judul": "How Edible Arrangements is dealing with the cost of tariffs",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR?oc=5",
+   "terbit_utc": "2026-12-16T14:05:41Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
@@ -2141,7 +2349,8 @@
    "link": "https://www.nbcnews.com/now/video/amazon-continues-to-invest-in-sustainable-packaging-275336261897",
    "terbit_utc": "2026-12-15T23:35:38Z",
    "feed": [
-    "Business"
+    "Business",
+    "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
    "kategori": [
@@ -2521,21 +2730,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Iran: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-15T15:14:53Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Iran"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Trump holds a press conference at G20 Summit",
@@ -7209,21 +7403,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
-   "ringkas": "Nvidia CEO Jensen Huang gave testimony that yielded multiple revelations about Nvidia’s role in the export of advanced AI chips to China.",
-   "link": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
-   "terbit_utc": "2026-12-03T22:50:00Z",
-   "feed": [
-    "Business"
-   ],
-   "pertama_dilihat_utc": "2026-12-03T22:50:00Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/corporations"
   }
  ],
  "errors": []
