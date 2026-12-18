@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-18T09:59:43Z",
+ "dibuat_utc": "2026-12-18T13:12:23Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 459,
- "jumlah_24j": 54,
+ "jumlah": 466,
+ "jumlah_24j": 51,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 78
+   "n": 80
   },
   {
    "nama": "Iran",
@@ -36,22 +36,104 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 117
+   "n": 119
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 118
+   "n": 121
   },
   {
    "nama": "Partai & Kongres",
-   "n": 132
+   "n": 134
   },
   {
    "nama": "Lainnya",
-   "n": 105
+   "n": 106
   }
  ],
  "artikel": [
+  {
+   "judul": "Funeral to be held for Liang ‘Jacky’ Jie Cai, Chinese immigrant fatally beaten on New York subway platform",
+   "ringkas": "Family and friends will gather Friday to mourn Liang “Jacky” Jie, a 42-year-old Chinese immigrant and chef whose fatal November beating at a New York subway station has sparked national outrage.",
+   "link": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
+   "terbit_utc": "2026-12-18T12:47:29Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Howard Lutnick Shifts Blame for Nvidia Chips Ending Up in China",
+   "ringkas": "A defiant Commerce Secretary Howard Lutnick faced a bipartisan grilling on Capitol Hill over how Nvidia’s AI chips ended up in China, repeatedly trying to blame other Trump administration officials for delaying export restrictions on...",
+   "link": "https://www.today.com/video/howard-lutnick-says-alice-huang-indictment-coming-very-soon-275511365915",
+   "terbit_utc": "2026-12-18T12:33:56Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Congress challenges Trump twice and Howard Lutnick diverts blame in Senate hearing: Morning Rundown",
+   "ringkas": "Congress overrides Trump’s veto of the Epstein files bill.",
+   "link": "https://www.nbcnews.com/news/us-news/congress-defies-trump-epstein-howard-lutnick-senate-morning-rundown-rcna615303",
+   "terbit_utc": "2026-12-18T12:01:30Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Ukraine attacks Putin’s prized Crimean Bridge ahead of holiday ceasefires",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMzJLcHlSUHlSVm1nRkdMMzBKQnRrckZEM0xtUmoyaGtuS1djOTk5UGFESzlXazlBT0N4Mk1EM1E5aXVxOXlzdG5xclpoU2tFY19XczlLaEp6bmxLbG5ybE01TjBPYWtuM24ydUtkTWt3cHAxQnNwWWl5ZXFWcHo1ZzEzY3NFYjJKWHpGcUMxVDJjRzFfSXBDQURycFhLWVRoakpmcG03bU8xYnNCR2NZ?oc=5",
+   "terbit_utc": "2026-12-18T11:27:31Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Luigi Mangione to be sentenced in killing of UnitedHealthcare CEO",
+   "ringkas": "Luigi Mangione is set to be sentenced by a federal judge Friday after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York City street in December 2024, a killing that seized national attention.",
+   "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
+   "terbit_utc": "2026-12-18T11:00:41Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
    "ringkas": "Theranos founder Elizabeth Holmes is asking to vacate her conviction and be freed after accessing what her attorneys described as critical data that is central to her defense, according to court documents filed Thursday.",
@@ -68,6 +150,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Latest U.S. military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWJDVVNHQnl6SC1BNmF4dTFnUXdXLWw4elcwalA3V0FnQ1lZWm9KOUtjSl94dHJNRjV1RXh5UF9hWEY1TG5BM21iNjB4c3daUmE2UnRZT2wzVTRhRXM2Mlk3MDUxbDRMc2k5MEhETjZBcUNMYXFZQVRiT2t5Slg5eGptMFJCeUwyVVh3UDdranlYWFFxa2FUczBFQUQ3dk5XYzJWOFY3RU5mQl9pMjE0S0pkcUIzM3hPVENLSzBhYklLa0hQMEE1TEJDUExZd056?oc=5",
+   "terbit_utc": "2026-12-18T05:15:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Texas governor-elect says she’d help extradite agent charged with Alex Pretti’s murder",
    "ringkas": "EDINBURG, Texas — Texas would “absolutely” assist in extraditing the federal immigration agent charged in Alex Pretti’s death if Minnesota requests the help, Gov.-elect Gina Hinojosa told NBC News in an interview Thursday.",
    "link": "https://www.nbcnews.com/news/us-news/texas-incoming-governor-says-state-help-extradite-border-patrol-agent-rcna615270",
@@ -82,25 +179,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Congress overrides Trump’s veto of Epstein files bill",
-   "ringkas": "Nearly every Republican joined Democrats to override the president’s veto of a bill intended to compel the release of more Jeffrey Epstein files. The bill will now become law. NBC News’ Hallie Jackson reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275497029511",
-   "terbit_utc": "2026-12-18T02:06:01Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
   },
   {
    "judul": "D.C. attorney general sues to block key vote on Trump’s proposed construction projects",
@@ -151,6 +229,25 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
+  },
+  {
+   "judul": "Congress overrides Trump’s veto of Epstein files bill",
+   "ringkas": "Nearly every Republican joined Democrats to override the president’s veto of a bill intended to compel the release of more Jeffrey Epstein files. The bill will now become law. NBC News’ Hallie Jackson reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275489861852",
+   "terbit_utc": "2026-12-18T00:32:50Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
   },
   {
    "judul": "Dangerous flash flooding across South Florida",
@@ -248,21 +345,6 @@
    "seksi": "video"
   },
   {
-   "judul": "Iran: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-17T23:26:45Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Iran"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "FDA approves new weekly weight loss drug produced by Novo Nordisk",
    "ringkas": "The Food and Drug Administration has approved a new weekly weight loss drug produced by Novo Nordisk, which has shown to help people lose more weight than just with a GLP-1 drug alone.",
    "link": "https://www.nbcnews.com/video/fda-approves-new-weekly-weight-loss-drug-produced-by-novo-nordisk-275487301789",
@@ -317,6 +399,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/gov-elect-hinojosa-says-texas-will-cooperate-with-extradition-of-ochoa-in-alex-pretti-murder-case-275483205882",
    "terbit_utc": "2026-12-17T22:05:44Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
@@ -342,11 +425,27 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-17T21:53:29Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "‘No idea what he’s talking about’: Biden AI adviser reacts to Lutnick blaming Biden for chip exports",
    "ringkas": "Former Biden AI adviser Ben Buchanan joins Meet the Press NOW as Commerce Secretary Howard Lutnick claims the Biden Administration may have been to blame for China accessing critical AI chips. NBC News’ Ryan Nobles, Kelly O’Donnell,...",
    "link": "https://www.nbcnews.com/meet-the-press/video/-no-idea-what-he-s-talking-about-biden-ai-adviser-reacts-to-lutnick-blaming-biden-for-chip-exports-275482181565",
    "terbit_utc": "2026-12-17T21:45:41Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
@@ -377,6 +476,7 @@
    "link": "https://www.nbcnews.com/now/video/why-burnham-s-plan-to-abolish-the-house-of-lords-would-be-a-major-change-275479621587",
    "terbit_utc": "2026-12-17T21:33:41Z",
    "feed": [
+    "Google News",
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
@@ -486,7 +586,7 @@
    "seksi": "now/video"
   },
   {
-   "judul": "Senate and House override Trump's veto of Epstein files bill",
+   "judul": "Senate and House Override Trump’s Veto of Epstein Files Bill",
    "ringkas": "The Senate voted to override President Trump's veto of the Epstein Files Transparency Act II, assuring that the bill will become law now that both chambers of Congress have approved of it. NBC News' Ryan Nobles and Gabe Gutierrez report...",
    "link": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714",
    "terbit_utc": "2026-12-17T19:17:53Z",
@@ -1710,6 +1810,7 @@
    "terbit_utc": "2026-12-16T19:13:50Z",
    "feed": [
     "Business",
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
@@ -2445,6 +2546,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
    "terbit_utc": "2026-12-15T23:45:58Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -2726,6 +2828,21 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "A rare inside look at Wisconsin Amish Country’s massive measles outbreak",
+   "ringkas": "Wisconsin is in the middle of the nation’s worst measles outbreak in more than three decades. Nonstop house calls from nurses are helping to keep some of the sickest measles patients out of the hospital. NBC News' Erika Edwards reports.",
+   "link": "https://www.nbcnews.com/now/video/a-rare-inside-look-at-wisconsin-amish-country-s-massive-measles-outbreak-275323461564",
+   "terbit_utc": "2026-12-15T20:02:28Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
   },
   {
    "judul": "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
