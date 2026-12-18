@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-18T19:03:34Z",
+ "dibuat_utc": "2026-12-18T21:50:10Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 482,
- "jumlah_24j": 50,
+ "jumlah": 489,
+ "jumlah_24j": 48,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 81
+   "n": 80
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 65
+   "n": 66
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,124 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 120
+   "n": 124
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 125
+   "n": 128
   },
   {
    "nama": "Partai & Kongres",
-   "n": 137
+   "n": 140
   },
   {
    "nama": "Lainnya",
-   "n": 114
+   "n": 116
   }
  ],
  "artikel": [
+  {
+   "judul": "Focus groups: Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
+   "ringkas": "Deep frustration with President Donald Trump and the direction of the country united two disparate groups of midterm voters behind Democrats last month.",
+   "link": "https://www.nbcnews.com/politics/2026-election/focus-groups-voters-explain-democratic-wins-south-carolina-kansas-want-rcna614917",
+   "terbit_utc": "2026-12-18T21:00:00Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/2026-election"
+  },
+  {
+   "judul": "UnitedHealthcare CEO’s widow denounces Luigi Mangione at sentencing",
+   "ringkas": "The wife of slain UnitedHealthcare CEO Brian Thompson excoriated Luigi Mangione at the admitted killer’s federal sentencing hearing Friday and cast doubt on the sincerity of his recent apology.",
+   "link": "https://www.nbcnews.com/now/video/unitedhealthcare-ceo-s-widow-denounces-luigi-mangione-at-sentencing-275539525632",
+   "terbit_utc": "2026-12-18T20:28:50Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "The holidays are here and so are flu and Covid",
+   "ringkas": "The holiday season is in full swing and, with it, two uninvited guests: a fast, early surge in flu cases and a new Covid variant.",
+   "link": "https://www.nbcnews.com/health/cold-and-flu/holiday-season-flu-covid-spreading-rcna615366",
+   "terbit_utc": "2026-12-18T20:12:57Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/cold-and-flu"
+  },
+  {
+   "judul": "CDC is bringing back 250 employees the Trump administration tried to cut, per internal email",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1EzYlU2bE1PMzhycDdnSUlna1Fpc016RUt1NHhfWW1TbU85Vzk1VURkdW5hV3JaT0tXWFl0dERnS1J2Tk1nN2lSQldISE5tbF8xRTBjV2RScC1wUERIOGY0TTRlc2xtOURuX2NBUDJRcjAzNXJhbmhXRlJEY0ZWRVpFV3gwaXFZZmQydGR1bUFUVFdKRHRybzEydU1lMzZ6M0taZjJhbW53V0E?oc=5",
+   "terbit_utc": "2026-12-18T19:54:30Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Gov. Wes Moore opts Maryland out of federal education tax credit",
+   "ringkas": "Maryland Gov. Wes Moore on Friday became the latest Democratic governor to opt his state out of a federal scholarship program created by President Donald Trump.",
+   "link": "https://www.nbcnews.com/politics/politics-news/gov-wes-moore-opts-maryland-federal-education-tax-credit-rcna615391",
+   "terbit_utc": "2026-12-18T19:33:31Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "Mourners gather to honor Chinese immigrant chef killed on New York subway platform",
+   "ringkas": "Funeral services were held for Liang \"Jacky\" Jie Chai as mourners, including New York City Mayor Mamdani and Gov. Hochul, paid their respects. NBC News' Valerie Castro and legal analyst Misty Marris have details on the services and what...",
+   "link": "https://www.nbcnews.com/now/video/mourners-gather-to-honor-chinese-immigrant-chef-killed-on-new-york-subway-platform-275535941514",
+   "terbit_utc": "2026-12-18T19:30:43Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
   {
    "judul": "Meet the Bangkok firefighter who catches snakes in one of the world's snakiest cities",
    "ringkas": "Bangkok firefighter Pinyo Pukpinyo has caught snakes for 23 years and now takes about 250 calls a day. He also teaches residents how to stay safe and releases the snakes far from the city. NBC News' Janis Mackey Frayer reports.",
@@ -83,6 +185,22 @@
    "seksi": "now/video"
   },
   {
+   "judul": "Congress passes a farm bill delaying some of Trump’s SNAP cuts. Here’s what that means for hunger.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0tqQl9vc2RzMFE2Yjc2UWYyaFQyWVRObzNzTkJKcFRWOEJoSEJRMUpLbEJXNEQxMlNPLU5VLU9sMlllNWtGbnVTMlhVS0IwbnFrcm5CSHJLek5ubWhMS3czMWpKTzB5cDFJaWQyazFkUV95eTdDNXRfZzRwdGIxUFpiSGZscEROY3FENXZpZTRGMjZuUXFtYmF0Sl9vcjBuYXJLTVlJTEtIb20tNHdKX2Z0TS1oZU9FU0E?oc=5",
+   "terbit_utc": "2026-12-18T18:24:44Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Indiana appeals court overturns conviction in Delphi teen murders",
    "ringkas": "An appeals court has overturned the murder conviction and ordered a new trial for Richard Allen who was sentenced to 130 years in prison for killing two teenage girls in the small Indiana community of Delphi.",
    "link": "https://www.nbcnews.com/now/video/indiana-appeals-court-overturns-conviction-in-delphi-teen-murders-275530309603",
@@ -96,23 +214,6 @@
    ],
    "jenis": "video",
    "seksi": "now/video"
-  },
-  {
-   "judul": "UnitedHealthcare CEO’s widow denounces Luigi Mangione at sentencing",
-   "ringkas": "The wife of slain UnitedHealthcare CEO Brian Thompson excoriated Luigi Mangione at the admitted killer’s federal sentencing hearing Friday.",
-   "link": "https://www.nbcnews.com/news/us-news/unitedhealthcare-ceos-widow-denounces-luigi-mangione-sentencing-rcna615381",
-   "terbit_utc": "2026-12-18T18:08:59Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
   },
   {
    "judul": "The 5 things you need to know about the holiday week storm",
@@ -168,6 +269,7 @@
    "link": "https://www.nbcnews.com/politics/congress/house-ethics-committee-doj-cory-mills-cash-misconduct-allegations-rcna615341",
    "terbit_utc": "2026-12-18T16:23:01Z",
    "feed": [
+    "Politics",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
@@ -277,7 +379,7 @@
   },
   {
    "judul": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
-   "ringkas": "Loved ones of a slain chef paid their final respects at a Brooklyn funeral home Friday, while hundreds more paid tribute outside, seeing themselves in the man whose fatal beating on a subway platform has galvanized the Chinese immigrant...",
+   "ringkas": "Loved ones of a slain chef paid their final respects at a Brooklyn funeral home Friday while hundreds more honored him outside, seeing themselves in the man whose fatal beating on a subway platform galvanized the Chinese immigrant...",
    "link": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
    "terbit_utc": "2026-12-18T12:47:29Z",
    "feed": [
@@ -353,6 +455,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Luigi Mangione sentenced to more than 35 years in killing of UnitedHealthcare CEO",
+   "ringkas": "Luigi Mangione was sentenced to more than 35 years in prison by a federal judge Friday after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York street in December 2024, a killing that seized...",
+   "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
+   "terbit_utc": "2026-12-18T11:00:41Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
    "kategori": [
     "Pemerintahan & kebijakan"
    ],
@@ -1615,6 +1733,21 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "Venezuelan delivery driver shot by ICE officer in Texas sentenced to time served for misdemeanor assault",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc0NBT3NmTmlKTUVJd1dzVE5TTE5mN1otOXJDcENvMURCcTNlcEhDTEUwUmRJSWJldDZOWmEyX2RDZTJ2THhjRm5rcGE3NW1HQ1dFWmRNS1RkZmxWN2lYU28wMEh0Q3pydnlvaThwU2pFVjRDMWhidEtfZDJwTDZVY1lRWmxENWprc1g1S2g2QkdNSHNUZU1fOWx0dUtkSEQ0LVladUsydkg2MG8?oc=5",
+   "terbit_utc": "2026-12-16T23:41:23Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Warrant issued for immigration agent charged in the killing of Alex Pretti",
@@ -7855,21 +7988,6 @@
    ],
    "jenis": "artikel",
    "seksi": "business/corporations"
-  },
-  {
-   "judul": "Hezbollah supporters block Beirut roads as tension rises over weapons case",
-   "ringkas": "BEIRUT — Hezbollah supporters closed major roads for a fourth consecutive day and threw stones at security forces in several Beirut neighborhoods Friday, as tension rises over the referral of a weapons shipment case to a judicial...",
-   "link": "https://www.nbcnews.com/world/lebanon/hezbollah-supporters-block-beirut-roads-tension-rises-weapons-case-rcna612889",
-   "terbit_utc": "2026-12-04T21:32:01Z",
-   "feed": [
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-04T21:32:01Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/lebanon"
   }
  ],
  "errors": []
