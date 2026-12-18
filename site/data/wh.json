@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-18T19:19:05Z",
+ "dibuat_utc": "2026-12-18T21:04:34Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 78,
- "jumlah_24j": 1,
+ "jumlah": 79,
+ "jumlah_24j": 2,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Rilis",
-   "n": 21
+   "n": 22
   },
   {
    "nama": "Artikel",
@@ -50,11 +50,11 @@
  "topik": [
   {
    "nama": "Tarif & dagang",
-   "n": 9
+   "n": 10
   },
   {
    "nama": "Energi & minyak",
-   "n": 9
+   "n": 10
   },
   {
    "nama": "Iran & Timur Tengah",
@@ -82,6 +82,21 @@
   }
  ],
  "item": [
+  {
+   "judul": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
+   "link": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/",
+   "terbit_utc": "2026-12-18T19:39:43Z",
+   "ringkas": "President Donald J. Trump is delivering real results for the American people through his strong relationship with the Republic of Korea – ensuring fair trade, modernizing our alliance, and securing hundreds of billions of dollars of investments for American energy,…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Energi & minyak"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T21:04:34Z"
+  },
   {
    "judul": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
    "link": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
