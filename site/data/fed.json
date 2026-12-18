@@ -1,9 +1,9 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-18T13:28:54Z",
+ "dibuat_utc": "2026-12-18T15:14:42Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 78,
+ "jumlah": 76,
  "jumlah_24j": 3,
  "kategori": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Penegakan hukum",
-   "n": 16
+   "n": 14
   },
   {
    "nama": "Rilis lain",
@@ -909,26 +909,6 @@
    "topik": [
     "Suku bunga & moneter"
    ],
-   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
-  },
-  {
-   "judul": "Federal Reserve Board issues enforcement actions with former employee of Regions Bank and former employee of United Community Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260820a.htm",
-   "terbit_utc": "2026-08-20T15:00:00Z",
-   "ringkas": "Federal Reserve Board issues enforcement actions with former employee of Regions Bank and former employee of United Community Bank",
-   "kategori": "Penegakan hukum",
-   "feed": "press_enforcement",
-   "topik": [],
-   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
-  },
-  {
-   "judul": "Federal Reserve Board issues enforcement action with SouthPoint Bancshares, Inc. and announces termination of enforcement action with Deutsche Bank AG, DB USA Corporation, and Deutsche Bank AG New York Branch",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260820b.htm",
-   "terbit_utc": "2026-08-20T15:00:00Z",
-   "ringkas": "Federal Reserve Board issues enforcement action with SouthPoint Bancshares, Inc. and announces termination of enforcement action with Deutsche Bank AG, DB USA Corporation, and Deutsche Bank AG New York Branch",
-   "kategori": "Penegakan hukum",
-   "feed": "press_enforcement",
-   "topik": [],
    "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
   }
  ],

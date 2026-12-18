@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-18T13:28:54Z",
+ "dibuat_utc": "2026-12-18T15:14:42Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 77,
- "jumlah_24j": 3,
+ "jumlah": 78,
+ "jumlah_24j": 4,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -28,7 +28,7 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 17
+   "n": 18
   },
   {
    "nama": "Rilis",
@@ -96,6 +96,18 @@
     "Energi & minyak"
    ],
    "pertama_dilihat_utc": "2026-12-17T22:58:35Z"
+  },
+  {
+   "judul": "Presidential Message on Wright Brothers Day",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
+   "terbit_utc": "2026-12-17T17:00:00Z",
+   "ringkas": "On December 17, 1903, on the sands near Kitty Hawk, North Carolina, the Wright brothers achieved what generations had once considered impossible—the first powered, controlled flight of an airplane. This Wright Brothers Day, we honor the legacies of Orville and Wilbur Wright,…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-18T15:14:42Z"
   },
   {
    "judul": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
