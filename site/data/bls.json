@@ -1,6 +1,6 @@
 {
  "nama": "BLS",
- "dibuat_utc": "2026-12-18T14:29:03Z",
+ "dibuat_utc": "2026-12-18T16:19:39Z",
  "sumber": "BLS Public Data API (angka) + kalender rilis FRED dan jadwal resmi BLS (tanggal); PDF ditautkan ke bls.gov",
  "jadwal_disalin": "2026-12-13",
  "catatan": "www.bls.gov menolak pengambilan otomatis, jadi PDF tidak diunduh pipeline: tombol PDF membuka berkas resmi di bls.gov dari browser. Jam rilis ET dikonversi ke WIB.",
@@ -873,6 +873,13 @@
    "jam_et": "10:00",
    "sudah": [
     {
+     "tanggal": "2026-12-18",
+     "utc": "2026-12-18T15:00:00Z",
+     "wib": "2026-12-18 22:00",
+     "periode": "Nov 2026",
+     "pdf": "https://www.bls.gov/news.release/archives/laus_12182026.pdf"
+    },
+    {
      "tanggal": "2026-11-20",
      "utc": "2026-11-20T15:00:00Z",
      "wib": "2026-11-20 22:00",
@@ -955,22 +962,9 @@
      "wib": "2026-01-07 22:00",
      "periode": null,
      "pdf": "https://www.bls.gov/news.release/archives/laus_01072026.pdf"
-    },
-    {
-     "tanggal": "2025-12-11",
-     "utc": "2025-12-11T15:00:00Z",
-     "wib": "2025-12-11 22:00",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/laus_12112025.pdf"
     }
    ],
    "akan": [
-    {
-     "tanggal": "2026-12-18",
-     "utc": "2026-12-18T15:00:00Z",
-     "wib": "2026-12-18 22:00",
-     "periode": "Nov 2026"
-    },
     {
      "tanggal": "2027-01-26",
      "utc": "2027-01-26T15:00:00Z",
@@ -1000,6 +994,12 @@
      "utc": "2027-05-21T14:00:00Z",
      "wib": "2027-05-21 21:00",
      "periode": "Apr 2027"
+    },
+    {
+     "tanggal": "2027-06-22",
+     "utc": "2027-06-22T14:00:00Z",
+     "wib": "2027-06-22 21:00",
+     "periode": "Mei 2027"
     }
    ],
    "angka": [],
