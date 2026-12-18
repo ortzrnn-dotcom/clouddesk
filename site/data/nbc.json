@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-18T01:17:51Z",
+ "dibuat_utc": "2026-12-18T04:00:12Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 454,
- "jumlah_24j": 56,
+ "jumlah": 460,
+ "jumlah_24j": 55,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 116
+   "n": 118
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 114
+   "n": 119
   },
   {
    "nama": "Partai & Kongres",
-   "n": 129
+   "n": 131
   },
   {
    "nama": "Lainnya",
@@ -53,11 +53,28 @@
  ],
  "artikel": [
   {
+   "judul": "Texas governor-elect says she’d help extradite agent charged with Alex Pretti’s murder",
+   "ringkas": "EDINBURG, Texas — Texas would “absolutely” assist in extraditing the federal immigration agent charged in Alex Pretti’s death if Minnesota requests the help, Gov.-elect Gina Hinojosa told NBC News in an interview Thursday.",
+   "link": "https://www.nbcnews.com/news/us-news/texas-incoming-governor-says-state-help-extradite-border-patrol-agent-rcna615270",
+   "terbit_utc": "2026-12-18T02:13:22Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
    "judul": "Congress overrides Trump’s veto of Epstein files bill",
    "ringkas": "Nearly every Republican joined Democrats to override the president’s veto of a bill intended to compel the release of more Jeffrey Epstein files. The bill will now become law. NBC News’ Hallie Jackson reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275489861852",
-   "terbit_utc": "2026-12-18T00:32:50Z",
+   "link": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275497029511",
+   "terbit_utc": "2026-12-18T02:06:01Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories",
     "U.S. news"
@@ -69,6 +86,56 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "D.C. attorney general sues to block key vote on Trump’s proposed construction projects",
+   "ringkas": "The attorney general for Washington, D.C., sued the Trump administration Thursday over a last-minute plan to vote on President Donald Trump’s proposed construction projects just days before Republicans lose power in Congress.",
+   "link": "https://www.nbcnews.com/politics/trump-administration/dc-attorney-general-sues-block-key-vote-trumps-proposed-construction-p-rcna615260",
+   "terbit_utc": "2026-12-18T01:52:51Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "Texas Gov.-elect Gina Hinojosa criticizes ‘expedited’ training for ICE agents",
+   "ringkas": "In an interview with NBC News’ Ryan Chandler Texas Gov.-elect Gina Hinojosa says ICE agents need more thorough training before being deployed. Hinojosa says “nobody is above the law” after Minnesota prosecutors charged Border Patrol...",
+   "link": "https://www.nbcnews.com/video/texas-gov-elect-gina-hinojosa-criticizes-expedited-training-for-ice-agents-275495493648",
+   "terbit_utc": "2026-12-18T01:36:38Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Trump faces two rebellions in the last days of the Republican-led Congress",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeEY5ZWhDWm9SYmtVQm15R2JrTVBOQUxVUWg3TXpKVlVuSG5NVF9JRHphTk5HdVpTUWxaaWs2ZlFEREVKejg1RF9ISlNHV2trTm9kQ1h2cWthU0pTTWxXYng1U0xkQlA4OU5IQkNzNTRwdzJ6WWRQUWRpT2NGWkU2Yl93eFhaTXQyLXAzc2xVc3M1dmN6aFpXQVFCU3EzTXBNMzZDZU02dkpSclJobmEtMk5aaER5T2VVZmRr?oc=5",
+   "terbit_utc": "2026-12-18T01:34:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Dangerous flash flooding across South Florida",
@@ -154,6 +221,7 @@
    "link": "https://www.nbcnews.com/video/epstein-survivor-reacts-to-historic-move-by-congress-to-override-trump-veto-of-epstein-bill-275489349631",
    "terbit_utc": "2026-12-17T23:36:36Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
@@ -163,6 +231,21 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-17T23:26:45Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "FDA approves new weekly weight loss drug produced by Novo Nordisk",
@@ -229,16 +312,16 @@
    "seksi": "meet-the-press/video"
   },
   {
-   "judul": "Iran: Latest news and updates",
+   "judul": "New York City moves to regulate Amazon deliveries as company threatens new fees",
    "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-17T22:03:08Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUFCc3dXbHpKOEk2WmVPTlpzTVFxckVUbG5qbVRBVWV0Q0pJY2JNb0xXMl95VmhtWVNYNS0yOHhnaW1odUMwTEZfMk0tQlVLWFpwNk9aN0hzM1ZkNzlBdUNIUHV2aVZrX3hKRVQyY19GQTJUZHh3LUtNNm5PYzZYUnNmNnhobUZfcU1taVZOcVhUdXNTd0F1ZlJ1b1gtY0Zyc2dkM240VTVndlFra2Vhd1l3ZlVkTFNzbnFGdTJWbFJaRzUwcU9Z?oc=5",
+   "terbit_utc": "2026-12-17T22:00:37Z",
    "feed": [
     "Google News"
    ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
    "kategori": [
-    "Iran"
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -362,6 +445,7 @@
    "link": "https://www.nbcnews.com/now/video/florida-couple-charged-with-manslaughter-after-pet-raccoon-kills-baby-at-daycare-275464773949",
    "terbit_utc": "2026-12-17T19:22:14Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
@@ -1226,6 +1310,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/elections"
+  },
+  {
+   "judul": "Minnesota charged a federal immigration agent with murder. What comes next?",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMkllTWlWUnlMVDM4a3hXQjRBU3lFOURoRHVJN2dzLWlBU3RYeVBaZkwzc29BVGtLZTkxcWNMTkFrRUoxV1gzemkwU0RlaUpJME1zTDdVajRDMHJKcWtodTlOYXB3QjNER0ZTU01vMWViQ2ZfaUE2NXlENS16TXg4T1Rlc0xicXAzcm8wTkNlN05hN3RreGE3eENaMmxMUGdXVXJpNTRFWQ?oc=5",
+   "terbit_utc": "2026-12-16T22:30:29Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "‘We can’t afford to wait’: State attorneys general ask federal court to halt rapid AI development",
@@ -2556,6 +2655,7 @@
    "link": "https://www.nbcnews.com/now/video/minnesota-prosecutors-charge-immigration-agent-in-alex-pretti-shooting-275324485938",
    "terbit_utc": "2026-12-15T20:16:10Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -3388,6 +3488,7 @@
    "link": "https://www.nbcnews.com/news/us-news/brian-thompson-family-letters-widow-sons-unitedhealthcare-ceo-want-lif-rcna614494",
    "terbit_utc": "2026-12-14T20:25:07Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -6192,21 +6293,6 @@
    "seksi": "video"
   },
   {
-   "judul": "Supreme Court weighs policy that deports migrants to third-party countries",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWZkQ05Wa2R2U1pueXA1SDZrc2dfRnZKazN4NnV3R3E2Y202TkNaNm5xZzlaOVh3TGU0MVZMdjRYVnV2TTY1Wjd1bHlVb2Z6Q2Q3MlBoMElvTkEtVFY1MGZEZ0FocExwUkg0bXpBLTJnSGJBOTVOYTNoOU5nTnBoeG5vbWxndFBPeTZxT19ZY3FISnNEMXJnUkwtSC1xdWlqX2VjaGdIdkVQQ1o4?oc=5",
-   "terbit_utc": "2026-12-09T17:49:53Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T17:49:53Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Trump’s threat to redeploy troops over a government shutdown would face major hurdles, experts say",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmxZdDhlZXNnUDd4cVk2UHpSa053VzRUMENOa3BMb0c1cHdoaW1jT0k4X09wVzl5LTFCbmt3UHZpSGh0MXNhT2NISE9lZUFlaWFnTXlyd1R6a1JTdmNIQkhUc2szdVpLYzBMS21IM1lMVERDb0ZpeTMydzdmX2M4TFpnZG1WSlZTUkhJMzhWVlNpeTU1U2Z6ajNQdm5jcUE1cG1vR3FvTld6RHJvOXBSNkRUcU1mRWZuNmNXS0dJTkFEUVlOUTlwRg?oc=5",
@@ -6358,6 +6444,21 @@
    "pertama_dilihat_utc": "2026-12-09T08:56:47Z",
    "kategori": [
     "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Supreme Court weighs policy that deports migrants to third-party countries",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWZkQ05Wa2R2U1pueXA1SDZrc2dfRnZKazN4NnV3R3E2Y202TkNaNm5xZzlaOVh3TGU0MVZMdjRYVnV2TTY1Wjd1bHlVb2Z6Q2Q3MlBoMElvTkEtVFY1MGZEZ0FocExwUkg0bXpBLTJnSGJBOTVOYTNoOU5nTnBoeG5vbWxndFBPeTZxT19ZY3FISnNEMXJnUkwtSC1xdWlqX2VjaGdIdkVQQ1o4?oc=5",
+   "terbit_utc": "2026-12-09T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-09T17:49:53Z",
+   "kategori": [
     "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
