@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-18T04:00:12Z",
+ "dibuat_utc": "2026-12-18T07:23:26Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 460,
- "jumlah_24j": 55,
+ "jumlah": 461,
+ "jumlah_24j": 53,
  "kategori": [
   {
    "nama": "Perang",
@@ -12,7 +12,7 @@
   },
   {
    "nama": "Iran",
-   "n": 8
+   "n": 9
   },
   {
    "nama": "Minyak",
@@ -340,6 +340,21 @@
    ],
    "jenis": "video",
    "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "2 Iranian spies sentenced to prison in U.K. for targeting London-based journalists",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYmVhMFJHdElHUl9LTVRaRTlSVUJrek1MaFJvTlI2R2x1bllmWGxaZlhDRWVLaTBqQ1kyMC1qbXZmeUlJU0hTYUQ5b25ZS0NFQVFMMm02VWwwdnlVN3g4ZFFkWUxjYWplcDg4ZEIxbnBPZHVpZkFnUG9FRjRqQU9VQU1XQS00Z19MYmVaM0huRENaaUdTY1VzSlJOdzVQX3pHWjZ5TFU3eklUQnVvU2JuU04tckUxUU1CRWQ1V3FuNnc3TWJo?oc=5",
+   "terbit_utc": "2026-12-17T21:35:41Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T07:23:26Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Why Burnham's plan to abolish the House of Lords would be 'a major change'",
@@ -1267,6 +1282,7 @@
    "link": "https://www.nbcnews.com/news/us-news/visitors-can-legally-carry-firearms-public-facilities-national-parks-n-rcna615036",
    "terbit_utc": "2026-12-16T23:09:11Z",
    "feed": [
+    "Top stories",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
