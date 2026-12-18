@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-18T15:51:44Z",
+ "dibuat_utc": "2026-12-18T19:03:34Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 469,
- "jumlah_24j": 48,
+ "jumlah": 482,
+ "jumlah_24j": 50,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,22 +36,182 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 119
+   "n": 120
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 121
+   "n": 125
   },
   {
    "nama": "Partai & Kongres",
-   "n": 134
+   "n": 137
   },
   {
    "nama": "Lainnya",
-   "n": 107
+   "n": 114
   }
  ],
  "artikel": [
+  {
+   "judul": "Meet the Bangkok firefighter who catches snakes in one of the world's snakiest cities",
+   "ringkas": "Bangkok firefighter Pinyo Pukpinyo has caught snakes for 23 years and now takes about 250 calls a day. He also teaches residents how to stay safe and releases the snakes far from the city. NBC News' Janis Mackey Frayer reports.",
+   "link": "https://www.nbcnews.com/now/video/meet-the-bangkok-firefighter-who-catches-snakes-in-one-of-the-world-s-snakiest-cities-275529797870",
+   "terbit_utc": "2026-12-18T18:38:47Z",
+   "feed": [
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Inside the MacKenzie-Childs workshop as CEO talks brand evolution",
+   "ringkas": "MacKenzie-Childs has been a fixture in American homes since the 1980s, but the brand is only growing as shopping ramps up this holiday season. The company granted NBC News' Chloe Melas access to its headquarters and artisan workshop in...",
+   "link": "https://www.nbcnews.com/now/video/inside-the-mackenzie-childs-workshop-as-ceo-talks-brand-evolution-275530821541",
+   "terbit_utc": "2026-12-18T18:31:10Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Indiana appeals court overturns conviction in Delphi teen murders",
+   "ringkas": "An appeals court has overturned the murder conviction and ordered a new trial for Richard Allen who was sentenced to 130 years in prison for killing two teenage girls in the small Indiana community of Delphi.",
+   "link": "https://www.nbcnews.com/now/video/indiana-appeals-court-overturns-conviction-in-delphi-teen-murders-275530309603",
+   "terbit_utc": "2026-12-18T18:23:48Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "UnitedHealthcare CEO’s widow denounces Luigi Mangione at sentencing",
+   "ringkas": "The wife of slain UnitedHealthcare CEO Brian Thompson excoriated Luigi Mangione at the admitted killer’s federal sentencing hearing Friday.",
+   "link": "https://www.nbcnews.com/news/us-news/unitedhealthcare-ceos-widow-denounces-luigi-mangione-sentencing-rcna615381",
+   "terbit_utc": "2026-12-18T18:08:59Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "The 5 things you need to know about the holiday week storm",
+   "ringkas": "If you have holiday travel plans next week, now is the time to pay close attention to the forecast.",
+   "link": "https://www.nbcnews.com/weather/winter-weather/5-things-need-know-holiday-week-storm-rcna615334",
+   "terbit_utc": "2026-12-18T18:02:19Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/winter-weather"
+  },
+  {
+   "judul": "The company behind Cash App settles with DOJ for almost $1B over money laundering charges",
+   "ringkas": "Block Inc., the operator of Cash App, the popular money transmission service, has agreed to pay $964 million as part of a settlement with federal prosecutors announced Thursday over allegations that the company failed for years to...",
+   "link": "https://www.nbcnews.com/business/business-news/company-cash-app-settles-doj-almost-1b-money-laundering-charges-rcna615339",
+   "terbit_utc": "2026-12-18T17:26:10Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/business-news"
+  },
+  {
+   "judul": "Mayor Mamdani and Gov. Hochul pay tribute to Liang 'Jacky' Jie Cai",
+   "ringkas": "New York Mayor Zohran Mamdani and Gov. Kathy Hochul spoke in honor of Liang 'Jacky' Jie Cai outside of his funeral, offering their sympathies to his family and community. The Chinese immigrant chef was fatally beaten on a subway...",
+   "link": "https://www.nbcnews.com/video/mayor-mamdani-and-gov-hochul-pay-tribute-to-liang-jacky-jie-cai-275527237619",
+   "terbit_utc": "2026-12-18T16:48:30Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "House Ethics Committee refers Cory Mills for criminal probe over receipt of $450K in cash",
+   "ringkas": "The committee’s investigation of Mills found “significant misconduct” by the outgoing lawmaker “in his campaign, his congressional career, and his personal life.”",
+   "link": "https://www.nbcnews.com/politics/congress/house-ethics-committee-doj-cory-mills-cash-misconduct-allegations-rcna615341",
+   "terbit_utc": "2026-12-18T16:23:01Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "House Ethics Committee refers Cory Mills for criminal investigation over receipt of $450K in cash",
+   "ringkas": "The committee’s investigation of Mills found “significant misconduct” by the outgoing lawmaker “in his campaign, his congressional career, and his personal life.”",
+   "link": "https://www.nbcnews.com/politics/congress/house-ethics-committee-doj-cory-mills-cash-misconduct-allegations-rcna615341",
+   "terbit_utc": "2026-12-18T16:23:01Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
+   "ringkas": "The Senate voted 88-9 Friday to pass a sweeping farm bill setting agriculture and food assistance policy for the next five years, sending the measure to President Donald Trump to become law.",
+   "link": "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507",
+   "terbit_utc": "2026-12-18T15:48:34Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
   {
    "judul": "Japan’s biggest postwar military buildup reaches factories and homes",
    "ringkas": "",
@@ -63,6 +223,21 @@
    "pertama_dilihat_utc": "2026-12-18T15:51:44Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUY2Y1JiTGgyQVpzZWhtSkFha3ZTUzlpRFhEalF1T0xxd1NyRnpEN1E2LXJQSDVCV1NMajdHYmRMM180cThZdHJ4bnpqbmxJZ2ZYSGhHbkhUWHdQdV9Fb25HYnlVeHcxMWJscmRFMWUxcEcwVElfQTl5VkZjWFA2ODNxTGc0R05sejQ0N0p0cDgwbE1MXzNobHlhdWhzTEpZUTkyMXp4R2NLY1J1YW54WXd1dUdkTWJmaEZscTZSRQ?oc=5",
+   "terbit_utc": "2026-12-18T14:12:30Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -94,6 +269,23 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-18T15:51:44Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
+   "ringkas": "Loved ones of a slain chef paid their final respects at a Brooklyn funeral home Friday, while hundreds more paid tribute outside, seeing themselves in the man whose fatal beating on a subway platform has galvanized the Chinese immigrant...",
+   "link": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
+   "terbit_utc": "2026-12-18T12:47:29Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
    "kategori": [
     "Lainnya"
    ],
@@ -269,6 +461,7 @@
    "link": "https://www.nbcnews.com/video/texas-gov-elect-gina-hinojosa-criticizes-expedited-training-for-ice-agents-275495493648",
    "terbit_utc": "2026-12-18T01:36:38Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
@@ -782,6 +975,22 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "Howard Lutnick says Alice Huang indictment coming ‘very soon’ but charges do not appear imminent",
+   "ringkas": "Commerce Secretary Howard Lutnick said Thursday he expected Alice Huang, the woman with whom Nvidia CEO Jensen Huang admitted to having a multiyear affair, to be indicted “very soon.”",
+   "link": "https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
+   "terbit_utc": "2026-12-17T17:22:34Z",
+   "feed": [
+    "Business",
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
    "kategori": [
     "Pemerintahan & kebijakan"
    ],
@@ -1333,6 +1542,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/winter-storms-hit-millions-from-coast-to-coast-275407941792",
    "terbit_utc": "2026-12-17T00:13:55Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
