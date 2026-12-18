@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-18T13:12:23Z",
+ "dibuat_utc": "2026-12-18T15:51:44Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 466,
- "jumlah_24j": 51,
+ "jumlah": 469,
+ "jumlah_24j": 48,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 80
+   "n": 81
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 64
+   "n": 65
   },
   {
    "nama": "Suku bunga",
@@ -48,10 +48,25 @@
   },
   {
    "nama": "Lainnya",
-   "n": 106
+   "n": 107
   }
  ],
  "artikel": [
+  {
+   "judul": "Japan’s biggest postwar military buildup reaches factories and homes",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcFUxSmNJRG9sc0JVOXlzTU5DMHdJcHJGdHp6dndhT2xmT0JLLVNDOUhnWGNNUThmaERDdF9wbGROQ2dTWDRUazhZTWt0YjBxQy1BMjNBVXdWRTVaZWgxWS0xOEhsdk9rNVBjNkNIaC1HSFE5bWplWWJfVVd0ZE5MeVNJX1dfVFJJMGJqRU5QdzlrbkhubGV2bHBmUU9Gb3BVam1RSnlKcmIxakZXaU00?oc=5",
+   "terbit_utc": "2026-12-18T14:42:19Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T15:51:44Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Funeral to be held for Liang ‘Jacky’ Jie Cai, Chinese immigrant fatally beaten on New York subway platform",
    "ringkas": "Family and friends will gather Friday to mourn Liang “Jacky” Jie, a 42-year-old Chinese immigrant and chef whose fatal November beating at a New York subway station has sparked national outrage.",
@@ -62,6 +77,23 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Funeral to be held for Liang ‘Jacky’ Jie Cai, Chinese immigrant chef fatally beaten on NYC subway platform",
+   "ringkas": "Family and friends filed into Wan Shou Funeral Home in the Brooklyn borough Friday to mourn Liang “Jacky” Jie Cai, a 42-year-old Chinese immigrant chef whose fatal November beating at a New York City subway station has sparked...",
+   "link": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
+   "terbit_utc": "2026-12-18T12:47:29Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T15:51:44Z",
    "kategori": [
     "Lainnya"
    ],
@@ -124,6 +156,7 @@
    "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
    "terbit_utc": "2026-12-18T11:00:41Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -140,6 +173,7 @@
    "link": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
    "terbit_utc": "2026-12-18T08:12:48Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-18T09:59:43Z",
@@ -148,6 +182,21 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
+   "terbit_utc": "2026-12-18T06:00:40Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Latest U.S. military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
@@ -160,6 +209,21 @@
    "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Minnesota charged a federal immigration agent with murder. What comes next?",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMkllTWlWUnlMVDM4a3hXQjRBU3lFOURoRHVJN2dzLWlBU3RYeVBaZkwzc29BVGtLZTkxcWNMTkFrRUoxV1gzemkwU0RlaUpJME1zTDdVajRDMHJKcWtodTlOYXB3QjNER0ZTU01vMWViQ2ZfaUE2NXlENS16TXg4T1Rlc0xicXAzcm8wTkNlN05hN3RreGE3eENaMmxMUGdXVXJpNTRFWQ?oc=5",
+   "terbit_utc": "2026-12-18T02:32:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -376,6 +440,21 @@
    "seksi": "health/health-news"
   },
   {
+   "judul": "MLB, MLBPA continue non-economic discussions in final meeting of 2026",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM0M4YlJ2cDVUTXM0blp4V1huZjhvNjhzWGJjbTJqWXN1VVRRT3BpdGpDNmYyM3U2NG01WGw4clFWdnljaFBSZkZaMWpqbGN4cWRPRDBzYkdrMXJBTk1rV0pWV1JVYUx5NVpKVUd3V2RJVG5fZjRBMHI2ODNTQ3dDSkp6SHhzZW5hUG5YaExxMkx5TVNFdmZyNUVMWDhiaWEybmZHbzRLVlVQZkk?oc=5",
+   "terbit_utc": "2026-12-17T22:27:11Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T15:51:44Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Republicans break with Trump in historic fashion: From the Politics Desk",
    "ringkas": "In today’s edition, we dig into what Congress’ override of President Donald Trump’s veto on an Epstein bill reveals about his grip on the GOP.",
    "link": "https://www.nbcnews.com/politics/politics-news/republicans-break-trump-historic-fashion-politics-desk-rcna615249",
@@ -487,21 +566,6 @@
    "seksi": "now/video"
   },
   {
-   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
-   "terbit_utc": "2026-12-17T21:16:36Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating released",
    "ringkas": "A 15-year-old girl charged in connection with Liang ‘Jacky’ Jie Cai’s fatal subway beating is being released to the custody of her mother, a judge ruled on Thursday.",
    "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
@@ -519,10 +583,11 @@
   },
   {
    "judul": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating is released",
-   "ringkas": "A 15-year-old girl charged in connection with Liang “Jacky” Jie Cai’s fatal subway beating was released to the custody of her mother after a judge’s ruling Thursday.",
+   "ringkas": "A 15-year-old girl charged in connection with Liang “Jacky” Jie Cai’s fatal New York City subway beating was released to the custody of her mother after a judge’s ruling Thursday.",
    "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
    "terbit_utc": "2026-12-17T21:15:48Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -1458,26 +1523,12 @@
    "seksi": "politics/elections"
   },
   {
-   "judul": "Minnesota charged a federal immigration agent with murder. What comes next?",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMkllTWlWUnlMVDM4a3hXQjRBU3lFOURoRHVJN2dzLWlBU3RYeVBaZkwzc29BVGtLZTkxcWNMTkFrRUoxV1gzemkwU0RlaUpJME1zTDdVajRDMHJKcWtodTlOYXB3QjNER0ZTU01vMWViQ2ZfaUE2NXlENS16TXg4T1Rlc0xicXAzcm8wTkNlN05hN3RreGE3eENaMmxMUGdXVXJpNTRFWQ?oc=5",
-   "terbit_utc": "2026-12-16T22:30:29Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "‘We can’t afford to wait’: State attorneys general ask federal court to halt rapid AI development",
    "ringkas": "After attorneys general from Rhode Island, New Hampshire, New Mexico and Kentucky filed a lawsuit against the country’s largest AI companies, Attorneys General Raúl Torrez (D-N.M.) and Russell Coleman (R-Ky.) sit down with NBC News’...",
    "link": "https://www.nbcnews.com/meet-the-press/video/-we-can-t-afford-to-wait-state-attorneys-general-ask-federal-court-to-halt-rapid-ai-development-275396677686",
    "terbit_utc": "2026-12-16T22:06:18Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
@@ -1560,6 +1611,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/house-intel-dem-nvidia-s-jensen-huang-is-walking-talking-national-security-risk-275394117717",
    "terbit_utc": "2026-12-16T21:32:31Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-16T21:54:15Z",
@@ -1575,6 +1627,7 @@
    "link": "https://www.nbcnews.com/news/us-news/police-cars-burglarized-oklahoma-town-70-year-old-woman-tased-rcna615032",
    "terbit_utc": "2026-12-16T21:12:19Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
