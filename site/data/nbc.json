@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-19T03:55:54Z",
+ "dibuat_utc": "2026-12-19T07:07:35Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 506,
- "jumlah_24j": 48,
+ "jumlah": 508,
+ "jumlah_24j": 50,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 130
+   "n": 132
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 134
+   "n": 135
   },
   {
    "nama": "Partai & Kongres",
-   "n": 144
+   "n": 145
   },
   {
    "nama": "Lainnya",
@@ -53,11 +53,43 @@
  ],
  "artikel": [
   {
+   "judul": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
+   "ringkas": "Syracuse University’s Margaret Talev talks with Moderator of Meet the Press Kristen Welker about midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554",
+   "terbit_utc": "2026-12-19T05:11:39Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T07:07:35Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Border Patrol agent charged in Alex Pretti’s killing changed after he joined agency, ex-wife says in court document",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEU3aTBSV0lSaHltdUtkT3ZZRzJJVExsem1PeDkzMjdVaDdzRjZpWjJxRFZfZmNxaTlEWUhqektlQzJ0YVV6VDFUTkl3a1lzaENETXVPZWV2bGhuY3ZZb1NsalFiTjk0VW5oVHdaRWZpT1dGY0JKNE9yRlNyckZCLVBSYTlnQXU3RWRKN1BaTjVIZmctWDhqaklFRTc2Nmt4VmxzVUdGSWVOWmRRSWlDV0g0cHJYUW56?oc=5",
+   "terbit_utc": "2026-12-19T02:44:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T13:15:40Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Former CIA officer stole millions, bought luxury homes with taxpayer money",
    "ringkas": "A former CIA officer admitted to stealing hundreds of millions in taxpayer money, buying luxury Florida properties, gold bars and expensive watches. NBC News’ Julia Ainsley investigates how the scheme went undetected for so long.",
    "link": "https://www.nbcnews.com/video/former-cia-officer-stole-millions-bought-luxury-homes-with-taxpayer-money-275561541607",
    "terbit_utc": "2026-12-19T01:33:15Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-19T03:55:54Z",
@@ -100,6 +132,24 @@
    "seksi": "politics/trump-administration"
   },
   {
+   "judul": "Judge orders Trump administration to reinstate grants targeting blue state",
+   "ringkas": "A federal judge ordered the Trump administration on Friday to reinstate a portion of some $7 billion in grants that were targeted for termination in states that voted against President Donald Trump in 2024.",
+   "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+   "terbit_utc": "2026-12-19T01:09:41Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T07:07:35Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
    "judul": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
    "ringkas": "Mangione was sentenced in federal court for charges related to the cold-blooded execution of United Healthcare CEO Brian Thompson. Thompson’s family called the sentence ‘deeply disappointing.’ NBC News’ Stephanie Gosk reports.",
    "link": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863",
@@ -120,6 +170,7 @@
    "link": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
    "terbit_utc": "2026-12-19T00:56:54Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -277,7 +328,7 @@
   },
   {
    "judul": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
-   "ringkas": "A U.S. special forces soldier who was involved in the operation to capture former Venezuelan leader Nicolás Maduro and placed Polymarket bets on the mission was found guilty Friday of wire fraud but acquitted on four other charges.",
+   "ringkas": "A U.S. special forces soldier who was involved in the operation to capture former Venezuelan leader Nicolás Maduro and placed Polymarket bets on the mission was found guilty Friday of wire fraud but acquitted of four other charges.",
    "link": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
    "terbit_utc": "2026-12-18T22:43:27Z",
    "feed": [
@@ -352,6 +403,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/how-low-propensity-voters-and-trump-voters-turned-out-for-democrats-in-deep-red-states-275545157804",
    "terbit_utc": "2026-12-18T21:55:06Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-19T03:55:54Z",
@@ -2374,21 +2426,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/justice-department"
-  },
-  {
-   "judul": "Border Patrol agent charged in Alex Pretti’s killing changed after he joined agency, ex-wife says in court document",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEU3aTBSV0lSaHltdUtkT3ZZRzJJVExsem1PeDkzMjdVaDdzRjZpWjJxRFZfZmNxaTlEWUhqektlQzJ0YVV6VDFUTkl3a1lzaENETXVPZWV2bGhuY3ZZb1NsalFiTjk0VW5oVHdaRWZpT1dGY0JKNE9yRlNyckZCLVBSYTlnQXU3RWRKN1BaTjVIZmctWDhqaklFRTc2Nmt4VmxzVUdGSWVOWmRRSWlDV0g0cHJYUW56?oc=5",
-   "terbit_utc": "2026-12-16T20:55:53Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T13:15:40Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "‘I started wailing’: Ukrainian mother reunites with son after historic POW swap",
@@ -8270,10 +8307,5 @@
    "seksi": "google-news"
   }
  ],
- "errors": [
-  "Google News RSS (perang): HTTP Error 503: Service Unavailable",
-  "Google News RSS (komoditas): HTTP Error 503: Service Unavailable",
-  "Google News RSS (ekonomi): HTTP Error 503: Service Unavailable",
-  "Google News RSS (politik): HTTP Error 503: Service Unavailable"
- ]
+ "errors": []
 }
