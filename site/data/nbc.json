@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-19T13:01:44Z",
+ "dibuat_utc": "2026-12-19T15:47:08Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 511,
- "jumlah_24j": 48,
+ "jumlah": 517,
+ "jumlah_24j": 50,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 80
+   "n": 81
   },
   {
    "nama": "Iran",
-   "n": 8
+   "n": 9
   },
   {
    "nama": "Minyak",
@@ -24,11 +24,11 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 65
+   "n": 67
   },
   {
    "nama": "Suku bunga",
-   "n": 12
+   "n": 13
   },
   {
    "nama": "The Fed",
@@ -44,14 +44,77 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 145
+   "n": 146
   },
   {
    "nama": "Lainnya",
-   "n": 125
+   "n": 126
   }
  ],
  "artikel": [
+  {
+   "judul": "U.S. blockade on Iran is straining the Navy, sources say",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k?oc=5",
+   "terbit_utc": "2026-12-19T14:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWZQd2didGwtTUJjb2tpSnZyREd3V2ZBVE9OVEc5RVVidXdScTYySkNodHVvZTJZNmZ0TlV0eDNKem8ybGlEa0VXX1VLMjNtaEdXREYxX3BLYUYxZjc3ZEhPMVd4N1AwUGNsTTcxZDV3cXJjVWRHbV84WEg5NkE2ZjNObVBoV1ZtekRpRTJfR3E5eksyMlZOR1VGNFpVQVNTUzMwZFNiRjVhUjFCemF3Rmpmb1VIZFNMNHc?oc=5",
+   "terbit_utc": "2026-12-19T13:48:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
+   "ringkas": "Pope Leo’s top representative in the Holy Land visited flood-stricken Gaza in the run-up to Christmas this week, walking through muddy waters to witness the dire conditions that hundreds of thousands of displaced Palestinians continue...",
+   "link": "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
+   "terbit_utc": "2026-12-19T13:17:43Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/gaza"
+  },
+  {
+   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
+   "terbit_utc": "2026-12-19T11:04:26Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
    "ringkas": "Former immigrant detainees say the water from the tap made them and their children sick and were forced to buy water at steep costs; the company and ICE deny the allegations.",
@@ -75,6 +138,7 @@
    "link": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
    "terbit_utc": "2026-12-19T10:15:00Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-19T13:01:44Z",
@@ -121,6 +185,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554",
    "terbit_utc": "2026-12-19T05:11:39Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-19T07:07:35Z",
@@ -270,6 +335,7 @@
    "link": "https://www.nbcnews.com/video/doj-demands-to-review-jack-smith-s-upcoming-memoir-before-publication-275557957983",
    "terbit_utc": "2026-12-19T00:42:11Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
@@ -1011,6 +1077,21 @@
    "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "James Taylor says house fire cause likely electrical",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ01EcUtOd2VxNFFKMndZeFBHeF9nLTFYRGUwbjBFMVBFeE05U0E4eE1XSTJFRnh6b29EZ3QxN3U4WUJ3SkN4em5lWnRabWwxMG9vSGxPRFk1eWNpVUVIdjltV25fMFVOTGl2d0FkdzA4TDJTenMzVDE1SVJ0emtXRmtpSFEydFVfek8yY0FISHIyeTBSdkpOSUlsLVk3bGRxem5JXw?oc=5",
+   "terbit_utc": "2026-12-18T05:04:39Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -1951,7 +2032,7 @@
    "judul": "House Speaker Mike Johnson calls Epstein bill 'dangerous'",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3RSNkp6bm9qR0VneHRIMXF5QnNwMmpZRm5IeXk0Zi1hQnpEQnFzTlNma21IS3FMNVR5amE0VUV3dzdxbmdiYU1OZkxuaE15WDRRbE9OR2xBWi14SjNob29xZVRORllfeE1iWWctd1dyZjlSd1g1WHUwMnh3Nk4xVmlQQ1VySmQ2d2g4LTQwY0szbTJaMmNzR3ZqbV9sQ0lEUzUyNkxrWi0?oc=5",
-   "terbit_utc": "2026-12-17T09:14:16Z",
+   "terbit_utc": "2026-12-17T08:55:02Z",
    "feed": [
     "Google News"
    ],
@@ -4177,6 +4258,7 @@
    "link": "https://www.nbcnews.com/video/havana-residents-decry-mountains-of-rotting-trash-275279941897",
    "terbit_utc": "2026-12-15T04:24:20Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
@@ -6013,6 +6095,21 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
+  },
+  {
+   "judul": "DATELINE WEEKEND MYSTERY PREVIEW: The Ultimate Betrayal",
+   "ringkas": "Andrea Canning reports Saturday, December 19 at 9/8c on NBC.",
+   "link": "https://www.nbcnews.com/dateline/video/dateline-weekend-mystery-preview-the-ultimate-betrayal-275130949965",
+   "terbit_utc": "2026-12-11T20:46:00Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "dateline/video"
   },
   {
    "judul": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll",
@@ -8360,8 +8457,5 @@
    "seksi": "world/ukraine"
   }
  ],
- "errors": [
-  "Google News RSS (perang): HTTP Error 429: Too Many Requests",
-  "Google News RSS (politik): HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
