@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-19T01:17:02Z",
+ "dibuat_utc": "2026-12-19T03:55:54Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 503,
- "jumlah_24j": 49,
+ "jumlah": 506,
+ "jumlah_24j": 48,
  "kategori": [
   {
    "nama": "Perang",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 66
+   "n": 67
   },
   {
    "nama": "Suku bunga",
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 129
+   "n": 130
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -44,7 +44,7 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 142
+   "n": 144
   },
   {
    "nama": "Lainnya",
@@ -53,12 +53,43 @@
  ],
  "artikel": [
   {
+   "judul": "Former CIA officer stole millions, bought luxury homes with taxpayer money",
+   "ringkas": "A former CIA officer admitted to stealing hundreds of millions in taxpayer money, buying luxury Florida properties, gold bars and expensive watches. NBC News’ Julia Ainsley investigates how the scheme went undetected for so long.",
+   "link": "https://www.nbcnews.com/video/former-cia-officer-stole-millions-bought-luxury-homes-with-taxpayer-money-275561541607",
+   "terbit_utc": "2026-12-19T01:33:15Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T03:55:54Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Rihanna home shooting suspect allegedly used ChatGPT to plan attack",
+   "ringkas": "Recently unsealed transcripts from a grand jury in L.A. reveal investigators found the suspect asked ChatGPT to locate the singer’s house and help source equipment for the shooting in March. NBC News’ Morgan Chesky reports.",
+   "link": "https://www.nbcnews.com/video/rihanna-home-shooting-suspect-allegedly-used-chatgpt-to-plan-attack-275561541564",
+   "terbit_utc": "2026-12-19T01:31:47Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T03:55:54Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
    "judul": "Judge orders Trump administration to reinstate grants in blue states",
    "ringkas": "A federal judge ordered the Trump administration on Friday to reinstate over $7 billion in grants that were targeted for termination because they funded projects in states that voted against President Donald Trump in 2024.",
    "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
    "terbit_utc": "2026-12-19T01:09:41Z",
    "feed": [
-    "Politics"
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
    "kategori": [
@@ -67,6 +98,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+   "ringkas": "Mangione was sentenced in federal court for charges related to the cold-blooded execution of United Healthcare CEO Brian Thompson. Thompson’s family called the sentence ‘deeply disappointing.’ NBC News’ Stephanie Gosk reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863",
+   "terbit_utc": "2026-12-19T01:09:11Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T03:55:54Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
   },
   {
    "judul": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
@@ -301,6 +347,22 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "How low-propensity voters and Trump voters turned out for Democrats in deep red states",
+   "ringkas": "Syracuse University’s Margaret Talev presents midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast their ballots for Democratic Senator-elect Annie...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/how-low-propensity-voters-and-trump-voters-turned-out-for-democrats-in-deep-red-states-275545157804",
+   "terbit_utc": "2026-12-18T21:55:06Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T03:55:54Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
    "judul": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO Brian Thompson",
    "ringkas": "Luigi Mangione was sentenced to more than 35 years in prison by a federal judge after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York street in December 2024. NBC News' Laura Jarrett and...",
    "link": "https://www.nbcnews.com/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-brian-thompson-275545669585",
@@ -332,23 +394,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/2026-election"
-  },
-  {
-   "judul": "UnitedHealthcare CEO’s widow denounces Luigi Mangione at sentencing",
-   "ringkas": "The wife of slain UnitedHealthcare CEO Brian Thompson excoriated Luigi Mangione at the admitted killer’s federal sentencing hearing Friday and cast doubt on the sincerity of his recent apology.",
-   "link": "https://www.nbcnews.com/now/video/unitedhealthcare-ceo-s-widow-denounces-luigi-mangione-at-sentencing-275539525632",
-   "terbit_utc": "2026-12-18T20:28:50Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
   },
   {
    "judul": "The holidays are here and so are flu and Covid",
@@ -477,6 +522,23 @@
    ],
    "jenis": "video",
    "seksi": "now/video"
+  },
+  {
+   "judul": "UnitedHealthcare CEO’s widow denounces Luigi Mangione at sentencing",
+   "ringkas": "The wife of slain UnitedHealthcare CEO Brian Thompson excoriated Luigi Mangione at the admitted killer’s federal sentencing hearing Friday.",
+   "link": "https://www.nbcnews.com/news/us-news/unitedhealthcare-ceos-widow-denounces-luigi-mangione-sentencing-rcna615381",
+   "terbit_utc": "2026-12-18T18:08:59Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
   },
   {
    "judul": "The 5 things you need to know about the holiday week storm",
@@ -8206,22 +8268,12 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "ICE officer shoots man near a San Antonio strip mall after traffic stop",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmpQRlBkR2VtOVRXNFh4a2d5MkhTNEktaWRlMjBrb04xVXNLT3VxQUk3XzE5RmJ2cDgzVlBkblZCOWtoRHN4MW5JRnp0NkdaeE1TektOWUh4QzFHU1N2elFtc2hwT3prTVd2WVkxenl0bU5zbkRLbHhtbFVxbUs4b196Q2F2d1M1R3k1bldRcmVIaXZWX2hSeDV3bWQtR1VYanVVWWlyT1RIdw?oc=5",
-   "terbit_utc": "2026-12-05T03:24:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (perang): HTTP Error 503: Service Unavailable",
+  "Google News RSS (komoditas): HTTP Error 503: Service Unavailable",
+  "Google News RSS (ekonomi): HTTP Error 503: Service Unavailable",
+  "Google News RSS (politik): HTTP Error 503: Service Unavailable"
+ ]
 }
