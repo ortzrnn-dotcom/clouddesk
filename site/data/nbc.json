@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-19T09:51:16Z",
+ "dibuat_utc": "2026-12-19T13:01:44Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 505,
- "jumlah_24j": 51,
+ "jumlah": 511,
+ "jumlah_24j": 48,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 79
+   "n": 80
   },
   {
    "nama": "Iran",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 132
+   "n": 135
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 136
+   "n": 139
   },
   {
    "nama": "Partai & Kongres",
@@ -48,10 +48,73 @@
   },
   {
    "nama": "Lainnya",
-   "n": 124
+   "n": 125
   }
  ],
  "artikel": [
+  {
+   "judul": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
+   "ringkas": "Former immigrant detainees say the water from the tap made them and their children sick and were forced to buy water at steep costs; the company and ICE deny the allegations.",
+   "link": "https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168",
+   "terbit_utc": "2026-12-19T11:00:00Z",
+   "feed": [
+    "Politics",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T13:01:44Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
+   "ringkas": "Oklahoma officers resign en masse, Britain’s prime minister announces a radical plan, and runners compete in an unusual marathon.",
+   "link": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
+   "terbit_utc": "2026-12-19T10:15:00Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T13:01:44Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/news-quiz"
+  },
+  {
+   "judul": "Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2xGb0l4eGliOWFJYnBqNkdFYjRUQlJ3cl9Dd0tZbl9FZHIybm9VZ2d4V0ZMQmtyQjNTRFZzVmMwSW5IWWJoOWU0VDVBbXhKbktVQVJPQmVsMnhxaFU0ckxZZXlpYTJ0Q2RDVE9kc2p1VnZKY0F0R2E4T3NUSUhOeloyRjNHRE1tNWpEZGtURERLek9pWG9NbmkwNVE2ejByZERVX3VzTlc2NWhXelJsenUxRFRRRU9DaHdQeTU0TTc?oc=5",
+   "terbit_utc": "2026-12-19T09:33:27Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T13:01:44Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "U.N. set to appoint a caretaker leader after failing to agree on a new secretary-general",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWFpOGxNOWlYMHZadko1MjVDOGE5RWhCNGliQ0w1N2NTaWQ1VTNMUGtyTmFQeUYtQjAzYUpxb2NLVWpSeloyQmUzRHFLa1otUmtiSm1nQ2hETDFJa24xZlgzbXR4UDdINVNjRVlrYWgwUGt4Q0VjODUwMUZqcGNwaDRFZmNiUW11aFF6aWYzZEcxMFRNangxNkZkSXJFbE1EMFg3eHJwN19mWVRjcHMtckFaV1BWV2daRVJTcEdMdDVRdEE?oc=5",
+   "terbit_utc": "2026-12-19T08:02:10Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T13:01:44Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
    "ringkas": "Syracuse University’s Margaret Talev talks with Moderator of Meet the Press Kristen Welker about midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast...",
@@ -142,6 +205,24 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-19T07:07:35Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "Judge orders Trump administration to reinstate grants in blue state",
+   "ringkas": "A federal judge ordered the Trump administration on Friday to reinstate a portion of some $7 billion in grants that were targeted for termination in states that voted against President Donald Trump in 2024.",
+   "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+   "terbit_utc": "2026-12-19T01:09:41Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T13:01:44Z",
    "kategori": [
     "Presiden AS",
     "Pemerintahan & kebijakan"
@@ -798,6 +879,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
+   "ringkas": "Loved ones of a slain chef paid their final respects at a Brooklyn funeral home Friday while hundreds more honored him outside, seeing themselves in the man whose fatal beating on a subway platform galvanized the Chinese immigrant...",
+   "link": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
+   "terbit_utc": "2026-12-18T12:47:29Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T13:01:44Z",
    "kategori": [
     "Lainnya"
    ],
@@ -8263,5 +8360,8 @@
    "seksi": "world/ukraine"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (perang): HTTP Error 429: Too Many Requests",
+  "Google News RSS (politik): HTTP Error 429: Too Many Requests"
+ ]
 }
