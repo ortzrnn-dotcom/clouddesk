@@ -1,22 +1,22 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-19T07:07:35Z",
+ "dibuat_utc": "2026-12-19T09:51:16Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 508,
- "jumlah_24j": 50,
+ "jumlah": 505,
+ "jumlah_24j": 51,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 80
+   "n": 79
   },
   {
    "nama": "Iran",
-   "n": 9
+   "n": 8
   },
   {
    "nama": "Minyak",
-   "n": 5
+   "n": 3
   },
   {
    "nama": "Emas",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 67
+   "n": 65
   },
   {
    "nama": "Suku bunga",
@@ -40,7 +40,7 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 135
+   "n": 136
   },
   {
    "nama": "Partai & Kongres",
@@ -48,7 +48,7 @@
   },
   {
    "nama": "Lainnya",
-   "n": 123
+   "n": 124
   }
  ],
  "artikel": [
@@ -276,6 +276,22 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Trump administration considering intelligence-led mission against Cuba",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlldkpIUllCQXBIbEthdFpiTXZoVEFrM0pYdUstcWw0Z0hLQzhGVWhuYWNwOVhRU0YwRlczUlQ2MkltQllCQ1hFWVpSbGZhSVRnRHNfZkpfN19BWGJtUkZaNWp4YkV3M25Ia1B5Z2JfN3dBMFM0bXhIazRWU3QzQWVGTVBJWXBBclowNDMzS2lqSk1yTURwLUZBaTNfOVVzcmc2ZjZ5TDlBUDF2?oc=5",
+   "terbit_utc": "2026-12-18T23:43:52Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T09:51:16Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
    "ringkas": "In a federal courthouse in Manhattan, Gannon Van Dyke was convicted of wire fraud after earning $400,000 on bets about the raid of Venezuelan leader Nicolas Maduro. But the special forces soldier was acquitted on four of the five charges.",
    "link": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
@@ -327,8 +343,24 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Ohio mom charged with killing two girls accused of shooting one as she fled",
+   "ringkas": "An Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as the girl ran away, a prosecutor said Friday.",
+   "link": "https://www.nbcnews.com/news/us-news/ohio-mom-charged-killing-2-girls-fight-daughter-accused-firing-one-was-rcna615424",
+   "terbit_utc": "2026-12-18T23:02:40Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T09:51:16Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
    "judul": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
-   "ringkas": "A U.S. special forces soldier who was involved in the operation to capture former Venezuelan leader Nicolás Maduro and placed Polymarket bets on the mission was found guilty Friday of wire fraud but acquitted of four other charges.",
+   "ringkas": "A U.S. special forces soldier who was involved in the operation to capture former Venezuelan leader Nicolás Maduro and placed Polymarket bets on the mission was found guilty Friday of wire fraud but acquitted on four other charges.",
    "link": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
    "terbit_utc": "2026-12-18T22:43:27Z",
    "feed": [
@@ -520,6 +552,7 @@
    "link": "https://www.nbcnews.com/now/video/meet-the-bangkok-firefighter-who-catches-snakes-in-one-of-the-world-s-snakiest-cities-275529797870",
    "terbit_utc": "2026-12-18T18:38:47Z",
    "feed": [
+    "Google News",
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
@@ -8228,83 +8261,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/ukraine"
-  },
-  {
-   "judul": "No. 10 Indiana takes playoff spot with 31-21 win over No. 15 UCLA in Big Ten title game",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVS1NVWRFOU5fa21xU3NudS1zVzBJc0l2eXh4S0NuRzFuRG1vdmJqQjktNXpSRVE0dV9XQjQyY01xSnlabFRtczVBaUp1cHZsN2hwSUxxNnVhOXc4ajRhOXYwN3o4dlFvUHpVYjRjdjNRVzlZakZpbHpXM2RNMjhTRHBBTmI0LW9QWUlXVXJscFpFMXZfcXhpTGQtdmlYMzVCVmxDbThPbVdPeW95bHc2N1dRUQ?oc=5",
-   "terbit_utc": "2026-12-05T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTkyRkJXUU5kUm5tMVBSV000M1BMdXV5WEdfSlJmcTA2UVVjZGp6V3hLYWNCMWlOZm1odmhUbWV2aVFmbXI4Ny04Z2l6VGFiUnBWSERRaFE4eFoxMHp0Ty1PcGV4bnhaVWJxSU1SMXNyU2txTEh4QUVNdGFXOTEtbV9HNURuMzFJS205T2JCUURFRHZxekNFVVR1NUhrWnFQZllPSjBIdkVUcDQ?oc=5",
-   "terbit_utc": "2026-12-05T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "CIA director: By end of month, Iran will have no more oil revenue",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmN5UW5GZ3JEcUNoWnphSTR6YVdYV0hVcWszdDlabVZ5ODNaNGpWMDRSdGxZbTBhU2JtZ2E4bk9BdlhpOE9lSUdvSVA0cHRlZ2hENEpjWEotaDRaTUhxd08zelMwVWE2NXpuOFA3S0pqdDZLVXV6WWNSZGJ0VkRWelpRUzNPY0pxNGgzaUtMMWxScjdCRmFRdEk0UG5OeTVFZW9WRmhrZElOOW4ySkE?oc=5",
-   "terbit_utc": "2026-12-05T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T02:21:00Z",
-   "kategori": [
-    "Iran",
-    "Minyak"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Tracking U.S., state and county gas prices, in maps and charts. Updated daily.",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWgwSVltbkxJVmRPeHZtbUNLb0wwcEFVUnpnc0MzdEsxSTVTd3NnVGI3TGQ5Y2t2RHVad05VZmF2UmlIZFhFSS00Q05xTEpJSW9nbnJXMndOLVU1bmFLUkJCeGtnSE9uODE0NnFWUmU2YS1rM2FfbjgzNDRObmZpYk9DMWoyUTlUMkZBMU04THAxTFFLdEJockxn?oc=5",
-   "terbit_utc": "2026-12-05T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-05T11:31:00Z",
-   "kategori": [
-    "Minyak",
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump fires back with executive actions after John Wayne’s name removed from airport",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVlRGT3BmRGpZaGFaalJJRmhROFpzbWd4aWhfMXM2X1lyNjhZR0pMamR0bjdMWXlTV1gyTE16VFZNaXQzZHJQNHh4RkxpdldxZDJ4cUxodnF4ZlQ2WldUdUF6NFh1TVgzQTRZME1vYWp0cUZlLWNQV2FqOGR5LWduQ1p6dEtjMW5DczV4ZVFXZ25YSjBZalRJQl9SanN6UjJHLUs3MjBfOEtRdUVWSVJOUzQzTXpaOTk4WkRHTkliN0FyZzBUUmZDcVN4SUhFOXJZ?oc=5",
-   "terbit_utc": "2026-12-05T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T08:18:00Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
