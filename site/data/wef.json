@@ -1,14 +1,14 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-18T23:20:50Z",
+ "dibuat_utc": "2026-12-19T11:26:57Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 215,
- "jumlah_7h": 82,
+ "jumlah": 222,
+ "jumlah_7h": 87,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 85
+   "n": 87
   },
   {
    "nama": "Geopolitik & perdagangan",
@@ -16,7 +16,7 @@
   },
   {
    "nama": "AI & teknologi",
-   "n": 40
+   "n": 44
   },
   {
    "nama": "Iklim & energi",
@@ -32,10 +32,20 @@
   },
   {
    "nama": "Lainnya",
-   "n": 56
+   "n": 58
   }
  ],
  "artikel": [
+  {
+   "judul": "Federal Ministry of Housing, Arts, Culture, Media and Sport of Austria",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUgzc05pS3hFTjdmWXYxVjRTZG52VHU3LVhOSzF4U2hzMDdfN294VHJSTXhOZnJoSy1oZERfb2R2LUxIdlB6SFJMazZDc0R5MWZac19qS1VHT05nTlpMa0QwS0VFZFo4dTZoZlhZSldsSzFXZWZTcXlRekFNTW96LWRpanFuV0RTSkRjOFFMak5HZzVTRFlJQkFmN0ZmN2x6S3VaRjhuWjk?oc=5",
+   "terbit_utc": "2026-12-19T07:03:36Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
+  },
   {
    "judul": "Annual Meeting 2027 - World Economic Forum events",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
@@ -56,6 +66,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
+  },
+  {
+   "judul": "AI and tech are changing how space missions operate",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejMtUk02UEEtdlpFUHZPTmJTVndEaXY1ZDdsUWVXSXk5YlZ2NmpiTERiNGpQTHlycmhSNk01ZGtxNWNrTGxQUWI2bG5rVnBwLTd3NFNwY3ctc2RvU1NoNVg4dnRCY2pPUGFCU05sN25TV3VkcHBub2VCUUhNRVdFbmY1RHBXc1NPaWdwSkxxRV9PVTdJT0YtYVNHQW5pUWNlVm51RHRjUTA?oc=5",
+   "terbit_utc": "2026-12-18T15:28:54Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
   },
   {
    "judul": "5 questions that shaped growth and competitiveness in 2026",
@@ -160,31 +180,31 @@
    "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
   },
   {
+   "judul": "Could new metals improve nuclear power?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTm85dnUyVnZpSjlScnV2NS1EaTA4Y1F5b0N6MEFGWjBWbFBiaXYtbkwxVlk4Wl9nYmRoZFliZDVJMnR0WVpBZmJudDVlV3NvZE85bmY3bVVyajdOZTNrUDFCWXdBRnUwbm00RXNVbFNtelJTV2dXZ0liay03UTdXWkMzTDRlaGhrTHhZa1Z4TG8?oc=5",
+   "terbit_utc": "2026-12-17T21:04:55Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
+  },
+  {
+   "judul": "Davos History: 8 Key Milestones That Shaped the Forum",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qbkFqQlh6U1RpT3dMLWVoclc0RWw3TFphZDlibnI3bkxpS0xkN1ZibEYxdDktYkJ4S0dCSGpSa3l6RF9yV1BnOTB4V0RDOXZiaThQRXhIdW5HTGxEcTB6NGlEcmRRZUhV?oc=5",
+   "terbit_utc": "2026-12-17T20:28:37Z",
+   "topik": [
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
+  },
+  {
    "judul": "Future of Inclusion Lighthouse Programme",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUpFVEk1ME9JUWhSdV9vQkl3d3owOXZISWJvd1FXZzFScTRPMUhDb2trWFgyS0ppRzNiWWRlb0FwYnRVdm9VcENMSjNEYlNuWkNKY1E4cHQwaTB3WjlhcWdJa3dXc1BCcVAyZHdldEpYUU5XR3VtWnRMWmp6aDM1ajBBSVpSTHNE?oc=5",
    "terbit_utc": "2026-12-17T20:04:28Z",
    "topik": [
     "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
-  },
-  {
-   "judul": "Timeline of the WEFs Annual Meeting in Davos",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHp6dHlKd2l4R3NQTG1HeVcwU2t3N3JTRV94d2N1M2EwT0QxNVlNZFZOYnk4UlBOc2FZcU9xdzNhaUwyNHd3bmhiaFNTS29PUVowclFLOWZ2UGdwQXNoSGpUcWZHeEFQTnMxNHlzTlRkSHBlSnhoV0ExUERYU1MyRm94UVRhdDlJdG55QjBrYlBWSlhWc19rendNak9tRW53WWhuNkZScW4tdw?oc=5",
-   "terbit_utc": "2026-12-17T19:32:14Z",
-   "topik": [
-    "Davos"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
-  },
-  {
-   "judul": "Davos History: 8 Key Milestones That Shaped the Forum",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wd0NWNDhPRkctSnZoQURHQm1XWGEzNUY4QTZxVWlEZ2Zjcy1yVm1HaUR6YW5pb0p6VDJtcTNyRXlXd1pQWGhWQ2h4TTJVX0QxUTc4LVg5TkFVWTM5aUtxS3RXVk5JTHhr?oc=5",
-   "terbit_utc": "2026-12-17T15:31:15Z",
-   "topik": [
-    "Davos"
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
@@ -280,6 +300,26 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
+  {
+   "judul": "Timeline of the WEFs Annual Meeting in Davos",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHp6dHlKd2l4R3NQTG1HeVcwU2t3N3JTRV94d2N1M2EwT0QxNVlNZFZOYnk4UlBOc2FZcU9xdzNhaUwyNHd3bmhiaFNTS29PUVowclFLOWZ2UGdwQXNoSGpUcWZHeEFQTnMxNHlzTlRkSHBlSnhoV0ExUERYU1MyRm94UVRhdDlJdG55QjBrYlBWSlhWc19rendNak9tRW53WWhuNkZScW4tdw?oc=5",
+   "terbit_utc": "2026-12-17T08:00:00Z",
+   "topik": [
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
+  },
+  {
+   "judul": "Why boards are getting younger - and more tech savvy",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQekNQMEU5QzNDMjdUZGZ1eEkyVHg0Nk04SUdVSk1VT25PLXZPOFB5d2k2ZHhCbUhGZUdldzFZN0FZb25DVHJBRUJhZVdpY0ZpcjEyZ093SVJLRm1QajRocExzMXR0cHZ2cnRlc0FIRVpSWHJDa3BwNU92Y1QyZUU1ajJMRU1wUmxTZTVWTUFiRHpWWlk2d1Zj?oc=5",
+   "terbit_utc": "2026-12-17T08:00:00Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
   },
   {
    "judul": "Cybersecurity Outlook 2027: Road to Davos Expert Insights",
@@ -757,6 +797,17 @@
    "pertama_dilihat_utc": "2026-12-15T00:00:24Z"
   },
   {
+   "judul": "The AI-electrotech feedback loop will shape economies for years to come",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWW9MZmZsZ1NxMzRpRUxBZEVSXzVwNkVqUUpEbV91LTcxV0wxQmIwLVFhZ1JGaTNSM05rclE4dGJkYTZVOWw1QmZOWnNJN3VjNGhZa3FqUmNPcW5JbkdrZVI5dDNHdjZqQXFvMWhGQlFlNVc5NU9hS09fUmJPLXhEX25yYWM0bFpVd3FwdFhBdGM3SzZLdG50enF4bnhCSEhNMy1RUmtDdTZXZw?oc=5",
+   "terbit_utc": "2026-12-14T17:54:06Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
+  },
+  {
    "judul": "From purpose to practice: How can corporate social innovation become business as usual?",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWlV0em5SdWt0aENBUDlNSTJDNnUyclJjVm5QVTg1UzdvUW1jMG5kbUU1NGJFR2xJYVhSSm5PX3dUWEp0MEpYTDNJRnV5LUR5cENYQ3U3OHlaV0l0V2p3NG9GSXlrOXJxR3ZvNGtETGh3UTJRMld4VVM0RU9TOUd1cEkwQXdGT0RjekpYQl95YVVJVUlESFY3ZjVGQlF0cm5xaTNPaUgyaw?oc=5",
    "terbit_utc": "2026-12-14T15:39:13Z",
@@ -861,6 +912,16 @@
    "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
+   "judul": "The future of AI? Here's what Microsoft researchers think",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZzc4LWhIMXhRNlpRenZtdGxXdmRIQXpiUnhEdS02R2R5eVFVUFdPS1VJYm81S0V0MGd2V04wY0lveWhZd1dwOGRZYzFzZG1xY2RqQ2tsQi1CUWd0a0MyQWRsc3ZYQUN5UExhRmxKLWZrYU9NMk1LdUw2cHppTUVabEFQbGdyNzJLNlNiaFFSR21YaERTd2tfWkhvY1Y4aDFwN2pFaElPdVprVWg5?oc=5",
+   "terbit_utc": "2026-12-13T08:00:00Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
+  },
+  {
    "judul": "GPAP at the Annual Meeting 2026",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfaGhSc2hfNkRNdlNWNGY5bExFZE9QRHdHQVM0cFd2VlBELTZxazYxZDN5NTZOZ25HVmlKcUhBV21EVHUyMmZabW1MNFd2T00taFpMNFd6N2ZjQnp1OHBuUHowanA3NDEwUk9J?oc=5",
    "terbit_utc": "2026-12-13T03:30:37Z",
@@ -893,16 +954,6 @@
    "pertama_dilihat_utc": "2026-12-11T20:35:09Z"
   },
   {
-   "judul": "Social enterprises: $2trn impact & policy solutions",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0xRQUNwdVpJcTlJSk1XdzlpZjhuWERTV1dnaUNfVkxxaG5FUFlQTkIxR3JRSGt2RjVITW9oREJIbWd6cWdwa0xNSm9SdEc5U3J1Qm5YdXVKWWRxUFJ3MWpVWmN5TkJGZWtlNFo5WWMzRG1lWWtwS2UtaUVObWlVcFFRTTlPVFI0RkRBTHhGTU9tRzlwSWtCNA?oc=5",
-   "terbit_utc": "2026-12-11T20:29:07Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-11T20:29:07Z"
-  },
-  {
    "judul": "Women in Manufacturing: Careers, Challenges & Opportunities",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBueng1LWpLTXFKVXZIR0NaaElvRFRMMGlURXZnc3hTS1EzZVlKbnV6Z25YUFNLN0tTVlo5NlZVVTZlYlJwWnV1X3VIY2U1ei1NNUg1TE11N0p6bFJZdExBLTFzRQ?oc=5",
    "terbit_utc": "2026-12-11T19:04:59Z",
@@ -922,6 +973,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-11T11:40:26Z"
+  },
+  {
+   "judul": "Social enterprises: $2trn impact & policy solutions",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0xRQUNwdVpJcTlJSk1XdzlpZjhuWERTV1dnaUNfVkxxaG5FUFlQTkIxR3JRSGt2RjVITW9oREJIbWd6cWdwa0xNSm9SdEc5U3J1Qm5YdXVKWWRxUFJ3MWpVWmN5TkJGZWtlNFo5WWMzRG1lWWtwS2UtaUVObWlVcFFRTTlPVFI0RkRBTHhGTU9tRzlwSWtCNA?oc=5",
+   "terbit_utc": "2026-12-11T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-11T20:29:07Z"
   },
   {
    "judul": "Future of Jobs: Road to Davos Insights & Trends",
@@ -1061,16 +1122,6 @@
    "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
   },
   {
-   "judul": "The missing investment: How independent journalism protects economies from disinformation",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb044T3dmNG9zVGpVUjM0d0xrUDJfRWV6dlhaLWR5c3daM3VGM3QwZWNZUzRMT0NUaVBfcGRodGstWjc2dHB6bFRleDlBVFgxTkxCazhXc3dOWnlwTkdYaWtCMFFFM3RxVXl1MXBBYUdNc3JRdk9oTjJIeFE1WFE4enFQYzM5YnM1aUtwbXRUUkxtY0drLXNyLTU5dklzTzg0NGQ5MURKSHNQcFBIbGN3M0tENE8?oc=5",
-   "terbit_utc": "2026-12-10T13:11:35Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-10T13:11:35Z"
-  },
-  {
    "judul": "Mobile robot regulation: Why simulation is critical",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkJaUUtiYXFoWWdxZ194UldQczlsc1VoQTNCS0RrcllJVTBadWs0RzZmZDVDZjRpcEtxamV2bTFVaHFQSDF6VGtwWS1CbFB5dUk1QUkwaEhSYUdhYmI5UVAwcG5DZzF5dnA0WW5qMTdvRDVOaXNBR2lCU2JMeHNMSlU4Q0VLYTdyYjkxTm95bmQ4anJOS0RYLTZjZVo1eXVKVUo0UGFhRQ?oc=5",
    "terbit_utc": "2026-12-10T11:51:39Z",
@@ -1103,9 +1154,19 @@
    "pertama_dilihat_utc": "2026-12-10T11:41:13Z"
   },
   {
+   "judul": "The missing investment: How independent journalism protects economies from disinformation",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb044T3dmNG9zVGpVUjM0d0xrUDJfRWV6dlhaLWR5c3daM3VGM3QwZWNZUzRMT0NUaVBfcGRodGstWjc2dHB6bFRleDlBVFgxTkxCazhXc3dOWnlwTkdYaWtCMFFFM3RxVXl1MXBBYUdNc3JRdk9oTjJIeFE1WFE4enFQYzM5YnM1aUtwbXRUUkxtY0drLXNyLTU5dklzTzg0NGQ5MURKSHNQcFBIbGN3M0tENE8?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-10T13:11:35Z"
+  },
+  {
    "judul": "AI could make today’s encryption obsolete. What’s the risk and what comes next?",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUlVRaHp5TTFSOU9pcElRUlhNWHpPTHlkWUFPQ3AxZ25kejY5dWdnWWtYcFRTSXlmM0J2dW5uN3ZqZEl1ZFI1aVpXUXJxWWlrc0Q3eDN4QVd4RVNpVHNkdV81QWtWOEpiUFRaU1FLM1pZYnRtN2FEYlZGdVIybkswMjZHZVM4UVE?oc=5",
-   "terbit_utc": "2026-12-10T08:04:21Z",
+   "terbit_utc": "2026-12-10T08:00:00Z",
    "topik": [
     "AI & teknologi"
    ],
@@ -1285,16 +1346,6 @@
    "pertama_dilihat_utc": "2026-12-09T12:43:20Z"
   },
   {
-   "judul": "‘The best corruption watchdog is the community,’ says this expert",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12emplTG5jdEtYOHhic29jTWlZb1Z4TlFVYVMwNjNhVEoyRFFWd2w4TTZnTHc4ako0UVlSaHpzLTVpSzB5azdCazExangzY0NHZEowNGl0b2RiTzZacFl3cWFQenVIYldkcHE3SA?oc=5",
-   "terbit_utc": "2026-12-09T12:37:18Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-09T12:37:18Z"
-  },
-  {
    "judul": "Bank Supervision Reform: US and EU Lead New Era of Oversight",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMzdaQWRhTjQ2ZzNCZjNHZ3dJZVZSWkJBREFiT2xuQ0JUVl93b096bG9GejRUc25pSXpYT3R2MlBobU9NN0JwWXNEZFd3ZTkwYldFUUxwUS1CNHJ6NVpHOVBNVzRxUVdnd2I2S2ZqVEhUSk9MajlSVkRpQ3FNQUtSbG5tZmNpWFExdnROellDdVU5RXMyM2RjdGYtOW4wLTUxa2c?oc=5",
    "terbit_utc": "2026-12-09T12:15:43Z",
@@ -1323,6 +1374,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-09T09:41:18Z"
+  },
+  {
+   "judul": "‘The best corruption watchdog is the community,’ says this expert",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12emplTG5jdEtYOHhic29jTWlZb1Z4TlFVYVMwNjNhVEoyRFFWd2w4TTZnTHc4ako0UVlSaHpzLTVpSzB5azdCazExangzY0NHZEowNGl0b2RiTzZacFl3cWFQenVIYldkcHE3SA?oc=5",
+   "terbit_utc": "2026-12-09T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-09T12:37:18Z"
   },
   {
    "judul": "Financial Literacy & Investing Trends: Gen Z, AI Impact",
@@ -2219,6 +2280,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-11-25T08:00:00Z"
+  },
+  {
+   "judul": "Case Study Details - Centre for Experience Economy and Cities",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM2VjSGtOR1ozSHNiazVudEZTWERLYVdsamRVQk5wdFJxVUppcFFJMDViVTVfekdhaFhQRFE0RFdzZWpVelp5QWdCZ2xOQUJzQVF0X0pjdnlXbnIzZm00emROQXRXQzUwbi1MdFUxN0pDSGNzT1FtVzRWZExaNFJGaVNLMzZNd2p0LVhHelNiekRNaE00RlY0eGxGd3BqbWY4RThqZjNaVWlaRVpoMXV1SEtUZU1lM0RaamZudkJhMGlHU2g5QldIVHdDNnZ2eERsTTNQZDFMX1hxQ2ZrRHQ1ZE9yb0RCRzVf?oc=5",
+   "terbit_utc": "2026-11-25T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
   },
   {
    "judul": "Climate Resilience CFO Priority: Financial Planning Guide",
