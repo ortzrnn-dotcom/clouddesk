@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-19T15:47:08Z",
+ "dibuat_utc": "2026-12-19T18:55:30Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 517,
- "jumlah_24j": 50,
+ "jumlah": 518,
+ "jumlah_24j": 41,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 81
+   "n": 80
   },
   {
    "nama": "Iran",
@@ -48,10 +48,43 @@
   },
   {
    "nama": "Lainnya",
-   "n": 126
+   "n": 128
   }
  ],
  "artikel": [
+  {
+   "judul": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
+   "ringkas": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her “screaming that she was going to kill” the man who shot her moments later, police...",
+   "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470",
+   "terbit_utc": "2026-12-19T18:37:54Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T18:55:30Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "N.J. grandfather indicted in deaths of two grandchildren after deadly boat crash",
+   "ringkas": "A New Jersey grandfather was indicted Thursday in the deaths of two of his grandchildren in a July boat crash.",
+   "link": "https://www.nbcnews.com/news/us-news/nj-grandfather-indicted-deaths-two-grandchildren-deadly-boat-crash-rcna615472",
+   "terbit_utc": "2026-12-19T16:19:57Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T18:55:30Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "U.S. blockade on Iran is straining the Navy, sources say",
    "ringkas": "",
@@ -8440,21 +8473,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
-   "ringkas": "Dramatic footage captured from the southeastern Ukrainian city of Zaporizhzhia on Saturday appeared to show a drone blast hitting a number of people gathered by a large Christmas tree.",
-   "link": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
-   "terbit_utc": "2026-12-05T16:00:06Z",
-   "feed": [
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-05T16:00:06Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/ukraine"
   }
  ],
  "errors": []
