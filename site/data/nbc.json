@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-19T18:55:30Z",
+ "dibuat_utc": "2026-12-19T21:46:28Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 518,
- "jumlah_24j": 41,
+ "jumlah": 519,
+ "jumlah_24j": 36,
  "kategori": [
   {
    "nama": "Perang",
@@ -40,7 +40,7 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 139
+   "n": 140
   },
   {
    "nama": "Partai & Kongres",
@@ -52,6 +52,22 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech",
+   "ringkas": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president.",
+   "link": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
+   "terbit_utc": "2026-12-19T21:24:53Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T21:46:28Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/jd-vance"
+  },
   {
    "judul": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
    "ringkas": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her “screaming that she was going to kill” the man who shot her moments later, police...",
@@ -384,6 +400,7 @@
    "link": "https://www.nbcnews.com/video/-broligarchy-of-tech-billionaires-wielding-power-gets-pushback-from-public-and-congress-275558981691",
    "terbit_utc": "2026-12-19T00:42:06Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
