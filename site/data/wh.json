@@ -1,9 +1,9 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-19T19:12:46Z",
+ "dibuat_utc": "2026-12-19T20:58:03Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 81,
+ "jumlah": 82,
  "jumlah_24j": 3,
  "kategori": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Rilis",
-   "n": 23
+   "n": 24
   },
   {
    "nama": "Artikel",
@@ -74,7 +74,7 @@
   },
   {
    "nama": "Imigrasi & perbatasan",
-   "n": 5
+   "n": 6
   },
   {
    "nama": "Emas & logam",
@@ -82,6 +82,20 @@
   }
  ],
  "item": [
+  {
+   "judul": "Trump Administration Ends the Refugee Status of Somali Nationals",
+   "link": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
+   "terbit_utc": "2026-12-19T20:11:03Z",
+   "ringkas": "President Donald J. Trump and Secretary of State Marco Rubio have taken decisive action to clear the way for the Department of Homeland Security (DHS) to initiate deportation proceedings against thousands of Somali nationals. While the Biden Administration overlooked serious…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Imigrasi & perbatasan"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T20:58:03Z"
+  },
   {
    "judul": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
    "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
