@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-19T01:31:11Z",
+ "dibuat_utc": "2026-12-19T03:10:24Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 80,
- "jumlah_24j": 2,
+ "jumlah": 81,
+ "jumlah_24j": 3,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Fact sheet",
-   "n": 7
+   "n": 8
   },
   {
    "nama": "Briefing & pernyataan",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 13
+   "n": 14
   },
   {
    "nama": "Suku bunga & moneter",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 11
+   "n": 12
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,21 @@
   }
  ],
  "item": [
+  {
+   "judul": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
+   "terbit_utc": "2026-12-19T02:12:18Z",
+   "ringkas": "PROTECTING AMERICANS FROM NATIONAL SECURITY AND PUBLIC SAFETY THREATS: President Donald J. Trump is taking decisive action to protect American communities, confront national security threats, crack down on crime, and stop those exploiting American taxpayers and costing our…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Ekonomi & fiskal",
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T03:10:24Z"
+  },
   {
    "judul": "25 America First Wins This Week",
    "link": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
