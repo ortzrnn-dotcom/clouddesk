@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-18T21:50:10Z",
+ "dibuat_utc": "2026-12-19T01:17:02Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 489,
- "jumlah_24j": 48,
+ "jumlah": 503,
+ "jumlah_24j": 49,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,27 +36,290 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 124
+   "n": 129
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 128
+   "n": 134
   },
   {
    "nama": "Partai & Kongres",
-   "n": 140
+   "n": 142
   },
   {
    "nama": "Lainnya",
-   "n": 116
+   "n": 123
   }
  ],
  "artikel": [
   {
+   "judul": "Judge orders Trump administration to reinstate grants in blue states",
+   "ringkas": "A federal judge ordered the Trump administration on Friday to reinstate over $7 billion in grants that were targeted for termination because they funded projects in states that voted against President Donald Trump in 2024.",
+   "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+   "terbit_utc": "2026-12-19T01:09:41Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+   "ringkas": "Attorneys for the embattled AI chip giant Nvidia provided new details this week about the Trump administration’s highly unusual pressure campaign to convince Nvidia’s directors to reinstate its scandal-plagued co-founder and CEO, Jensen...",
+   "link": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+   "terbit_utc": "2026-12-19T00:56:54Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "DOJ demands to review Jack Smith's upcoming memoir before publication",
+   "ringkas": "The Department of Justice sent a letter to former Special Counsel Jack Smith demanding they review his upcoming memoir before publication. NBC News' Ryan Reilly has the details.",
+   "link": "https://www.nbcnews.com/video/doj-demands-to-review-jack-smith-s-upcoming-memoir-before-publication-275557957983",
+   "terbit_utc": "2026-12-19T00:42:11Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "'Broligarchy' of tech billionaires wielding power gets pushback from public and Congress",
+   "ringkas": "Tech billionaires who backed President Trump have hit setbacks, with Jensen Huang's scandal being the latest blow to the group. Now, Democrats promise checks on the \"broligarchy\" when they return to power in Congress. NBC News' Yasmin...",
+   "link": "https://www.nbcnews.com/video/-broligarchy-of-tech-billionaires-wielding-power-gets-pushback-from-public-and-congress-275558981691",
+   "terbit_utc": "2026-12-19T00:42:06Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Theranos founder Elizabeth Holmes makes new bid to be released from prison",
+   "ringkas": "Holmes filed a motion to have her conviction vacated based on the discovery of new evidence. Legal experts say the tactic is a long shot. NBC News’ Liz Kreutz explains.",
+   "link": "https://www.nbcnews.com/nightly-news/video/theranos-founder-elizabeth-holmes-makes-new-bid-to-be-released-from-prison-275557445661",
+   "terbit_utc": "2026-12-19T00:17:05Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Convictions overturned in Delphi murder cases",
+   "ringkas": "An appeals court overturned the convictions of Richard Allen for the murders of teenagers of Abby Williams and Libby German. NBC News’ Maggie Vespa reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/convictions-overturned-in-delphi-murder-cases-275555397959",
+   "terbit_utc": "2026-12-19T00:14:22Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Justin Timberlake's abuse revelations",
+   "ringkas": "In a new docuseries, Justin Timberlake says he was abused as a young child. He describes it as an “incident that sent a shockwave” through his family. NBC News’ Chloe Melas reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/justin-timberlake-s-abuse-revelations-275555397775",
+   "terbit_utc": "2026-12-18T23:51:48Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
+   "ringkas": "Luigi Mangione scrapped a prepared statement during his sentencing Friday for the fatal shooting of a health insurance executive and told the court he gunned down Brian Thompson because he believed the industry had grown too powerful.",
+   "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432",
+   "terbit_utc": "2026-12-18T23:44:29Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
+   "ringkas": "In a federal courthouse in Manhattan, Gannon Van Dyke was convicted of wire fraud after earning $400,000 on bets about the raid of Venezuelan leader Nicolas Maduro. But the special forces soldier was acquitted on four of the five charges.",
+   "link": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
+   "terbit_utc": "2026-12-18T23:42:52Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Trump administration claims Jack Smith needs DOJ permission to publish book",
+   "ringkas": "A top Trump administration official told former special counsel Jack Smith and his book publisher on Friday that he needs “pre-clearance” before publishing his book, and that he was “prohibited” from even sharing drafts with his...",
+   "link": "https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434",
+   "terbit_utc": "2026-12-18T23:32:58Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/justice-department"
+  },
+  {
+   "judul": "Ohio mom charged with killing 2 girls in fight with daughter is accused of firing at one who was running away",
+   "ringkas": "An Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as the girl ran away, a prosecutor said Friday.",
+   "link": "https://www.nbcnews.com/news/us-news/ohio-mom-charged-killing-2-girls-fight-daughter-accused-firing-one-was-rcna615424",
+   "terbit_utc": "2026-12-18T23:02:40Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
+   "ringkas": "A U.S. special forces soldier who was involved in the operation to capture former Venezuelan leader Nicolás Maduro and placed Polymarket bets on the mission was found guilty Friday of wire fraud but acquitted on four other charges.",
+   "link": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
+   "terbit_utc": "2026-12-18T22:43:27Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "NBC News Exclusive: How the CIA missed years of fraud and lies by a former top official",
+   "ringkas": "Senior Homeland Security Correspondent Julia Ainsley joins Meet the Press NOW with newly obtained photos of gold bars and watches the FBI claims it found in former CIA official David Rush’s home.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/nbc-news-exclusive-how-the-cia-missed-years-of-fraud-and-lies-by-a-former-top-official-275546181766",
+   "terbit_utc": "2026-12-18T22:01:13Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "The Trump administration can’t escape Nvidia: From the Politics Desk",
+   "ringkas": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
+   "link": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
+   "terbit_utc": "2026-12-18T22:00:00Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "‘New Age Moses’ charged with defrauding his followers out of millions",
+   "ringkas": "A beachfront home in the California resort city of Laguna Beach.",
+   "link": "https://www.nbcnews.com/news/us-news/new-age-moses-charged-defrauding-followers-millions-rcna615363",
+   "terbit_utc": "2026-12-18T21:57:14Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO Brian Thompson",
+   "ringkas": "Luigi Mangione was sentenced to more than 35 years in prison by a federal judge after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York street in December 2024. NBC News' Laura Jarrett and...",
+   "link": "https://www.nbcnews.com/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-brian-thompson-275545669585",
+   "terbit_utc": "2026-12-18T21:37:19Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
    "judul": "Focus groups: Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
    "ringkas": "Deep frustration with President Donald Trump and the direction of the country united two disparate groups of midterm voters behind Democrats last month.",
    "link": "https://www.nbcnews.com/politics/2026-election/focus-groups-voters-explain-democratic-wins-south-carolina-kansas-want-rcna614917",
-   "terbit_utc": "2026-12-18T21:00:00Z",
+   "terbit_utc": "2026-12-18T21:00:41Z",
    "feed": [
     "Google News",
     "Politics",
@@ -494,21 +757,6 @@
    "seksi": "news/us-news"
   },
   {
-   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
-   "terbit_utc": "2026-12-18T06:00:40Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Latest U.S. military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWJDVVNHQnl6SC1BNmF4dTFnUXdXLWw4elcwalA3V0FnQ1lZWm9KOUtjSl94dHJNRjV1RXh5UF9hWEY1TG5BM21iNjB4c3daUmE2UnRZT2wzVTRhRXM2Mlk3MDUxbDRMc2k5MEhETjZBcUNMYXFZQVRiT2t5Slg5eGptMFJCeUwyVVh3UDdranlYWFFxa2FUczBFQUQ3dk5XYzJWOFY3RU5mQl9pMjE0S0pkcUIzM3hPVENLSzBhYklLa0hQMEE1TEJDUExZd056?oc=5",
@@ -692,6 +940,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/commerce-secretary-howard-lutnick-grilled-over-nvidia-chip-smuggling-275490373600",
    "terbit_utc": "2026-12-18T00:08:31Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
@@ -962,7 +1211,7 @@
    "seksi": "now/video"
   },
   {
-   "judul": "Senate and House Override Trump’s Veto of Epstein Files Bill",
+   "judul": "Senate and House override Trump's veto of Epstein files bill",
    "ringkas": "The Senate voted to override President Trump's veto of the Epstein Files Transparency Act II, assuring that the bill will become law now that both chambers of Congress have approved of it. NBC News' Ryan Nobles and Gabe Gutierrez report...",
    "link": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714",
    "terbit_utc": "2026-12-17T19:17:53Z",
@@ -1218,6 +1467,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
+  },
+  {
+   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
+   "terbit_utc": "2026-12-17T15:46:13Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Amid mountains of trash and frustrated residents, Cuba will charge for garbage collection",
@@ -7957,37 +8221,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
-   "ringkas": "The House Foreign Affairs Committee on Friday released the transcript of Nvidia CEO Jensen Huang’s closed-door testimony.",
-   "link": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
-   "terbit_utc": "2026-12-05T00:01:27Z",
-   "feed": [
-    "Business"
-   ],
-   "pertama_dilihat_utc": "2026-12-05T00:01:27Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/corporations"
-  },
-  {
-   "judul": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
-   "ringkas": "Nvidia will delay the release of a key securities filing as the scandal surrounding the AI chip giant’s CEO, Jensen Huang, weighs on the company’s outlook.",
-   "link": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878",
-   "terbit_utc": "2026-12-04T22:07:57Z",
-   "feed": [
-    "Business"
-   ],
-   "pertama_dilihat_utc": "2026-12-04T22:07:57Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/corporations"
   }
  ],
  "errors": []
