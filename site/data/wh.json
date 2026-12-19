@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-18T23:00:12Z",
+ "dibuat_utc": "2026-12-19T01:31:11Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 79,
- "jumlah_24j": 1,
+ "jumlah": 80,
+ "jumlah_24j": 2,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Rilis",
-   "n": 22
+   "n": 23
   },
   {
    "nama": "Artikel",
@@ -54,7 +54,7 @@
   },
   {
    "nama": "Energi & minyak",
-   "n": 10
+   "n": 11
   },
   {
    "nama": "Iran & Timur Tengah",
@@ -74,7 +74,7 @@
   },
   {
    "nama": "Imigrasi & perbatasan",
-   "n": 4
+   "n": 5
   },
   {
    "nama": "Emas & logam",
@@ -82,6 +82,21 @@
   }
  ],
  "item": [
+  {
+   "judul": "25 America First Wins This Week",
+   "link": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
+   "terbit_utc": "2026-12-18T23:11:23Z",
+   "ringkas": "Under President Donald J. Trump, America is winning again at a pace and scale that the old political class never dreamed possible. This is what putting America First looks like: secure borders, American energy dominance, reshoring manufacturing, protecting our kids, and…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Energi & minyak",
+    "Imigrasi & perbatasan"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T01:31:11Z"
+  },
   {
    "judul": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
    "link": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/",
