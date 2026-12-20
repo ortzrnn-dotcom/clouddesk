@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-20T07:12:25Z",
+ "dibuat_utc": "2026-12-20T09:50:32Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 525,
- "jumlah_24j": 16,
+ "jumlah": 526,
+ "jumlah_24j": 17,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 81
+   "n": 80
   },
   {
    "nama": "Iran",
@@ -36,28 +36,63 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 135
+   "n": 136
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 141
+   "n": 142
   },
   {
    "nama": "Partai & Kongres",
-   "n": 146
+   "n": 145
   },
   {
    "nama": "Lainnya",
-   "n": 131
+   "n": 134
   }
  ],
  "artikel": [
+  {
+   "judul": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+   "ringkas": "Timothée Chalamet used the closing moments of “Saturday Night Live” to call for guardrails on artificial intelligence.",
+   "link": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
+   "terbit_utc": "2026-12-20T07:59:33Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T09:50:32Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "4 charged in deadly campsite shooting of Florida State student",
+   "ringkas": "Four men were charged Friday in connection with last month’s shooting death of 19-year-old Florida State University student Carey Vinson, who was on a camping trip.",
+   "link": "https://www.nbcnews.com/news/us-news/charges-deadly-campsite-shooting-florida-state-student-rcna615564",
+   "terbit_utc": "2026-12-20T07:16:43Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T09:50:32Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "Powerful storm system threatens holiday travel rush",
    "ringkas": "A powerful cross-country storm system is threatening to disrupt the holiday travel rush just in time for Christmas week. NBC News’ Ryan Chandler reports.",
    "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844",
    "terbit_utc": "2026-12-20T00:13:08Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-20T01:15:18Z",
@@ -92,6 +127,21 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-20T01:15:18Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "New arrests in connection with deadly campground shooting",
+   "ringkas": "Four men were arrested in connection with a shooting that led to the death of 19-year-old Carey Vinson at a Florida campground last month. NBC News’ Liz Kreutz reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/new-arrests-in-connection-with-deadly-campground-shooting-275599941780",
+   "terbit_utc": "2026-12-19T23:43:29Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T09:50:32Z",
    "kategori": [
     "Lainnya"
    ],
@@ -448,6 +498,23 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Nvidia offers new details of White House campaign to reinstate Jensen Huang",
+   "ringkas": "Attorneys for the embattled AI chip giant Nvidia provided new details this week about the Trump administration’s highly unusual pressure campaign to convince Nvidia’s directors to reinstate its scandal-plagued co-founder and CEO, Jensen...",
+   "link": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+   "terbit_utc": "2026-12-19T00:56:54Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T09:50:32Z",
    "kategori": [
     "Presiden AS",
     "Pemerintahan & kebijakan",
@@ -1146,22 +1213,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
-   "terbit_utc": "2026-12-18T11:04:26Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
-   "kategori": [
-    "Ekonomi",
-    "Suku bunga"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Luigi Mangione to be sentenced in killing of UnitedHealthcare CEO",
    "ringkas": "Luigi Mangione is set to be sentenced by a federal judge Friday after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York City street in December 2024, a killing that seized national attention.",
    "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
@@ -1211,6 +1262,22 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
+   "terbit_utc": "2026-12-18T07:29:24Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Latest U.S. military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWJDVVNHQnl6SC1BNmF4dTFnUXdXLWw4elcwalA3V0FnQ1lZWm9KOUtjSl94dHJNRjV1RXh5UF9hWEY1TG5BM21iNjB4c3daUmE2UnRZT2wzVTRhRXM2Mlk3MDUxbDRMc2k5MEhETjZBcUNMYXFZQVRiT2t5Slg5eGptMFJCeUwyVVh3UDdranlYWFFxa2FUczBFQUQ3dk5XYzJWOFY3RU5mQl9pMjE0S0pkcUIzM3hPVENLSzBhYklLa0hQMEE1TEJDUExZd056?oc=5",
@@ -1251,6 +1318,21 @@
    "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
    "kategori": [
     "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-18T02:26:01Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Iran"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -1528,21 +1610,6 @@
    "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
    "kategori": [
     "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Iran: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-17T21:53:29Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Iran"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -8539,51 +8606,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/israel"
-  },
-  {
-   "judul": "Fort Hood shooter executed and Sen. Chuck Schumer to retire in 2028: Weekend Rundown",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DaVNNUDROWmt5Q29KMVB4T2tDbEItb2M0eVV2R041ZTd3TGJPQ0t1WlBEb25rZFFzSUtqWnJmOFkzekNxbVYweE11OHFybmRkS0E3MVNYSkRkN05QU295SzQ0RHUwS1JSUEpnNEdFRDEtR190U3RaNXpkRWFlYkE?oc=5",
-   "terbit_utc": "2026-12-06T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T23:00:43Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcGxYTmR3d0FIb0N0YURHM3hfUTVkWmVMc2gzdVRWYmo0bkhtcTRkN3dEUklBbFJxVzJuSGJLQjRCYWNLaEhFX3ZHWEhCSm5lMTZ6VHZlUVhFQzlWVmIzSHBWa1BtcTVKNUVIMHphbFNEOWwwRjBFdkM2SGZsLVdqTHVfREU4ZVl0cGRJLVYwTFBYTDR0NXhXeEstdzFpdnN2ZjZlNEtSa1p2OWh6ZFUtYmlQSlZ4cFZjMnNjSw?oc=5",
-   "terbit_utc": "2026-12-06T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T15:50:00Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Republicans confront depleted battleground benches after midterm wipeout",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa1ZNekktWEtJcWwtY0laaUZJYTdUQXg3bnN2OG01YXBlWjYxLTA5RW1xUndsb3p2UDRnYlo3bGppREh4WjMyLUlSMEFhRzUxZnFSNXNrNnU5MGVfRWoyamlCbmtLQnkxWHVYeWFMcDkxMG1FeGZrbXYxOHROczNJVEF4bEMwS2tDMjNIMGRBWng5MDhTMDBvYlpTR1c0RjI1dmZ0dDRwd1gyM09DeHNYYTNhUWZOdExfVUxNdA?oc=5",
-   "terbit_utc": "2026-12-06T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T12:00:40Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
