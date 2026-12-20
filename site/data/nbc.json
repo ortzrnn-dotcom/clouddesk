@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-20T09:50:32Z",
+ "dibuat_utc": "2026-12-20T13:06:31Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 526,
- "jumlah_24j": 17,
+ "jumlah_24j": 16,
  "kategori": [
   {
    "nama": "Perang",
@@ -52,6 +52,21 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2pIbGVrN01zbUFWXzhGUW9mMW5PRmptQzdTRTFOYkF5UHBDQm5fYkxyaWNyUWJzQmxCVlBXUVkyZXFkMEdjcENZQy1oRk1talFmRXFJVWhJZFg3VWxjdExOcWdPbEZhV2ZSV1o1cFdka2llZ01SWmpSYWdyXzhVZEU5MzNncEVGTHN3TnF3M2JMQmFEeGZFR1RSY2lFR2lLUW5NNjdybnozaWxqSjB3ZGF3?oc=5",
+   "terbit_utc": "2026-12-20T11:25:15Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T13:06:31Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
    "ringkas": "Timothée Chalamet used the closing moments of “Saturday Night Live” to call for guardrails on artificial intelligence.",
@@ -248,7 +263,7 @@
    "judul": "U.S. blockade on Iran is straining the Navy, sources say",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k?oc=5",
-   "terbit_utc": "2026-12-19T14:00:00Z",
+   "terbit_utc": "2026-12-19T14:00:40Z",
    "feed": [
     "Google News"
    ],
@@ -297,6 +312,7 @@
    "link": "https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168",
    "terbit_utc": "2026-12-19T11:00:00Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories",
     "U.S. news"
@@ -512,7 +528,8 @@
    "link": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
    "terbit_utc": "2026-12-19T00:56:54Z",
    "feed": [
-    "Politics"
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-20T09:50:32Z",
    "kategori": [
@@ -2442,6 +2459,7 @@
    "terbit_utc": "2026-12-17T00:37:34Z",
    "feed": [
     "Business",
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-17T15:55:27Z",
@@ -5978,21 +5996,6 @@
    "seksi": "news/us-news"
   },
   {
-   "judul": "Belgian government collapses, Premier De Wever quits amid budget spat",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDFwczRMTmJzWURFdnRSRkRrXzVGcVVNT0JIb1hvX3luMTJqU3ZWdkNFbW1UdzFJSkxvT1M1ZG5adjJwVWhsNXVQN1dwNUNZNmRXUXp0R0hBaG9RdHhMRzFMY0w1alJjYURwN25tcTk4Zl94U2IzbFlpVjRsMnJyQUpNM3p2N3lhal9VTERRbzNjTm5YSGhMRXBPN0MyZWRiWTZTTA?oc=5",
-   "terbit_utc": "2026-12-12T15:14:02Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T15:14:02Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "A pause, not peace: Why Putin’s holiday ceasefire is unlikely to end the war in Ukraine",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdEJwbWR0SHgtREMxakQtTWF2eUhJLTkxVlBPNGRPYXI2bTMyYXI4b3FxU3JKa0Vvd09ORjdPYk91anRpcTBIVEJGc3NWaXp6VmhyVE1NSGxadkxGWmNPQlhScG1aR2N4VEVxOUFNZGV6em04c2doSU44VER0R0Vtamh1THIyNjV6cW5lRjdmbE96dGRtWS1BMFdoaG1JdWM0Vk1HWUZ5Qk5zbThicEJSSTVWN0Y?oc=5",
@@ -6110,6 +6113,21 @@
    "pertama_dilihat_utc": "2026-12-12T10:15:00Z",
    "kategori": [
     "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Belgian government collapses, Premier De Wever quits amid budget spat",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDFwczRMTmJzWURFdnRSRkRrXzVGcVVNT0JIb1hvX3luMTJqU3ZWdkNFbW1UdzFJSkxvT1M1ZG5adjJwVWhsNXVQN1dwNUNZNmRXUXp0R0hBaG9RdHhMRzFMY0w1alJjYURwN25tcTk4Zl94U2IzbFlpVjRsMnJyQUpNM3p2N3lhal9VTERRbzNjTm5YSGhMRXBPN0MyZWRiWTZTTA?oc=5",
+   "terbit_utc": "2026-12-12T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-12T15:14:02Z",
+   "kategori": [
+    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -8591,21 +8609,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
-   "ringkas": "Israel was on tenterhooks Sunday to see if a former general had secured enough support to finally oust Prime Minister Benjamin Netanyahu by an evening deadline.",
-   "link": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
-   "terbit_utc": "2026-12-06T10:00:07Z",
-   "feed": [
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T10:00:07Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/israel"
   }
  ],
  "errors": []
