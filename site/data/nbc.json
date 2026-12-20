@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-20T01:15:18Z",
+ "dibuat_utc": "2026-12-20T03:55:57Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 523,
- "jumlah_24j": 18,
+ "jumlah": 525,
+ "jumlah_24j": 17,
  "kategori": [
   {
    "nama": "Perang",
@@ -40,7 +40,7 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 140
+   "n": 141
   },
   {
    "nama": "Partai & Kongres",
@@ -48,7 +48,7 @@
   },
   {
    "nama": "Lainnya",
-   "n": 130
+   "n": 131
   }
  ],
  "artikel": [
@@ -68,6 +68,22 @@
    "seksi": "nightly-news/video"
   },
   {
+   "judul": "Vance heckled in speech before conservative activists",
+   "ringkas": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday, a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president. NBC News’ Kelly...",
+   "link": "https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560",
+   "terbit_utc": "2026-12-19T23:47:25Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T03:55:57Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
    "judul": "‘Super Saturday’ expected to break records for last-minute shoppers",
    "ringkas": "The last Saturday before Christmas, known as “Super Saturday,” is one of the biggest shopping days of the year, and it’s expected to break records. NBC News’ Valerie Castro reports.",
    "link": "https://www.nbcnews.com/nightly-news/video/-super-saturday-expected-to-break-records-for-last-minute-shoppers-275601989553",
@@ -76,6 +92,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-20T01:15:18Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+   "ringkas": "Thousands of anti-government protesters were gathered in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month. NBC News’ Matt Bradley reports from Tel Aviv.",
+   "link": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+   "terbit_utc": "2026-12-19T23:39:29Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T03:55:57Z",
    "kategori": [
     "Lainnya"
    ],
