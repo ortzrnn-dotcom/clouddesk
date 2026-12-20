@@ -1,22 +1,22 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-20T13:06:31Z",
+ "dibuat_utc": "2026-12-20T15:51:25Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 526,
- "jumlah_24j": 16,
+ "jumlah": 533,
+ "jumlah_24j": 22,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 80
+   "n": 81
   },
   {
    "nama": "Iran",
-   "n": 9
+   "n": 10
   },
   {
    "nama": "Minyak",
-   "n": 3
+   "n": 4
   },
   {
    "nama": "Emas",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 68
+   "n": 69
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,135 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 136
+   "n": 141
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 142
+   "n": 143
   },
   {
    "nama": "Partai & Kongres",
-   "n": 145
+   "n": 147
   },
   {
    "nama": "Lainnya",
-   "n": 134
+   "n": 135
   }
  ],
  "artikel": [
+  {
+   "judul": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
+   "ringkas": "Sen. Tim Scott, R-S.C., said he isn’t sure whether Commerce Secretary Howard Lutnick was entirely truthful in his testimony at a Senate Banking Committee hearing last week that focused on the Trump administration’s regulation of...",
+   "link": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593",
+   "terbit_utc": "2026-12-20T15:13:56Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "U.S. spy powers set for temporary extension, but defense bill fails to advance",
+   "ringkas": "The Senate approved a short-term renewal of a divisive national security surveillance tool, known as FISA, sending a bill authorizing the program that supporters say is vital to preventing terrorism and catching spies to President...",
+   "link": "https://www.nbcnews.com/politics/congress/congress-fisa-spy-powers-trump-defense-bill-iran-rcna615594",
+   "terbit_utc": "2026-12-20T15:12:15Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Thomas Massie defends comments that the Epstein files are ‘embarrassing’ for Melania Trump",
+   "ringkas": "In an exclusive interview with Meet the Press, Rep. Thomas Massie (R-Ky.) responds to First Lady Melania Trump’s social media post slamming him for saying there are “really embarrassing” things about her in the Epstein files.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/thomas-massie-defends-comments-that-the-epstein-files-are-embarrassing-for-melania-trump-275615301691",
+   "terbit_utc": "2026-12-20T15:02:33Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Thomas Massie says the Republican presidential nominee must condemn Iran war to win in 2028",
+   "ringkas": "In an exclusive interview with Meet the Press, Rep. Thomas Massie (R-Ky.) says “the field is wide open” for Republicans in 2028 after Republicans lost ground in the 2026 midterm elections.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/thomas-massie-says-the-republican-presidential-nominee-must-condemn-iran-war-to-win-in-2028-275616325551",
+   "terbit_utc": "2026-12-20T14:56:46Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Perang",
+    "Iran",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "In Memoriam: Remembering those in politics, culture and media who died in 2026",
+   "ringkas": "Meet the Press looks back at the icons in politics, culture and media who we lost in 2026.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/in-memoriam-remembering-those-in-politics-culture-and-media-who-died-in-2026-275616325539",
+   "terbit_utc": "2026-12-20T14:55:53Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
+   "ringkas": "In an exclusive interview with Meet the Press, Sen. Tim Scott (R-S.C.) says his vote to override President Trump’s Epstein bill veto was about “restoring trust” and responding to his “bosses” in South Carolina.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942",
+   "terbit_utc": "2026-12-20T14:16:58Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
+   "ringkas": "Vice President JD Vance, a potential candidate for the 2028 presidential nomination, confronted young voters that booed him at a Turning Point USA event in Phoenix on Saturday, acknowledging “there are people who wish we made even more...",
+   "link": "https://www.today.com/video/jd-vance-heckled-during-speech-with-never-vance-chants-275611717931",
+   "terbit_utc": "2026-12-20T14:16:40Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
   {
    "judul": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
    "ringkas": "",
@@ -63,6 +176,22 @@
    "pertama_dilihat_utc": "2026-12-20T13:06:31Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdTRTY01UaVlEaUJ1a21QQmp5VHZOLTh2a2lLUkpfNjI2aXV2LThNdl9kdEE5RXVwbXZlNUxzX0tJY09pMEFFc3EtMlJGbVZuU2JxRjNKNE5iTnFUV0t0NmlfZnBVd21GRjQtN1JLMGNNYktYVmV6dlk4WFRET0R4Wmt3ZHM0ZXVhVGwxOHJiMWItWFJNd2pkcS05aEF3T25XUWtKdHo1YVpzT0VXQTVmbmNyQndiVGdwU1BZT0t3?oc=5",
+   "terbit_utc": "2026-12-20T10:12:23Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -190,6 +319,22 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-19T21:46:28Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/jd-vance"
+  },
+  {
+   "judul": "Vance heckled at Turning Point USA conference as he urges conservatives to ‘keep the faith’",
+   "ringkas": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president.",
+   "link": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
+   "terbit_utc": "2026-12-19T21:24:53Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
    "kategori": [
     "Pemerintahan & kebijakan"
    ],
@@ -539,6 +684,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
+  },
+  {
+   "judul": "Trump says ‘good chance’ he’ll create AI guardrails with China",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWNnTFZYWFlEU3MwV05NRlQwMTRsaDYxeW55dWpfaGh3OFI2UVlXTlRkbldJX3dhd2Y5WExMUXlaZkR2WjNuM3o2dFYxbG1NaXJhUGRyZ1AyS204M0FCemFnaG5pVmJtcDJJTWQzbVhjRFRBd2VCZ2w5dEE4UEctNWFnX1RhaEotVzItazlqRkxNYll2LW80VGIzbjdBTEZJYmtaUjhtZDdCeUJJZkVv?oc=5",
+   "terbit_utc": "2026-12-19T00:46:09Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "DOJ demands to review Jack Smith's upcoming memoir before publication",
@@ -1848,6 +2008,22 @@
    ],
    "jenis": "artikel",
    "seksi": "health/mental-health"
+  },
+  {
+   "judul": "Tracking U.S., state and county gas prices, in maps and charts. Updated daily.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWgwSVltbkxJVmRPeHZtbUNLb0wwcEFVUnpnc0MzdEsxSTVTd3NnVGI3TGQ5Y2t2RHVad05VZmF2UmlIZFhFSS00Q05xTEpJSW9nbnJXMndOLVU1bmFLUkJCeGtnSE9uODE0NnFWUmU2YS1rM2FfbjgzNDRObmZpYk9DMWoyUTlUMkZBMU04THAxTFFLdEJockxn?oc=5",
+   "terbit_utc": "2026-12-17T17:52:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Minyak",
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "House votes to approve Chinese car ban, sends to Trump",
@@ -8548,67 +8724,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/iran"
-  },
-  {
-   "judul": "Todd Blanche says he doesn’t believe Jensen Huang broke any laws",
-   "ringkas": "Attorney General Todd Blanche said he did not believe “based on watching the hearing” that Nvidia CEO Jensen Huang or the company had broken any laws.",
-   "link": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
-   "terbit_utc": "2026-12-06T15:10:46Z",
-   "feed": [
-    "Business"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T15:10:46Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/justice-department"
-  },
-  {
-   "judul": "Todd Blanche: Lutnick’s delay blacklisting Megaspeed ‘not something that I would ever investigate’",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ3dFQmxxTE5OUndKVEp5VnFnZHh5UFFTd1J0Yms5bUttdFdjc2JJRllrVWxiX1pJQXdfZ0Fla3lNTG9wSllFSVlNS2lsZ1FsN05jWEdOQjZvaHJHb0NGNmJxcFBPNExWNmFSUkNBVXdkMl9zdzkwSlY2V1p2dFJ5OUlPSHFHR2E2LUJfWnBwb2QyRU9SSVBhcjlGbW1Hc1o2SDBRR3hxM1NyLTlGdDRDNU5pU0F1ZV9vNkZYaU1Edi05RExmV2lCRFMtTkxxNk1qUGk3RWlPamxrYlBvZ3B5T2JmQUVYWmFt?oc=5",
-   "terbit_utc": "2026-12-06T15:03:07Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T15:03:07Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Sen. Chris van Hollen says he’s prepared to withhold funding over Nvidia scandal",
-   "ringkas": "Sen. Chris van Hollen said he is prepared to withhold funding from the Commerce Department over Secretary Howard Lutnick’s handling of the Nvidia chips scandal.",
-   "link": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
-   "terbit_utc": "2026-12-06T14:53:09Z",
-   "feed": [
-    "Business"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T14:53:09Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "Elizabeth Warren says AOC ‘would make a terrific senator’ to replace Chuck Schumer",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS0RLd2JVaFVUZnZaQlhTdlBfU3JBVnhkcERzVDNlcm9ldnF4Nm1pdmFNX2lnMWtHb0FQaXJlZEM1YmV3SFI4RzZvemlmbGtKNEtuR2ZBY1FpUGRLODNaaWttOXI3dmxBaV9IeUlwYTJCR1A0VDlCcnlIdW5jazZKV2hSZW1zeXAtTE55Y0ltbjJhUV9xQzIxU1NKanNwdzBxN3JpbWU4UmlqVzdSd2hNdUwwYTVORDNoZm5UV1pmbmNpbVFCWHNURDROalFzM3dtNW5CSw?oc=5",
-   "terbit_utc": "2026-12-06T14:40:47Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T14:40:47Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
