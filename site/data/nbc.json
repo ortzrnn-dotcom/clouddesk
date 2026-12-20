@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-20T19:00:31Z",
+ "dibuat_utc": "2026-12-20T21:58:38Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 534,
- "jumlah_24j": 23,
+ "jumlah_24j": 20,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 81
+   "n": 80
   },
   {
    "nama": "Iran",
@@ -48,10 +48,26 @@
   },
   {
    "nama": "Lainnya",
-   "n": 135
+   "n": 136
   }
  ],
  "artikel": [
+  {
+   "judul": "New York doctor fired after pregnant patients allegedly given drugs without consent as part of research study",
+   "ringkas": "A doctor has been fired after dozens of pregnant women treated at a New York City hospital were allegedly given drugs as part of a research study without their knowledge or consent over a period of about two years.",
+   "link": "https://www.nbcnews.com/news/us-news/doctor-fired-pregnant-patients-drugs-rcna615613",
+   "terbit_utc": "2026-12-20T20:12:17Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T21:58:38Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "Thomas Massie dismisses Trump’s attacks on the new Epstein files law",
    "ringkas": "Rep. Thomas Massie, R-Ky., dismissed President Donald Trump’s claims that the new Epstein Files Transparency Act is unconstitutional.",
@@ -144,7 +160,8 @@
    "terbit_utc": "2026-12-20T15:02:33Z",
    "feed": [
     "Google News",
-    "Politics"
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
    "kategori": [
@@ -6653,21 +6670,6 @@
    "seksi": "world/russia"
   },
   {
-   "judul": "Japan announces record defense spending to build up its military",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzdFR3VTRWE3c05QUFBBdWJ6eFJnUnR1VjJGVm9ZRWhBZFdReE5GdDc3eDNDNUNLV21JNUV3c3U3ZHZIbE02QVlQSnZqc014aVRoRlFYUEZWakFhSHQ2clFhMDJjdVlXdGlJdEpNa05PNGg0a0pGT1k3WElpSlJEQVptZlJ5UVM2dGFQWGJobm5DYV9ObFc2RzZxUzdSbVlMTThv?oc=5",
-   "terbit_utc": "2026-12-11T18:21:45Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T18:21:45Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Trump signs short-term funding bill, averting a government shutdown",
    "ringkas": "With a midnight deadline approaching, a short-term funding bill cleared a procedural hurdle in the Senate on Friday, paving the way for the Congress to pass it later in the day.",
    "link": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
@@ -6887,6 +6889,21 @@
    "kategori": [
     "Presiden AS",
     "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Japan announces record defense spending to build up its military",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzdFR3VTRWE3c05QUFBBdWJ6eFJnUnR1VjJGVm9ZRWhBZFdReE5GdDc3eDNDNUNLV21JNUV3c3U3ZHZIbE02QVlQSnZqc014aVRoRlFYUEZWakFhSHQ2clFhMDJjdVlXdGlJdEpNa05PNGg0a0pGT1k3WElpSlJEQVptZlJ5UVM2dGFQWGJobm5DYV9ObFc2RzZxUzdSbVlMTThv?oc=5",
+   "terbit_utc": "2026-12-11T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T18:21:45Z",
+   "kategori": [
+    "Perang"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -8727,21 +8744,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Israel’s Gadi Eisenkot says he has formed a government that could oust Netanyahu",
-   "ringkas": "Former military chief Gadi Eisenkot said Sunday he had formed a government and would seek parliament’s approval, bringing him a step closer to replacing Benjamin Netanyahu, Israel’s longest-serving prime minister.",
-   "link": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158",
-   "terbit_utc": "2026-12-06T19:30:18Z",
-   "feed": [
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T19:30:18Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/middle-east"
   }
  ],
  "errors": []
