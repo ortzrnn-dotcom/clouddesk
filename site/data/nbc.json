@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-19T21:46:28Z",
+ "dibuat_utc": "2026-12-20T01:15:18Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 519,
- "jumlah_24j": 36,
+ "jumlah": 523,
+ "jumlah_24j": 18,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 80
+   "n": 81
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 67
+   "n": 68
   },
   {
    "nama": "Suku bunga",
@@ -48,16 +48,47 @@
   },
   {
    "nama": "Lainnya",
-   "n": 128
+   "n": 130
   }
  ],
  "artikel": [
+  {
+   "judul": "Powerful storm system threatens holiday travel rush",
+   "ringkas": "A powerful cross-country storm system is threatening to disrupt the holiday travel rush just in time for Christmas week. NBC News’ Ryan Chandler reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844",
+   "terbit_utc": "2026-12-20T00:13:08Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T01:15:18Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "‘Super Saturday’ expected to break records for last-minute shoppers",
+   "ringkas": "The last Saturday before Christmas, known as “Super Saturday,” is one of the biggest shopping days of the year, and it’s expected to break records. NBC News’ Valerie Castro reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/-super-saturday-expected-to-break-records-for-last-minute-shoppers-275601989553",
+   "terbit_utc": "2026-12-19T23:46:32Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T01:15:18Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
   {
    "judul": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech",
    "ringkas": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president.",
    "link": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
    "terbit_utc": "2026-12-19T21:24:53Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -67,6 +98,36 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/jd-vance"
+  },
+  {
+   "judul": "3 people survive U.S. military strike on alleged drug-smuggling vessel in eastern Pacific",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNWw0V0JldlprSmM2QzJWUUJsMzRib0k0cHhYQjZBdkpJVG1kN1hmWml3Mk56ZXNpMUZUYzNDRGhrWEhOMy1STl9ZNzRXc3Z3YVhTcmpUVFFLY0tjUzgyY2hRZzFwcU5pOF9RZW5ZYy1KNTVTRllKMXgzMTJxOHhrRmJhOWlpVWlubHJCbm9BV0pha3lOT0puUTFOamtvQWF3TnBFZ0RmblNoUnhuNlN0QWZ1RQ?oc=5",
+   "terbit_utc": "2026-12-19T20:47:33Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T01:15:18Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlZ4dTNRdW1HSjlQVzdEeHEtbnUtamptWVI4UWVNUkNNa3B1SHZBeTNDQS05SFFhZl9lVDQySjRDOXNTYnk4OEhtM0E4U3Z6V3dzWFRPN0RubkZUZ1U0YnJ1RTM4UGVVQzRoS3lwSUJkVlp2eDIxZ241MzBfZFExNm1nUUV6dFZPWXI0N21zSFRxMnpqemZJc0gtZDd1eXM?oc=5",
+   "terbit_utc": "2026-12-19T20:32:44Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T01:15:18Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
@@ -147,22 +208,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/gaza"
-  },
-  {
-   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
-   "terbit_utc": "2026-12-19T11:04:26Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
-   "kategori": [
-    "Ekonomi",
-    "Suku bunga"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
@@ -350,6 +395,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863",
    "terbit_utc": "2026-12-19T01:09:11Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-19T03:55:54Z",
@@ -1063,6 +1109,22 @@
    "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
+   "terbit_utc": "2026-12-18T11:04:26Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
