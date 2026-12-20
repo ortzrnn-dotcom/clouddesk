@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-20T21:20:57Z",
+ "dibuat_utc": "2026-12-20T23:11:28Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 82,
- "jumlah_24j": 0,
+ "jumlah": 83,
+ "jumlah_24j": 1,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Rilis",
-   "n": 24
+   "n": 25
   },
   {
    "nama": "Artikel",
@@ -82,6 +82,18 @@
   }
  ],
  "item": [
+  {
+   "judul": "President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories",
+   "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/",
+   "terbit_utc": "2026-12-20T22:13:03Z",
+   "ringkas": "Under President Donald J. Trump’s leadership, the 119th Congress delivered historic results for the American people, advancing an America First agenda and securing bipartisan victories on long sought-after priorities, including generational permitting reform that naysayers said…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-20T23:11:28Z"
+  },
   {
    "judul": "Trump Administration Ends the Refugee Status of Somali Nationals",
    "link": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
