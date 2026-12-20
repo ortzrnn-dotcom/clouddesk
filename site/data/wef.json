@@ -1,14 +1,14 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-20T11:26:11Z",
+ "dibuat_utc": "2026-12-20T23:29:49Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 238,
- "jumlah_7h": 99,
+ "jumlah": 242,
+ "jumlah_7h": 103,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 94
+   "n": 96
   },
   {
    "nama": "Geopolitik & perdagangan",
@@ -16,7 +16,7 @@
   },
   {
    "nama": "AI & teknologi",
-   "n": 44
+   "n": 45
   },
   {
    "nama": "Iklim & energi",
@@ -24,11 +24,11 @@
   },
   {
    "nama": "Davos",
-   "n": 11
+   "n": 12
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 47
+   "n": 49
   },
   {
    "nama": "Lainnya",
@@ -36,6 +36,16 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "Sign in - World Economic Forum events",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UMkRwZ0haNlZpd1VFTXZqeTNsVTY1XzRZU0VGTEZjUW9Vek1rZ0FTNGk2VzhSN1U1VnB4NTZEdWxmOVlrdnVhcXNn?oc=5",
+   "terbit_utc": "2026-12-20T18:43:20Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-08T11:22:36Z"
+  },
   {
    "judul": "User Guide | The Future of Jobs Report 2027",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa29KQkpTNHBOcHVMUHRneW5ONnNyakpjTWlOelNLREQ4VUJ2VEtjZ0VILUMxdFJscnVfc1NLOUtQdVNoNHFBYV9ua1NDRWRPbDRkZFNJLUtscUFiTUc1NWVJbjNVcktJb1FhVEgzczBxV3ZhVnIzaGJEdzZaczQ2YkplTzc?oc=5",
@@ -56,6 +66,28 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-20T11:26:11Z"
+  },
+  {
+   "judul": "COVID-19: How to avoid cyberattacks when working from home | World Economic Forum",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkxEMm9WbkFSNUFEMEoxSXVpczlHQnp4REpUOVkySUVIRFNhZnFsYVRic2RESHVDUGRCVnJYSWFVcFMxWFNuVFdwWV9Pd2tDNFZHOVdZSklncm55ejVDbDJwd2owRGJXNG9RcHdXdmctZDFWUkhwVE5kVzhTeFZ0TDZEY0RfamlnV3BESXNFRlVuZ2ROS2c4MlpDdm5DYjhKTmc?oc=5",
+   "terbit_utc": "2026-12-20T03:54:24Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "AI & teknologi",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-20T23:29:49Z"
+  },
+  {
+   "judul": "World Bank: These economies reformed equal pay for women | World Economic Forum",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaU9wSjB1MzBwcnpKQy0xNnVXUWhmSGNVUVIxV3B0MFliQzI4VDBWSm5lSUJZSV9aZjJaaTNiY2tWX3U1bzZMT3Q5aGxIYVhsX0hqbTI0YmZxQzktYVdMY18xaTFfZkZSVUVIclQtaW0zMzk1QlZGQ3NYaThEdkIwbWpCS2Y3cWp3M0VPTWpLeUc3UEdpR0xiYnRsUGlmNkZZalBQX0JaVGdYNUl2elVv?oc=5",
+   "terbit_utc": "2026-12-20T01:29:26Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-20T23:29:49Z"
   },
   {
    "judul": "Britain's 'year-long recession', Expectations of rate rise grow and World Bank launches first insurance market for pandemic risk",
@@ -445,6 +477,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-20T11:26:11Z"
+  },
+  {
+   "judul": "Timeline of the WEFs Annual Meeting in Davos",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHp6dHlKd2l4R3NQTG1HeVcwU2t3N3JTRV94d2N1M2EwT0QxNVlNZFZOYnk4UlBOc2FZcU9xdzNhaUwyNHd3bmhiaFNTS29PUVowclFLOWZ2UGdwQXNoSGpUcWZHeEFQTnMxNHlzTlRkSHBlSnhoV0ExUERYU1MyRm94UVRhdDlJdG55QjBrYlBWSlhWc19rendNak9tRW53WWhuNkZScW4tdw?oc=5",
+   "terbit_utc": "2026-12-17T08:00:00Z",
+   "topik": [
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-20T23:29:49Z"
   },
   {
    "judul": "Cybersecurity Outlook 2027: Road to Davos Expert Insights",
@@ -1267,7 +1309,7 @@
   {
    "judul": "Why AI workforce policy must focus on growth, not just job losses",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXBMRXBVSnF0UEF2MkFfTEY5ZDMxdkdhTERqOFBwVU54WmpyRDkxUHJrZUdITnFQNjJjY0tpZVdZcDdmNUstQlVrT0JCOUdVN2g2dXo2c2x5SzN6aFJmdklSNjd2QTNVNm1XbEpXOGVzdWtydGpLRnFnR3FYT09YUDNKaV9BdjlDdWJFZ1J2dHlILVFjTmhseTBKUk1uUGg2T1RDSGJYakFTaHRLdzQ4TQ?oc=5",
-   "terbit_utc": "2026-12-10T11:41:13Z",
+   "terbit_utc": "2026-12-10T08:00:00Z",
    "topik": [
     "Ekonomi & keuangan",
     "AI & teknologi",
@@ -1759,16 +1801,6 @@
    "pertama_dilihat_utc": "2026-12-08T12:22:38Z"
   },
   {
-   "judul": "Sign in - World Economic Forum events",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UMkRwZ0haNlZpd1VFTXZqeTNsVTY1XzRZU0VGTEZjUW9Vek1rZ0FTNGk2VzhSN1U1VnB4NTZEdWxmOVlrdnVhcXNn?oc=5",
-   "terbit_utc": "2026-12-08T11:22:36Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-08T11:22:36Z"
-  },
-  {
    "judul": "How AI makes ocean finance viable through blue bonds",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWp1d1RIeUdTdmZqOGRMbmtJZmpVV3VDRzhReFNHV0dfU3dZa2Z1cl9zNlFJcUJzNHNFbnRieWJXNU9kd2MtdjVpbmVUaGRaaXVXVTc1czZCa3U0SXF1WWpUWUtpYVkxdUE5ZXVQYktWLTExQVVIclcxazByaHBOMGwwdEhNUnlzRXBTMzVxMmpVOUp2?oc=5",
    "terbit_utc": "2026-12-08T09:04:05Z",
@@ -2004,6 +2036,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-03T22:45:20Z"
+  },
+  {
+   "judul": "Conclusion | The Future of Jobs Report 2027",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXFKdEI2c0pWN29tT01aVllKdGlrRFlJYkFVSmxZTEJlNnpKYTBQbW1BQWlOOGdiRjMtbnhGTk45Z2ktTTJMNnh1d280dXhpNkpMN3Y2ZXN1QkZrdjFEVTBPbXU5QkpLc3ZqSENfSmRkekxvVXFwMTNPWFpBZmJrV1FOVko?oc=5",
+   "terbit_utc": "2026-12-03T22:14:18Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "laporan",
+   "pertama_dilihat_utc": "2026-12-20T23:29:49Z"
   },
   {
    "judul": "Preface | The Future of Jobs Report 2027",
