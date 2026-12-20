@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-20T03:55:57Z",
+ "dibuat_utc": "2026-12-20T07:12:25Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 525,
- "jumlah_24j": 17,
+ "jumlah_24j": 16,
  "kategori": [
   {
    "nama": "Perang",
