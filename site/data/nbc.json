@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-21T13:22:24Z",
+ "dibuat_utc": "2026-12-21T16:00:19Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 543,
- "jumlah_24j": 33,
+ "jumlah": 544,
+ "jumlah_24j": 26,
  "kategori": [
   {
    "nama": "Perang",
@@ -12,7 +12,7 @@
   },
   {
    "nama": "Iran",
-   "n": 9
+   "n": 10
   },
   {
    "nama": "Minyak",
@@ -44,7 +44,7 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 152
+   "n": 153
   },
   {
    "nama": "Lainnya",
@@ -53,12 +53,46 @@
  ],
  "artikel": [
   {
+   "judul": "Cyberattacks disrupt online services at Duke University and Carnegie Mellon University",
+   "ringkas": "Cyberattacks interrupted online services at Duke University and Carnegie Mellon University over the weekend, leading both educational institutions to restrict access to computer systems.",
+   "link": "https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772",
+   "terbit_utc": "2026-12-21T15:23:00Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T16:00:19Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
+   "ringkas": "Sen. Amy Klobuchar, said Monday she plans to appoint a fellow Minnesota Democrat, Rep. Kelly Morrison, to fill her seat once she is sworn in as governor of the state next month.",
+   "link": "https://www.nbcnews.com/politics/congress/amy-klobuchar-appoints-rep-kelly-morrison-to-senate-rcna615776",
+   "terbit_utc": "2026-12-21T15:07:31Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T16:00:19Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
    "judul": "JD Vance Booed as Frustration Grows Within Republican Party",
    "ringkas": "As Republicans prepare to give up control to Democrats, the Trump administration is facing new pressure coming from its own base. Vice President JD Vance was booed and jeered while addressing conservative activists over the weekend with...",
    "link": "https://www.today.com/video/jd-vance-hits-back-at-hecklers-during-conservative-conference-275638853965",
    "terbit_utc": "2026-12-21T12:26:27Z",
    "feed": [
-    "Politics"
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-21T13:22:24Z",
    "kategori": [
@@ -103,6 +137,37 @@
    "seksi": "weather/winter-weather"
   },
   {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-21T11:22:21Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and the U.S.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMENmdE4zemcySERLN2x0Sm9naHZDYnFDZGFDRW1lT2ZLUEh0ZUdENldDX0ZTdWthS2tBeG11UmZ3QkcwLVRfVTZ4a1UtQlBhdktIM1dINEhrQWZRTHRQMm9vbWZGV2Yybi1MVjZsa2lOQVZ5OWVvLTBBN00tb3l4Ui05ME4zcC12Y244UTZIcEZFTU52LVdFU2xLeWxUYWNnQTNXM1ZmMC15WkNPdDdZNjZOSQ?oc=5",
+   "terbit_utc": "2026-12-21T11:07:26Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T16:00:19Z",
+   "kategori": [
+    "Perang",
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Gov. Kathy Hochul endorses Ocasio-Cortez in New York Senate race",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlNyeDltYWFURUhTZVB0TC1LYVdZcTB2dFhTa0J5TGlrX1NtUEhyZm9jb2ZHQUxlclI1bGZkV2Z3WlBYZC1oUjFweWdtYVV3ZWpFU3BLdk13bWdXeDNkckRNak5sMmVUZlVuLXpISC1UYVIycjJJdk5maEJYM1o2RTBTUEdub0lWSDNXT3IxUnhqQkZXOUpaX3h3SlVHVnNjbDVzZF9rWTY2VmxCbnhmaW1ZcVZ6UVhBUGc?oc=5",
@@ -128,21 +193,6 @@
    "pertama_dilihat_utc": "2026-12-21T13:22:24Z",
    "kategori": [
     "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92eEtGZFdSZmh2ZTI4amZ4dVFUSFZZZG5taWVZYWM5a28xRXF6SGo2OTV6NGZUckVGZW5iWmZoSkU0bDhTaldV?oc=5",
-   "terbit_utc": "2026-12-21T06:44:17Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
-   "kategori": [
-    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -278,6 +328,21 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92eEtGZFdSZmh2ZTI4amZ4dVFUSFZZZG5taWVZYWM5a28xRXF6SGo2OTV6NGZUckVGZW5iWmZoSkU0bDhTaldV?oc=5",
+   "terbit_utc": "2026-12-20T23:38:27Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "New rule bans sexual relationships between senators and employees",
@@ -542,21 +607,6 @@
    ],
    "jenis": "video",
    "seksi": "meet-the-press/video"
-  },
-  {
-   "judul": "Iran: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-20T14:45:53Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Iran"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
@@ -1095,21 +1145,6 @@
    "seksi": "politics/congress"
   },
   {
-   "judul": "Trump says ‘good chance’ he’ll create AI guardrails with China",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWNnTFZYWFlEU3MwV05NRlQwMTRsaDYxeW55dWpfaGh3OFI2UVlXTlRkbldJX3dhd2Y5WExMUXlaZkR2WjNuM3o2dFYxbG1NaXJhUGRyZ1AyS204M0FCemFnaG5pVmJtcDJJTWQzbVhjRFRBd2VCZ2w5dEE4UEctNWFnX1RhaEotVzItazlqRkxNYll2LW80VGIzbjdBTEZJYmtaUjhtZDdCeUJJZkVv?oc=5",
-   "terbit_utc": "2026-12-19T00:46:09Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "DOJ demands to review Jack Smith's upcoming memoir before publication",
    "ringkas": "The Department of Justice sent a letter to former Special Counsel Jack Smith demanding they review his upcoming memoir before publication. NBC News' Ryan Reilly has the details.",
    "link": "https://www.nbcnews.com/video/doj-demands-to-review-jack-smith-s-upcoming-memoir-before-publication-275557957983",
@@ -1141,6 +1176,21 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "Trump says ‘good chance’ he’ll create AI guardrails with China",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWNnTFZYWFlEU3MwV05NRlQwMTRsaDYxeW55dWpfaGh3OFI2UVlXTlRkbldJX3dhd2Y5WExMUXlaZkR2WjNuM3o2dFYxbG1NaXJhUGRyZ1AyS204M0FCemFnaG5pVmJtcDJJTWQzbVhjRFRBd2VCZ2w5dEE4UEctNWFnX1RhaEotVzItazlqRkxNYll2LW80VGIzbjdBTEZJYmtaUjhtZDdCeUJJZkVv?oc=5",
+   "terbit_utc": "2026-12-19T00:40:45Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Theranos founder Elizabeth Holmes makes new bid to be released from prison",
@@ -8871,39 +8921,7 @@
    ],
    "jenis": "artikel",
    "seksi": "business/markets"
-  },
-  {
-   "judul": "Fragile coalition will make or break Eisenkot’s bid to replace Netanyahu",
-   "ringkas": "Former Israeli military chief Gadi Eisenkot has declared himself ready to replace Benjamin Netanyahu as prime minister, but his path to power rests on a fragile coalition that could depend on support from Arab-led and ultra-Orthodox...",
-   "link": "https://www.nbcnews.com/world/middle-east/israel-eisenkot-netanyahu-fragile-coalition-election-rcna613241",
-   "terbit_utc": "2026-12-07T15:49:56Z",
-   "feed": [
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T15:49:56Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/middle-east"
-  },
-  {
-   "judul": "Chinese immigrant’s killing in NYC draws sorrow in his home village and across China",
-   "ringkas": "Outrage over the killing of a Chinese immigrant in New York City has spread to his home country, where authorities condemned “discriminatory acts of violence.”",
-   "link": "https://www.nbcnews.com/world/asia/liang-jie-cai-china-immigrant-killing-new-york-subway-anger-protests-rcna613232",
-   "terbit_utc": "2026-12-07T14:23:56Z",
-   "feed": [
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T14:23:56Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/asia"
   }
  ],
- "errors": [
-  "Google News RSS (ekonomi): HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
