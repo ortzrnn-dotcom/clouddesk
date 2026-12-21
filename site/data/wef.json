@@ -1,22 +1,22 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-20T23:29:49Z",
+ "dibuat_utc": "2026-12-21T11:42:08Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 242,
- "jumlah_7h": 103,
+ "jumlah": 249,
+ "jumlah_7h": 100,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 96
+   "n": 99
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 22
+   "n": 23
   },
   {
    "nama": "AI & teknologi",
-   "n": 45
+   "n": 46
   },
   {
    "nama": "Iklim & energi",
@@ -28,11 +28,11 @@
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 49
+   "n": 52
   },
   {
    "nama": "Lainnya",
-   "n": 61
+   "n": 63
   }
  ],
  "artikel": [
@@ -47,6 +47,27 @@
    "pertama_dilihat_utc": "2026-12-08T11:22:36Z"
   },
   {
+   "judul": "How can education aid economic development?",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM05qNUVXdEZQbi1rdlloV1ZhN3FBMTdqdWlKQnBUblY3S0pTaWY3S3hJRnNDR2Q5U1FzLVJvcFl5bTFFSmh5Q1kyWlU1Vmt0b1UwT1lSNjVjX3V6U3hvNndLMHNvdG9rNHVWRjl2MjZzUkVWVEFUVGpXYi1adk1YLWZKR0FyMWgwRXptZVJRMEJPb25oeThzay1R?oc=5",
+   "terbit_utc": "2026-12-20T09:57:04Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-20T11:26:11Z"
+  },
+  {
+   "judul": "Why are fertility rates so high in Sub-Saharan Africa?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMXVfYk10Q2psamduQ3haX3pWdHgwbVZUQ0R5SEticXREM3BydlZ1QjNScU5LSGU2VEJFVnB5RVFhNDhoM2x2RG1TbHA0RXdCaUM3VFMyTWJ3WmZMNGR0cHFCZTZ6RTVHZVA5akVobG93ZkZvV3BQZDhtay0xNHZfU2g4bDBIRW1RYmdzUFNFanhvdlFseVM1MGhUMmV1SFZYUG1DUTFxV3g?oc=5",
+   "terbit_utc": "2026-12-20T09:51:02Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
+  },
+  {
    "judul": "User Guide | The Future of Jobs Report 2027",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa29KQkpTNHBOcHVMUHRneW5ONnNyakpjTWlOelNLREQ4VUJ2VEtjZ0VILUMxdFJscnVfc1NLOUtQdVNoNHFBYV9ua1NDRWRPbDRkZFNJLUtscUFiTUc1NWVJbjNVcktJb1FhVEgzczBxV3ZhVnIzaGJEdzZaczQ2YkplTzc?oc=5",
    "terbit_utc": "2026-12-20T08:41:14Z",
@@ -55,6 +76,17 @@
    ],
    "jenis": "laporan",
    "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
+  {
+   "judul": "Only 20% of Africans use the internet – we must fix this digital poverty now",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeXFnMXZfajdZOWJYb1RrUlhKeTlqRUk3YWF0WW5nb0NCbGpFZFVkbjdUbEd3RkpJZ0k4ckhMb2RNUmk2c1ZIMXRpNFRVZFl1Y2haQ1ZiMXNaTW1qV29pYXZHUUxiV3VXZzNENUJiSzdDYjhDenJJNm90UkQ5aXNqM05iYkVfUEd2cjVVWFJMc1ZqdTJxd3lxazlxUGxWcmhXOTlFVE9Yd2NWSE95UjFSUU5ZUFdlUXpjSkgzLVhnNXBOMW8?oc=5",
+   "terbit_utc": "2026-12-20T08:23:43Z",
+   "topik": [
+    "AI & teknologi",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
   },
   {
    "judul": "Chinese investment in Europe hits $23bn, mission to Mars and the ‘work till you drop’ world | World Economic Forum",
@@ -118,17 +150,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-19T23:18:54Z"
-  },
-  {
-   "judul": "How can education aid economic development?",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM05qNUVXdEZQbi1rdlloV1ZhN3FBMTdqdWlKQnBUblY3S0pTaWY3S3hJRnNDR2Q5U1FzLVJvcFl5bTFFSmh5Q1kyWlU1Vmt0b1UwT1lSNjVjX3V6U3hvNndLMHNvdG9rNHVWRjl2MjZzUkVWVEFUVGpXYi1adk1YLWZKR0FyMWgwRXptZVJRMEJPb25oeThzay1R?oc=5",
-   "terbit_utc": "2026-12-19T15:43:03Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Kerja & masyarakat"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-20T11:26:11Z"
   },
   {
    "judul": "Federal Ministry of Housing, Arts, Culture, Media and Sport of Austria",
@@ -212,6 +233,17 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-19T23:18:54Z"
+  },
+  {
+   "judul": "4 trade and investment trends that shaped 2026",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHBtRzJpMmtLQUotNEdOS3U4Y3NDX1dtMWt3TEFSNGNVYVRJMDlDdEhlZlJFRWljWUhQY0cxdHBpcC1PdnlkNWJfbE9YaDRLVDdxY3NpTlBDVUZGdlZhWWxHRmxTM1NZVjVkSUt3TXNpYVkyRmhrMEVXTWV2ME5rZw?oc=5",
+   "terbit_utc": "2026-12-18T13:52:30Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
   },
   {
    "judul": "AI Careers Advice: Expert Tips for AI Professionals",
@@ -367,6 +399,16 @@
    "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
   },
   {
+   "judul": "Global Risks 2026: How they played out, in charts",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNalNYTGdwN2NKOWxHQWRZd3dWbHFNSFhIOFVFQlJHQTVfTDFfcE9ZMUNHNnV0TXhZenpLQm1JWFRTNW8zX2k4ZFQwbFkyQkVUSW5PcnkzTFZraXRSVk5aM1EwT3ZJM2VYTEctOFJ4enJueDRONWFXOUhXX1VrOWFXWmdZQWZhYmVXVkU2cjBn?oc=5",
+   "terbit_utc": "2026-12-17T14:28:13Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
+  },
+  {
    "judul": "Why and where is the Zika virus causing alarm?",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQanRJUlBnWk0zd1ctSDJ0MVlwRVZIVEY3eUZNRUZ1TVhydjB0ZEs2V1pQNmptN1p5aGFmYUxrcVY5WXM1dHowa1RUVzIza2t0eEdSb2Y0Qm92b2lVRnJldFQ5S3U2RDZXTlVGZ1pwRGFsRVg2MHNYQjh5bFM0OXhCZzVVTmJzSE80d1ltNHNYOUM2WFk?oc=5",
    "terbit_utc": "2026-12-17T13:16:22Z",
@@ -487,6 +529,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-20T23:29:49Z"
+  },
+  {
+   "judul": "Career success: 4 questions to help you prepare for 2022 | World Economic Forum",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWZ4WUlYTWNDZ3NZRmZaREp5OERranVZTmZ0UjBad0todTBkdFcwX2cwQ0RfNTFWUE5oMUMwNEFWMTRWTy1jeXFxNWMzSEgwdHdnZThUbEtXRUhNQzAyMF9BZWxiT3RuZ0FQcF9OQVF4TjlTWDJVRy1fdzBxM2RoTmlpeEhoV1FGR1lUd1lvNlp5SU9LakJ2OUFqUHhFcE1mTExaakliNkI0OWcyMmV2MTAyRWt5enR2?oc=5",
+   "terbit_utc": "2026-12-17T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
   },
   {
    "judul": "Cybersecurity Outlook 2027: Road to Davos Expert Insights",
@@ -2334,6 +2386,16 @@
    "pertama_dilihat_utc": "2026-12-20T11:26:11Z"
   },
   {
+   "judul": "Inequality is a 'ticking time bomb', says Nobel Peace laureate Muhammad Yunus",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUW1KTTRPZXRqZTFJbnh3bHUtZkotb19veko2dXo0d085em10T0JEQk9vc1d3bnlxUmZlekN2Vjg5WDJmam5za0dJWmpLTGItZ0txVmJLUFlVZnNyQXhnazBGLUNJNW9rTVQ0TE1VSEswQV9LRGROOEpwZ1RXZWhRVWFrbVAtYnJzZ01RdUtzQ2NjN2FSb2hidUYyeVRuSUhFYWtoZm4xay12UXFvNndTMWF6UThNbDU3UVIxT2xB?oc=5",
+   "terbit_utc": "2026-12-01T08:00:00Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
+  },
+  {
    "judul": "From Readiness to Response: Accelerating Transformation of the Global Water Industry",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT0ttVFRWeTVJQ0hCUjdIcHRUTlBIZzN3ZFBEeEZDV3BVX0ExejJPNWlmT0xzRXY2ZkgzZ3NTU2llTWRYSXB4UDZpU3J1S193OGQzSFp0Z3g5cXNVc0NkY2pvVlBQSFR0b1NJQldQMmFHT254ajRHSnNSbU1sXzBfZ1l0dUo3b0lzcDVqRnZGenNDUXJFTVFFbV9RUGYtRmVuRkVzSGtrY1hteUFqWVFkZDN4bURORHBUVmZvOA?oc=5",
    "terbit_utc": "2026-11-30T08:00:00Z",
@@ -2531,6 +2593,17 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-11-23T08:00:00Z"
+  },
+  {
+   "judul": "How can we make growth work for all?",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYXNDTXEwS2xIdXl0V0t5OFB3b1VVTXNJcGdyd0J1Vm9sN0FBQzBNeW9RX2I4RDVpdi0wWHQ3eHdaNTVJaVhCX1N0aWwwRWdsd01TMUN3T2JxV1ZWTVRwdWNGVGIxMjU5blNhMGxEODhOTWxhTXhlaEU4di1LVy1SQk93RUg4eVpzX05mRTVOZGRka2swRW5qLTY0T0dvcEZ6cjZ6RTZXak5LNTNNdjhGNkJVVjNzZGc?oc=5",
+   "terbit_utc": "2026-11-22T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
   }
  ],
  "errors": []
