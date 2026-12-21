@@ -1,10 +1,10 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-21T19:22:08Z",
+ "dibuat_utc": "2026-12-21T21:11:39Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 77,
- "jumlah_24j": 0,
+ "jumlah": 78,
+ "jumlah_24j": 1,
  "kategori": [
   {
    "nama": "Kebijakan moneter",
@@ -20,7 +20,7 @@
   },
   {
    "nama": "Regulasi & pengawasan bank",
-   "n": 11
+   "n": 12
   },
   {
    "nama": "Penegakan hukum",
@@ -70,6 +70,16 @@
   }
  ],
  "item": [
+  {
+   "judul": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "terbit_utc": "2026-12-21T21:00:00Z",
+   "ringkas": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "kategori": "Regulasi & pengawasan bank",
+   "feed": "press_bcreg",
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-21T21:11:39Z"
+  },
   {
    "judul": "Bowman, Opening Remarks",
    "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",

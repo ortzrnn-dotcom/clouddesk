@@ -1,22 +1,22 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-21T19:22:08Z",
+ "dibuat_utc": "2026-12-21T21:11:39Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 84,
- "jumlah_24j": 2,
+ "jumlah": 81,
+ "jumlah_24j": 3,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
-   "n": 7
+   "n": 6
   },
   {
    "nama": "Memorandum presiden",
-   "n": 5
+   "n": 4
   },
   {
    "nama": "Proklamasi",
-   "n": 13
+   "n": 11
   },
   {
    "nama": "Nominasi & penunjukan",
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Rilis",
-   "n": 25
+   "n": 26
   },
   {
    "nama": "Artikel",
@@ -50,11 +50,11 @@
  "topik": [
   {
    "nama": "Tarif & dagang",
-   "n": 10
+   "n": 9
   },
   {
    "nama": "Energi & minyak",
-   "n": 11
+   "n": 10
   },
   {
    "nama": "Iran & Timur Tengah",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 14
+   "n": 13
   },
   {
    "nama": "Suku bunga & moneter",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 12
+   "n": 10
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,18 @@
   }
  ],
  "item": [
+  {
+   "judul": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children’s Accounts TODAY!",
+   "link": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+   "terbit_utc": "2026-12-21T20:30:05Z",
+   "ringkas": "“Trump Accounts are like a rocket ship – it’s been amazing… we’re encouraging every parent to claim your child’s Trump Account today. Get it fast!” – President Donald J. Trump Today, President Donald J. Trump hosted philanthropic leaders and parents to celebrate the historic…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-21T21:11:39Z"
+  },
   {
    "judul": "Presidential Message on the Seventh Birthday of the United States Space Force",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/",
@@ -1149,66 +1161,6 @@
     "Proclamations"
    ],
    "topik": [],
-   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
-  },
-  {
-   "judul": "National Seafood Month, 2026",
-   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/national-seafood-month-2026/",
-   "terbit_utc": "2026-10-22T20:51:22Z",
-   "ringkas": "By the President of the United States of America A Proclamation Across our Nation’s harbors and fishing communities, the unrivaled skill and resolve of American fishermen and seafood producers turn the bounty of our waters into food for our families and enduring economic…",
-   "kategori": "Proklamasi",
-   "kategori_resmi": [
-    "Presidential Actions",
-    "Proclamations"
-   ],
-   "topik": [
-    "Ekonomi & fiskal"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
-  },
-  {
-   "judul": "DECREASING HOUSING COSTS FOR THE AMERICAN PEOPLE",
-   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/decreasing-housing-costs-for-the-american-people/",
-   "terbit_utc": "2026-10-22T20:48:38Z",
-   "ringkas": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose. The American Dream of homeownership is a vital pillar of our great country. It is the policy of my Administration to reduce…",
-   "kategori": "Perintah eksekutif",
-   "kategori_resmi": [
-    "Presidential Actions",
-    "Executive Orders"
-   ],
-   "topik": [],
-   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
-  },
-  {
-   "judul": "Presidential Determination Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Domestic Petroleum Production, Refining, and Logistics Capacity",
-   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-domestic-petroleum-production-refining-and-logistics-capacity-c139/",
-   "terbit_utc": "2026-10-22T20:41:16Z",
-   "ringkas": "MEMORANDUM FOR THE SECRETARY OF WAR SUBJECT: Presidential Determination Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Domestic Petroleum Production, Refining, and Logistics Capacity On January 20, 2025, I issued Executive Order 14156 (Declaring a…",
-   "kategori": "Memorandum presiden",
-   "kategori_resmi": [
-    "Presidential Actions",
-    "Presidential Memoranda"
-   ],
-   "topik": [
-    "Energi & minyak",
-    "Pertahanan & keamanan"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
-  },
-  {
-   "judul": "Adjusting Imports of Wind Turbines and Their Parts and Components into the United States",
-   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-wind-turbines-and-their-parts-and-components-into-the-united-states/",
-   "terbit_utc": "2026-10-22T19:32:11Z",
-   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Within the past 90 days, the Secretary of Commerce (Secretary) transmitted to me a report on his investigation into the effects of imports of wind turbines and their parts and components on the national security…",
-   "kategori": "Proklamasi",
-   "kategori_resmi": [
-    "Presidential Actions",
-    "Proclamations"
-   ],
-   "topik": [
-    "Tarif & dagang",
-    "Pertahanan & keamanan"
-   ],
    "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
   }
  ],
