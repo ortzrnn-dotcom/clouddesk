@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-21T04:11:23Z",
+ "dibuat_utc": "2026-12-21T07:41:45Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 542,
- "jumlah_24j": 26,
+ "jumlah": 544,
+ "jumlah_24j": 29,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 80
+   "n": 78
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 69
+   "n": 70
   },
   {
    "nama": "Suku bunga",
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 143
+   "n": 144
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -44,14 +44,63 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 150
+   "n": 151
   },
   {
    "nama": "Lainnya",
-   "n": 138
+   "n": 140
   }
  ],
  "artikel": [
+  {
+   "judul": "Frankie Valli, lead singer of The Four Seasons, dies at 92",
+   "ringkas": "Frankie Valli, the lead singer of The Four Seasons, has died, his family announced. He had been hospitalized in Los Angeles days earlier after feeling unwell. NBC News’ Anne Thompson takes a closer look at his life.",
+   "link": "https://www.nbcnews.com/now/video/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92-275633221806",
+   "terbit_utc": "2026-12-21T05:10:18Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92eEtGZFdSZmh2ZTI4amZ4dVFUSFZZZG5taWVZYWM5a28xRXF6SGo2OTV6NGZUckVGZW5iWmZoSkU0bDhTaldV?oc=5",
+   "terbit_utc": "2026-12-21T04:45:32Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal",
+   "ringkas": "Singapore on Sunday said it will launch a new investigation into Megaspeed, the company at the center of the scandal involving its former CEO’s affair with Nvidia CEO Jensen Huang and allegations surrounding the smuggling of Nvidia AI...",
+   "link": "https://www.nbcnews.com/business/corporations/singapore-launches-new-probe-megaspeed-company-center-nvidia-scandal-rcna615727",
+   "terbit_utc": "2026-12-21T04:10:12Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
   {
    "judul": "Democrats praise Timothée Chalamet’s plea for AI guardrails on ‘SNL’",
    "ringkas": "Movie star Timothée Chalamet made waves among Democratic lawmakers following his call to regulate artificial intelligence on NBC’s “Saturday Night Live.”",
@@ -92,6 +141,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/congress-approves-sweeping-overhaul-of-college-sports-275625029807",
    "terbit_utc": "2026-12-21T00:15:57Z",
    "feed": [
+    "Google News",
     "Politics",
     "U.S. news"
    ],
@@ -101,6 +151,22 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "New White House push to ‘accelerate’ change in Cuba",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTNpbFNod3piZmNCREZwbFZCS3pJWlRpVDctZjcxUk14cjVGZVlXc21DTVl4SndCbHkyU0FQMEk4d3pXYjdVWTNjcWM2b0I0X29KSHg3aUZhSloweGFYd0hFNG5MYWRJNzQwX1RfQUpHeTZsUjNMUG5ZLW5iX1ZLb3pFTEVqREx2VGxHSm5MdmtyRjhpOHJlZHR1d0JsUkx3MnQ4WnRlXzY?oc=5",
+   "terbit_utc": "2026-12-20T23:54:21Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Timothée Chalamet calls for A.I. guardrails while hosting ‘SNL’",
@@ -279,21 +345,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Iran: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-20T15:38:48Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Iran"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "New Ukrainian strikes fully halt transport across Crimea’s Kerch Bridge, Kyiv says",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2hjb1k5YnJQU0U3dmFfM3l5N1NGMENxcWlQaG00aGkxNF9DM2R1OTV0RWNsaHR1clZpc0U3R3VzYk1lZm9iVmo1bm85TmxsYXVpVTl6MWJwYlNBbFFYMnBuYzRoNVN2Rm1wcGNVUkFNbEk0M1N4Z2tYZHJDSzktc18yTjhnWF9IZTRXRDRmbExqazFxUE14WU5PSFdVOHF2RUtxRFlqdHE2dllZbm9sYWNB?oc=5",
@@ -395,6 +446,21 @@
    ],
    "jenis": "video",
    "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-20T14:45:53Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
@@ -702,7 +768,7 @@
    "judul": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
    "ringkas": "Former immigrant detainees say the water from the tap made them and their children sick and were forced to buy water at steep costs; the company and ICE deny the allegations.",
    "link": "https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168",
-   "terbit_utc": "2026-12-19T11:00:00Z",
+   "terbit_utc": "2026-12-19T11:00:40Z",
    "feed": [
     "Google News",
     "Politics",
@@ -1063,6 +1129,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
    "terbit_utc": "2026-12-18T23:42:52Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -1900,6 +1967,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/teen-released-in-deadly-nyc-subway-attack-case-275490373682",
    "terbit_utc": "2026-12-18T00:17:53Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
@@ -8841,36 +8909,6 @@
    "pertama_dilihat_utc": "2026-12-08T01:07:00Z",
    "kategori": [
     "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "China touts new era of military capability at Zhuhai air show as U.S. officers look on",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFQwZmpBNjNTVmItelRsdWtpODdOU0gtQnlIQmlCNFpvejF4UV81dGJmN002OWpySm9xbUlHLVptR2RvVWtlY0N1ZDVpMTdiSEN4cUJlcnVoUEo0d2xfMzd5d0U4TGdrT19pWmY3UUlZWUNYeWl0NVhNRTNBVVlCTHZwb2NPT3BRRjgxbFAxRXRUNW9UdzRHQWRTWTY4elZSYTBB?oc=5",
-   "terbit_utc": "2026-12-07T07:40:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T07:40:00Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDR1SlA3MWpRSHJES3FfOUhoSFotNzRqVWg1Q1QyUjZBTEJIMzd1QTlmV1dLeVZEbnRGbjNNRTZZVEtsRmo2ajBkOS1XT28waVRYMjBtWTZ5SnNlSjRLWmVjZWVQNDFUa0lWN0JaLTJNek9EMU5ZYzdMaktnb2Y5TEVGVG5iR3M3d0lwTnY1UjRaSFlVZHRMbUZnYm9yZDQ?oc=5",
-   "terbit_utc": "2026-12-07T06:03:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T06:03:00Z",
-   "kategori": [
-    "Perang"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
