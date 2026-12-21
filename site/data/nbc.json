@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-21T01:45:25Z",
+ "dibuat_utc": "2026-12-21T04:11:23Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 538,
- "jumlah_24j": 22,
+ "jumlah": 542,
+ "jumlah_24j": 26,
  "kategori": [
   {
    "nama": "Perang",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 68
+   "n": 69
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,56 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 141
+   "n": 143
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 145
+   "n": 147
   },
   {
    "nama": "Partai & Kongres",
-   "n": 148
+   "n": 150
   },
   {
    "nama": "Lainnya",
-   "n": 137
+   "n": 138
   }
  ],
  "artikel": [
+  {
+   "judul": "Democrats praise Timothée Chalamet’s plea for AI guardrails on ‘SNL’",
+   "ringkas": "Movie star Timothée Chalamet made waves among Democratic lawmakers following his call to regulate artificial intelligence on NBC’s “Saturday Night Live.”",
+   "link": "https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716",
+   "terbit_utc": "2026-12-21T02:37:23Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T04:11:23Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Dec. 20: Storm threatens holiday travel, White House pushes change in Cuba",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzRoMW1sRWJoRnNDRFZCb3M3d0ZCdHB6aXlBelFmQi1FZHJfYW5KTnNwaUpKYk9pZklKdndFT3gtTWxoVTNFQ0cxaGtsNnRubWxHY0Fybi1GM0ZaTDV6NFF5UlEtbkdIVWh4VXBKZlVXOWhqeXI0UkItYkY0NGdYUlZTZEc3MldGRkp4NF82R3RKcDY1ZDJKTHNEWHhPTi14Rmc?oc=5",
+   "terbit_utc": "2026-12-21T00:44:50Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T04:11:23Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Congress approves sweeping overhaul of college sports",
    "ringkas": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has...",
@@ -64,6 +98,21 @@
    "pertama_dilihat_utc": "2026-12-21T01:45:25Z",
    "kategori": [
     "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Timothée Chalamet calls for A.I. guardrails while hosting ‘SNL’",
+   "ringkas": "Timothée Chalamet used the closing moments of “Saturday Night Live” to call for guardrails on artificial intelligence. NBC News’ Ryan Chandler reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/timothee-chalamet-calls-for-a-i-guardrails-while-hosting-snl-275625029756",
+   "terbit_utc": "2026-12-20T23:53:34Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T04:11:23Z",
+   "kategori": [
+    "Lainnya"
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
@@ -148,6 +197,23 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump Tariffs: Breaking News on Reciprocal Tariffs, Economic Impact, Policies & More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDUWNXLWZ4WllPV1ptVGh2YUs5M1laTUNsVjRVMWo5Zmp0aWI2UnBBcEIyZDVDdG9IWk9wTmJXZFhNc3lzSWNyOTJWQnNxZWNIQ3UtMmtOdWFwUQ?oc=5",
+   "terbit_utc": "2026-12-20T18:52:38Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T04:11:23Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
