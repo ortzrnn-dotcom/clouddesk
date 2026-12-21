@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-21T07:41:45Z",
+ "dibuat_utc": "2026-12-21T10:15:05Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 544,
- "jumlah_24j": 29,
+ "jumlah": 539,
+ "jumlah_24j": 28,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 144
+   "n": 141
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 147
+   "n": 144
   },
   {
    "nama": "Partai & Kongres",
-   "n": 151
+   "n": 150
   },
   {
    "nama": "Lainnya",
@@ -53,27 +53,10 @@
  ],
  "artikel": [
   {
-   "judul": "Frankie Valli, lead singer of The Four Seasons, dies at 92",
-   "ringkas": "Frankie Valli, the lead singer of The Four Seasons, has died, his family announced. He had been hospitalized in Los Angeles days earlier after feeling unwell. NBC News’ Anne Thompson takes a closer look at his life.",
-   "link": "https://www.nbcnews.com/now/video/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92-275633221806",
-   "terbit_utc": "2026-12-21T05:10:18Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
    "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92eEtGZFdSZmh2ZTI4amZ4dVFUSFZZZG5taWVZYWM5a28xRXF6SGo2OTV6NGZUckVGZW5iWmZoSkU0bDhTaldV?oc=5",
-   "terbit_utc": "2026-12-21T04:45:32Z",
+   "terbit_utc": "2026-12-21T06:44:17Z",
    "feed": [
     "Google News"
    ],
@@ -83,6 +66,23 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
+  },
+  {
+   "judul": "Frankie Valli, lead singer of The Four Seasons, dies at 92",
+   "ringkas": "Frankie Valli, the street-corner crooner from Newark, New Jersey, whose powerful falsetto propelled The Four Seasons quartet to stardom in the 1960s, and who went on to have a successful solo career that spanned generations, has died,...",
+   "link": "https://www.nbcnews.com/news/obituaries/frankie-valli-lead-singer-four-seasons-dies-rcna590577",
+   "terbit_utc": "2026-12-21T04:43:05Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/obituaries"
   },
   {
    "judul": "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal",
@@ -8835,83 +8835,6 @@
    ],
    "jenis": "artikel",
    "seksi": "business/corporations"
-  },
-  {
-   "judul": "Why the Trump administration has barred South Africa from the G20 summit",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjI0aDI3WW5Vc3NKbzJuSDlpX28yajk3aFc3RzRRUkJJX0F1ZU51alQ1aHU2Q1hmY1c5aDRBLThORDdZSnZoMDNCbGZ5Z3ZERHVxTHBLSzhqWkVCNTdtN1dXNGF1TWVDZmdUd3hCRVluNjlLdF9PeDdyeXluLWhYbmVtY1JvVGJXNUsyczZlNC16QkhhSDRRRHNjbXAxMEtZ?oc=5",
-   "terbit_utc": "2026-12-07T10:10:23Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T10:10:23Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "DOJ seeks to close East Potomac golf course with new law despite judge’s temporary block",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZndPV1luSi1PQWpQUVZlOUJKeXB1VElyc3d2Y19laUl0R2xYUDdOYzFEaWgtQWY1S2pNVU1BVGhwQjBpRDY5bnlfVnlrREJWLVdKUEZ1Tl9OT0ZEUWMtYWhPVGhvb2kzR2ZCT3VjTlh3aHllS2M3STNPYUtZUUszOVRjYU9DRm5XbUtrdEJ0ZHFFVy1lY1N3U1JDS0o1djcyc0thN3VoYnN3cnZieW1DR3pBRkI?oc=5",
-   "terbit_utc": "2026-12-07T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T19:45:00Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGNIcjlQWmJrU0lhb0h2QU8wZmVrUlVwcTRndGk0UnlhZ20zUG1EOFN3SEcxdGtoT2x0bjZ1TTdxZ0RGbHpZWGczQ202OXBSNXN2YjFYUllaNW9jSWtFS0NXNldhX0tDTzJPdnA4bFFJVDlwdnk5c1dVS1B3cTQ2WnFmdmpnc0dVNFNfMXNrTWpHbk53ZmI2TGN0bXFMbHpNeV9SLXp6VnM?oc=5",
-   "terbit_utc": "2026-12-07T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T23:23:57Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump to celebrate Kennedy Center Honors across town as the venue itself is closed for repairs",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWG1QZi1OdF9IUjQxNHRVU2NqWVFVd0dHcldsUFFtQVJ6RVpNenQwUS1maWh0SDlVcUUwTVdmdklvbkE0VmoyRll0bmxTYnd5bkg3NWtsdFZtTEFKd253Zl9GSUVXeHItZnk2M3M3TGR4bHpBcVdramZ2UzdqeDFqcWtCNjJVazNwQlpRc1VudU5YRTFJUm1FRG10MmFyOXhzakt5bi1EdDZlandEZEtCaG1TRQ?oc=5",
-   "terbit_utc": "2026-12-07T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T13:25:44Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "San Antonio man shot by ICE is intubated and sedated but expected to recover, his attorney says",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXpyS2l3TGt6OHFrbHF5M3ZkcDV0UmkyNl80RE1oN2hnMTlGdkdiZEtmREpDWTMtQm5JSmZBQUpHajlVSFlVU1dLc2FHdkZtbmlsUl9HZDF5UDM1dDZ2R2RHNXJwWFdkNHRpcGFFNHIySV9NbEFPZHJHWmhxYnFYZHVCdXV4MTdpZlNFelB4Vng5cTlhZ3A1NnJNY2E0Q0g5ZGdtR2dLVDRaM29LVGU4OW0xajVqQm5jNnc?oc=5",
-   "terbit_utc": "2026-12-07T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T01:07:00Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
