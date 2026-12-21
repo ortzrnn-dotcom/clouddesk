@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-21T16:00:19Z",
+ "dibuat_utc": "2026-12-21T19:05:25Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 544,
+ "jumlah": 548,
  "jumlah_24j": 26,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 80
+   "n": 81
   },
   {
    "nama": "Iran",
-   "n": 10
+   "n": 11
   },
   {
    "nama": "Minyak",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 70
+   "n": 69
   },
   {
    "nama": "Suku bunga",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 142
+   "n": 144
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 145
+   "n": 147
   },
   {
    "nama": "Partai & Kongres",
-   "n": 153
+   "n": 154
   },
   {
    "nama": "Lainnya",
@@ -53,11 +53,59 @@
  ],
  "artikel": [
   {
+   "judul": "Iran war clashes leave fate of massive defense bill uncertain heading into 2027",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHkyUmEzUVBGMlVNak5DWlB3UmZCbmRuSF9pU1ZsTUVfRkMyRE5ZTmpWbXJvcW56VDZwQ05ZWV9sUHgzem91SGhwSHRLUTlqNldpYXd3NHEtU2h1R3FEMEoxQjNoY29DbU04a3A2Y3VNbG50NzBKS1hmVm1pNVdCMFRzTU5YSVlmLWlDRnI4X1QtRjVtRF9KOHFvMWd5VHdGMjE3UFNUaldVNTlwRTJDWWFJbUI3OHc?oc=5",
+   "terbit_utc": "2026-12-21T17:09:16Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T19:05:25Z",
+   "kategori": [
+    "Perang",
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump administration wants to pay some parents to stay at home with their children",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXzNMS2JkNkpfWkcxOFBzOUZUdzBmWWJUanQ1eE51b0x2d2Fva3dxb1NBMVhhenBGUVVkWWFyWmNGTUdOam00ZktZSnh5TTR0YUlYLVRnWlhUV1A5Q3U1WndHYUdLc05tQWxzaFdpZFg2UHFLSFdZQkJFSTluRmplcjItY19tc1owQ3VTUUJhUzNtQnJTOXc0dzFiQ21aVmpJV1kwbmdlSFFTT09HUDFib2lLZXN5RTJUUHlCdA?oc=5",
+   "terbit_utc": "2026-12-21T17:00:12Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T19:05:25Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92eEtGZFdSZmh2ZTI4amZ4dVFUSFZZZG5taWVZYWM5a28xRXF6SGo2OTV6NGZUckVGZW5iWmZoSkU0bDhTaldV?oc=5",
+   "terbit_utc": "2026-12-21T15:37:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Cyberattacks disrupt online services at Duke University and Carnegie Mellon University",
    "ringkas": "Cyberattacks interrupted online services at Duke University and Carnegie Mellon University over the weekend, leading both educational institutions to restrict access to computer systems.",
    "link": "https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772",
    "terbit_utc": "2026-12-21T15:23:00Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -67,6 +115,21 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "Upstate New York governments sue Trump over renaming Lake Ontario ‘Lake America’",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHJ0OWlDT3VuWTBqYTZ0WGl0TXpZNERLNlA5LUpfbWRtajhmNnV5VFJvczl2YW40ZHdiWUNLd1dvMjRSbjhzVmpidkdvZEdjM29ZV2NNeVRjekJsTHQ3UDhicWZhdzFwb0l4QUg3WUhiSjlRcmZXSlB1RmFERzhpMUgwSGhwbkdWcUdtTGhfQzlUSkRDNk9WUTdsckU5anBORFNJMW10cGFLeFE5ZHRadmtTZXR3U3JNOE04SkFRNlNCQQ?oc=5",
+   "terbit_utc": "2026-12-21T15:15:18Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T19:05:25Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
@@ -330,21 +393,6 @@
    "seksi": "nightly-news/video"
   },
   {
-   "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92eEtGZFdSZmh2ZTI4amZ4dVFUSFZZZG5taWVZYWM5a28xRXF6SGo2OTV6NGZUckVGZW5iWmZoSkU0bDhTaldV?oc=5",
-   "terbit_utc": "2026-12-20T23:38:27Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "New rule bans sexual relationships between senators and employees",
    "ringkas": "The Senate unanimously passed a new rule early Sunday barring sexual relationships between senators and employees.",
    "link": "https://www.nbcnews.com/politics/congress/new-rule-bans-sexual-relationships-senators-employees-rcna615678",
@@ -476,6 +524,21 @@
    "seksi": "politics/congress"
   },
   {
+   "judul": "Tim Scott: In 2028, Republicans will either ‘transform America’ or will ‘become less relevant’",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGFPRkEtZlJXY0hMcDNacTdyNmJCVkZmX3dNSVJ5bGIySTVUeXplVTZ5VTFmdXVQNTlPVkFiLUJmd1YtYUpicWNyOXpmcXlpVUVVLWR0RTBYUGUtUUJka0h0bHdLNnFMbVRpLWdoQm5fMWFPdVdUcnktVldpazNHdDNLWjc1aG5RRHpDcDJIc3RvOGlNekhPVm0zMkxSeTNJLWUtRnE4RlkwcUJYVVctVnF3dDNYME90YkVmbEFfdTd3SnFfejdVMlhzd1RMZlRYUm0wM29POGR2RDU3bldN?oc=5",
+   "terbit_utc": "2026-12-20T16:17:55Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T19:05:25Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Thomas Massie says Epstein bill is ‘checkmate’ moment for Trump admin: Full interview",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMDBRajBxVDE1NmJiLXh3WVRfUDdsSFhvVVNyZG5QajE4eWpyVzZxTGNOTUZwTHJRNlhaeEhJRlF6RHJSRXBQcHRmaVl3OTdPMEFFRGkyMG1TV0s1Qkl1MHdSdC1NdXFWbFU3OGlWc0s5dlhKQ2dpb2pjNjVCc0tWdm9kNjBhaENFbzhqZUxNNnJZVk1Sa01Uak04UmRzYnM2bzBkc01PTTV5MmF1UmZGM3RIUktGeThMalFEM01kOV9UakJpQU9uMDRIUHZBSWFkQVJCZzY5dw?oc=5",
@@ -499,6 +562,21 @@
     "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-21T01:45:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "‘He did nothing but shift blame’: Tina Smith calls Lutnick’s testimony ‘defiant’ and ‘defensive’",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVDhuUnJWVWtMaFVTa1FmdE1UTDByc0VLcW1BNG9TSDBFbHBXV1l6YlhfaTdPVkZINjJXOWR6RWlDVjlQMERVX1dRYkdWRjJQcE8yTzhfX3RaRVFVQzJKWXhUME56QlNRT3B1cG1pRWFETTZUbWhhOER6TnU4amo0NjlzeUhiYW5mWVc2Y2NySGRjQUI5Q0hyRHFoZlR6dzBwSnpjSWtXcGRKY2t4dm9oeV9fSFVpYW5NNUVTSjNhUjNyc0pDZ3ZTNGxGTkJhY055MFdpOEdjbnpnbXV4dEVBa3ZB?oc=5",
+   "terbit_utc": "2026-12-20T15:31:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T19:05:25Z",
    "kategori": [
     "Pemerintahan & kebijakan"
    ],
@@ -2097,6 +2175,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/wheelchair-users-face-months-of-delays-when-seeking-repairs-275490373795",
    "terbit_utc": "2026-12-18T00:24:10Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -8905,22 +8984,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Wall Street begins trading 23 hours a day, 5 days a week",
-   "ringkas": "Overnight trading began on major U.S. markets for the first time in a bid to capture global investments.",
-   "link": "https://www.nbcnews.com/business/markets/wall-street-begins-trading-23-hours-day-5-days-week-rcna613322",
-   "terbit_utc": "2026-12-07T17:38:47Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T17:38:47Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/markets"
   }
  ],
  "errors": []
