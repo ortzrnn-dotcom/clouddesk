@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-21T21:11:39Z",
+ "dibuat_utc": "2026-12-21T23:07:51Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 81,
- "jumlah_24j": 3,
+ "jumlah": 83,
+ "jumlah_24j": 4,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -16,7 +16,7 @@
   },
   {
    "nama": "Proklamasi",
-   "n": 11
+   "n": 12
   },
   {
    "nama": "Nominasi & penunjukan",
@@ -28,7 +28,7 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 19
+   "n": 20
   },
   {
    "nama": "Rilis",
@@ -50,7 +50,7 @@
  "topik": [
   {
    "nama": "Tarif & dagang",
-   "n": 9
+   "n": 10
   },
   {
    "nama": "Energi & minyak",
@@ -82,6 +82,33 @@
   }
  ],
  "item": [
+  {
+   "judul": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
+   "terbit_utc": "2026-12-21T22:00:00Z",
+   "ringkas": "An Action-Oriented Transformative Agenda, Ambitious Vision, and Measurable Results AMERICA’S FOSTER CARE CHILDREN Fostering the Future Accounts (June 11, 2026) First Lady Melania Trump introduced savings and investments accounts that children in foster care can personally own.…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-21T23:07:51Z"
+  },
+  {
+   "judul": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+   "terbit_utc": "2026-12-21T21:29:20Z",
+   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Anthracite coal is an integral component used in electric arc furnace steelmaking, which is the most common form of steel production in the United States. American steel builds our Navy ships, Army vehicle armor…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [
+    "Tarif & dagang"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T23:07:51Z"
+  },
   {
    "judul": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children’s Accounts TODAY!",
    "link": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
