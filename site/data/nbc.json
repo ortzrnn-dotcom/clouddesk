@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-21T19:05:25Z",
+ "dibuat_utc": "2026-12-21T21:54:16Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 548,
- "jumlah_24j": 26,
+ "jumlah": 553,
+ "jumlah_24j": 30,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 81
+   "n": 80
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 69
+   "n": 70
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,124 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 144
+   "n": 146
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 147
+   "n": 149
   },
   {
    "nama": "Partai & Kongres",
-   "n": 154
+   "n": 153
   },
   {
    "nama": "Lainnya",
-   "n": 140
+   "n": 145
   }
  ],
  "artikel": [
+  {
+   "judul": "Congress clears AI chip export bill, sending it to Trump’s desk",
+   "ringkas": "The House of Representatives approved a sweeping package of export controls on Monday, sending it on to President Donald Trump’s desk to be signed into law.",
+   "link": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+   "terbit_utc": "2026-12-21T21:34:35Z",
+   "feed": [
+    "Business",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T21:54:16Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
+   "judul": "Trump boosts child investment accounts as parental sign-ups lag",
+   "ringkas": "President Donald Trump on Monday urged parents to sign up their children for Trump Accounts as SpaceX shares are now being added to the investment funds.",
+   "link": "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796",
+   "terbit_utc": "2026-12-21T21:08:19Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T21:54:16Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "New York hospital fires doctor after pregnant patients allegedly given drugs without consent",
+   "ringkas": "A doctor has been fired after dozens of pregnant women treated at St. John’s Episcopal Hospital in Queens were allegedly given drugs as part of a research study without their knowledge or consent over a period of about two years. NBC...",
+   "link": "https://www.nbcnews.com/now/video/new-york-hospital-fires-doctor-after-pregnant-patients-allegedly-given-drugs-without-consent-275671621710",
+   "terbit_utc": "2026-12-21T20:47:45Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T21:54:16Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and the U.S.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMENmdE4zemcySERLN2x0Sm9naHZDYnFDZGFDRW1lT2ZLUEh0ZUdENldDX0ZTdWthS2tBeG11UmZ3QkcwLVRfVTZ4a1UtQlBhdktIM1dINEhrQWZRTHRQMm9vbWZGV2Yybi1MVjZsa2lOQVZ5OWVvLTBBN00tb3l4Ui05ME4zcC12Y244UTZIcEZFTU52LVdFU2xLeWxUYWNnQTNXM1ZmMC15WkNPdDdZNjZOSQ?oc=5",
+   "terbit_utc": "2026-12-21T20:27:22Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T16:00:19Z",
+   "kategori": [
+    "Perang",
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "RSV cases are rising nationwide, later than usual",
+   "ringkas": "Cases of RSV are starting to tick up across the country.",
+   "link": "https://www.nbcnews.com/health/health-news/rsv-cases-are-rising-nationwide-later-usual-rcna615821",
+   "terbit_utc": "2026-12-21T19:47:03Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T21:54:16Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/health-news"
+  },
+  {
+   "judul": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’",
+   "ringkas": "Nvidia CEO Jensen Huang told employees in a company-wide memo that he had let them down this year.",
+   "link": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
+   "terbit_utc": "2026-12-21T19:45:02Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T21:54:16Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
   {
    "judul": "Iran war clashes leave fate of massive defense bill uncertain heading into 2027",
    "ringkas": "",
@@ -200,6 +302,23 @@
    "seksi": "weather/winter-weather"
   },
   {
+   "judul": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
+   "ringkas": "Powerful snowstorm systems are bringing heavy rain, tornadoes and hail as they move into the Northeast and parts of the West, forecasters said Monday, warning of major disruptions for millions traveling over the holiday period.",
+   "link": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
+   "terbit_utc": "2026-12-21T11:40:06Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T21:54:16Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/winter-weather"
+  },
+  {
    "judul": "Iran: Latest news and updates",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
@@ -209,22 +328,6 @@
    ],
    "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
    "kategori": [
-    "Iran"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and the U.S.",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMENmdE4zemcySERLN2x0Sm9naHZDYnFDZGFDRW1lT2ZLUEh0ZUdENldDX0ZTdWthS2tBeG11UmZ3QkcwLVRfVTZ4a1UtQlBhdktIM1dINEhrQWZRTHRQMm9vbWZGV2Yybi1MVjZsa2lOQVZ5OWVvLTBBN00tb3l4Ui05ME4zcC12Y244UTZIcEZFTU52LVdFU2xLeWxUYWNnQTNXM1ZmMC15WkNPdDdZNjZOSQ?oc=5",
-   "terbit_utc": "2026-12-21T11:07:26Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-21T16:00:19Z",
-   "kategori": [
-    "Perang",
     "Iran"
    ],
    "jenis": "artikel",
@@ -942,6 +1045,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Department of Justice News: Latest Updates on the DOJ and acting Attorney General Todd Blanche",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QLTJfc1ZWN1NIUmUtaVUyd2tDY3RBeGRhZEFjeXh5RU9XdFo4Qy1OWTQwNlJFeDl0MnJzY0phNFJVTm56U01Ibm9DM3FXQ1VzM2M5cTB1V0VmZ19CQW9DQg?oc=5",
+   "terbit_utc": "2026-12-19T15:00:03Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T21:54:16Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "U.S. blockade on Iran is straining the Navy, sources say",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k?oc=5",
@@ -1509,6 +1627,7 @@
    "link": "https://www.nbcnews.com/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-brian-thompson-275545669585",
    "terbit_utc": "2026-12-18T21:37:19Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
@@ -2011,7 +2130,7 @@
    "judul": "Latest U.S. military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWJDVVNHQnl6SC1BNmF4dTFnUXdXLWw4elcwalA3V0FnQ1lZWm9KOUtjSl94dHJNRjV1RXh5UF9hWEY1TG5BM21iNjB4c3daUmE2UnRZT2wzVTRhRXM2Mlk3MDUxbDRMc2k5MEhETjZBcUNMYXFZQVRiT2t5Slg5eGptMFJCeUwyVVh3UDdranlYWFFxa2FUczBFQUQ3dk5XYzJWOFY3RU5mQl9pMjE0S0pkcUIzM3hPVENLSzBhYklLa0hQMEE1TEJDUExZd056?oc=5",
-   "terbit_utc": "2026-12-18T05:15:00Z",
+   "terbit_utc": "2026-12-18T05:15:33Z",
    "feed": [
     "Google News"
    ],
@@ -6948,6 +7067,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Dashcam video shows moment leading up to Tesla crash allegedly involving ‘Autopilot’ mode",
+   "ringkas": "Dashcam video shows the moments leading up to a fatal crash in Illinois allegedly involving Tesla’s “Autopilot” mode. The family of Dr. Syed Imam has filed a wrongful-death lawsuit, blaming Tesla for the collision.",
+   "link": "https://www.nbcnews.com/video/dashcam-video-shows-moment-leading-up-to-tesla-crash-allegedly-involving-autopilot-mode-275148357752",
+   "terbit_utc": "2026-12-12T00:54:53Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T21:54:16Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
    "judul": "Gunman kills one in targeted mosque attack",
    "ringkas": "In Wisconsin, a terrifying attack on a Milwaukee mosque. Authorities say a 19-year-old man shot two people outside the Islamic Dawah Center, killing one of them. NBC News’ Maggie Vespa reports.",
    "link": "https://www.nbcnews.com/nightly-news/video/gunman-kills-one-in-targeted-mosque-attack-275145797875",
@@ -8938,52 +9072,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/united-kingdom"
-  },
-  {
-   "judul": "Mississippi governor asks lawmakers to draw new state legislative maps ahead of 2027 elections",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNak5WaEZCMXR0MWpvazRJekVmUVh1Y0RUekF5UmcxU3hBOWJqMHozM2xRX1pZUkxVVWZ1cXBFNzc3eDQ2N0xzcXE0dDM0UzYxaHowT2M5QTFDTXZrQnlLZXViaFVtR21QUUtmVVVqOWk2bHc2NnlFZ1JmWk9RZ01KSHhFaGlDUkswNDlFSTJaOUR0Y0RHS0c3dFdpeW5laEI4S3Btb0VWb0czWjBtYTZtMkFmLWFxUQ?oc=5",
-   "terbit_utc": "2026-12-07T21:52:46Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T21:52:46Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
-   "ringkas": "Nvidia’s top lawyer, Tim Teter, told House lawmakers in hours of closed-door testimony that he didn’t “know what Jensen was thinking” in taking his personal devices to China, according to a transcript released Monday.",
-   "link": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
-   "terbit_utc": "2026-12-07T21:28:13Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T21:28:13Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/corporations"
-  },
-  {
-   "judul": "In a shift, Pentagon stresses U.S. munitions shortage in funding battle",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDV0RFp2d2ZsWEE5elluUkh0VmtJT19CSThjUnVTc1VSWmRVd2N1aFUzdnBDMXFNSTZieVp0U3lucTRaMGoxUjFzSU9GZzY4R2VuSDA3WUM4b2djYmlka3BfZFdzZFh2YUpNOEpkaGRHZi1NdjVSU3dhOHIzdTlCaDBlcFF5VXJ6NkswSUhxN0VzcXFpNU5GVUlOMWNwcHZ2Wnhzcy1OZ1Jybk5SVEVnc0xDUWN5bDFBdjFvcmkxYw?oc=5",
-   "terbit_utc": "2026-12-07T21:02:47Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T21:02:47Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
