@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-21T10:15:05Z",
+ "dibuat_utc": "2026-12-21T13:22:24Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 539,
- "jumlah_24j": 28,
+ "jumlah": 543,
+ "jumlah_24j": 33,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 78
+   "n": 80
   },
   {
    "nama": "Iran",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 141
+   "n": 142
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 144
+   "n": 145
   },
   {
    "nama": "Partai & Kongres",
-   "n": 150
+   "n": 152
   },
   {
    "nama": "Lainnya",
@@ -52,6 +52,86 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "JD Vance Booed as Frustration Grows Within Republican Party",
+   "ringkas": "As Republicans prepare to give up control to Democrats, the Trump administration is facing new pressure coming from its own base. Vice President JD Vance was booed and jeered while addressing conservative activists over the weekend with...",
+   "link": "https://www.today.com/video/jd-vance-hits-back-at-hecklers-during-conservative-conference-275638853965",
+   "terbit_utc": "2026-12-21T12:26:27Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T13:22:24Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Hochul endorses AOC and Frankie Valli dies: Morning Rundown",
+   "ringkas": "New York Gov. Kathy Hochul endorses AOC for Senate. Frankie Valli dies at 92. And Democratic lawmakers praise Timothée Chalamet’s AI comments.",
+   "link": "https://www.nbcnews.com/news/us-news/hochul-endorses-aoc-frankie-valli-dies-morning-rundown-rcna615575",
+   "terbit_utc": "2026-12-21T12:02:59Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T13:22:24Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Millions face holiday travel chaos as snow storms, hail and tornadoes sweep through the U.S.",
+   "ringkas": "Powerful snowstorm systems are set to bring heavy rain, tornadoes and hail as they move into the Northeast and parts of the West, forecasters said Monday, warning of major disruptions for millions traveling over the holiday period.",
+   "link": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
+   "terbit_utc": "2026-12-21T11:40:06Z",
+   "feed": [
+    "Business",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T13:22:24Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/winter-weather"
+  },
+  {
+   "judul": "Gov. Kathy Hochul endorses Ocasio-Cortez in New York Senate race",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlNyeDltYWFURUhTZVB0TC1LYVdZcTB2dFhTa0J5TGlrX1NtUEhyZm9jb2ZHQUxlclI1bGZkV2Z3WlBYZC1oUjFweWdtYVV3ZWpFU3BLdk13bWdXeDNkckRNak5sMmVUZlVuLXpISC1UYVIycjJJdk5maEJYM1o2RTBTUEdub0lWSDNXT3IxUnhqQkZXOUpaX3h3SlVHVnNjbDVzZF9rWTY2VmxCbnhmaW1ZcVZ6UVhBUGc?oc=5",
+   "terbit_utc": "2026-12-21T11:00:41Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T13:22:24Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Poland foils Russian plot to burn warehouse supplying Ukrainian army",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPblZHTUQ5TXpEQlc5Z1hkbUVQdHdRT0M2T2lPUmpnSnhEMW9pZnJ3cTFFb1FXQmRoRmxzQlNEd2JhaU5Qc051ZXcyN3BfTDZtalhObkNwa19LQnNoTFQ2bTItOTlWSkk1MV8tOFNnRnVSNjVLQV9jZ1pZbE1lNXR0OFY1UFFyOWxUUkN2N003VFhHOWU0ZG55Y0pUMjBWWi1Fc2owaE9uVzEyRE5vWTV5dm0zRQ?oc=5",
+   "terbit_utc": "2026-12-21T10:22:48Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T13:22:24Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
    "ringkas": "",
@@ -153,6 +233,21 @@
    "seksi": "nightly-news/video"
   },
   {
+   "judul": "Meet the ‘Flying Santa’ delivering Christmas magic to military families",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXN6OWZzdnRIa0JnOHZRQjZCdDZoeFZjOWMzOEo5bk1CR3A1QlFLaXl1M3dpNWdNRHBhanlSdTVETjkxSE9rblVkYXRkSEdSTVVfVzBFWFY3VkdoVXF2TVRkSHB1TzRsTlJPYmxjYkVxc3JBZHBGcGtYOHZSRXBzMnBNUUExRU9qM29IRFpLX0RXT1JDUFVjWmNyRWp6MGRTb0hHZkY4VDJJYjF4Mi1ZSXNCZ2FTMVA3MWxwN0dSM2ViR2s?oc=5",
+   "terbit_utc": "2026-12-21T00:13:01Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T13:22:24Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "New White House push to ‘accelerate’ change in Cuba",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTNpbFNod3piZmNCREZwbFZCS3pJWlRpVDctZjcxUk14cjVGZVlXc21DTVl4SndCbHkyU0FQMEk4d3pXYjdVWTNjcWM2b0I0X29KSHg3aUZhSloweGFYd0hFNG5MYWRJNzQwX1RfQUpHeTZsUjNMUG5ZLW5iX1ZLb3pFTEVqREx2VGxHSm5MdmtyRjhpOHJlZHR1d0JsUkx3MnQ4WnRlXzY?oc=5",
@@ -174,6 +269,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/timothee-chalamet-calls-for-a-i-guardrails-while-hosting-snl-275625029756",
    "terbit_utc": "2026-12-20T23:53:34Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-21T04:11:23Z",
@@ -8805,37 +8901,9 @@
    ],
    "jenis": "artikel",
    "seksi": "world/asia"
-  },
-  {
-   "judul": "Will AOC make a bid for Schumer's Senate seat?",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGZkSVcwbF83T01PZjhBX1RydlRuZHRhTUtxWE83cWgtblhaMkliNm9FVVZ2STVZUTlqd0ZmbmdGeFQxQ2dNZjUyUTljVzBEb2JUXzRFcW9KS19wUzlwejdmeXdvWHA4d2NEbDlqdjlGX1RSeDNvclhvNnhBbktPaTJjTU5wVGVJTlRNRGVmdjVvc24xNGlzWmstYw?oc=5",
-   "terbit_utc": "2026-12-07T13:18:02Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
-   "ringkas": "Elon Musk’s two trillion-dollar companies, SpaceX and Tesla, have terminated merger talks after not being able to settle on a valuation for the resulting firm, Tesla said in a Securities and Exchange Commission filing Monday.",
-   "link": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
-   "terbit_utc": "2026-12-07T12:03:13Z",
-   "feed": [
-    "Business"
-   ],
-   "pertama_dilihat_utc": "2026-12-07T12:03:13Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/corporations"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (ekonomi): HTTP Error 429: Too Many Requests"
+ ]
 }
