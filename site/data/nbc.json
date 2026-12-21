@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-20T21:58:38Z",
+ "dibuat_utc": "2026-12-21T01:45:25Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 534,
- "jumlah_24j": 20,
+ "jumlah": 538,
+ "jumlah_24j": 22,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 142
+   "n": 141
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 143
+   "n": 145
   },
   {
    "nama": "Partai & Kongres",
@@ -48,16 +48,81 @@
   },
   {
    "nama": "Lainnya",
-   "n": 136
+   "n": 137
   }
  ],
  "artikel": [
+  {
+   "judul": "Congress approves sweeping overhaul of college sports",
+   "ringkas": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has...",
+   "link": "https://www.nbcnews.com/nightly-news/video/congress-approves-sweeping-overhaul-of-college-sports-275625029807",
+   "terbit_utc": "2026-12-21T00:15:57Z",
+   "feed": [
+    "Politics",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T01:45:25Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "New rule bans sexual relationships between senators and employees",
+   "ringkas": "The Senate unanimously passed a new rule early Sunday barring sexual relationships between senators and employees.",
+   "link": "https://www.nbcnews.com/politics/congress/new-rule-bans-sexual-relationships-senators-employees-rcna615678",
+   "terbit_utc": "2026-12-20T23:00:29Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T01:45:25Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Here’s the biggest news you missed this weekend",
+   "ringkas": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president.",
+   "link": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-20-rcna615469",
+   "terbit_utc": "2026-12-20T23:00:00Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Vance faces boos at TPUSA event, and ‘Dunesday’ has a record-setting open: Weekend Rundown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTEg0d1NiYlRHZHJZcFFQTTcydkVuQ1A2dnB3M1Bqb3dlMzQxWW82UTRHRTYtZ1JLWEhvMl9FUHFnOUljUEsyTW5yaDFNeXBRVFZlOVlYdWo2cFdEV2xQcjBNREtxd1ZqSjMxVlJ1dlF2R1Ita0s4Rl9uclVRM1VrZw?oc=5",
+   "terbit_utc": "2026-12-20T23:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T01:45:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "New York doctor fired after pregnant patients allegedly given drugs without consent as part of research study",
    "ringkas": "A doctor has been fired after dozens of pregnant women treated at a New York City hospital were allegedly given drugs as part of a research study without their knowledge or consent over a period of about two years.",
    "link": "https://www.nbcnews.com/news/us-news/doctor-fired-pregnant-patients-drugs-rcna615613",
    "terbit_utc": "2026-12-20T20:12:17Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -67,6 +132,37 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "New York doctor fired after pregnant patients allegedly given drugs without consent",
+   "ringkas": "A doctor has been fired after dozens of pregnant women treated at a New York City hospital were allegedly given drugs as part of a research study without their knowledge or consent over a period of about two years.",
+   "link": "https://www.nbcnews.com/news/us-news/doctor-fired-pregnant-patients-drugs-rcna615613",
+   "terbit_utc": "2026-12-20T20:12:17Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T01:45:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHZPb3d6UUpaRm44TTlDNDJuWnlBVmFtWk10UVZ1ZEtwQ2Q3M0FYLXVsNEYxUGF0TlFCWG9XLVlId21OZnduNzJsVWp0Y2tGT2c3ZnBQaFoxRHFIZGdpcXk1NENGZ3V0Q3Mya29uV25Fc1FLQnVUNURqQzdLWlBoYU9wcXF4TG0yWkxRdUUtZUlNRnBUNTR0VXlfRThyVC1nR2hZU2FkR0tCUHBwck16TDVB?oc=5",
+   "terbit_utc": "2026-12-20T18:34:12Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T01:45:25Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Thomas Massie dismisses Trump’s attacks on the new Epstein files law",
@@ -97,6 +193,36 @@
    "pertama_dilihat_utc": "2026-12-20T19:00:31Z",
    "kategori": [
     "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Tim Scott says it’s ‘hard to tell’ if Lutnick’s Nvidia testimony was ‘truthful’: Full interview",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2F1OGVfcDBDOWQtNHdkeFp1VUhMVnZhZmdMTTBmdGE0dW5USmVDOVoxeHFVSXRJdmh2THVSN3VOcmFFS3pTR0xwR3NUU2hTeVNROElwdVdHYW5ndWJoLUYtRVNpcmpXNWpYLUZjR042dVEwenFRMHBUcUE3SzlDYWhOVTNPOWhtWnhDOUN1cVZMNVl3TTdCZkdJLWZtUy0xVmVZdEx3ZktvcV9ybjJWSG12SzdRcUcta1drZEt2X2pTUDhQUGs3bXA3ZlZGWHlRUFBoOGtFMWk1REVjWWxrYXJ3?oc=5",
+   "terbit_utc": "2026-12-20T15:47:11Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T01:45:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-20T15:38:48Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Iran"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -176,6 +302,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/thomas-massie-says-the-republican-presidential-nominee-must-condemn-iran-war-to-win-in-2028-275616325551",
    "terbit_utc": "2026-12-20T14:56:46Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
@@ -245,22 +372,6 @@
    "pertama_dilihat_utc": "2026-12-20T13:06:31Z",
    "kategori": [
     "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdTRTY01UaVlEaUJ1a21QQmp5VHZOLTh2a2lLUkpfNjI2aXV2LThNdl9kdEE5RXVwbXZlNUxzX0tJY09pMEFFc3EtMlJGbVZuU2JxRjNKNE5iTnFUV0t0NmlfZnBVd21GRjQtN1JLMGNNYktYVmV6dlk4WFRET0R4Wmt3ZHM0ZXVhVGwxOHJiMWItWFJNd2pkcS05aEF3T25XUWtKdHo1YVpzT0VXQTVmbmNyQndiVGdwU1BZT0t3?oc=5",
-   "terbit_utc": "2026-12-20T10:12:23Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -1580,21 +1691,6 @@
    "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
    "kategori": [
     "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Iran: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-18T02:26:01Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Iran"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -5646,23 +5742,6 @@
    "seksi": "nightly-news/video"
   },
   {
-   "judul": "Here’s the biggest news you missed this weekend",
-   "ringkas": "Americans want the new Congress to focus on change and a greater willingness to compromise, but disagree on what policies matter most, an NBC News Decision Desk Poll finds.",
-   "link": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-13-rcna614090",
-   "terbit_utc": "2026-12-13T23:00:00Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
    "judul": "What America wants from the new Congress, and thousands march for slain NYC chef: Weekend Rundown",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRE1RalhxRUxOMkdURGs5eHpqalFUUXdJaE5UZjZ0Q3RTQmpNZFNBUk9fRUtsWjZyRU1VNWRJOEZYQURJc0VEbHc3ZXJSb1FlSERPLVBtTTBKZ3pBWkpWbWlzVmVlQ0dRdk1LRzZwbGdLMnFiUUl2X0NVV3czb3JjdA?oc=5",
@@ -8724,21 +8803,6 @@
     "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-07T06:03:00Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "U.S. military kills 2 in strike on alleged drug boat in Caribbean",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVkZaa19JXzlnckQ2TXpWa2RyYUtuQXJMQVA5MEFmZHFseUk1NzJ0VXVKMmlfZkdqenk3N29LR01ya0dnWkQ3Z0VER2hZWjZlYVNhbzVZeFpWOGRUZmNQckQtZGxyX3dyWjN1SHp4aThla1JCZkhXc0FIX0JpNXVFelpTVDZKZG1jNXJKeGxqMDI3NVBjWlE0NFZOU0RwQ3BhOS04enRZR095YWlwTXNYUkx3?oc=5",
-   "terbit_utc": "2026-12-06T23:00:47Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-06T23:00:47Z",
    "kategori": [
     "Perang"
    ],
