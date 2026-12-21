@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-20T23:11:28Z",
+ "dibuat_utc": "2026-12-21T01:56:15Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 83,
- "jumlah_24j": 1,
+ "jumlah": 84,
+ "jumlah_24j": 2,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -28,7 +28,7 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 18
+   "n": 19
   },
   {
    "nama": "Rilis",
@@ -82,6 +82,18 @@
   }
  ],
  "item": [
+  {
+   "judul": "Presidential Message on the Seventh Birthday of the United States Space Force",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/",
+   "terbit_utc": "2026-12-21T01:42:46Z",
+   "ringkas": "For more than 250 years, our country has drawn its strength from the brilliance and courage of American warriors who have fought for our freedom on land, at sea, and in the air. Today, on the seventh anniversary of the establishment of the United States Space Force, we…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-21T01:56:15Z"
+  },
   {
    "judul": "President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories",
    "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/",
