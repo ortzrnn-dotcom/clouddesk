@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-22T19:11:11Z",
+ "dibuat_utc": "2026-12-22T21:53:25Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 577,
- "jumlah_24j": 44,
+ "jumlah": 586,
+ "jumlah_24j": 48,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 88
+   "n": 89
   },
   {
    "nama": "Iran",
@@ -36,28 +36,128 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 157
+   "n": 159
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 156
+   "n": 157
   },
   {
    "nama": "Partai & Kongres",
-   "n": 153
+   "n": 156
   },
   {
    "nama": "Lainnya",
-   "n": 148
+   "n": 152
   }
  ],
  "artikel": [
+  {
+   "judul": "What’s next for Congress as Democrats prepare to take control of the agenda?",
+   "ringkas": "Democrats are preparing to roll out a sweeping affordability agenda as they take control of both chambers of Congress in January. NBC News’ Sahil Kapur joins Meet the Press NOW to break down how the 119th Congress is wrapping up the...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/what-s-next-for-congress-as-democrats-prepare-to-take-control-of-the-agenda-275747909643",
+   "terbit_utc": "2026-12-22T21:39:45Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Ekonomi",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "CDC issues health alert for mpox as different strain gains foothold in the U.S.",
+   "ringkas": "The Centers for Disease Control and Prevention on Monday issued a health advisory warning that a different type of mpox is spreading in the United States.",
+   "link": "https://www.nbcnews.com/health/health-news/cdc-issues-health-alert-mpox-different-strain-gains-foothold-us-rcna616006",
+   "terbit_utc": "2026-12-22T21:11:10Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/health-news"
+  },
+  {
+   "judul": "Trump energy adviser Jarrod Agen named new White House communications director",
+   "ringkas": "Jarrod Agen, executive director of the White House National Energy Dominance Council, is set to serve as the next White House communications director.",
+   "link": "https://www.nbcnews.com/politics/white-house/jarrod-agen-named-new-white-house-communications-director-trump-adviso-rcna616036",
+   "terbit_utc": "2026-12-22T20:59:52Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/white-house"
+  },
+  {
+   "judul": "Florida daycare owners charged in death of baby mauled by pet raccoon are granted bail",
+   "ringkas": "A baby suffered horrific, disfiguring wounds when a raccoon fatally mauled her inside an unlicensed daycare in Florida last week, a prosecutor said Tuesday.",
+   "link": "https://www.nbcnews.com/news/us-news/florida-daycare-owners-charged-death-baby-mauled-pet-raccoon-are-grant-rcna615976",
+   "terbit_utc": "2026-12-22T20:42:47Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
+   "ringkas": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
+   "link": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
+   "terbit_utc": "2026-12-22T20:15:00Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/cuba"
+  },
+  {
+   "judul": "Watch: SpaceX scores its first double catch of Starship",
+   "ringkas": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished...",
+   "link": "https://www.nbcnews.com/video/watch-spacex-scores-its-first-double-catch-of-starship-275740741685",
+   "terbit_utc": "2026-12-22T20:03:58Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "CDC’s measles elimination plan is short on details but long on time",
    "ringkas": "It could take up to seven years for the U.S. to regain its measles-elimination status, the head of the Centers for Disease Control and Prevention, Dr. Erica Schwartz, said Tuesday in a media briefing.",
    "link": "https://www.nbcnews.com/health/health-news/cdcs-measles-elimination-plan-short-details-long-time-rcna615938",
    "terbit_utc": "2026-12-22T18:57:07Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -67,6 +167,37 @@
    ],
    "jenis": "artikel",
    "seksi": "health/health-news"
+  },
+  {
+   "judul": "Under Trump, U.S. lost measles elimination status. The CDC’s plan to regain it may take years.",
+   "ringkas": "It could take up to seven years for the U.S. to regain its measles-elimination status, the head of the Centers for Disease Control and Prevention, Dr. Erica Schwartz, said Tuesday in a media briefing.",
+   "link": "https://www.nbcnews.com/health/health-news/cdcs-measles-elimination-plan-short-details-long-time-rcna615938",
+   "terbit_utc": "2026-12-22T18:57:07Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/health-news"
+  },
+  {
+   "judul": "Coal in his stocking? SantaCon boss pleads guilty to tax charge after he’s accused of taking $1.4M",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0c2RU1YZG5GMlluOFJzY0JiclhqeFFKWFdXdHpKSEh5cTNQVTd3QzFVRENDSEI4R0MzTFJ0LWFFaG5TNTZKMk1aSDloTUJpVTQzWGNuLXhsYm94RFZMdzRIb0xvVGctLUppY0lqeXJhOTNQOXNXQk9ZbktoaUJjZWF3Z01tT2RSVTdreXotZHphcG5QTl9CXy0zV2lHUWt1c0sxRXczT0RCdHluVW05MklFcGlxSHg0?oc=5",
+   "terbit_utc": "2026-12-22T18:46:03Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Georgia judge overturns a Democrat’s state House victory, narrowing the party’s majority",
@@ -84,6 +215,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/2026-election"
+  },
+  {
+   "judul": "Democrat flips Ohio state House seat after recounts of overlooked ballots",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNjNsZUU1ci1BTUdyUWt1blVNMlB1UlJpYmY5RUcwX25mNEptbGpLd1hpdGRVc0tUck0ybFhqQ0ZiSGxmT1hRX2hpQW5RUGlQVDBlYmt3ZjhTS21uaDY4UzN4emw3dVdDSEJyNlhlQnlVaWtUay1YbTVZQWV3NDFnWU5YdVB4NVE3OGI3bTFRZWphVlk1NE5YNDZ0dzFXRkxVQVF1dmp6S0RPRHpnQzBWck9EVFQ2enpVRTUtVk5qWQ?oc=5",
+   "terbit_utc": "2026-12-22T17:28:26Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
@@ -632,6 +778,21 @@
    "seksi": "video"
   },
   {
+   "judul": "Chef José Andrés: ‘Every day is one day too late’ for the people in Gaza",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNC1nTVYtUUd0eFE5WGNWUU8taVZhNE5NMVVmZXFZMXhsd3l2YWhtc0g5N0hVNElwRDBPMFZrazVYcE9malVkbzA3a3E1MXVQdVZhSkhqcE5uNER0aXpjcEtFMkVLelowYkZhSXpwaEJfTHd1LUFvZk95cFJHdG1yS3RTUnZHV1Y2c3BfLUFvUGdXNFBKNlpLTVV6dnNXenFmTXBOMkw1ZF80VW56TjJCWUJ0N3BDLXlHMVRYcklvbC1zdWswaXc?oc=5",
+   "terbit_utc": "2026-12-21T22:45:52Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "The 5 most shocking results of the midterms: From the Politics Desk",
    "ringkas": "In today’s edition, Sahil Kapur recaps the most eye-popping outcomes from the 2026 elections.",
    "link": "https://www.nbcnews.com/politics/politics-news/5-shocking-results-midterms-politics-desk-rcna615879",
@@ -664,6 +825,22 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "Congressional AI Caucus co-chair warns ‘everything is at stake’ as lawmakers debate AI regulation",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeW5CWlVieFBHY1pkSmRnSjRIZzlhQWwwZ2lHTC1xT3lzaFNrbUQ4aVVSRmJtd1lsUVVDSWFaOExOT3lHb0RObkUyQmlVM0pSVjdTMHM1UEp1ZzYzOVJZWVU3UjdmanB5azRfeGoyR2JNeTBob2ZwQ3g4bUQtck8wVFdQajFseVFuN19OUjRyUWw1M05kUFNvcmtEOURRQkh5bDN1NjhNOThueG43QVlURXdyVmk4Sl9OaEtuOF93VEVFQVZjS2d5NDg3WVkwQmlaUnNacjlGbTUyZ0VZZFExS016d0lCNVVH?oc=5",
+   "terbit_utc": "2026-12-21T22:11:10Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Congress clears AI chip export bill, sending it to Trump’s desk",
@@ -9447,38 +9624,6 @@
    ],
    "pertama_dilihat_utc": "2026-12-08T21:56:44Z",
    "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "In Syria, joyful crowds mark 2 years since Assad’s fall amid a stubborn economic reality",
-   "ringkas": "DAMASCUS, Syria — Revelers filled the central Umayyad Square in Damascus Tuesday to mark two years since the overthrow of the decades-long rule of the Assad dynasty.",
-   "link": "https://www.nbcnews.com/world/syria/syria-joyful-crowds-mark-2-years-assads-fall-stubborn-economic-reality-rcna613580",
-   "terbit_utc": "2026-12-08T21:29:47Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T21:29:47Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/syria"
-  },
-  {
-   "judul": "Lawmakers keep ‘as many options on the table’ to avert shutdown",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZjM5SG9DYXBKQXRJTmsxS1NOY2FZVEJ3RnNFeEFZajBkdkVzTEpzYWdxelcwLXNtcGNZT3U5MzdWcUpXNWtZMmpmU0VWTlMtcWtUWmF1SXgtUU9tUWRJWW1tZU9fN3ZkWjhIeUJISG8xNl9jSzhqeFJnaDVwdFI2X3d0NVZJN0JJaFhQaWY3Q2R1TlRIWVhmcEhxY3VRQjJXc3BaRUpEc2FXak1BMnJYS0IzdldfRGxLaUtz?oc=5",
-   "terbit_utc": "2026-12-08T21:26:15Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
-   "kategori": [
-    "Ekonomi",
     "Partai & Kongres"
    ],
    "jenis": "artikel",
