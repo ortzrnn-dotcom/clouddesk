@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-22T07:28:01Z",
+ "dibuat_utc": "2026-12-22T10:01:51Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 565,
- "jumlah_24j": 35,
+ "jumlah_24j": 37,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 83
+   "n": 84
   },
   {
    "nama": "Iran",
-   "n": 14
+   "n": 15
   },
   {
    "nama": "Minyak",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 72
+   "n": 71
   },
   {
    "nama": "Suku bunga",
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 150
+   "n": 151
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -48,10 +48,25 @@
   },
   {
    "nama": "Lainnya",
-   "n": 148
+   "n": 147
   }
  ],
  "artikel": [
+  {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-22T05:00:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Heavy snow brings Seattle airport to a standstill",
    "ringkas": "Passengers were stranded for hours on planes and inside terminals as a powerful winter storm disrupted holiday travel across the Pacific Northwest, with ripple effects at airports nationwide. NBC News’ Tom Costello reports.",
@@ -112,6 +127,25 @@
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-22T01:24:08Z",
+   "kategori": [
+    "Perang",
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/middle-east"
+  },
+  {
+   "judul": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
+   "ringkas": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.",
+   "link": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+   "terbit_utc": "2026-12-22T00:23:46Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T10:01:51Z",
    "kategori": [
     "Perang",
     "Iran"
@@ -387,21 +421,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Iran: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-21T20:27:18Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Iran"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "RSV cases are rising nationwide, later than usual",
    "ringkas": "Cases of RSV are starting to tick up across the country.",
    "link": "https://www.nbcnews.com/health/health-news/rsv-cases-are-rising-nationwide-later-usual-rcna615821",
@@ -529,6 +548,22 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
+  },
+  {
+   "judul": "White House News: Latest Updates and Video on U.S. Politics and Government",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nbVA0aUc3a0VSNFZVQ00zeVZqZ3drT19iaGRmZlE5VGVsRThfYXlMTnBnV0NxUFdVVE9QdDJzSFlOX2ZfbGVxNl80X2tXMndrdlVta0wtOA?oc=5",
+   "terbit_utc": "2026-12-21T15:04:24Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T10:01:51Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "JD Vance Booed as Frustration Grows Within Republican Party",
@@ -5885,22 +5920,6 @@
    "seksi": "politics/doge"
   },
   {
-   "judul": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXRZdXIxQ0pVbFN1eXU5cXgwYWN0ekZNVlBobHlqSTZiWXdhSlMxTjVscGR3TjRSZXlHZUJNWFAyLXVkem5YUjZWbkpjQnNiWHliRkVQUkFpSkFWc2l5OEFqVnJDZUwzc2h3T1dzcERxMmVuQzhxMEZQSzNiTUp5ZUZmSXRDVTRBSUR5RzJlZUJUZm5lc1RxYTh2OUxqUXp0MHY3bTlqUkF4MFZKdGZrX3V4OXlaVE5GcFpfdTNYMkpXZw?oc=5",
-   "terbit_utc": "2026-12-14T21:15:07Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
-   "kategori": [
-    "Perang",
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Judge tosses another Trump administration effort to charge James Comey",
    "ringkas": "A federal judge on Monday dismissed a Trump administration case against former FBI Director James Comey.",
    "link": "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601",
@@ -6303,6 +6322,22 @@
    "pertama_dilihat_utc": "2026-12-14T19:43:58Z",
    "kategori": [
     "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXRZdXIxQ0pVbFN1eXU5cXgwYWN0ekZNVlBobHlqSTZiWXdhSlMxTjVscGR3TjRSZXlHZUJNWFAyLXVkem5YUjZWbkpjQnNiWHliRkVQUkFpSkFWc2l5OEFqVnJDZUwzc2h3T1dzcERxMmVuQzhxMEZQSzNiTUp5ZUZmSXRDVTRBSUR5RzJlZUJUZm5lc1RxYTh2OUxqUXp0MHY3bTlqUkF4MFZKdGZrX3V4OXlaVE5GcFpfdTNYMkpXZw?oc=5",
+   "terbit_utc": "2026-12-14T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
+   "kategori": [
+    "Perang",
+    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -9243,44 +9278,9 @@
    ],
    "jenis": "artikel",
    "seksi": "world/germany"
-  },
-  {
-   "judul": "Notre Dame unveils vivid stained-glass windows after heritage fight",
-   "ringkas": "The purples, reds, yellows and other colors are as vivid as the rainbow as they join other windows in Notre Dame Cathedral.",
-   "link": "https://www.nbcnews.com/world/france/notre-dame-unveils-vivid-modern-stained-glass-windows-heritage-fight-rcna613451",
-   "terbit_utc": "2026-12-08T08:34:26Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T08:34:26Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/france"
-  },
-  {
-   "judul": "House releases short-term bill to avert a holiday shutdown",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTlDQzlXTm5rSDYxd0N5S0JFVURFRnhHcVdYT1UtZERMeWN5c3hwRF9IaTNfd09zNlYtOC1IMXFyanZ6UFlvNGhtZ3Jsczg2TlZ4QnpxYlRWdWVXdUxOM3I2ampqLWVnUzI5bEFIYXljbkJORHJCUFc5bzVkcmJGYXFZM2M1cDBRenB5cURHMlBqMGE3RGtNZ1hWeEJXN1I4WEFWNjBheENPaC10cW1ISlRnenNkWFdx?oc=5",
-   "terbit_utc": "2026-12-08T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T18:31:23Z",
-   "kategori": [
-    "Ekonomi",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": [
-  "Google News RSS (perang): HTTP Error 503: Service Unavailable",
-  "Google News RSS (komoditas): HTTP Error 503: Service Unavailable",
-  "Google News RSS (ekonomi): HTTP Error 503: Service Unavailable",
-  "Google News RSS (politik): HTTP Error 503: Service Unavailable"
+  "Google News RSS (politik): HTTP Error 429: Too Many Requests"
  ]
 }
