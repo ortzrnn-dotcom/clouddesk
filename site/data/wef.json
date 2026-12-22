@@ -1,38 +1,38 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-21T23:26:27Z",
+ "dibuat_utc": "2026-12-22T11:37:53Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 264,
- "jumlah_7h": 101,
+ "jumlah": 278,
+ "jumlah_7h": 94,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 102
+   "n": 105
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 28
+   "n": 30
   },
   {
    "nama": "AI & teknologi",
-   "n": 51
+   "n": 57
   },
   {
    "nama": "Iklim & energi",
-   "n": 35
+   "n": 38
   },
   {
    "nama": "Davos",
-   "n": 13
+   "n": 14
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 54
+   "n": 58
   },
   {
    "nama": "Lainnya",
-   "n": 68
+   "n": 71
   }
  ],
  "artikel": [
@@ -268,6 +268,16 @@
    "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
   },
   {
+   "judul": "AI and autonomy are poised to revolutionize space operations",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejMtUk02UEEtdlpFUHZPTmJTVndEaXY1ZDdsUWVXSXk5YlZ2NmpiTERiNGpQTHlycmhSNk01ZGtxNWNrTGxQUWI2bG5rVnBwLTd3NFNwY3ctc2RvU1NoNVg4dnRCY2pPUGFCU05sN25TV3VkcHBub2VCUUhNRVdFbmY1RHBXc1NPaWdwSkxxRV9PVTdJT0YtYVNHQW5pUWNlVm51RHRjUTA?oc=5",
+   "terbit_utc": "2026-12-18T15:28:54Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
+  },
+  {
    "judul": "ICE - Institute of Climate and Environment",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUW9jbUxYcWxxN1hVWW4ySl8tQUQweEFIa3BJanh2TkowWFZVRjZjMG9Tb1JLU2x2aURMVVVrb0tZN010aHllUEhGMjdSLWtqZkUyZmZYVTNrN3hrZ05DbG9tMHVYOXRvQ0s0WEFkaXpGVzdIeUJHYlhqYVVXa3NfdU1ETQ?oc=5",
    "terbit_utc": "2026-12-18T14:31:19Z",
@@ -287,6 +297,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
+  },
+  {
+   "judul": "How to find purpose in your career | World Economic Forum",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1VKeGhPd0Z1eDNIdlNHRm9weHd5akgwYjF3bUlmNFUzdFB6UUQ1Mjh0X09CTWhVVjZ5YXBGamFuSkswSXBSQ3NBWlJucVVjd043TGFMZmxZUzBsaFdZVlJSb0JnZXRTZzdld3BjQk9WMWtGcm1STjBzaW54UjM0ZnhLLXE5Z1BEMXIwV2ZwLVJvcEZYNGlGRg?oc=5",
+   "terbit_utc": "2026-12-18T13:10:40Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
   },
   {
    "judul": "5 questions that shaped growth and competitiveness in 2026",
@@ -484,6 +504,16 @@
    "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
   },
   {
+   "judul": "The risks behind 2026's biggest stories, in charts",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNalNYTGdwN2NKOWxHQWRZd3dWbHFNSFhIOFVFQlJHQTVfTDFfcE9ZMUNHNnV0TXhZenpLQm1JWFRTNW8zX2k4ZFQwbFkyQkVUSW5PcnkzTFZraXRSVk5aM1EwT3ZJM2VYTEctOFJ4enJueDRONWFXOUhXX1VrOWFXWmdZQWZhYmVXVkU2cjBn?oc=5",
+   "terbit_utc": "2026-12-17T14:28:13Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
+  },
+  {
    "judul": "Why and where is the Zika virus causing alarm?",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQanRJUlBnWk0zd1ctSDJ0MVlwRVZIVEY3eUZNRUZ1TVhydjB0ZEs2V1pQNmptN1p5aGFmYUxrcVY5WXM1dHowa1RUVzIza2t0eEdSb2Y0Qm92b2lVRnJldFQ5S3U2RDZXTlVGZ1pwRGFsRVg2MHNYQjh5bFM0OXhCZzVVTmJzSE80d1ltNHNYOUM2WFk?oc=5",
    "terbit_utc": "2026-12-17T13:16:22Z",
@@ -577,6 +607,17 @@
    "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
   },
   {
+   "judul": "Same AI, different jobs: What impact employers expect on roles by 2032",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNkhPSWl3Y1U3ZDJwLTJhOHNDaE53SGpZdUVpVGRKMW8tWWJZZUxGSzk4UTY5eHdDbkNuZXVqSHpxZ0RScjdNQjR1OE9mbmQ3TFpodnVxa0Y0am9hUVNMRFJwLXQ1bkhKUVNVSE9nVHp3YlVTRFFhOTRld3oyUEQ1ZDltRURfdFRHY19YTllwcFM5clloWU45a1dqa2R3U1puR1dMNGJwN3F4UVk?oc=5",
+   "terbit_utc": "2026-12-17T08:46:40Z",
+   "topik": [
+    "AI & teknologi",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
+  },
+  {
    "judul": "Why boards are getting younger - and more tech savvy",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQekNQMEU5QzNDMjdUZGZ1eEkyVHg0Nk04SUdVSk1VT25PLXZPOFB5d2k2ZHhCbUhGZUdldzFZN0FZb25DVHJBRUJhZVdpY0ZpcjEyZ093SVJLRm1QajRocExzMXR0cHZ2cnRlc0FIRVpSWHJDa3BwNU92Y1QyZUU1ajJMRU1wUmxTZTVWTUFiRHpWWlk2d1Zj?oc=5",
    "terbit_utc": "2026-12-17T08:00:00Z",
@@ -647,6 +688,18 @@
    ],
    "jenis": "laporan",
    "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
+  {
+   "judul": "Road to Davos: how to face the new threats to cybersecurity in 2027",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUzB2STdSaUo5ejRiSHdLQlQ1LTBDeEpZUTMyend0akxOc0l5SjloTWFZNG50VlFfNXRZMWt1Nlo1TDlLYTIxdlpOMGpDRnJoR2N2TF84Vy1nNmNiQ2pGMmM3QXlmd25SSlFORXB5MG5udkp0WHlvUFN5NW9lcklzWm1oZEY2cDlYRk43S2x3?oc=5",
+   "terbit_utc": "2026-12-17T07:31:54Z",
+   "topik": [
+    "Geopolitik & perdagangan",
+    "AI & teknologi",
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
   },
   {
    "judul": "What's next after COP31 ended without consensus? 5 outcomes to build on at Davos and beyond",
@@ -1415,6 +1468,17 @@
    "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
+   "judul": "Your employees are ready for AI. Your processes might not be",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlN6TTE1bnZsdlpSNm9LdHV0NDFOSmhyall4Nlo3SmstQjdQbnhzeEpmMHN2Mk1SalJiMm5acFlkbjFjWW5IZmM3cFZmdlU4aE80OVhoS3l2emFsTG5kakJKRDBXNjdkQ0I3Y3JaWmNqMUt5UjdoaHVKMXRXYzVFUUF6eXROUU1BNEJReTdaWUVMb0VjZ3FJSlIyWGxYMU5YSl9ZM1J0VzQ4aFBwX2MtaA?oc=5",
+   "terbit_utc": "2026-12-11T08:00:00Z",
+   "topik": [
+    "AI & teknologi",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
+  },
+  {
    "judul": "Agricultural Water Savings: Can Innovation Deliver Results?",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdmMyR21GYlVqNW1qQnkwb0hGUUQ4UDhZbV9rSUVuTnhkOFBUQlBoVmtOQlBLeXZHSUFfenRudGdWR2tqMjM5UXB3YlUwN2pza1dxU1FaRnAyN0hNQjNiVFVHdjRjUlB1TDlQYlJ2QnpqQm9lUnpaR19HU1pfMEVHUkFSQ2VTM3JKMzVEbTdyMXh0T0tkengwbFJuU2VhRVo1U0VsVDlYOGdIMmQtRXgtZnE5cl8?oc=5",
    "terbit_utc": "2026-12-11T05:10:25Z",
@@ -1651,6 +1715,18 @@
    "pertama_dilihat_utc": "2026-12-09T20:34:37Z"
   },
   {
+   "judul": "Top finance stories of 2026: AI, conflict and the cost of money",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVEVpbUdSbkcya2Q2elVsbUJJeGpLSVAwU2h0NXdobWtuUy0xbWx4U3VJbmdWN2c4cjZDYi1nSlpwVEVpaFZTOUZ2OU1YbTQybFlZbVR2LW1vM3AzUWl2REs3Z1V4ei1mT29EeWJZM0hCcVlpalJnZzA3RTlJdmVWUzRkMElmUC1Ta1RMemxUUWFvb3dOYkpiaXB1UkhMeVRvbFhn?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan",
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
+  },
+  {
    "judul": "There's a bright spot for coral reefs, say scientists",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZENzLWdHODFJdFV3RTFxSEJOTlpaU09mam05R2kwRFBhNVBBWi1uLXlGVTRQSnhSS2JLYXJfbHlheUpQQkNTeU1OYkZRV3pMOTNQeGNpdFFGQm9LNzlqZUlucTNfYlp3OHpxbUJJS2JlSFREWW5zRVZ4MW5kY1dmZWtJUmVjZklDaVA1Mk5HM09neW9HQkJvbHRHYU1kcWFPd01xQVJETUF4dw?oc=5",
    "terbit_utc": "2026-12-09T23:01:32Z",
@@ -1681,6 +1757,17 @@
    "pertama_dilihat_utc": "2026-12-09T22:34:54Z"
   },
   {
+   "judul": "These next-generation batteries could end energy poverty",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ2FLMGZQbDZIdDZSRVlDeXFNWVZUZU9VV0RnODFxMlJhTmVINGJGMmNWNTkzX1F5WGljY0I3d0FXU0NIZGlZbGVodm84QTlIVEowbVgtbG9ob3ZDaVUtNTN1bnNrY1hzN25oTDFKQk00a3paelZ2MEowZlUwc0w4SkNCUDg?oc=5",
+   "terbit_utc": "2026-12-09T22:34:09Z",
+   "topik": [
+    "Iklim & energi",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
+  },
+  {
    "judul": "How do we solve the puzzle of extreme poverty?",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamZWVlkzMzlHbElmME9hOFFUd1NqTnNRbG9iekxZX21TRWxYVjF6X2RjZkU5T2RJVzhvRU5mWGR3bUtvdE1XUi1UYk9xSGFnN3BsZjNXU2phTV9qdzBsQXU1MnZPUEgwNTlrOGI1Y1FodXBTZ3JQaUJ6SmVGblJ4X3Z1V2RhamdCOFNwY1dBRnJLUF9xbFlV?oc=5",
    "terbit_utc": "2026-12-09T15:39:45Z",
@@ -1701,6 +1788,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-09T15:33:41Z"
+  },
+  {
+   "judul": "This is where skilled workers are migrating to",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1p6UWxHQ0RUZ3dHcWZLeHJ6WW9WYXJVbTJNTXQ5ZEgwUzc3TDEwMDRCVVA4RVN4b216bzB3X3pBSWFfUWxvMzhTRGxuTExOb2JZYWphQndpRWdpOUNRSzlIOUdyanZPcTRGZlJNa1VJOHVzMDZ5cDVtc2dBQzZWMElPRUhtc3p3elYyb0c3U0JfTThJUFhZWDNyeC1DYmZldnloZ0xQNS0?oc=5",
+   "terbit_utc": "2026-12-09T14:40:14Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
   },
   {
    "judul": "It’s time for a financial and banking revolution in Africa",
@@ -1907,6 +2004,48 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-09T05:01:57Z"
+  },
+  {
+   "judul": "The water market hiding in plain sight",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcGFSOS1rQ3BaRkt3bXN6ZXNQMEc4emJzSVVVbjZQMHRxYjdlSEFMYllEaXB4RVRjNWZ1bWxVX3poMEs2V3gtRnktUTdpcHdrMHZuX2YwazdlNTBnVW1zWGVSMTl1NnhXYmVhbng5TTV2VGlPaC1idHhSQUItT3RGVFktcG9hSHZzUlR3Mnlzb3RmT0pLVTEyZlowSU9RM200VDVNWXBzWTRWdmphTjJQUg?oc=5",
+   "terbit_utc": "2026-12-09T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
+  },
+  {
+   "judul": "AI and the ageing workforce: why Japan's experience matters around the world",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREpWc1I2Mjk1c0R5OUNNUHhIRjZOTmdMNjN1dHJ5VDhPcnpMejNxS2hPdnk4VFItRzBNRFNWdGRMTjROQklmbUNUVFZ5eURDcEhqZXkxLTJIb25LSDI2WmNJSEtzbG1LdThfcWVMSUFKaHliRjhCNmszall1Y2lNLW0ybXlLWXUyM0JoMVNSWGxaNTlnWlZHQjBHYVI5OWRNNzJIcExPQ3VDU21IU3NZOA?oc=5",
+   "terbit_utc": "2026-12-09T08:00:00Z",
+   "topik": [
+    "AI & teknologi",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
+  },
+  {
+   "judul": "Is competitive integrity the new corporate sport? 5 ways to train for it",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWozY3AzRHNTUk02Z1d1bDFpUUV5TnoyMUMzMVNlRldhNklnWjhTZ0JLajBsdnUxdFpSOExxWVJwNnZQVjVQZ3NXN0JjUjFkTlBFZE9ITUhvSGRiRUxXVzVuM19yRjR2Wmcyb185NmtkRWk4WjhOeGNGSkd3TWVKZThnZXRuUDN3TGYyRXBGcEdqcnVI?oc=5",
+   "terbit_utc": "2026-12-09T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
+  },
+  {
+   "judul": "Cities are more than buyers: How green procurement can send coordinated demand signals for low-carbon solutions",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRWRHTDZQbWJPeWQwSTN1aW9IX0xzZkc4X0RSNExiWWt0UlltdGZNVUdzck4wNl9UVGlxalBwQ1dXS2M3NzYyOXdkRGFXcEFZU2FlTFNTVk90TGJ5QXRkTURfVVpmYXJxTGZyQ3FVVDFYb0IzU0wwRTRlX0h6VGVDVS1PRm9ESlpLQWJkNGtfM2xyTmNhNFJKMUJ4UDZlMDlvN2NHay1WQ3hDeUZBWmNZLWNOTGt3MmxSX011VUlxS0hfMHZsZVE?oc=5",
+   "terbit_utc": "2026-12-09T08:00:00Z",
+   "topik": [
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
   },
   {
    "judul": "Insight Report December 2026",
@@ -2207,6 +2346,16 @@
    "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
   },
   {
+   "judul": "The 10 Books Top Leaders Recommend in 2026",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLWM2V1E3N01MVG1JbDBvVWd6Vl9wMmIzU09HWnJyT3MyWm1oN2syRWY0TEFsRkhjcUVmNy1ISWZOSjltaFBreXJtaEQ0b1hCSm1QUDQ2bnp4LTZUNFFIS05aQUFnUjRJVHRPcnVzSmdjM3lZb211ZFVwNlR6M1M0TEowdU5VUEpJaFpxUHVJWTJzMjNKMUVpVmNFY0JlZw?oc=5",
+   "terbit_utc": "2026-12-04T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
+  },
+  {
    "judul": "Introduction: The global labour market landscape in 2027",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUkd4eGYyNU5tWG9MQ0FLb0ZFYUR5TC14dmM2QXU4R3p0VWM1NjJBX3lQeTlxVjBuUzk0Tm0zWU1hTEh4cUdfVU5KRXI3dnp5aTZ2Z1NtZV9RU2g1NGE1ejZUbjQ0RlZjN3NMV3pEbnFkRG5Ea25feVE0N2docy0wcENQUVJRdjVWXzFlMmJERzNIRUc1UGYtaXYyNFdsRlZ3VzFGeGpnWFNxOExKM1M3Z0VkcEE0LTU3VExkNjNEbmY?oc=5",
    "terbit_utc": "2026-12-03T22:45:20Z",
@@ -2380,6 +2529,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-21T23:26:27Z"
+  },
+  {
+   "judul": "How to invest with rival powers without choosing sides",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHY2ZXlXYkdQQjRtVU5fS0NXWWI3S2l3bzhpSExGRUM0V0pZcGwtMVhING1NVElXamhxOVdmaUF5NFlLd1k5NjVfUGpZNlloNlA0RW9HYWh2TkRkUmJGblM0Z0p4Qzg2RnlweWxPX3FvT25hejNJX2MwSEJ6c1Y5X1RVRjJWb0pGRFgwa1VlZlU5S1hhaHF1ZDEyMXJsaDFlZVFqVw?oc=5",
+   "terbit_utc": "2026-12-03T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
   },
   {
    "judul": "Infographics | The Future of Jobs Report 2027",
@@ -2751,17 +2910,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-11-23T08:00:00Z"
-  },
-  {
-   "judul": "How can we make growth work for all?",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYXNDTXEwS2xIdXl0V0t5OFB3b1VVTXNJcGdyd0J1Vm9sN0FBQzBNeW9RX2I4RDVpdi0wWHQ3eHdaNTVJaVhCX1N0aWwwRWdsd01TMUN3T2JxV1ZWTVRwdWNGVGIxMjU5blNhMGxEODhOTWxhTXhlaEU4di1LVy1SQk93RUg4eVpzX05mRTVOZGRka2swRW5qLTY0T0dvcEZ6cjZ6RTZXak5LNTNNdjhGNkJVVjNzZGc?oc=5",
-   "terbit_utc": "2026-11-22T08:00:00Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Kerja & masyarakat"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
   }
  ],
  "errors": []
