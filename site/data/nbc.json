@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-22T16:01:27Z",
+ "dibuat_utc": "2026-12-22T19:11:11Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 574,
- "jumlah_24j": 41,
+ "jumlah": 577,
+ "jumlah_24j": 44,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,22 +36,91 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 156
+   "n": 157
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 155
+   "n": 156
   },
   {
    "nama": "Partai & Kongres",
-   "n": 151
+   "n": 153
   },
   {
    "nama": "Lainnya",
-   "n": 147
+   "n": 148
   }
  ],
  "artikel": [
+  {
+   "judul": "CDC’s measles elimination plan is short on details but long on time",
+   "ringkas": "It could take up to seven years for the U.S. to regain its measles-elimination status, the head of the Centers for Disease Control and Prevention, Dr. Erica Schwartz, said Tuesday in a media briefing.",
+   "link": "https://www.nbcnews.com/health/health-news/cdcs-measles-elimination-plan-short-details-long-time-rcna615938",
+   "terbit_utc": "2026-12-22T18:57:07Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T19:11:11Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/health-news"
+  },
+  {
+   "judul": "Georgia judge overturns a Democrat’s state House victory, narrowing the party’s majority",
+   "ringkas": "A Georgia judge’s ruling Tuesday invalidated a Democratic state House candidate’s victory, narrowing the party’s majority in the chamber to a one-seat advantage.",
+   "link": "https://www.nbcnews.com/politics/2026-election/georgia-judge-overturns-democrats-state-house-victory-narrow-majority-rcna615985",
+   "terbit_utc": "2026-12-22T17:36:13Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T19:11:11Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/2026-election"
+  },
+  {
+   "judul": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
+   "ringkas": "President Donald Trump confirmed his administration has agreed to sell the Red Cross headquarters in Washington, D.C., to his presidential library foundation, saying the move would allow for more White House space.",
+   "link": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951",
+   "terbit_utc": "2026-12-22T16:43:08Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T19:11:11Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "New export controls put global AI chip industry on edge, rattling markets",
+   "ringkas": "Strict, new export control laws targeting high-powered AI semiconductors and fears of retaliation from trade partners helped push tech stocks lower Tuesday.",
+   "link": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
+   "terbit_utc": "2026-12-22T16:17:24Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T19:11:11Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/markets"
+  },
   {
    "judul": "Brutal cold snap and daily blackouts leave Iranians shivering amid government shutdown",
    "ringkas": "",
@@ -170,6 +239,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "‘The occupation changed our lives’: A year on, Minneapolis scarred by ICE raids",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNWpyYWdENUpycl9ORHNQWVNJVzRPbjcxRTgxQ0pHVjRJZ2lkSXVaZWlGZHBDblJNUnB6bXVJOVhKVG5uc1h1NWNiQWhMVlNYZ0luMi1FRllEYWt0enJsTzNwOXRoOXJQRjFYRTF2YzhSUl9NUzAydGRubXNxOW1FU0JrT3pKeFNyR1V0Q0s3MF9YWXVzU3YyUnNJMnkwcmJueDlpZXRObWk0UFJCOGZ3?oc=5",
+   "terbit_utc": "2026-12-22T11:44:55Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T19:11:11Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
    "ringkas": "Heavy snow, thunderstorms and flooding are threatening to derail the busiest holiday travel week in 20 years. Here’s where the severe weather is hitting hardest.",
    "link": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-snow-ice-power-cuts-weather-storms-rcna615932",
@@ -218,6 +302,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Ambitions were high for Trump Gold Card visas. Few have been approved.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbUwyUXJrdFViOFVscVkwRWdheWZ0bTRtaTVhcE9SbC1VRUtCeTRobklHSkpDSWRDTGhjWVBHZl9ITkhkN0FXYnNBcHpSRjdJbDhFbFdDWWpjX2xMaGpPYi1PRTBteUVXdHJTODlZc1RRVy1RYkNoa3dnNXNRZWw3SWtBYlM5VmFHMEZnTXlTa21kZjIzTVRTTGVQTDFWd0l2NkNv?oc=5",
+   "terbit_utc": "2026-12-22T10:00:40Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Voters outline their hopes and fears about AI in new focus groups",
    "ringkas": "Fears of the unknown, cyberattacks, declining human interaction and the uncertain job market loom large as voters dwell on the rise of AI, even as there’s hope the technology could help make major strides against disease and poverty,...",
    "link": "https://www.nbcnews.com/politics/politics-news/voters-outline-hopes-fears-ai-new-focus-groups-rcna615431",
@@ -233,21 +332,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "Ambitions were high for Trump Gold Card visas. Few have been approved.",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbUwyUXJrdFViOFVscVkwRWdheWZ0bTRtaTVhcE9SbC1VRUtCeTRobklHSkpDSWRDTGhjWVBHZl9ITkhkN0FXYnNBcHpSRjdJbDhFbFdDWWpjX2xMaGpPYi1PRTBteUVXdHJTODlZc1RRVy1RYkNoa3dnNXNRZWw3SWtBYlM5VmFHMEZnTXlTa21kZjIzTVRTTGVQTDFWd0l2NkNv?oc=5",
-   "terbit_utc": "2026-12-22T10:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "New Israeli PM to meet Trump amid violent protests at home and simmering Mideast tensions",
@@ -732,6 +816,22 @@
    "seksi": "google-news"
   },
   {
+   "judul": "White House News: Latest Updates and Video on U.S. Politics and Government",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nbVA0aUc3a0VSNFZVQ00zeVZqZ3drT19iaGRmZlE5VGVsRThfYXlMTnBnV0NxUFdVVE9QdDJzSFlOX2ZfbGVxNl80X2tXMndrdlVta0wtOA?oc=5",
+   "terbit_utc": "2026-12-21T16:47:24Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T10:01:51Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92eEtGZFdSZmh2ZTI4amZ4dVFUSFZZZG5taWVZYWM5a28xRXF6SGo2OTV6NGZUckVGZW5iWmZoSkU0bDhTaldV?oc=5",
@@ -794,22 +894,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
-  },
-  {
-   "judul": "White House News: Latest Updates and Video on U.S. Politics and Government",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nbVA0aUc3a0VSNFZVQ00zeVZqZ3drT19iaGRmZlE5VGVsRThfYXlMTnBnV0NxUFdVVE9QdDJzSFlOX2ZfbGVxNl80X2tXMndrdlVta0wtOA?oc=5",
-   "terbit_utc": "2026-12-21T15:04:24Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-22T10:01:51Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "JD Vance Booed as Frustration Grows Within Republican Party",
@@ -9399,40 +9483,7 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Supreme Court wrestles with Arizona law targeting alleged noncitizen voters",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUJHSTJwdHJPTE0tQjB2Ri1MeExTbnJORDFrd1M5R0hKcmpPRWNzR3R0V0RDOTR4V0d6SVluYWVCNlpyWEFnU240MVVqWnVRZHc0My1qQVZsZ2lyVzA2aHNnX3pkZE0wQXQ1cy1JMk9YaUthbmxMWlc4UWRwbWNjRzByWTBuV04wZEl0TnBUWGZtWWprWWMzUkh1QjNpVDlMWk9sUmRab3QySnFkdUktN2NPRDlXQXBrQ0E?oc=5",
-   "terbit_utc": "2026-12-08T18:56:55Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T18:56:55Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Zohran Mamdani pitches tax hikes on the wealthy to fund childcare and free buses",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbGUwYUpLVVNNdGN3VG9GZkZWV1Q1bzZIYWwxMjJycG1qR2dvUjNlY180Qi1GaTdGZ1dzOHVJSG5FbTlsX0lhZTd1bDRuSy1RenU4R2JBdm5kQVlYbEE4WW9Hc2x3TUJ4YmZjU0xkS1ZQQ19FSHJNc2NCM3hwaVRYSTBCZmVTMHdTaE5hdG1yQldBTlJ4NHRHRHdDZy1VZG1idzBPa1J3alZXdWtNNHFjc1NRbjkyaGF2XzVKN2VLNkNHUQ?oc=5",
-   "terbit_utc": "2026-12-08T17:02:55Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T17:02:55Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
- "errors": [
-  "Google News RSS (komoditas): HTTP Error 429: Too Many Requests",
-  "Google News RSS (politik): HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
