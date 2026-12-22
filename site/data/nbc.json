@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-22T10:01:51Z",
+ "dibuat_utc": "2026-12-22T13:19:29Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 565,
- "jumlah_24j": 37,
+ "jumlah": 572,
+ "jumlah_24j": 43,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 84
+   "n": 87
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 71
+   "n": 72
   },
   {
    "nama": "Suku bunga",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 151
+   "n": 155
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 152
+   "n": 155
   },
   {
    "nama": "Partai & Kongres",
-   "n": 156
+   "n": 152
   },
   {
    "nama": "Lainnya",
@@ -53,35 +53,210 @@
  ],
  "artikel": [
   {
-   "judul": "Iran: Latest news and updates",
+   "judul": "A Not-So-Merry Price Tag: Inflation Drives Up Cost of Christmas",
+   "ringkas": "Americans are paying more for staples of the 2026 holiday season, on everything from food to toys to jewelry as inflation remains high. NBC’s Brian Cheung reports for TODAY on where the biggest price spikes are and how what you spend...",
+   "link": "https://www.today.com/video/a-not-so-merry-price-tag-inflation-drives-up-cost-of-christmas-275709509604",
+   "terbit_utc": "2026-12-22T12:34:30Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump Weighs Turning Red Cross HQ Into His Presidential Library",
+   "ringkas": "The Trump administration is facing scrutiny over a reported plan to sell the American Red Cross’s headquarters in Washington, D.C., to Trump’s library foundation for roughly a quarter of the property’s assessed value. Now, questions are...",
+   "link": "https://www.today.com/video/trump-weighs-turning-red-cross-hq-into-his-presidential-library-275709509573",
+   "terbit_utc": "2026-12-22T12:31:06Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump Set to Meet Israel’s New Prime Minister Gadi Eisenkot",
+   "ringkas": "President Donald Trump is set to host Israel’s new Prime Minister Gadi Eisenkot at his Mar-a-Lago home to discuss a strategy for the still unresolved war with Iran. Their high-stakes meeting comes after the U.S. launched a strike in...",
+   "link": "https://www.today.com/video/trump-set-to-meet-israel-s-new-prime-minister-gadi-eisenkot-275710533626",
+   "terbit_utc": "2026-12-22T12:30:05Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Perang",
+    "Iran",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "How the military’s healthcare descended into disaster and Israel’s Eisenkot to meet with Trump: Morning Rundown",
+   "ringkas": "An NBC News investigation reveals how a botched $136 billion contract endangered healthcare for service members and their families.",
+   "link": "https://www.nbcnews.com/news/us-news/tricare-healthcare-eisenkot-trump-morning-rundown-rcna615929",
+   "terbit_utc": "2026-12-22T12:16:03Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
+   "ringkas": "Heavy snow, thunderstorms and flooding are threatening to derail the busiest holiday travel week in 20 years. Here’s where the severe weather is hitting hardest.",
+   "link": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-snow-ice-power-cuts-weather-storms-rcna615932",
+   "terbit_utc": "2026-12-22T11:11:38Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/winter-weather"
+  },
+  {
+   "judul": "Minneapolis: In the wake of ICE, Border Patrol and Operation Metro Surge",
    "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-22T05:00:46Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ0Z4a3JwWnlZeDdJRmF4QmxPOU9tSkZIVFhnRXNxX3o3dWFzOGlJLVBkZkN0bzhKVEhTUGlRQnQ4REJOUDVZMEYyMnlvaVJGQlRYOVBrazFCeWpLNzF2YjdJV2t4Tk9LZGVXWC1uVE5POEdKam5Xc1ZuOWZHT2RtRk1hVEtfcEdlZThfTzE3ZUFlMU9HMVQ5QVlEWHA3RW9MVHZ5blZsSl9XMTBGSm1zNHI0WQ?oc=5",
+   "terbit_utc": "2026-12-22T10:11:40Z",
    "feed": [
     "Google News"
    ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
    "kategori": [
-    "Iran"
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
   },
   {
-   "judul": "Heavy snow brings Seattle airport to a standstill",
-   "ringkas": "Passengers were stranded for hours on planes and inside terminals as a powerful winter storm disrupted holiday travel across the Pacific Northwest, with ripple effects at airports nationwide. NBC News’ Tom Costello reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/heavy-snow-brings-seattle-airport-to-a-standstill-275696709844",
-   "terbit_utc": "2026-12-22T02:26:08Z",
+   "judul": "How a botched $136B contract left the military’s healthcare clinging to life support",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjZ5RlRxejQtMk4tWWw4QmlYbkNmSjMtQTlTQ25Hc1RzMVNiWVRIT2xxSzJ1UFk4SW9PODVpdkh1MGdUUUo1NnlPM3VaYWY1djdlWkVDbFotUl9wSmtOS2hRUlZ5dmZXNWgtZ0oxZXFPcHVUNHBIaUk1UUx2U1Z4OXRsalNaYmZNZ2RfNFhObU5UZm5zMnQxd01zZW95WjhyajYtVDhlNXBzc1lFZmN5MExTeUN6cnhS?oc=5",
+   "terbit_utc": "2026-12-22T10:00:40Z",
    "feed": [
-    "Top stories",
-    "U.S. news"
+    "Google News"
    ],
-   "pertama_dilihat_utc": "2026-12-22T01:24:08Z",
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
    "kategori": [
-    "Lainnya"
+    "Perang"
    ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Voters outline their hopes and fears about AI in new focus groups",
+   "ringkas": "Fears of the unknown, cyberattacks, declining human interaction and the uncertain job market loom large as voters dwell on the rise of AI, even as there’s hope the technology could help make major strides against disease and poverty,...",
+   "link": "https://www.nbcnews.com/politics/politics-news/voters-outline-hopes-fears-ai-new-focus-groups-rcna615431",
+   "terbit_utc": "2026-12-22T10:00:00Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
+  {
+   "judul": "Ambitions were high for Trump Gold Card visas. Few have been approved.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbUwyUXJrdFViOFVscVkwRWdheWZ0bTRtaTVhcE9SbC1VRUtCeTRobklHSkpDSWRDTGhjWVBHZl9ITkhkN0FXYnNBcHpSRjdJbDhFbFdDWWpjX2xMaGpPYi1PRTBteUVXdHJTODlZc1RRVy1RYkNoa3dnNXNRZWw3SWtBYlM5VmFHMEZnTXlTa21kZjIzTVRTTGVQTDFWd0l2NkNv?oc=5",
+   "terbit_utc": "2026-12-22T10:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "New Israeli PM to meet Trump amid violent protests at home and simmering Mideast tensions",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGVVblNkOTI0ME9GcFdSV0JQRGZCbm0zYVc1c3VCZlJxZ0hwakdZZHpHX1VkQV9oc3NJTVZ2Y3JURkZ1M2pBOEV5bU41Z1ZCajRvZTNSeFEyLWMyWDdtT3FmNlR0Z1plZWhtNjJEcVRETWx3T2VzcGJyOFRCM1I0QnNkOVQxQVhWN2hWMTFrNm40bGtsYlRIX0pWdXo2WDJ3c0JMd0NPOGFHNHZWU1hYMnJBVXJnbV9R?oc=5",
+   "terbit_utc": "2026-12-22T07:30:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Woman arrested by ICE on jet bridge at Seattle’s airport is released",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOckY3X0tQZHRDc3BHNHVFSHJFTDRpMzc0dGVnRGdUdkJBc2FTdm0zdE5OV3RRQ3ZsTWtoZXNndWxibjZ6Vm9zblV5NzhfTXluVlNCajVGc21PMldfQV9fVFdfSmd4S1BlaU5vREhISkVaaG9lQW04VUwwb1ZHTEV4bXA1NnF3cnhtOE9aQXZPY3JORFhxVDFSblp2eHhtMG1yb2pUZGtFeFl5VTJrMnhF?oc=5",
+   "terbit_utc": "2026-12-22T04:58:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Dec. 21: Seattle airport standstill, U.S. airstrike on Iraq",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTFhYklVaUtjbEVqVHFBamNlQ1dmc3huSFBRNmtYZmgzalN5dHI5YVZHSDlzV0RMc29jdG10YlNSYWg3YjFZUzVJQnk5S0c5OXNZTDZKY293RDVxRk5ESTUzOWNnLTE0NGlUVE15eG9SM0ZfYnNmaU5JTldkZERFS1VQNEMwUWFTUjVFcnRkdjdUUlg0WklyaThyNi1SdGhobFE?oc=5",
+   "terbit_utc": "2026-12-22T03:20:53Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Gaza: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rb1dTTUc2dG9KazZiM2tscF9DNjVKUTFKck15d2QybFFYay1NRWsxdVNYeHRvMEdmMDRzN1VNWmF2Zw?oc=5",
+   "terbit_utc": "2026-12-22T02:37:03Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Federal appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
@@ -114,6 +289,22 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
+  },
+  {
+   "judul": "Heavy snow brings Seattle airport to a standstill",
+   "ringkas": "Passengers were stranded for hours on planes and inside terminals as a powerful winter storm disrupted holiday travel across the Pacific Northwest, with ripple effects at airports nationwide. NBC News’ Tom Costello reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/heavy-snow-brings-seattle-airport-to-a-standstill-275690053840",
+   "terbit_utc": "2026-12-22T00:34:46Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T01:24:08Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
   },
   {
    "judul": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
@@ -176,6 +367,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
    "terbit_utc": "2026-12-22T00:00:22Z",
    "feed": [
+    "Google News",
     "Politics",
     "World"
    ],
@@ -210,6 +402,7 @@
    "link": "https://www.nbcnews.com/video/ice-detention-facility-faces-abuse-allegations-while-costing-1-billion-per-year-275685445798",
    "terbit_utc": "2026-12-21T23:49:33Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -292,6 +485,7 @@
    "link": "https://www.nbcnews.com/video/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-company-donation-275683909924",
    "terbit_utc": "2026-12-21T23:20:30Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-22T01:24:08Z",
@@ -426,6 +620,7 @@
    "link": "https://www.nbcnews.com/health/health-news/rsv-cases-are-rising-nationwide-later-usual-rcna615821",
    "terbit_utc": "2026-12-21T19:47:03Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -1317,6 +1512,7 @@
    "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470",
    "terbit_utc": "2026-12-19T18:37:54Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -4673,6 +4869,7 @@
    "link": "https://www.nbcnews.com/news/us-news/stolen-u-haul-remains-found-los-angeles-area-torrance-rcna614842",
    "terbit_utc": "2026-12-16T03:01:23Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -9196,91 +9393,7 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Rep. Alexandria Ocasio-Cortez says she’s running for Senate, forgoing a presidential run",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUm4xekgtTnZLbGQ3aGdUV3hVVllpcTFpX25qWGE3QzBvX2d5dTc2a045VTZyaWx1WTFzeWJjbkIwR2xpN3gzWGNCZlJ6N0N3SFZmREtrbW9sRjc1VXh3NV9weWg0STJFTnMzdWZuc1dtM19HdEYzdFl3NzJKN3lnVkM2RjJUMWlJZTFreTloMWIwbzYzeTdVc1hfOUZ1LUZJcDBqeGJETWhqdXVHQjF1eFZETHRjZzRoYmViUXkxMlA?oc=5",
-   "terbit_utc": "2026-12-08T13:19:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T13:19:00Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "What to know about the Alternative for Germany and how it broke the firewall against the far right",
-   "ringkas": "A victory on Tuesday for the Alternative for Germany party has triggered a major political change: For the first time since 1945 and the collapse of the Nazis, a far-right government will lead a German state.",
-   "link": "https://www.nbcnews.com/world/europe/what-alternative-germany-broke-firewall-far-right-rcna613471",
-   "terbit_utc": "2026-12-08T12:55:32Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T12:55:32Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/europe"
-  },
-  {
-   "judul": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown",
-   "ringkas": "President Donald Trump threatened to end aid to Ukraine and withdraw American troops from countries around the world, including NATO nations, if Congress goes ahead with a government shutdown.",
-   "link": "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445",
-   "terbit_utc": "2026-12-08T11:31:51Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T11:31:51Z",
-   "kategori": [
-    "Perang",
-    "Ekonomi",
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/ukraine"
-  },
-  {
-   "judul": "The Data Dive: Steve Kornacki on the last elections of the midterms",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbGFzNWI0SnBJeHk0THMtbnU2U0FMa1lrRjVQUmptTUtFcjhoejlJYUpvaWJBTFBFdjVjM0Z1LUNzY1dfUEk3MjRLM2ROOXdOdGhUMmVhcnBGX0pZX1NORW5vaFFTWVJlWUI3Q3JXb3hnc0Q4MjNzUUtfZmJ0WWNad0lCY1B0all6dy1CQ0RyUzlBdkRZbFpqUkw1ckVuZWRwYk5fRG5xSUNQZw?oc=5",
-   "terbit_utc": "2026-12-08T11:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T11:00:00Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Far right takes power in a German state for first time since World War II",
-   "ringkas": "A far-right politician will lead a German state for the first time since World War II after he was voted in by lawmakers in Saxony-Anhalt on Tuesday.",
-   "link": "https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455",
-   "terbit_utc": "2026-12-08T10:57:59Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T10:57:59Z",
-   "kategori": [
-    "Perang",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/germany"
   }
  ],
- "errors": [
-  "Google News RSS (politik): HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
