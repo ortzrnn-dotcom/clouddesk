@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-22T04:03:43Z",
+ "dibuat_utc": "2026-12-22T07:28:01Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 565,
- "jumlah_24j": 37,
+ "jumlah_24j": 35,
  "kategori": [
   {
    "nama": "Perang",
@@ -53,6 +53,22 @@
  ],
  "artikel": [
   {
+   "judul": "Heavy snow brings Seattle airport to a standstill",
+   "ringkas": "Passengers were stranded for hours on planes and inside terminals as a powerful winter storm disrupted holiday travel across the Pacific Northwest, with ripple effects at airports nationwide. NBC News’ Tom Costello reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/heavy-snow-brings-seattle-airport-to-a-standstill-275696709844",
+   "terbit_utc": "2026-12-22T02:26:08Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T01:24:08Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
    "judul": "Federal appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGpDS2l3SXpRc1dpNjRQZDdTejVLVjBhdEF6cTF1amZlWWlhSDl6SHY4RGE1ZTV5cXNiSWNvYkRNaUVNanFIdFpOTnROdWljUFpMQXR1elRjVHVHdmllZTd4d1l1c3dPZXAtS2VtdHFSUUlzT2pGQWduMFJfLUR2VVQ5ck9CdWxqS3lROE5GeVNDUW5pS0F0ZWhwdkhvYXF5VTVaNFIzc0o2cTRjdTBlNWxUOGU3M2h4TTE5R0p1TEVXcVkwSUxR?oc=5",
@@ -83,21 +99,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Heavy snow brings Seattle airport to a standstill",
-   "ringkas": "Passengers were stranded for hours on planes and inside terminals as a powerful winter storm disrupted holiday travel across the Pacific Northwest, with ripple effects at airports nationwide. NBC News’ Tom Costello reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/heavy-snow-brings-seattle-airport-to-a-standstill-275690053840",
-   "terbit_utc": "2026-12-22T00:34:46Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-22T01:24:08Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
   },
   {
    "judul": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
@@ -9276,5 +9277,10 @@
    "seksi": "google-news"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (perang): HTTP Error 503: Service Unavailable",
+  "Google News RSS (komoditas): HTTP Error 503: Service Unavailable",
+  "Google News RSS (ekonomi): HTTP Error 503: Service Unavailable",
+  "Google News RSS (politik): HTTP Error 503: Service Unavailable"
+ ]
 }
