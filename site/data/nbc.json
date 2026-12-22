@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-22T13:19:29Z",
+ "dibuat_utc": "2026-12-22T16:01:27Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 572,
- "jumlah_24j": 43,
+ "jumlah": 574,
+ "jumlah_24j": 41,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 87
+   "n": 88
   },
   {
    "nama": "Iran",
-   "n": 15
+   "n": 16
   },
   {
    "nama": "Minyak",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 72
+   "n": 73
   },
   {
    "nama": "Suku bunga",
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 155
+   "n": 156
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -44,7 +44,7 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 152
+   "n": 151
   },
   {
    "nama": "Lainnya",
@@ -52,6 +52,39 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "Brutal cold snap and daily blackouts leave Iranians shivering amid government shutdown",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMzRfTjI2OXFsem9POTdPTi1IeU9DakNJZFpPeFF4dTdrX29EWm9HemltRDdlTzduS3lNZzliV1BoMWI2aTBXd3d4V19XWFZBZW9XV0FJbVpCVy1UTS1ESm5nWlMzUnZTZHBaWXJIaEFPTDMyb3ZxZFhTUFYwMVFBWWs1b0REZ1N1UU5jRjhENlhpdXR6Z19UR09TMjBIM2oyWGRtX2t3OV96YUVBekJJb3JR?oc=5",
+   "terbit_utc": "2026-12-22T14:27:06Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T16:01:27Z",
+   "kategori": [
+    "Iran",
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Meningitis cases quadruple in Gaza amid intense flooding and storms",
+   "ringkas": "Meningitis cases in Gaza quadrupled in 2026 compared to the previous year. Since mid-October, at least 570 cases of suspected meningitis have been reported, according to the World Health Organization.",
+   "link": "https://www.nbcnews.com/health/health-news/meningitis-cases-quadruple-gaza-flooding-storms-rcna615825",
+   "terbit_utc": "2026-12-22T14:00:41Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T16:01:27Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/health-news"
+  },
   {
    "judul": "A Not-So-Merry Price Tag: Inflation Drives Up Cost of Christmas",
    "ringkas": "Americans are paying more for staples of the 2026 holiday season, on everything from food to toys to jewelry as inflation remains high. NBC’s Brian Cheung reports for TODAY on where the biggest price spikes are and how what you spend...",
@@ -90,7 +123,8 @@
    "link": "https://www.today.com/video/trump-set-to-meet-israel-s-new-prime-minister-gadi-eisenkot-275710533626",
    "terbit_utc": "2026-12-22T12:30:05Z",
    "feed": [
-    "Politics"
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
    "kategori": [
@@ -114,6 +148,22 @@
    "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
    "kategori": [
     "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Israel’s Eisenkot to meet with Trump, and how healthcare for service members fell into chaos: Morning Rundown",
+   "ringkas": "An NBC News investigation reveals how a botched $136 billion contract endangered healthcare for service members and their families.",
+   "link": "https://www.nbcnews.com/news/us-news/tricare-healthcare-eisenkot-trump-morning-rundown-rcna615929",
+   "terbit_utc": "2026-12-22T12:16:03Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T16:01:27Z",
+   "kategori": [
     "Presiden AS"
    ],
    "jenis": "artikel",
@@ -174,6 +224,7 @@
    "terbit_utc": "2026-12-22T10:00:00Z",
    "feed": [
     "Google News",
+    "Politics",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
@@ -9378,22 +9429,10 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "How Rep. Alexandria Ocasio-Cortez’s Senate run will affect the presidential field",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSjU0b2VWa05zelAtRjdGSVhtaTVBZkk2TndQbVp5MGIwNXhCcTAyZ2J1TVZ4N25GYUwwTnR6aHh1YkhVQk94R3VudTVuNU9lZDdDNFFhVGJ1TkExTF9xOEJSdzNBZWNiUWFid1lRZ1ViOTUtZ1RLQmpvSWtVX2tIQ3BLUnhSZTdFeHFnVEpKRzEwOEFPcTNNb3J0N1ZGQ2dQbUpNS19Ca1ptZ1IyNWQ5M0hEb1VHb2xudGlYNENjZHo?oc=5",
-   "terbit_utc": "2026-12-08T15:30:34Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (komoditas): HTTP Error 429: Too Many Requests",
+  "Google News RSS (politik): HTTP Error 429: Too Many Requests"
+ ]
 }
