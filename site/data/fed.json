@@ -1,9 +1,9 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-22T19:27:20Z",
+ "dibuat_utc": "2026-12-22T21:12:41Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 78,
+ "jumlah": 79,
  "jumlah_24j": 1,
  "kategori": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Riset (FEDS Notes)",
-   "n": 16
+   "n": 17
   }
  ],
  "topik": [
@@ -50,7 +50,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 21
+   "n": 22
   },
   {
    "nama": "Suku bunga & moneter",
@@ -70,6 +70,18 @@
   }
  ],
  "item": [
+  {
+   "judul": "FEDS Note: Dealers' Treasury Market Activity and eSLR Rule Modification",
+   "link": "https://www.federalreserve.gov/econres/notes/feds-notes/dealers-treasury-market-activity-and-eslr-rule-modification-20261222.html",
+   "terbit_utc": "2026-12-22T19:30:00Z",
+   "ringkas": "Atman Mohanty, Lubomir Petrasek , Zack Saravay , and Martin Waibel The enhanced supplementary leverage ratio (eSLR) has been cited as one of the main constraints on dealers' capacity to intermediate in Treasury markets. In November 2025, federal banking agencies approved a rule…",
+   "kategori": "Riset (FEDS Notes)",
+   "feed": "feds_notes",
+   "topik": [
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:12:41Z"
+  },
   {
    "judul": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",

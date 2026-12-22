@@ -1,6 +1,6 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-22T19:27:20Z",
+ "dibuat_utc": "2026-12-22T21:12:41Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
  "jumlah": 83,
@@ -16,7 +16,7 @@
   },
   {
    "nama": "Proklamasi",
-   "n": 12
+   "n": 11
   },
   {
    "nama": "Nominasi & penunjukan",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Fact sheet",
-   "n": 8
+   "n": 9
   },
   {
    "nama": "Briefing & pernyataan",
@@ -50,7 +50,7 @@
  "topik": [
   {
    "nama": "Tarif & dagang",
-   "n": 10
+   "n": 11
   },
   {
    "nama": "Energi & minyak",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 10
+   "n": 11
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -93,6 +93,21 @@
    ],
    "topik": [],
    "pertama_dilihat_utc": "2026-12-21T23:07:51Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Adjusts Imports of Anthracite Coal into the United States",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-adjusts-imports-of-anthracite-coal-into-the-united-states/",
+   "terbit_utc": "2026-12-21T21:49:00Z",
+   "ringkas": "STRENGTHENING AMERICAN INDUSTRY: Today, President Donald J. Trump signed a Proclamation pursuant to Section 232 of the Trade Expansion Act of 1962 to address the impact of imports on the health of the U.S. anthracite coal sector and on U.S. national security. ADDRESSING THE…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:12:41Z"
   },
   {
    "judul": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
@@ -1175,19 +1190,6 @@
    "topik": [
     "Tarif & dagang"
    ],
-   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
-  },
-  {
-   "judul": "FURTHER MODIFYING THE SCOPE OF PRODUCTS OF CANADA SUBJECT TO THE ADDITIONAL DUTIES IMPOSED TO OFFSET CANADIAN DISCRIMINATION AGAINST THE COMMERCE OF THE UNITED STATES WITH RESPECT TO MOTOR VEHICLES",
-   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/",
-   "terbit_utc": "2026-10-23T19:51:09Z",
-   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. In Proclamation 11048 of July 20, 2026 (Imposing Additional Duties To Offset Canadian Discrimination Against the Commerce of the United States With Respect to Motor Vehicles), I found as a fact that Canada is…",
-   "kategori": "Proklamasi",
-   "kategori_resmi": [
-    "Presidential Actions",
-    "Proclamations"
-   ],
-   "topik": [],
    "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
   }
  ],
