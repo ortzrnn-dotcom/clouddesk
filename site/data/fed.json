@@ -1,14 +1,14 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-23T17:18:21Z",
+ "dibuat_utc": "2026-12-23T19:25:08Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 79,
+ "jumlah": 78,
  "jumlah_24j": 1,
  "kategori": [
   {
    "nama": "Kebijakan moneter",
-   "n": 11
+   "n": 10
   },
   {
    "nama": "Kesaksian di Kongres",
@@ -54,7 +54,7 @@
   },
   {
    "nama": "Suku bunga & moneter",
-   "n": 15
+   "n": 14
   },
   {
    "nama": "Pertahanan & keamanan",
@@ -929,18 +929,6 @@
    "kategori": "Penegakan hukum",
    "feed": "press_enforcement",
    "topik": [],
-   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
-  },
-  {
-   "judul": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
-   "terbit_utc": "2026-08-25T18:00:00Z",
-   "ringkas": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
-   "kategori": "Kebijakan moneter",
-   "feed": "press_monetary",
-   "topik": [
-    "Suku bunga & moneter"
-   ],
    "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
   }
  ],
