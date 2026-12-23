@@ -1,26 +1,26 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-22T23:26:33Z",
+ "dibuat_utc": "2026-12-23T11:38:02Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 292,
- "jumlah_7h": 94,
+ "jumlah": 299,
+ "jumlah_7h": 90,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 108
+   "n": 110
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 31
+   "n": 34
   },
   {
    "nama": "AI & teknologi",
-   "n": 65
+   "n": 68
   },
   {
    "nama": "Iklim & energi",
-   "n": 41
+   "n": 44
   },
   {
    "nama": "Davos",
@@ -32,10 +32,21 @@
   },
   {
    "nama": "Lainnya",
-   "n": 72
+   "n": 73
   }
  ],
  "artikel": [
+  {
+   "judul": "Annual Meeting 2027 - World Economic Forum events",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
+   "terbit_utc": "2026-12-23T07:28:52Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
+  },
   {
    "judul": "The future of AI depends on the future of energy",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0U3bU9IYnRFUFhKNEI2OHhYSk9RMzBYelZyU01nMUlfcmMxeXZSQUVLTkxuWEEzZEJweTZibmJOVlJYY0RNVjQ2b21ueGZ6ZDZ1ZmVOLWg3QWtuNm1Qd0E0VUZscnhPUWE5NU95MGFBNEVzMGdmNzVRX3hBY2tqNXVVdzdnOFJpcV83Wk5PdzlLNGRGV1p3QmtqNXVyRkJIUGhoRw?oc=5",
@@ -152,6 +163,18 @@
    "pertama_dilihat_utc": "2026-12-21T23:26:27Z"
   },
   {
+   "judul": "The next AI breakthrough in financial services isn’t a model — it’s how we work with AI",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREs5MlJhUFJ5dDlMZVZDbHRIWXR0ejl6ZzlkTjJOOVE5WlgyRUxoOEhNOUpGeWNhU0F3ZlNfRUhFa0lHOERGRGIzajVPU3NlcUU3NF9ObHdUY1JqeVJQTXNGSXpSZ1d2aTZsUnMxWU5YWTZnY0RjWkRWZWVxSkNjRVloS1daQm9qazd5R3FFZWduVXdhWXc1V2ZRMDc0TkJsT0NPQjVPQl90dnB5OGRBN0EtYk8ydkE?oc=5",
+   "terbit_utc": "2026-12-21T09:01:56Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "AI & teknologi",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
+  },
+  {
    "judul": "Sign in - World Economic Forum events",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UMkRwZ0haNlZpd1VFTXZqeTNsVTY1XzRZU0VGTEZjUW9Vek1rZ0FTNGk2VzhSN1U1VnB4NTZEdWxmOVlrdnVhcXNn?oc=5",
    "terbit_utc": "2026-12-20T18:43:20Z",
@@ -170,6 +193,17 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-21T23:26:27Z"
+  },
+  {
+   "judul": "Test different technologies and how they fare in future scenarios through the Foresight excercise - TradeTech Global",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYcTZqbS1jbEVRdlRLcjFlZTYwWV9Tb1hxb2tiRWRTaktvTnF0U1lIc3k1X0Z2VUtPTk14TEJ1RTE2blJrS19EbzFaRl9JOGZHclZXaDllY3dyLXY4N2VGRHRwZUtyWDNrWXc?oc=5",
+   "terbit_utc": "2026-12-20T11:50:12Z",
+   "topik": [
+    "Geopolitik & perdagangan",
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
    "judul": "How can education aid economic development?",
@@ -287,6 +321,16 @@
    "pertama_dilihat_utc": "2026-12-19T23:18:54Z"
   },
   {
+   "judul": "3 things that make a job great",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYTNQeUFQZXlYTXh0ekFsOU9CWW1wUUNUOHZqeDkzdVV4bjduMG9WdFdzUFRvdi1tWTRJbVNMS0lpNXZMaHFkTXZTbE5YSUU0eG5nc1JpMzY5THIzTnZVZzg1UXAtaVRYZm90LWRCTWRjUHZ0VjFhN0JTaXN5UVEtQ3d0c0pTbVdmbGZ3eHl5SktoMjA?oc=5",
+   "terbit_utc": "2026-12-19T17:04:00Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-19T23:18:54Z"
+  },
+  {
    "judul": "Federal Ministry of Housing, Arts, Culture, Media and Sport of Austria",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUgzc05pS3hFTjdmWXYxVjRTZG52VHU3LVhOSzF4U2hzMDdfN294VHJSTXhOZnJoSy1oZERfb2R2LUxIdlB6SFJMazZDc0R5MWZac19qS1VHT05nTlpMa0QwS0VFZFo4dTZoZlhZSldsSzFXZWZTcXlRekFNTW96LWRpanFuV0RTSkRjOFFMak5HZzVTRFlJQkFmN0ZmN2x6S3VaRjhuWjk?oc=5",
    "terbit_utc": "2026-12-19T07:03:36Z",
@@ -295,17 +339,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
-  },
-  {
-   "judul": "Annual Meeting 2027 - World Economic Forum events",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
-   "terbit_utc": "2026-12-18T20:52:00Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Davos"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
   },
   {
    "judul": "Research Chair on New Challenges of Economic Globalization",
@@ -443,7 +476,7 @@
   },
   {
    "judul": "Payments to Advance Growth for All (PAGA)",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OSXlPa3VwYkJ5S282WnR5cXFUQWR0Y1I1V0xuWmtxd05Eb1dhQ1ZlWXdjSlZVX3Z2dGE2cXlrblVST2ZRbm1NM2JfTkNXSUg3NHppTHFLSEhFZ0MwM3FFSDFBd09YSTI5dU91Yg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LaXFBbVBza1ZiWUM2TnZmaE5sQnQwM3dPYW9KTEhpMlhxS3ptQXRPYUxSOTFGc2dwZXBlQk9hTnpfLVN1TnF1VHM2bnYyb1JJQnk0V0NWV0FiYmV2RmFlbWdB?oc=5",
    "terbit_utc": "2026-12-18T01:44:02Z",
    "topik": [
     "Ekonomi & keuangan"
@@ -710,16 +743,6 @@
    "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
   },
   {
-   "judul": "3 things that make a job great",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYTNQeUFQZXlYTXh0ekFsOU9CWW1wUUNUOHZqeDkzdVV4bjduMG9WdFdzUFRvdi1tWTRJbVNMS0lpNXZMaHFkTXZTbE5YSUU0eG5nc1JpMzY5THIzTnZVZzg1UXAtaVRYZm90LWRCTWRjUHZ0VjFhN0JTaXN5UVEtQ3d0c0pTbVdmbGZ3eHl5SktoMjA?oc=5",
-   "terbit_utc": "2026-12-17T08:00:00Z",
-   "topik": [
-    "Kerja & masyarakat"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-19T23:18:54Z"
-  },
-  {
    "judul": "Stockholm Wood City to be the largest wooden city in the world",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZGVxZkRncVlPcGtxbnFlc19uS3pyeDJPMU9qQ3RjcEdlNnM0MmVWUGx6bmEzZmJKRHBOaDVzZVhQaWVRNmpOQ3NqNC1IZWtOWkRUM29aTnlEZkhTU3dpSDliaFRjT3JnVGU4dmdqYy1fdTM2Zmh6RUZjTFF0amg3S1JGay1ZdVFHX1E?oc=5",
    "terbit_utc": "2026-12-17T08:00:00Z",
@@ -768,6 +791,27 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-22T23:26:33Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - Climate and Environmental Security in Papua New Guinea",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORGJlVjBlbFRhanVWWko0ZngzMWdJTmNKTE1CLWNyUGNuRFhsZDJRVjNoWjdBTUdUWVhXN3RoRnRJVGhLTmNpdG1MVkZuYktjYU90R3RrLUhXNmc3OWwwMTNQVk1ZVDhDTDBNSmE4V0lOOUtlYWhsaDZkQWVFMk5tZ2hLc3R3dFRfa3hCYjEtMTJac2plN3U4QWRRWnowTGlCUjkxanVrRzhQUUg0czQ4Q3FZR05XUnRHSmJkdmUzLTJNNE1fU3czWlpoaXdvZEtYWUNONWlzN1I1WndiV0NzcGNsRW51QUp2ZUZkN3RJcmc3ZUc0Zko5dFNUamxFZlZJQ0E?oc=5",
+   "terbit_utc": "2026-12-17T08:00:00Z",
+   "topik": [
+    "Geopolitik & perdagangan",
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
+  },
+  {
+   "judul": "How advanced biofuels could revolutionize clean energy",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb1FRdFdRSE9scV9qaURGUXg3UllLazN2c3c0eV9qM1ExcVNCWWNFODlieWJhTFlHZjgxTXRETDd1Wnpyc21fbG9YN0NDNGhJREVBS3BWYWRoY1pJZFBCNzJVNzdWbWxtczFBamtjNkRLU0JFOC0xUHRfSF9GRnRyUzhGYzNfcmd5SnhjOFJnbjcxXzJ4Y0FmQUJyNS1kbWZiUm9XSVItOA?oc=5",
+   "terbit_utc": "2026-12-17T08:00:00Z",
+   "topik": [
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
    "judul": "Cybersecurity Outlook 2027: Road to Davos Expert Insights",
@@ -875,6 +919,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-16T23:23:45Z"
+  },
+  {
+   "judul": "Faith leaders are converging on AI ethics. Here are the questions they want leaders to ask",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWxxTWdXTl8tbE1TTjJBV0ZqNDZUQnp1WncteDc3UGFieThQUnRpSU11UDY0M21OV3B2NngyU3ZXcV9EaTFmRXpwQ1hKT0dkU1R5OU9VdTRkc2RyWHZRcW9HSmdkRWxNdXVaRTNBNl9INnA5cnVqeC1OcGpRV1JhMm9YYnlsdnczQ3Jmcmk0NTVGLVRhRWFIcGJRNW5YOV9aQzQ3UmVn?oc=5",
+   "terbit_utc": "2026-12-16T14:06:08Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
    "judul": "Davos 2027: Which issue is most important to you?",
@@ -1049,6 +1103,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
+  },
+  {
+   "judul": "Can the UN still protect our human rights?",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15U3BuMUcxbDUtdGpPR0V6U1g4ZlNZWGxfMGZveFYtVVFaVlg4WjRkcEQ0LTdxclNNNzRLWG42Vlg0dGtqcnVfQXNWcXdrZTVNelR5ZUJ5R0RYT2tJalA1WloyLVk?oc=5",
+   "terbit_utc": "2026-12-15T15:35:18Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
    "judul": "Industrial resilience amid geopolitical fragmentation",
@@ -1411,6 +1475,17 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
+  },
+  {
+   "judul": "China’s Economy: The Consumer Turn",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0R1RVVfUFM1cEp0bXYwWC01S3dzOU51ZzhuYUNIWTNVdlBCZDlYcEQ1c1JmMUo1dlNNQ1dLXy1icXdtMGZlVnJRUzZmSEtGb093UHRhY0xSeWVidzJZN2VMQVhTT212aFNiY1Y2MWJmRDNBZzEwdjF5TkNoTUJjYVZIRjBzMUJXMDJpNnNfZlBUdWRNVEE?oc=5",
+   "terbit_utc": "2026-12-14T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
    "judul": "China's Economy: Consumer Growth & Economic Transition",
@@ -2357,6 +2432,17 @@
    "pertama_dilihat_utc": "2026-12-08T08:00:00Z"
   },
   {
+   "judul": "The Gulf has learnt to plan ahead for water as other economies do for energy. It's time for the world to follow",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR2o4WTE1R1ExWFo4b1V0NUlmZ1VlMGMtVF9PSWpGVG1jT1ZzbGk3WWpPcG9nUVFoRXZWZ0NFTVJsY2RLQklMVDUyLURUMlQxNGZ1cm4yYXVhWHB6dFQtaEFFT3lkYzdIR3QweDRYOUM1WTZHRjFmSGV5U3k5LS1fVXVqUC00dzA2akRPeWhfTUd5LWpzb0xzb2pYdFk4aE1TUDRtUA?oc=5",
+   "terbit_utc": "2026-12-08T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
+  },
+  {
    "judul": "4 ways Africa’s digital growth can benefit everyone",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOXR0NS12UDRqaDBpZGtQWnRCX0xtcG1Ob3BNc1pqZ1NBNEhudk5FVUFKc1NLVVhHbEpEb0lTZHR0dHR4QzR6RmlWVUcwR1hhRTBuTmd2Z1hmOGNRVnM2bUE4Vl9nbUlBSEVzWmtuLTlIbXFWeXpqVFJGSUlRTjlBQVB1cVdhaFRmdWtmMVRKVFNkVF8tQ1BmSDl4S3BOaGliWHBN?oc=5",
    "terbit_utc": "2026-12-08T03:35:04Z",
@@ -3044,17 +3130,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-11-24T08:00:00Z"
-  },
-  {
-   "judul": "Why marina networks are the missing link in the regenerative blue economy",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVNLZnVjRndCaGxEWmYzSUNzQjhKWG03SnVjYnRzZnA2Vm44cndQcm9qT3dSWUNaVDhmTWNBVDc2bEt6ZHlIWTlXMm1jUHlQY3g0RGJyb2VrRnBqRlJFWDZ0YzQ2NERBNFlSSGFReTk3dGxsVmJQY2g0M0xHbS1MdnFYVXVkVGdTUmI4ajZJSDNFT09UaV9aN1EwaEtwa095OXYxQ0VGajRYSE5yZEVv?oc=5",
-   "terbit_utc": "2026-11-23T08:00:00Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Kerja & masyarakat"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-11-23T08:00:00Z"
   }
  ],
  "errors": []
