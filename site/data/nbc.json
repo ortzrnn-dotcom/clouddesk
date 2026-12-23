@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-23T01:25:10Z",
+ "dibuat_utc": "2026-12-23T04:05:58Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 593,
- "jumlah_24j": 43,
+ "jumlah": 598,
+ "jumlah_24j": 48,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 92
+   "n": 94
   },
   {
    "nama": "Iran",
-   "n": 18
+   "n": 19
   },
   {
    "nama": "Minyak",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 71
+   "n": 70
   },
   {
    "nama": "Suku bunga",
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 164
+   "n": 165
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -48,17 +48,116 @@
   },
   {
    "nama": "Lainnya",
-   "n": 154
+   "n": 158
   }
  ],
  "artikel": [
+  {
+   "judul": "'I can't believe I'm alive': Student recalls falling from eight-story building",
+   "ringkas": "NBC News' Tom Llamas talks to college student Kristin Sargent, who is recovering from a fall out of an eight-story building after dancing in her apartment and falling through the window.",
+   "link": "https://www.nbcnews.com/video/student-recalls-falling-from-eight-story-building-275768901994",
+   "terbit_utc": "2026-12-23T02:57:10Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Trump says no ‘immediate plan’ for military action against Iran after meeting with Israeli PM",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGVVblNkOTI0ME9GcFdSV0JQRGZCbm0zYVc1c3VCZlJxZ0hwakdZZHpHX1VkQV9oc3NJTVZ2Y3JURkZ1M2pBOEV5bU41Z1ZCajRvZTNSeFEyLWMyWDdtT3FmNlR0Z1plZWhtNjJEcVRETWx3T2VzcGJyOFRCM1I0QnNkOVQxQVhWN2hWMTFrNm40bGtsYlRIX0pWdXo2WDJ3c0JMd0NPOGFHNHZWU1hYMnJBVXJnbV9R?oc=5",
+   "terbit_utc": "2026-12-23T02:18:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
+   "kategori": [
+    "Perang",
+    "Iran",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Clint Eastwood dead at 96: Looking back at his acting career and legacy",
+   "ringkas": "Actor and director Clint Eastwood, who portrayed loners and tough guys in “The Good, the Bad and the Ugly,” “Dirty Harry” and more, won four Academy Awards during his career. NBC News' Joe Fryer reports.",
+   "link": "https://www.nbcnews.com/video/clint-eastwood-dead-at-96-looking-back-on-his-acting-career-and-legacy-275769925587",
+   "terbit_utc": "2026-12-23T02:17:15Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+   "ringkas": "Clint Eastwood, leading man turned Oscar winning director of 'The Unforgiven' and 'Million Dollar Baby,' has died.",
+   "link": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300",
+   "terbit_utc": "2026-12-23T01:54:16Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/obituaries"
+  },
+  {
+   "judul": "Kansas governor pardons former mayor who voted as a noncitizen",
+   "ringkas": "Joe Ceballos, a legal U.S. permanent resident, had pleaded guilty after saying he voted without knowing it was illegal.",
+   "link": "https://www.nbcnews.com/politics/elections/former-kansas-mayor-joe-ceballos-pardoned-governor-laura-kelly-rcna616072",
+   "terbit_utc": "2026-12-23T01:26:59Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/elections"
+  },
+  {
+   "judul": "Air Force veteran wages new battle for healthcare coverage",
+   "ringkas": "NBC News’ Erin McLaughlin reports for the series “The Cost of Denial” on the Pentagon’s healthcare program for military service members, veterans, and their families, Tricare. John Milan of Louisiana served for more than two decades but...",
+   "link": "https://www.nbcnews.com/nightly-news/video/air-force-veteran-wages-new-battle-for-healthcare-coverage-275756613661",
+   "terbit_utc": "2026-12-23T00:36:29Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
+   "kategori": [
+    "Perang",
+    "Ekonomi"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
   {
    "judul": "‘We need more space’: Trump says Red Cross building would be used to expand White House",
    "ringkas": "President Donald Trump says he would like to use the Red Cross headquarters in Washington, D.C., to expand the White House, calling it a “great place to pick up some additional space for the White House.”",
    "link": "https://www.nbcnews.com/video/trump-says-red-cross-building-would-be-used-to-expand-white-house-275756613585",
    "terbit_utc": "2026-12-23T00:25:28Z",
    "feed": [
-    "Politics"
+    "Google News",
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
    "kategori": [
@@ -69,11 +168,27 @@
    "seksi": "video"
   },
   {
+   "judul": "50 Cent gets pardon from New York Gov. Hochul for decades-old drug convictions",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU19BYVgySEdDUFNoWlg5d0c2ZlYwaXVxeTI0b0FwNV90dTU4NHY0VmsyaXRRNmVJMmU0RTQ2U2xIY1lrRnlmZmNET1lxbXhjUVFJQWdWTUlGYTl0YldZSzBDV2dCTTJ0d1dhaUl4dHNWc0J6eGJvUnV2ZE9VY2hPNVl4bjZXbFVWSFVZd09WbDgtRHpRaHRBZTE2Yk9LbGxwUU9YYUlVMGszeTBTU1Jnb0ppbEg5YTA?oc=5",
+   "terbit_utc": "2026-12-23T00:22:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Trump faces Democratic backlash over Red Cross building sale",
    "ringkas": "President Trump is facing backlash over the proposed sale of a government building used by the Red Cross to the Trump presidential library foundation. The President also held a high-stakes meeting with Israel’s new Prime Minister. NBC...",
    "link": "https://www.nbcnews.com/nightly-news/video/trump-faces-democratic-backlash-over-red-cross-building-sale-275755077678",
    "terbit_utc": "2026-12-23T00:17:05Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
@@ -90,6 +205,7 @@
    "link": "https://www.nbcnews.com/video/how-trump-and-eisenkot-s-wartime-partnership-could-affect-relations-in-the-middle-east-275754053998",
    "terbit_utc": "2026-12-23T00:13:14Z",
    "feed": [
+    "Google News",
     "Politics",
     "World"
    ],
@@ -106,6 +222,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/major-storm-threatens-holiday-travel-coast-to-coast-275754053976",
    "terbit_utc": "2026-12-23T00:11:42Z",
    "feed": [
+    "Top stories",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
@@ -164,11 +281,27 @@
    "seksi": "now/video"
   },
   {
+   "judul": "SpaceX makes historic rocket catch",
+   "ringkas": "It was a double catch today for Elon Musk’s SpaceX when the Starship rocket was caught by steel launch pad arms just a day after the rocket’s booster was also caught. The double catch is considered a major step forward for spaceship...",
+   "link": "https://www.nbcnews.com/nightly-news/video/spacex-makes-historic-rocket-catch-275755589572",
+   "terbit_utc": "2026-12-22T23:41:22Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
    "judul": "Interest in Trump Gold Card fizzles with only three applicants fully approved as of August",
    "ringkas": "Interest in the Trump Gold Card, a visa program that rolled out in 2025 as a way for wealthy foreigners to access a path to American citizenship for $1 million apiece, has fizzled with only three applicants fully approved as of August....",
    "link": "https://www.nbcnews.com/video/interest-in-trump-gold-card-fizzles-with-only-three-applicants-fully-approved-as-of-august-275753541966",
    "terbit_utc": "2026-12-22T23:22:30Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
@@ -911,6 +1044,7 @@
    "link": "https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799",
    "terbit_utc": "2026-12-21T23:42:06Z",
    "feed": [
+    "Google News",
     "Politics",
     "World"
    ],
@@ -9695,54 +9829,10 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Vietnam fast-tracks $920 million Trump Tower in Hanoi as U.S. tariff talks continue",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFRzQUp2S280WlV1SVN2UkRtNWFqaldhV21zYU9Cc2lKU1lPdmMxSWY4Q3c5ck93WEdTZ0l1NnRvcm1JZjFzTW1HWGR3QUVMajNOZzdrTnQ3U28zbzlKdHMxZGZqeWp3V2xSV2RKXzZuVTFWMDZoLTBNWmtCZjZjaEZhTzE2NTJaeklwRzd6LW94UEZWNk4wX1BZMFd1SWN6R2lwaWRzb2FPbDJUUk4teA?oc=5",
-   "terbit_utc": "2026-12-09T03:11:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T03:11:00Z",
-   "kategori": [
-    "Ekonomi",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Mamdani talks Gov. Hochul's tax increase proposal, criticizes Elon Musk",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSkRBOFRRZ3JDNkNaekV1ZVJsTUp1NVQ2SjhPZXhhZURCeU9WUWpRMmp6dmd1NllRdnkyOTBfc1VlUkRKWG9WeGJ0U1JuT2YtTzJBUlpmZUdPRmpwMi1YR003M1kwZE92STI2QjJLRi10VXU4bndUZXZKOTVNSE9FLWNySExDVjh4OGFsUE15MWdBVWhBc2lVZ2YtUlpwVGt0OVJpbnpiYTNhM1FnVjVBWTFB?oc=5",
-   "terbit_utc": "2026-12-09T03:04:52Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T03:04:52Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNNX25jMUV1WTNwb2Y2WVdLNXlwQ3FPTy1BQlNjT2NkbzFzWjV3amFhNkhkLXNNQXl6eGlhZE9FUXVGQjUybXRIZTJUU0Y3OFN1WEFKbi05UmUyY2pWdjVSYi0tSVprLTQxWGZ2NndmS0c4SjU4WktmaUdkVnNSTEZpOTctNjdmbEVDTU40M1ZYd0VISnF6RmVKRGJLTW9tRE1tV2RORFY3Z0ZMYlFnTmNn?oc=5",
-   "terbit_utc": "2026-12-09T01:50:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T01:50:00Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (komoditas): HTTP Error 429: Too Many Requests",
+  "Google News RSS (ekonomi): HTTP Error 429: Too Many Requests"
+ ]
 }
