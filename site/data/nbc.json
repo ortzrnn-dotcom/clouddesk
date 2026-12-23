@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-23T19:10:09Z",
+ "dibuat_utc": "2026-12-23T21:53:38Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 598,
+ "jumlah": 597,
  "jumlah_24j": 43,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 94
+   "n": 95
   },
   {
    "nama": "Iran",
@@ -24,15 +24,15 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 69
+   "n": 70
   },
   {
    "nama": "Suku bunga",
-   "n": 9
+   "n": 6
   },
   {
    "nama": "The Fed",
-   "n": 11
+   "n": 8
   },
   {
    "nama": "Presiden AS",
@@ -40,18 +40,132 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 155
+   "n": 152
   },
   {
    "nama": "Partai & Kongres",
-   "n": 158
+   "n": 159
   },
   {
    "nama": "Lainnya",
-   "n": 158
+   "n": 161
   }
  ],
  "artikel": [
+  {
+   "judul": "International Rescue Committee president warns about ‘new era of forever wars’",
+   "ringkas": "The International Rescue Committee warns about a new era of forever wars in its annual Emergency Watchlist report. IRC President & CEO David Miliband joins Meet the Press NOW to break down the report and his biggest concerns heading...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/international-rescue-committee-president-warns-about-new-era-of-forever-wars-275810885623",
+   "terbit_utc": "2026-12-23T21:34:40Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T21:53:38Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Three dead, two injured in Texas warehouse collapse",
+   "ringkas": "Three people died and two were injured in a South Texas warehouse collapse, officials said Wednesday.",
+   "link": "https://www.nbcnews.com/news/us-news/three-dead-two-injured-texas-warehouse-collapse-rcna616203",
+   "terbit_utc": "2026-12-23T21:20:11Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T21:53:38Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump raises ‘economic concerns’ about chips bill as Congress warns about national security impact",
+   "ringkas": "President Trump expresses uncertainty about signing the chip export bill that Congress unanimously passed. NBC News’ Julie Tsirkin, Brian Cheung and Jared Perlo discuss the national security and economic implications.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/trump-raises-economic-concerns-about-chips-bill-as-congress-warns-about-national-security-impact-275807813640",
+   "terbit_utc": "2026-12-23T21:18:42Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T21:53:38Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "U.S. and China extend trade truce by 6 months in surprise announcement",
+   "ringkas": "The United States and China agreed to a 6-month extension of their ongoing trade truce, Treasury Secretary Scott Bessent said Wednesday.",
+   "link": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+   "terbit_utc": "2026-12-23T21:03:54Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T21:53:38Z",
+   "kategori": [
+    "Ekonomi",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
+   "judul": "New pledge to help New York City residents ‘get home safe’ on trains, sidewalks",
+   "ringkas": "New York City residents are being denied the basic human right of a safe passage to their own homes, officials said Wednesday, citing the recent high-profile slayings of a Brooklyn chef and Bronx teenager.",
+   "link": "https://www.nbcnews.com/news/us-news/new-pledge-help-new-york-city-residents-get-home-safe-trains-sidewalks-rcna616138",
+   "terbit_utc": "2026-12-23T19:16:44Z",
+   "feed": [
+    "Politics",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T21:53:38Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDRCbjFKVXoxVlhqZFByNV9GNTd0aTlXZVBFbC04XzlYLXUtMjZyRUVXUVpzYUJXdXlvN1VFRkFmdW1fYS1Rb3JvcDRLdnhia0x4MTRjWU5La3M5OWFwY2Vveml0RzVCRk5hcEZfeTEyUHd2N25sUlBGeEN6N1VFUWtFNmNPTG9iakhFdGJvYUhSZWlxbU5QWGlFUFZHcXpZeVNuVXZIYmg1RVF3?oc=5",
+   "terbit_utc": "2026-12-23T19:12:19Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T21:53:38Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Florida couple charged in deadly raccoon attack at home daycare released on bond",
+   "ringkas": "Florida daycare owners who were charged in the death of a baby mauled by a pet raccoon were released on bond. The couple is facing charges of manslaughter and child neglect. WESH's Hayley Crombleholme reports.",
+   "link": "https://www.nbcnews.com/now/video/florida-couple-charged-in-deadly-raccoon-attack-at-home-daycare-released-on-bond-275800645733",
+   "terbit_utc": "2026-12-23T19:01:27Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T21:53:38Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
   {
    "judul": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
    "ringkas": "A group of United Arab Emirates investors led by the country’s national security adviser have left their position in the Trump family’s crypto group, as scrutiny of the president’s crypto dealings is expected to ramp up.",
@@ -1438,7 +1552,7 @@
    "judul": "Congressional AI Caucus co-chair warns ‘everything is at stake’ as lawmakers debate AI regulation",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeW5CWlVieFBHY1pkSmRnSjRIZzlhQWwwZ2lHTC1xT3lzaFNrbUQ4aVVSRmJtd1lsUVVDSWFaOExOT3lHb0RObkUyQmlVM0pSVjdTMHM1UEp1ZzYzOVJZWVU3UjdmanB5azRfeGoyR2JNeTBob2ZwQ3g4bUQtck8wVFdQajFseVFuN19OUjRyUWw1M05kUFNvcmtEOURRQkh5bDN1NjhNOThueG43QVlURXdyVmk4Sl9OaEtuOF93VEVFQVZjS2d5NDg3WVkwQmlaUnNacjlGbTUyZ0VZZFExS016d0lCNVVH?oc=5",
-   "terbit_utc": "2026-12-21T22:11:10Z",
+   "terbit_utc": "2026-12-21T22:12:22Z",
    "feed": [
     "Google News"
    ],
@@ -4076,6 +4190,7 @@
    "link": "https://www.nbcnews.com/health/mental-health/procrastination-study-instant-gratification-deadlines-how-improve-rcna615028",
    "terbit_utc": "2026-12-17T18:05:40Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -9712,131 +9827,6 @@
     "Iran",
     "Ekonomi",
     "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Rubio ‘100% confident’ State Department ‘accurately’ informed government on AI chip dangers",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWHloMVBDWjlYTS1wMXJIYjlQSDhOX3JldWxQUkh5cGZ0T1dsWHVEQ0V5R0xNT0ZlSTJsWnp2QlpnYy1FYUQwTDNGTlRaWmRQUzEtOU1LSTZHTklGcTNfQnJDb1dQQ2k4Sm0wdkY5QlBMMkpMcTJjSTRVaEZGanZ5dE9mVW93ZjRnaGRfbFNyNEhOM2RHQnBIRjJyeHd6R3ktTEsxVzhtMjh2dGlRSUdmeTlhN2x1T2FldVVwdkxRRGR6aVNBQjFMTDNfVVZYbjg5cHVJVlFlbDNuYk8y?oc=5",
-   "terbit_utc": "2026-12-09T21:46:50Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T21:46:50Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Housing market hits worst month since 2010 as Fed votes unanimously to raise interest rates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQVhyMWpBSUdXRXRYakU0UWgySURfLXJXYlhseDJmd0ZUR29FVHVYWTIteGZUZGdjRXk1NVc5U1psN1JpSmI2N2VRRkg1ejVNdHZ0V2Z5aTJyekRhT0JpZVo1eV9zNlRjSkIwZFdGRVJuT1BXb1V2ZTFjaExnTU9nc01GcEdOcTNOemJIT2ZDZzd3N0Y3Tk84SG1OMHNfTGpoeFpJQndFckk2NFBIRjJmVzZLUjhPY1lQMkJfcVQwQWdtLTFiTzBaUFEyTkRKdUI2MW14aTlyamd2TmZJbEFFWml5MA?oc=5",
-   "terbit_utc": "2026-12-09T21:33:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T21:33:00Z",
-   "kategori": [
-    "Ekonomi",
-    "Suku bunga",
-    "The Fed"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Rubio calls Zelenskyy’s comments ‘ungrateful’",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2x3NXBKS1doR2tmR25DYUxsa2MzLTV2VG1WamxVZm54ZW53dDNpWDNTUGtSdTVYYkpaQ2djUm9mR19UbmdxWUppMU5vNkhSWHNEVEhaTTYzSzhXY3Q2QVo1YUk0YkN4VjcwOW5BZ0J4RXRVSnloT1pjVmg0c0poWEI2UXk2Wk93ZDY3aFpnRF9JM3RBZXpPdjNhSGZTQm1NYUlQTTlXRQ?oc=5",
-   "terbit_utc": "2026-12-09T20:50:19Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T20:50:19Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Federal Reserve raises interest rates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkNrbmhNNW53VjkyQjZVUmQzM0l5QzlsQXU3Yk0yd2RDanowaUxpanlPTWtINW9sMGNEQUpFdmlMY0NOWlNVMDdYN1ZyMGJWQkdHM0pldVJTeTFOQTAzVVpSUjFSdkZjVFh6Y2pQSEY4d3dQLUt4RC1fT3czNFNsMnBMeXR3LWhuV0dHbTdldXE?oc=5",
-   "terbit_utc": "2026-12-09T19:46:53Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T19:46:53Z",
-   "kategori": [
-    "Suku bunga",
-    "The Fed"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Kash Patel visited Russia this week",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUxpenJrbmhYZWV1djc0TkkxeWluTnRGTU80a2U2ckJjd1N4WElGMkpQc2hjMnZJSVBWeWRBRDRlS3JPZmJvUVhGUFNZbDVmQ2tJNWx6M1ZyUF9rS096Mng3SEs5UDczaTJtNm4xZTJsYjVSUzRsZkRLNWdmWVZNdVNzbmFuSlRkSHlxMnVOUHpTNmItc0xISw?oc=5",
-   "terbit_utc": "2026-12-09T19:45:45Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T19:45:45Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "DOJ drops grand jury subpoenas for FBI employees involved in Mar-a-Lago search",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY1JabjBvaFN0LVRXNzZ2SVVsM09acUdwbGw0cUtTVWtnLVJ4Rk5QSW5BUGxMU2pXeE1EZ1JfNWgycjdGTV9qYkVJSmhoRFA2dWFEcDVKMW5JSnlrQkNwMUhLeW9aeS1xWURoOThYakh0TUdCT1ZzeXBpM0hRYk5DNFd4M3UyakFac1JFWmlqUlZ6SVVibzdCbzBHUHN3Umh5SWNkaS1OdVJncHhVeDNmVkttQW10ekJuLTc3c01qQjBBSVBzTHBlZg?oc=5",
-   "terbit_utc": "2026-12-09T19:40:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T19:40:00Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2FwakxvQUZweTdJeUU1Nzlyak1NbkdaWFB0MDZrRGs0VUdEZGpFcnhZV2VPTTBEV2c2aWx1RXRQemJvcUV5endYeVRrUU5ZYVlqSXdPRUotUWRXT1BWYkM5UGhWeXppVWtIdEtCNmZIVlFZTHFmcDV6amNOS0NkZWF6Ri00RXV0Q0hfMzNCSFRTc3ZEcTZibUFiVDJGc2FTN2J4TzM5Ujk5NGhFelN2Y2h4MGdROV84NTNBN292bUhkNjdlbDNR?oc=5",
-   "terbit_utc": "2026-12-09T19:27:01Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T19:27:01Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Federal Reserve hikes interest rates for second time this year",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjBCRkNPT0p5Xy1DakxQQXJzejZUUmZvbm1Za0FHd3F5UFMwb09ZTU1kMll4cDRvOEZ3d0FXTnNybzF0Q1JYS2hxN19KcHRGaHoyVlFtQ1AwczJzaEpySWdHZ2c1OWJGS0FoSnRzVndfWF8yVWpUSUI3Q280QzFOY25xaHdac1FBS2pHVU90SEFIdE9rZUNwV3hvdGprRk9xNnZPTWE4d1d3WG9ialE?oc=5",
-   "terbit_utc": "2026-12-09T19:13:25Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T19:13:25Z",
-   "kategori": [
-    "Suku bunga",
-    "The Fed"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
