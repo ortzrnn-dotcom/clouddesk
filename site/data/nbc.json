@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-23T16:00:32Z",
+ "dibuat_utc": "2026-12-23T19:10:09Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 597,
- "jumlah_24j": 45,
+ "jumlah": 598,
+ "jumlah_24j": 43,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 93
+   "n": 94
   },
   {
    "nama": "Iran",
@@ -28,11 +28,11 @@
   },
   {
    "nama": "Suku bunga",
-   "n": 10
+   "n": 9
   },
   {
    "nama": "The Fed",
-   "n": 12
+   "n": 11
   },
   {
    "nama": "Presiden AS",
@@ -40,7 +40,7 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 154
+   "n": 155
   },
   {
    "nama": "Partai & Kongres",
@@ -48,10 +48,75 @@
   },
   {
    "nama": "Lainnya",
-   "n": 159
+   "n": 158
   }
  ],
  "artikel": [
+  {
+   "judul": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
+   "ringkas": "A group of United Arab Emirates investors led by the country’s national security adviser have left their position in the Trump family’s crypto group, as scrutiny of the president’s crypto dealings is expected to ramp up.",
+   "link": "https://www.nbcnews.com/tech/crypto/uae-investors-donate-stake-trump-backed-crypto-venture-democratic-over-rcna616162",
+   "terbit_utc": "2026-12-23T17:58:35Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T19:10:09Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "tech/crypto"
+  },
+  {
+   "judul": "Missing man found dead in creek near Brooklyn nightclub at site linked to earlier disappearances",
+   "ringkas": "A man who went missing after visiting a Brooklyn nightclub last week was found dead in a nearby creek Tuesday, police said Wednesday.",
+   "link": "https://www.nbcnews.com/news/us-news/missing-man-found-dead-creek-brooklyn-nightclub-rcna616129",
+   "terbit_utc": "2026-12-23T17:51:34Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T19:10:09Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "ICE officer who fatally shot Colombian father in Maine is fired over policy violation",
+   "ringkas": "The ICE officer who fatally shot a 25-year-old Colombian father in Maine in July has been fired, according to the Department of Homeland Security.",
+   "link": "https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136",
+   "terbit_utc": "2026-12-23T17:33:45Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T19:10:09Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Entry-level workers are already feeling AI in the job market",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw?oc=5",
+   "terbit_utc": "2026-12-23T17:30:23Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T19:10:09Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Jamie Raskin tells Trump-aligned lobbyists and lawyers to preserve their records as probe takes shape",
    "ringkas": "",
@@ -63,6 +128,21 @@
    "pertama_dilihat_utc": "2026-12-23T16:00:32Z",
    "kategori": [
     "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Ukrainians skeptical as U.S.-brokered Christmas ceasefires prepare to take effect",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
+   "terbit_utc": "2026-12-23T15:00:42Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T19:10:09Z",
+   "kategori": [
+    "Perang"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -3418,6 +3498,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
+   "terbit_utc": "2026-12-18T09:35:50Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
    "ringkas": "Theranos founder Elizabeth Holmes is asking to vacate her conviction and be freed after accessing what her attorneys described as critical data that is central to her defense, according to court documents filed Thursday.",
    "link": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
@@ -4178,21 +4273,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
-  },
-  {
-   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
-   "terbit_utc": "2026-12-17T15:46:13Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Amid mountains of trash and frustrated residents, Cuba will charge for garbage collection",
@@ -9760,73 +9840,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
-   "ringkas": "The Federal Reserve raised interest rates for the second time this year, ignoring President Donald Trump’s demands for a cut, as inflation remains high.",
-   "link": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
-   "terbit_utc": "2026-12-09T19:01:51Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T19:01:51Z",
-   "kategori": [
-    "Ekonomi",
-    "Suku bunga",
-    "The Fed",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/economy"
-  },
-  {
-   "judul": "On her farewell tour, Pelosi says she has reconciled with Biden after 2024 election fallout",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDI1VFdwc2haWWtVaVJjSkRSNWFQYUNnWVUwMnY4OTd3SXdwYzl2bHpwUXFLdUxhdXlzOUg0Si1XdWZudm43aTA4ajExVzZkcXpxdllsR1FDODRWX1JlR0FHY2hUQk1wVU1tYXFpTjVTeUNfSDdUWWE2dE42M0RNVV9KSm5uLTFwN1lOSkdXazQxY1dGTUZrYXI0QjlGZ1lPM1FSLWhud1B4MmRYNFNMVlJn?oc=5",
-   "terbit_utc": "2026-12-09T18:28:59Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T18:28:59Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Amazon’s delivery robots start rolling around Austin",
-   "ringkas": "Four-legged robots are making their way from Amazon delivery trucks to customers’ front doors in Austin, Texas.",
-   "link": "https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670",
-   "terbit_utc": "2026-12-09T18:21:02Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T18:21:02Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "tech/tech-news"
-  },
-  {
-   "judul": "How L.A.’s ‘most tasteful’ burglar brazenly swindled art galleries",
-   "ringkas": "A man exposed for stealing mid-century modern furniture in Los Angeles had his eye on another hustle. In a follow-up investigation, NBC News uncovers the story behind stolen artwork tied to the same discerning bandit.",
-   "link": "https://www.nbcnews.com/video/how-l-a-s-most-tasteful-burglar-brazenly-swindled-art-galleries-274960965597",
-   "terbit_utc": "2026-12-09T18:20:29Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T16:55:57Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
   }
  ],
  "errors": []
