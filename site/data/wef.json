@@ -1,22 +1,22 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-23T11:38:02Z",
+ "dibuat_utc": "2026-12-23T23:28:41Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 299,
- "jumlah_7h": 90,
+ "jumlah": 316,
+ "jumlah_7h": 91,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 110
+   "n": 114
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 34
+   "n": 35
   },
   {
    "nama": "AI & teknologi",
-   "n": 68
+   "n": 69
   },
   {
    "nama": "Iklim & energi",
@@ -24,18 +24,110 @@
   },
   {
    "nama": "Davos",
-   "n": 16
+   "n": 18
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 59
+   "n": 62
   },
   {
    "nama": "Lainnya",
-   "n": 73
+   "n": 81
   }
  ],
  "artikel": [
+  {
+   "judul": "AM27 Trailer 2 - Watch the Latest Preview",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NR1pvTFQwOFB2bzBmOTNuMWUtcF9oVFVHRGE2d2NpQUV1b1UtTUFTMDBoUWFCdzd0YzZ0UXdMSk4wazNSZFc0Vnd0TlhqLW05aV9JMm94T20?oc=5",
+   "terbit_utc": "2026-12-23T20:10:28Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "Road To Davos | Martina Cheung: 'Focus on the 'so what' for AI'",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQcVJvazdtVDhJU3ZIVENpYzgxcjExNmNiOU4zbFpUZUlRSU9UWVVTNGplZkVZYWVkb2NjUE10WEtpb0xUcmVrX3VscW9OSzFhQVlxbW1fa3pLcFBFS1E?oc=5",
+   "terbit_utc": "2026-12-23T20:10:28Z",
+   "topik": [
+    "AI & teknologi",
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "AM27 Trailer 3 - Watch the Latest Preview",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RQjBheWJybFhwQkxsdTZJT3FkRHZ5dXEtcW5QVFo5MHFfZlVEd3VtQnZmcEJ5LWFiOHFxNXdiS2JJYVFPWDJnRlRMZ0FRLXowVGZqazEydVI?oc=5",
+   "terbit_utc": "2026-12-23T20:10:28Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "6 leaders recommend their best books of 2026",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WX3JBU0FQd3lQcnlpMW81VVJTZEwyX0RWSFZNTXN6X1lCV0FvZThXTG9tQnNLWDRqMGZ3RnZLdWVPZ1BBWXVaWS1IRV9QdVc3UzNxTWdFXzZNa2Z0c0E?oc=5",
+   "terbit_utc": "2026-12-23T20:10:28Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "Insights into key services trade barriers at the sector-specific level, including financial services, ICT services, transportation and logistics and tourism",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCQTl0bUxuY2NoT0Zrc0s1YllWVF9wVG5ZdnJsYVdyM1BBV1pocUpReW9UaWNnZmx6cTdxSmpwNnZhN29fckhEZWZIMlBBeDVXamhGQV91eU9xYzB5cXlEWE50Rk43UkUwOTN3?oc=5",
+   "terbit_utc": "2026-12-23T15:54:29Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-18T11:33:12Z"
+  },
+  {
+   "judul": "Kiara Winona Sweeney: 'Stop making sustainability a sacrifice'",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11QW1UX18zQ0EyR29hcVpNZ3pZakJwRHFLMUdIdFFCQWdwSU1JSzdFUV9KcTB6NlZCN2VmcERUUHJWX21YT0Z1S1p6b0ZfcHZOUHg4NUZrUktTX1F1UnJHRUdlZ3ZKdw?oc=5",
+   "terbit_utc": "2026-12-23T15:16:31Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "Tharman Shanmugaratnam: 'We need bridge builders'",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SeXVXLVZGSEg3dDRqbzdTMTJnSTROc3Y0T2gtYkxXV0c5ME9qTWNNYWN1NzdXd2NLRWhnTV9vd0U1Q0w0dXlCT2xvQVpwTFR3UjJVUm5mMG84WUFqNURUZnQ4MXExZXV3?oc=5",
+   "terbit_utc": "2026-12-23T15:16:31Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "David Milliband: 'This new normal is not just inhumane, it's dangerous'",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5LUlTNXBwNVAzZzlQVFJBRzRfclVJdm9kQVp5SENib1RqVWN5NEJsM1ZGLURGS1F6RWJ4M0pXZHJveWY1VU90QkxBZUFmd3VfRVQwUGd3Um1FN0FFY3Nn?oc=5",
+   "terbit_utc": "2026-12-23T15:16:31Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "Sustainable Development Impact Meetings - World Economic Forum events",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeHVMeGZzUWR0b3MzUy1nVmFadU9Ga0NqaGYyZFBjSDlYWGRLS25aQlhuSVVJcXdjVWtXamJfb1B2WkIxZkptSGxBYnJ1U01NZDkydzJ6Y3F1N3JadHZmcHAtejdwc21lY1FuOEthY3NkLXRUNi1lX3BCcGF0SGpRMC1CQmI?oc=5",
+   "terbit_utc": "2026-12-23T13:07:42Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
   {
    "judul": "Annual Meeting 2027 - World Economic Forum events",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
@@ -110,6 +202,16 @@
    "pertama_dilihat_utc": "2026-12-22T23:26:33Z"
   },
   {
+   "judul": "Five stories that shaped the world of work in 2026",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWZxcmtOOVlHY0tMOGRlYjVELTViUThIaThhcHQ5NldsR0FPTEEyR0VFZFZ0UDd4cE9wS2FOTkd5NFFTWnlOS19tV3cxbVlKYVpBbnI2Uk5RcXJPdGhQVFhxU3p6a0xpM0N2YVBmbmNNRGhPNFFVRWV3VFphZnZ3RndaUmxzX0ZGOEtEM09hbWtPZVNFQ0s2WnR2NkdNb2dPRFlQSU82aXAyVkNweXBuTkpCRmUxdw?oc=5",
+   "terbit_utc": "2026-12-22T11:48:37Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
    "judul": "Resources - Global Plastic Action Partnership - Draft river basin management plans 2026: give your views",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOd3JOV2xYSHJEZjFzV2lETEVpa3JPbkhRcUZ2R2dPYld1QThRMEY0VjNEaEc1UlF0X2JKbXZocmFOTkdnUVNiXzNlcG4zaHZQT3JBRTZuUUZ6M1F3Sy14NEtBclNCRUR2emU2RFJtOXJtcmtla01PcDJ0UFJ4TjAycVpUdDdRTWxhUEhRM2FlQXFiZE44cVA2dUZxZlRIVDk3TldCOENjXzVjTEpvcmF0NzVQMTBCUW1QTUdfNmhhY3oxc08yMzlMSWFsY2hfZW0wcVRuZzA4NEtaclRDc2tJQ1g1U3ZFN25MNWcyX1p1N2FBd293MGFaR0h1ZmZtRHo1SWVGWQ?oc=5",
    "terbit_utc": "2026-12-22T07:41:06Z",
@@ -139,6 +241,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-21T23:26:27Z"
+  },
+  {
+   "judul": "Ray Dalio: 'The most important signal? Conflict'",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlZmk2RmFwZkt4aEdBbjJmUmlRd1lzcExtNUlHenFHYnMyTzRnc0RkLXFLTmR4MEluVGlYME1GdW50OG1jZm8tWHNGZTJIMWJ3UDlsT2FzdG1mS2tLWXZDelVCZw?oc=5",
+   "terbit_utc": "2026-12-21T15:43:16Z",
+   "topik": [
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
   },
   {
    "judul": "HPE CEO Antonio Neri: What’s next for hybrid AI and how leaders can prepare for 2027",
@@ -173,6 +285,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - East Coast Economic Corridor in West Bengal",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX2txRTlPcWJTQVY4bk0yZGFqRXVQNUFpLUtySm5QdFRnQWdGMUg2N3ZiX2xXM2xwc3M2Tmk4WkljNHE2cGVIY05KZVpIcWs4ZV9XbkN6aVF5MWtMdlRRSXhrbTlYN21iaVVWa0dHU1ROejdnOVBzYlpEeUNIT3RLMm16aDdKSGVRc1hocU4wRWNRT2FSd1FhWVpiLXhyMVVHbWpjWm8yZ2lFY2UyeTVCTmI1cnNrTXVNaldaNDhtbzg1ZmZCcFFJQjJTNkV4aTRnZGRORWVKYnluY0FibndnY0ZrZjRsZW45Qzh4enphRTVjaWs?oc=5",
+   "terbit_utc": "2026-12-21T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
   },
   {
    "judul": "Sign in - World Economic Forum events",
@@ -258,6 +380,16 @@
    "pertama_dilihat_utc": "2026-12-22T23:26:33Z"
   },
   {
+   "judul": "Join us and help move the world forward",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pd0g2aVF2WjBpclhWS1dQVHVxWnBEb3hzbHNNRkdlcVliZFdRZ0JCRzloODlHd2U3REk4ZWdwUjkxUG9nV1E?oc=5",
+   "terbit_utc": "2026-12-20T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
    "judul": "Chinese investment in Europe hits $23bn, mission to Mars and the ‘work till you drop’ world | World Economic Forum",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVkc4RTRZdFo0R3ktcVZoNmVHeUFDTGlheGxRVm94UXN1MWprbVgxMmtXQ0k3a1VCaUxBNjhBQ3pTMVpoN0hIODBQSklucTdSTF9RMnlEMEp1REw5ejZ0aHVLT1g1Skp6YkpxZ0ktNWZYRC1kY2p1U2haTHh2VUhrVGdRazRKSGJiQmdienhwNG1uTGVjMlRZUXNkaFBoemhGQU5NRk9rMjJaZXVkUDRoQWlYdEpMdVgySDdSbVVmU1FDa0wxa3kxdENkRDhCRjQ?oc=5",
    "terbit_utc": "2026-12-20T06:08:08Z",
@@ -289,6 +421,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-20T23:29:49Z"
+  },
+  {
+   "judul": "These economies reformed laws to secure equal pay for women: World Bank",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaU9wSjB1MzBwcnpKQy0xNnVXUWhmSGNVUVIxV3B0MFliQzI4VDBWSm5lSUJZSV9aZjJaaTNiY2tWX3U1bzZMT3Q5aGxIYVhsX0hqbTI0YmZxQzktYVdMY18xaTFfZkZSVUVIclQtaW0zMzk1QlZGQ3NYaThEdkIwbWpCS2Y3cWp3M0VPTWpLeUc3UEdpR0xiYnRsUGlmNkZZalBQX0JaVGdYNUl2elVv?oc=5",
+   "terbit_utc": "2026-12-20T01:29:26Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
   },
   {
    "judul": "Britain's 'year-long recession', Expectations of rate rise grow and World Bank launches first insurance market for pandemic risk",
@@ -505,17 +647,6 @@
    "pertama_dilihat_utc": "2026-12-18T11:33:12Z"
   },
   {
-   "judul": "Insights into key services trade barriers at the sector-specific level, including financial services, ICT services, transportation and logistics and tourism",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCQTl0bUxuY2NoT0Zrc0s1YllWVF9wVG5ZdnJsYVdyM1BBV1pocUpReW9UaWNnZmx6cTdxSmpwNnZhN29fckhEZWZIMlBBeDVXamhGQV91eU9xYzB5cXlEWE50Rk43UkUwOTN3?oc=5",
-   "terbit_utc": "2026-12-18T01:44:02Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Geopolitik & perdagangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-18T11:33:12Z"
-  },
-  {
    "judul": "Follow the WEF ASEAN DEAL's journey on supporting an integrated digital economy in ASEAN",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ITkd1NGtabjN5dnBpRDRzLVBLeUdOeWM2WUI3Z044Y254bjJ6MVc0YXd2U0VHamdXNUZLZE8zWUN0S0NCb0pGd0RMWThpMWNGTDZFNl9pSzRoT0U?oc=5",
    "terbit_utc": "2026-12-18T01:44:02Z",
@@ -565,6 +696,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
+  },
+  {
+   "judul": "A short history of Davos in 8 milestones",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qbkFqQlh6U1RpT3dMLWVoclc0RWw3TFphZDlibnI3bkxpS0xkN1ZibEYxdDktYkJ4S0dCSGpSa3l6RF9yV1BnOTB4V0RDOXZiaThQRXhIdW5HTGxEcTB6NGlEcmRRZUhV?oc=5",
+   "terbit_utc": "2026-12-17T20:28:37Z",
+   "topik": [
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
   },
   {
    "judul": "Future of Inclusion Lighthouse Programme",
@@ -1246,6 +1387,27 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-19T23:18:54Z"
+  },
+  {
+   "judul": "5 global health stories that defined 2026",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdXhKOGxyM2RXd1p6VE5rd1FTVGJwellOcDZINC1hUGRLTF9tNUpMMXpqWWhKdmpyeGhrNV9SY2ZjVENJZFlfNExMMkN5X0tTZThJSWY5by1sYTJyejlVTHdvVHdSU3QtZDR4V3d3bjdrZWlTNDJ5RWVWZVZjM1RoQjg3Vll6cC1fd0JZMVlwdTlXZw?oc=5",
+   "terbit_utc": "2026-12-15T08:00:00Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "Jobs alone won't close the wealth gap. Here's why the next era of growth needs a billion owners",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnphMERPdkdDOWV6R1NlZVlGNG1Wc2EtbXdJT1VESzJfdTV4TlE3MzFUcUxDSTBINnVRZHhJbENJRVJXOUYyWklEVThQSnNWRmsyMWlObDJyNWVFTFQyeXExcHlpZEJmNUdJYTJKQUxGNGlWU2tKemxfQXVHWkJlazBvX1AxUWhBcU92MkRwSVBSSXdDLVZUczVyUWhMWHU2N2haZlpSVVZkY25KNUlZZEJB?oc=5",
+   "terbit_utc": "2026-12-15T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
   },
   {
    "judul": "Clinton claims nomination, Brussels bargains to solve migrant crisis and | World Economic Forum",
@@ -2443,6 +2605,16 @@
    "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
+   "judul": "Why the next generation of catalytic leaders will be different",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjNFRTVZb3lzQ0sycmlwZFVXQmRkMUNSWWtJbVZyUHR6ZTI2NnZqT2NpcmNGdmNrM3hlTi1ja3N0V2toZHpNSkN5ZXhWcXFiYUhfRmNXODBXLXVzWm10M2dUSVYzbkh4Mk93RFF2QnFWX2d6Um9RWkN4cDg1NDE0QmxFRGQzMUtqMFFZ?oc=5",
+   "terbit_utc": "2026-12-08T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
    "judul": "4 ways Africa’s digital growth can benefit everyone",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOXR0NS12UDRqaDBpZGtQWnRCX0xtcG1Ob3BNc1pqZ1NBNEhudk5FVUFKc1NLVVhHbEpEb0lTZHR0dHR4QzR6RmlWVUcwR1hhRTBuTmd2Z1hmOGNRVnM2bUE4Vl9nbUlBSEVzWmtuLTlIbXFWeXpqVFJGSUlRTjlBQVB1cVdhaFRmdWtmMVRKVFNkVF8tQ1BmSDl4S3BOaGliWHBN?oc=5",
    "terbit_utc": "2026-12-08T03:35:04Z",
@@ -2999,7 +3171,7 @@
   {
    "judul": "Geopolitics' impact on farming and food, with the CEO of fertilizer giant Yara",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQlJVWmZ2T1VsSFN2RWdDMENPb3p2QUFjNGt3X3E1NVRKc2VsVjZPZ1ZYSzNCVExKdVRlUVg5ejZtcml4UXpBTmZpSWxwSjNvVUV3OXlaZ3ptMVlyWjh1bWRKODhtc0NrNDkxNmd4cWR5MG9faDhRZm5jQk9CV3VReC1MVzNac0hQM0FrcEtmVE9KTlJUamc?oc=5",
-   "terbit_utc": "2026-11-30T08:00:00Z",
+   "terbit_utc": "2026-11-29T08:00:00Z",
    "topik": [
     "Geopolitik & perdagangan"
    ],
