@@ -1,6 +1,6 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-23T04:05:58Z",
+ "dibuat_utc": "2026-12-23T07:27:52Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 598,
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 165
+   "n": 166
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -53,25 +53,10 @@
  ],
  "artikel": [
   {
-   "judul": "'I can't believe I'm alive': Student recalls falling from eight-story building",
-   "ringkas": "NBC News' Tom Llamas talks to college student Kristin Sargent, who is recovering from a fall out of an eight-story building after dancing in her apartment and falling through the window.",
-   "link": "https://www.nbcnews.com/video/student-recalls-falling-from-eight-story-building-275768901994",
-   "terbit_utc": "2026-12-23T02:57:10Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
    "judul": "Trump says no ‘immediate plan’ for military action against Iran after meeting with Israeli PM",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGVVblNkOTI0ME9GcFdSV0JQRGZCbm0zYVc1c3VCZlJxZ0hwakdZZHpHX1VkQV9oc3NJTVZ2Y3JURkZ1M2pBOEV5bU41Z1ZCajRvZTNSeFEyLWMyWDdtT3FmNlR0Z1plZWhtNjJEcVRETWx3T2VzcGJyOFRCM1I0QnNkOVQxQVhWN2hWMTFrNm40bGtsYlRIX0pWdXo2WDJ3c0JMd0NPOGFHNHZWU1hYMnJBVXJnbV9R?oc=5",
-   "terbit_utc": "2026-12-23T02:18:00Z",
+   "terbit_utc": "2026-12-23T03:10:00Z",
    "feed": [
     "Google News"
    ],
@@ -83,6 +68,22 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
+  },
+  {
+   "judul": "'I can't believe I'm alive': Student recalls falling from eight-story building",
+   "ringkas": "NBC News' Tom Llamas talks to college student Kristin Sargent, who is recovering from a fall out of an eight-story building after dancing in her apartment and falling through the window.",
+   "link": "https://www.nbcnews.com/video/student-recalls-falling-from-eight-story-building-275768901994",
+   "terbit_utc": "2026-12-23T02:57:10Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
   },
   {
    "judul": "Clint Eastwood dead at 96: Looking back at his acting career and legacy",
@@ -122,6 +123,7 @@
    "link": "https://www.nbcnews.com/politics/elections/former-kansas-mayor-joe-ceballos-pardoned-governor-laura-kelly-rcna616072",
    "terbit_utc": "2026-12-23T01:26:59Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -269,6 +271,7 @@
    "link": "https://www.nbcnews.com/now/video/eisenkot-calls-trump-the-best-friend-of-israel-at-mar-a-lago-meeting-275754565864",
    "terbit_utc": "2026-12-22T23:47:09Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
@@ -377,11 +380,28 @@
    "seksi": "politics/politics-news"
   },
   {
+   "judul": "Planned Red Cross HQ sale to Trump library ‘a bad optic,’ says outgoing GOP congressman",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTzFKX0dEaXFlZlhfVGlrT3IwbUo2WGpDYUtBV0pXNUlJV1UzaEo3bjAwa1hkRU5WWWRsMXBVb2FkOWtsYmxGWHM1YnlPWTZQMGNjb0FXNWJpVHQtUHhKUFd2SEV2dnZYZnNtZXU1bWphNFFYTGM5cGZUM01tWE03cjI4Z1hIX3g3enBUR0l1aHU5N0JHMnN1UUx6aTd0eDAxTGY3YnJycmhWeEt2ZnBWeTl3Z1RFWG90emdtQUFOZVB1R1N3bGpWTE92alpreHY4UGpFU2dHLThzQQ?oc=5",
+   "terbit_utc": "2026-12-22T21:52:49Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T07:27:52Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "What’s next for Congress as Democrats prepare to take control of the agenda?",
    "ringkas": "Democrats are preparing to roll out a sweeping affordability agenda as they take control of both chambers of Congress in January. NBC News’ Sahil Kapur joins Meet the Press NOW to break down how the 119th Congress is wrapping up the...",
    "link": "https://www.nbcnews.com/meet-the-press/video/what-s-next-for-congress-as-democrats-prepare-to-take-control-of-the-agenda-275747909643",
    "terbit_utc": "2026-12-22T21:39:45Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
@@ -3217,21 +3237,6 @@
    "seksi": "news/us-news"
   },
   {
-   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
-   "terbit_utc": "2026-12-18T09:35:50Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
    "ringkas": "Theranos founder Elizabeth Holmes is asking to vacate her conviction and be freed after accessing what her attorneys described as critical data that is central to her defense, according to court documents filed Thursday.",
    "link": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
@@ -3992,6 +3997,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
+  },
+  {
+   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
+   "terbit_utc": "2026-12-17T15:46:13Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Amid mountains of trash and frustrated residents, Cuba will charge for garbage collection",
@@ -9814,25 +9834,7 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "House holds moment of silence for Liang ‘Jacky’ Jie Cai",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2FTX21DTHZhbm5rT3IxTi02VzJ3dWZaai0yX2dhaUd0OG5sVFZkel9uUDdvX3FsNTE2VkNLb19QWTNnWXJWaUdVSEkwR3BaZXZzZGtuQktOWEJiemF5ZFM3WXczaUQ2ZllfWHBrdEs4Q2QwcF9JSnlKNVZtNGE4a21QU0s2Sm5ZaUhtRFd4dndkMmtaQlJFT0dzNnc?oc=5",
-   "terbit_utc": "2026-12-09T05:40:46Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T05:40:46Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
- "errors": [
-  "Google News RSS (komoditas): HTTP Error 429: Too Many Requests",
-  "Google News RSS (ekonomi): HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
