@@ -1,14 +1,14 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-23T21:10:12Z",
+ "dibuat_utc": "2026-12-23T23:08:16Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 83,
- "jumlah_24j": 0,
+ "jumlah": 88,
+ "jumlah_24j": 5,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
-   "n": 6
+   "n": 7
   },
   {
    "nama": "Memorandum presiden",
@@ -24,15 +24,15 @@
   },
   {
    "nama": "Fact sheet",
-   "n": 9
+   "n": 11
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 20
+   "n": 21
   },
   {
    "nama": "Rilis",
-   "n": 26
+   "n": 27
   },
   {
    "nama": "Artikel",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 13
+   "n": 14
   },
   {
    "nama": "Suku bunga & moneter",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 11
+   "n": 13
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,73 @@
   }
  ],
  "item": [
+  {
+   "judul": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+   "terbit_utc": "2026-12-23T22:47:08Z",
+   "ringkas": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose and Policy. The more than $100 billion American taxpayers spend annually on the Supplemental Nutrition Assistance Program (SNAP)…",
+   "kategori": "Perintah eksekutif",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Executive Orders"
+   ],
+   "topik": [
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T23:08:16Z"
+  },
+  {
+   "judul": "Congressional Bill H.R. 11270 Signed into Law",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
+   "terbit_utc": "2026-12-23T22:37:59Z",
+   "ringkas": "On Wednesday, December 23, 2026, the President signed into law: H.R. 11270, the “Farm, Food, and National Security Act of 2026,” which further modifies the Department of Agriculture programs and extends the smaller agriculture programs that were not included in Working Families…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T23:08:16Z"
+  },
+  {
+   "judul": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
+   "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+   "terbit_utc": "2026-12-23T22:11:25Z",
+   "ringkas": "In a landmark achievement for American farmers, President Donald J. Trump signed the 2026 Farm Bill into law – the first comprehensive five-year Farm Bill since 2018 – providing long-term certainty for America’s farmers after years of temporary extensions, persistent calls for…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-23T23:08:16Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Protects the Integrity of the Supplemental Nutrition Assistance Program",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+   "terbit_utc": "2026-12-23T22:06:57Z",
+   "ringkas": "HOLDING STATES ACCOUNTABLE IN SNAP: Today, President Donald J. Trump signed an Executive Order to hold States accountable for preventing fraud, waste, and abuse in the Supplemental Nutrition Assistance Program (SNAP), strengthening program integrity to protect American…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-23T23:08:16Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Signs the Farm Bill into Law",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+   "terbit_utc": "2026-12-23T22:04:31Z",
+   "ringkas": "SUPPORTING AMERICA’S FARMERS: Today, President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 – the first comprehensive, five-year Farm Bill since President Trump’s first term, providing the long-term certainty rural America needs to make…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T23:08:16Z"
+  },
   {
    "judul": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
