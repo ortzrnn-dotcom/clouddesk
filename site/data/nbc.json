@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-22T21:53:25Z",
+ "dibuat_utc": "2026-12-23T01:25:10Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 586,
- "jumlah_24j": 48,
+ "jumlah": 593,
+ "jumlah_24j": 43,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 89
+   "n": 92
   },
   {
    "nama": "Iran",
-   "n": 16
+   "n": 18
   },
   {
    "nama": "Minyak",
@@ -24,34 +24,225 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 73
+   "n": 71
   },
   {
    "nama": "Suku bunga",
-   "n": 12
+   "n": 11
   },
   {
    "nama": "The Fed",
-   "n": 14
+   "n": 13
   },
   {
    "nama": "Presiden AS",
-   "n": 159
+   "n": 164
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 157
+   "n": 158
   },
   {
    "nama": "Partai & Kongres",
-   "n": 156
+   "n": 155
   },
   {
    "nama": "Lainnya",
-   "n": 152
+   "n": 154
   }
  ],
  "artikel": [
+  {
+   "judul": "‘We need more space’: Trump says Red Cross building would be used to expand White House",
+   "ringkas": "President Donald Trump says he would like to use the Red Cross headquarters in Washington, D.C., to expand the White House, calling it a “great place to pick up some additional space for the White House.”",
+   "link": "https://www.nbcnews.com/video/trump-says-red-cross-building-would-be-used-to-expand-white-house-275756613585",
+   "terbit_utc": "2026-12-23T00:25:28Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Trump faces Democratic backlash over Red Cross building sale",
+   "ringkas": "President Trump is facing backlash over the proposed sale of a government building used by the Red Cross to the Trump presidential library foundation. The President also held a high-stakes meeting with Israel’s new Prime Minister. NBC...",
+   "link": "https://www.nbcnews.com/nightly-news/video/trump-faces-democratic-backlash-over-red-cross-building-sale-275755077678",
+   "terbit_utc": "2026-12-23T00:17:05Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "How Trump and Eisenkot's wartime partnership could affect relations in the Middle East",
+   "ringkas": "President Trump met with Israeli Prime Minister Gadi Eisenkot for the first time after the latter replaced Benjamin Netanyahu. NBC News' Matt Bradley and Garrett Haake discuss how the leaders' new partnership could affect relations with...",
+   "link": "https://www.nbcnews.com/video/how-trump-and-eisenkot-s-wartime-partnership-could-affect-relations-in-the-middle-east-275754053998",
+   "terbit_utc": "2026-12-23T00:13:14Z",
+   "feed": [
+    "Politics",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Major storm threatens holiday travel coast-to-coast",
+   "ringkas": "Winter weather is already disrupting travel for millions of Americans headed home for the holidays, with snow snarling roads in California and flight delays lingering in Seattle. NBC News’ Jesse Kirsch reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/major-storm-threatens-holiday-travel-coast-to-coast-275754053976",
+   "terbit_utc": "2026-12-23T00:11:42Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "New Israeli PM and Trump discuss Iran, Syria and other regional issues in first meeting",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGVVblNkOTI0ME9GcFdSV0JQRGZCbm0zYVc1c3VCZlJxZ0hwakdZZHpHX1VkQV9oc3NJTVZ2Y3JURkZ1M2pBOEV5bU41Z1ZCajRvZTNSeFEyLWMyWDdtT3FmNlR0Z1plZWhtNjJEcVRETWx3T2VzcGJyOFRCM1I0QnNkOVQxQVhWN2hWMTFrNm40bGtsYlRIX0pWdXo2WDJ3c0JMd0NPOGFHNHZWU1hYMnJBVXJnbV9R?oc=5",
+   "terbit_utc": "2026-12-23T00:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Iran",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Two people violently attacked in West Hollywood",
+   "ringkas": "Authorities say one suspect is in custody and one is on the run after two people were attacked in separate, seemingly random incidents in West Hollywood just over an hour apart. NBC News’ Steve Patterson reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/two-people-violently-attacked-in-west-hollywood-275754053894",
+   "terbit_utc": "2026-12-22T23:50:38Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Eisenkot calls Trump 'the best friend of Israel' at Mar-a-Lago meeting",
+   "ringkas": "President Trump told reporters that he and newly elected Israeli Prime Minister Gadi Eisenkot spoke about Iran, Hamas and Hezbollah during their meeting at Mar-a-Lago in Palm Beach, Florida.",
+   "link": "https://www.nbcnews.com/now/video/eisenkot-calls-trump-the-best-friend-of-israel-at-mar-a-lago-meeting-275754565864",
+   "terbit_utc": "2026-12-22T23:47:09Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Perang",
+    "Iran",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Interest in Trump Gold Card fizzles with only three applicants fully approved as of August",
+   "ringkas": "Interest in the Trump Gold Card, a visa program that rolled out in 2025 as a way for wealthy foreigners to access a path to American citizenship for $1 million apiece, has fizzled with only three applicants fully approved as of August....",
+   "link": "https://www.nbcnews.com/video/interest-in-trump-gold-card-fizzles-with-only-three-applicants-fully-approved-as-of-august-275753541966",
+   "terbit_utc": "2026-12-22T23:22:30Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Ecuador’s military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVG5QVDYxempRQV9KT1VNUWlmbGhlTjZNLXRQVjVQWFFPVUZ6d3JXNi1sWlF2amVrUzE5bGhJNXNtNDctelRLODM1N0IteHFIemtIRERTbHo4eHl4T29IdkxTN2MzUWxYV21kaWJUbDhCSU5hRHBpMWFweUtmZmZ4a1NINkQ0a1lab1BmX05rMHNKR0oxbjlwWGI1emIydWZfcmFJM3hHQTc4VDV5THNUVG5UZ2RVaGp5V0N0WGJ5NzBQUQ?oc=5",
+   "terbit_utc": "2026-12-22T23:16:31Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "A federal agency’s surprise response to a military healthcare investigation",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOXBwV1NnUkpYb2s4ZDBHRDR4M3NtUEtKTzNkZGVDRHBCVkdIeVQ0VDZ2TFBOenNQSVk3bmpDLTJmXzByVHF5UHFJNjB0MDl3UFJNWVV2WmQzTGN3X0VMNjBhOXBWOE1kZV9jMkVJRDREekFPZlFoeVlfVXBva1hfZnI3VUVIY0lZOUNjeXVsdTNpWkJ5X2o4WFRRdmxCeFlhYWF4MEpwcmJLbjNVZG5TVS1MVWQzQQ?oc=5",
+   "terbit_utc": "2026-12-22T23:00:40Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Perang",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
+   "ringkas": "The voices calling for AI regulation are growing louder.",
+   "link": "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768",
+   "terbit_utc": "2026-12-22T22:00:00Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "tech/tech-news"
+  },
+  {
+   "judul": "What awaits the Democratic-led Congress in the new year: From the Politics Desk",
+   "ringkas": "In today’s edition, Sahil Kapur previews the deadlines and priorities the Democrats will inherit when they take control of Congress in 2027.",
+   "link": "https://www.nbcnews.com/politics/politics-news/awaits-democratic-led-congress-new-year-politics-desk-rcna616049",
+   "terbit_utc": "2026-12-22T22:00:00Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/politics-news"
+  },
   {
    "judul": "What’s next for Congress as Democrats prepare to take control of the agenda?",
    "ringkas": "Democrats are preparing to roll out a sweeping affordability agenda as they take control of both chambers of Congress in January. NBC News’ Sahil Kapur joins Meet the Press NOW to break down how the 119th Congress is wrapping up the...",
@@ -91,6 +282,7 @@
    "link": "https://www.nbcnews.com/politics/white-house/jarrod-agen-named-new-white-house-communications-director-trump-adviso-rcna616036",
    "terbit_utc": "2026-12-22T20:59:52Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -125,6 +317,7 @@
    "link": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
    "terbit_utc": "2026-12-22T20:15:00Z",
    "feed": [
+    "Google News",
     "Top stories",
     "World"
    ],
@@ -751,6 +944,7 @@
    "link": "https://www.nbcnews.com/video/ohio-man-in-recovery-after-being-trapped-in-80-foot-silo-for-almost-seven-hours-275685957557",
    "terbit_utc": "2026-12-21T23:22:34Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-22T01:24:08Z",
@@ -901,6 +1095,7 @@
    "link": "https://www.nbcnews.com/now/video/new-york-hospital-fires-doctor-after-pregnant-patients-allegedly-given-drugs-without-consent-275671621710",
    "terbit_utc": "2026-12-21T20:47:45Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-21T21:54:16Z",
@@ -9543,87 +9738,6 @@
    "pertama_dilihat_utc": "2026-12-09T01:50:00Z",
    "kategori": [
     "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Full speech: Rep. Nancy Pelosi delivers farewell address on House floor",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjl2NWJuZjloQ0RnVzQycnF3NnZTWHcxV0pGZzNURjMydGt2dDhzVC0wb2tHLUR4ZlZvZWVYaWxkaGtBTlp2OTktS25YQWlrM3F1M1E0ZkVMc2QwYTdldXNVdHRJUWdlNzg2My1EUDVGbzN2WjIzQ3BOSFh6VXBHNEgybjlETWlDTUZnLXhUYXdCOEFZc213dHBFTnFsa2MxTl9jYVhmVjJudFVRUTZFLXhR?oc=5",
-   "terbit_utc": "2026-12-09T01:17:45Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T01:17:45Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut",
-   "ringkas": "President Donald Trump wants a “giant” interest rate cut from the Federal Reserve.",
-   "link": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
-   "terbit_utc": "2026-12-09T00:00:40Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T00:00:40Z",
-   "kategori": [
-    "Ekonomi",
-    "Suku bunga",
-    "The Fed",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/economy"
-  },
-  {
-   "judul": "Lawmakers scramble to avoid federal government shutdown",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObDNfdmRnLTFNZkl4dE1LS1BWekZ1ck40N2lkMVNCT2pFRWV2NjNwVTZYWHhfelhsOEN6endMbHhMVXpTdlpWdm5Fb09ibGtMT0lDU1Y3V3lMTHBiM01vLXFEU2JMLVpPelR6X1ZWUUVJS1B0QzI3N0ZZQmt2bTA4RmsyVEUtWi1yc2s3dHZxbXNfVVY3NzNsd3VMeS12YU9xVHd0a0RlRmVTZy1ZODFpWQ?oc=5",
-   "terbit_utc": "2026-12-08T23:53:50Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
-   "kategori": [
-    "Ekonomi",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "AOC’s decision to run for Senate scrambles the left’s 2028 presidential plans",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVl4LVlFTllDUVFnVHc5LU5JUDlpTHJmaTFKejlhblRhblYyXzJuc3BlZHJrQXd4aGJxUWlRYTByamF3dGE3MGpLUkpka002cTNDVURTbENSOUdMckQ1c1FaeGNFT2RiMXR6eE9YR2hXbE1iWnV1QkVaSE9fOFVwUS1Bb19za1lvT2c4T1dlRGhaQWJyTEthRUxZNjY1QjNHWWR1TEk3X0R2bGN6aTJRNDZUaHY4bTVaRGttdHhmOA?oc=5",
-   "terbit_utc": "2026-12-08T22:50:57Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T22:50:57Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Congressional Black Caucus Chair-elect on Dems’ new majority: ‘It’s a mandate now to govern’",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcmRXS0d1MFFLQmtkY0djZ1JrdGFSVDZQWTNXZExtN2U1emI4TXRHaU11OGFoWklTa0FWRzlqMEN3OXVjZzdXaW5lX0hESmxKaDNHYlFuSHdIZHBYM08tS2hHSnQ0S1BzRWF5N0VUbkZ5QmZ3bFVQTjVwVUZvZ0xEdnBTcnNGQy1kbUZOXzZ1cmVDbnBKai1oYlJsT3pkMENxRm9FMUFCT05BUG11c0U0eVpfY29qb3ByNXBDZHpKbHRZdERBc0xka3pYTFlVRHNJYlB4RmkzTDlhTnFUcG9J?oc=5",
-   "terbit_utc": "2026-12-08T21:56:44Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-08T21:56:44Z",
-   "kategori": [
     "Partai & Kongres"
    ],
    "jenis": "artikel",
