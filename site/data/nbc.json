@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-23T13:18:40Z",
+ "dibuat_utc": "2026-12-23T16:00:32Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 597,
- "jumlah_24j": 43,
+ "jumlah_24j": 45,
  "kategori": [
   {
    "nama": "Perang",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 70
+   "n": 69
   },
   {
    "nama": "Suku bunga",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 166
+   "n": 167
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 155
+   "n": 154
   },
   {
    "nama": "Partai & Kongres",
@@ -52,6 +52,68 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "Jamie Raskin tells Trump-aligned lobbyists and lawyers to preserve their records as probe takes shape",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVEVTSk1BTWZ1X24xQktsVzdIc0o3ZUhBNHQzMERhVE5qMmZObkh3clBINlhnMGlJejlQdUtIUHB5LUJQZGY3Y1JhN3VNU3RYX0lMc1FuREJydHlfUzZnWlNkSzNNbWZCV1J1MmhZMnpCSjlqUkRVVm9aa0owNDJFT0hvRDhDeXdUNjlHNEc0RTlyRDZIUXE0V1NxeWNtMk5naThwMGJPTTRGVkJNdHdDX2Qwdi1CZTFVX3JacUFFZk8?oc=5",
+   "terbit_utc": "2026-12-23T15:24:27Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T16:00:32Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "6 arrested in deaths of 2 American women found shot on Panama cacao farm",
+   "ringkas": "Six people have been arrested in connection with the deaths of two American women who were found fatally shot on a cacao farm in Panama in November.",
+   "link": "https://www.nbcnews.com/news/crime-courts/6-arrested-deaths-2-american-women-found-shot-panama-cacao-farm-rcna616117",
+   "terbit_utc": "2026-12-23T15:00:19Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T16:00:32Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/crime-courts"
+  },
+  {
+   "judul": "U.S. military kills 2 in strike on alleged drug boat in Caribbean",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdGFTMTU3NHRXdnlGQk9SMGV6WFpQc0pqRnF2d1dGTGFyTmNfaUtJSVBlcVpLOEsxYUNpUXNLOGJzYUt5R2l3UnBwYmVSbDVsTmtUbDRGT3RFR2VpbzVTUFlpYm1XRmdHV085WXI4NEpiZE9Wd0tPa0RDN0ltWUh4U1VzTkNlcU1pMWkyUkVRRXBnR3hXUV9oblllTlUzczNTVlgycTFtazRpWXhjVnh4ZXpnWElDenY0Nkg0?oc=5",
+   "terbit_utc": "2026-12-23T13:27:58Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T16:00:32Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Israeli strikes kill 5 in Gaza, health ministry says as Trump warns Hamas to disarm",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcWs3UTVHZkl4TF9IWmkwWGV6Zlh3MUpQOWNZbDBHc2VKYW50bkJ1SEwtNTJrX3Y5dGZoUTNsb0M0ZFFpVi1JRDlLRHc2UXJzemRJMHpNbDY0MU9CdzNOYVItMU05cVJKbHVfV0tlSTQ4ZnFock1nUEtqNXl5Q2tpcll6NzdTVGVXX2kwRTlZbmgtVVNyNjFwcTZBQUw1Uk1hWW9VaWRNVWpCdEI4ZGlNdGpELVlNdnM?oc=5",
+   "terbit_utc": "2026-12-23T13:01:47Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T16:00:32Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Sale of Red Cross HQ to Trump Library Foundation Sparks Outcry",
    "ringkas": "The iconic Red Cross building, a federal space gifted to the charity organization in 1913, has been bought by President Donald Trump’s library foundation for $25 million, below its assessed value of $111 million. Democrats, who will...",
@@ -140,7 +202,7 @@
    "judul": "Democrats vow to reverse Medicaid cuts and expand home care for disabled Americans",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbVcwOW5jVFJoSlMtcUhmbTNLcU50SFBZQzNIajYwU0pOc2FvRVNsS01pdjVZSFppWWtFR00yTm9tNTM2eXo3cG4yWGdoOU56amtoY2hIUEtrWkQweFJFQ0d5QTdVVHFBbWVIRXppMHFUemZXVmxjbDRRQ0JXVkJjVElIUnYtM1piLV9jd0xhWVFYdlE3TktJYmpFOTE5V2RUczYzb3ZiUjJyVFQ1aEE?oc=5",
-   "terbit_utc": "2026-12-23T10:30:00Z",
+   "terbit_utc": "2026-12-23T10:30:41Z",
    "feed": [
     "Google News"
    ],
@@ -586,7 +648,7 @@
    "judul": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
    "ringkas": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
    "link": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
-   "terbit_utc": "2026-12-22T20:15:00Z",
+   "terbit_utc": "2026-12-22T20:15:40Z",
    "feed": [
     "Google News",
     "Top stories",
@@ -9765,69 +9827,6 @@
    ],
    "jenis": "video",
    "seksi": "video"
-  },
-  {
-   "judul": "Trump’s threat to redeploy troops over a government shutdown would face major hurdles, experts say",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmxZdDhlZXNnUDd4cVk2UHpSa053VzRUMENOa3BMb0c1cHdoaW1jT0k4X09wVzl5LTFCbmt3UHZpSGh0MXNhT2NISE9lZUFlaWFnTXlyd1R6a1JTdmNIQkhUc2szdVpLYzBMS21IM1lMVERDb0ZpeTMydzdmX2M4TFpnZG1WSlZTUkhJMzhWVlNpeTU1U2Z6ajNQdm5jcUE1cG1vR3FvTld6RHJvOXBSNkRUcU1mRWZuNmNXS0dJTkFEUVlOUTlwRg?oc=5",
-   "terbit_utc": "2026-12-09T15:21:06Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T15:21:06Z",
-   "kategori": [
-    "Perang",
-    "Ekonomi",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "ICE officer’s body camera was not turned on when he shot man in San Antonio",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYS1XeUkyVHlMNmJoUjRQWnNmRnpsRENqMjNNN1Q0czFrYzdPQ19PbGphTWZQcndTTUY0WUcwbmVWYnhrY09ldk95aHdYS05qdkFQZUFLclpUR05GUWk2OVE1TzZZd3BLS214VC1EX2NqY0dBMlpmNkc3NHIyZmQxbldoWHdDc0ctcmVxYlFUSUR4U1ZCZkFybDZZanZ5NVNQ?oc=5",
-   "terbit_utc": "2026-12-09T14:52:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T14:52:00Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
-   "ringkas": "Russian forces will soon launch an operation to seize the city of Zaporizhzhia in southeastern Ukraine, a key military target in President Vladimir Putin’s war, Russia’s top military commander said Wednesday.",
-   "link": "https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661",
-   "terbit_utc": "2026-12-09T14:45:56Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T14:45:56Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/ukraine"
-  },
-  {
-   "judul": "Megaspeed denies working with Chinese national charged with smuggling Nvidia chips",
-   "ringkas": "Megaspeed International said Wednesday that a Chinese executive who was charged with conspiring to divert Nvidia’s AI chips to China has never been an employee of the Singapore-based company or been authorized to work on its behalf.",
-   "link": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
-   "terbit_utc": "2026-12-09T14:05:18Z",
-   "feed": [
-    "Business"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T14:05:18Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/corporations"
   }
  ],
  "errors": []
