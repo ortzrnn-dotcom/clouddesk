@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-23T07:27:52Z",
+ "dibuat_utc": "2026-12-23T10:03:21Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 598,
- "jumlah_24j": 48,
+ "jumlah": 593,
+ "jumlah_24j": 44,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 94
+   "n": 93
   },
   {
    "nama": "Iran",
-   "n": 19
+   "n": 18
   },
   {
    "nama": "Minyak",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 166
+   "n": 164
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 158
+   "n": 155
   },
   {
    "nama": "Partai & Kongres",
@@ -3237,6 +3237,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
+   "terbit_utc": "2026-12-18T09:35:50Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
    "ringkas": "Theranos founder Elizabeth Holmes is asking to vacate her conviction and be freed after accessing what her attorneys described as critical data that is central to her defense, according to court documents filed Thursday.",
    "link": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
@@ -3997,21 +4012,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
-  },
-  {
-   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
-   "terbit_utc": "2026-12-17T15:46:13Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Amid mountains of trash and frustrated residents, Cuba will charge for garbage collection",
@@ -9757,84 +9757,9 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "China secretly tries U.S. seismologist ahead of Trump-Xi meeting, U.S. officials and wife say",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVmlaR0N2aHE3b3NuV3dWYnVPRDhTTmZEeEFVYzFXVktzcVhGdy1vOU9kQUFORHlpQ01qS3dNc05pb2ZvdmMyWk9kNURoY2h0UTFpRlFVZlFwd01NSHA4NHBpbi1KNEZ2M291TXBXeEd2SWpFQV96MUVRSTB2emc2Z2xxZmM2SXI1bjZvU05lWHJROUxIdnRvN3pRbnlaNFdsanVSenR6Rk9pSUNJYUNoeQ?oc=5",
-   "terbit_utc": "2026-12-09T09:24:58Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T09:24:58Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Gabby Petito’s parents bring wrongful death lawsuit to Utah Supreme Court",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2tMWnluaHBzUXczekZHd05RYzZHcDlkdWxSNmZ1SmM2T1JoZlR4Z2JobkJpWmN5eVNQRUdRNjhwN2w2SnBLcU9zeGc3RmVvLUUwQktQdUllQkUtdzF1am5hYWgzOFpYbFFIaU5Dall3b21yNS0ySll0SkhiNEItZWNLNGV0ZklUN2lmcURPaXgxNjhxNFBCbXJtTjBSQzRiNURRVVpNbGhJZjBMODBhMWNvc2RGekRB?oc=5",
-   "terbit_utc": "2026-12-09T09:04:49Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T09:04:49Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "In Arkansas county, ardent Trump supporters join efforts to release man detained by ICE",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWl1Wnl3SFFuUl9QMjQxWmVfTGJBdWVRdHFfNVVpSWJZanFtN3BsNmxWck12b0ZOOFZzckZoSUlPWVdXMUFIbUZ6T0sxTEYwN3BUcExoYmlrRkRjVXdlV2w1bDVINDJBV3ZCN1ZEVG9KVWR4X09fbUpJdmhfb0pUdmRCalpnalJWVEVBeTZEbTJKLXlCT2MwZWVrb1FfSW4taDRpTjRwMFJGcGVHYzBlbkdObk10TDQ3d3c?oc=5",
-   "terbit_utc": "2026-12-09T08:56:47Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T08:56:47Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Supreme Court weighs policy that deports migrants to third-party countries",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWZkQ05Wa2R2U1pueXA1SDZrc2dfRnZKazN4NnV3R3E2Y202TkNaNm5xZzlaOVh3TGU0MVZMdjRYVnV2TTY1Wjd1bHlVb2Z6Q2Q3MlBoMElvTkEtVFY1MGZEZ0FocExwUkg0bXpBLTJnSGJBOTVOYTNoOU5nTnBoeG5vbWxndFBPeTZxT19ZY3FISnNEMXJnUkwtSC1xdWlqX2VjaGdIdkVQQ1o4?oc=5",
-   "terbit_utc": "2026-12-09T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T17:49:53Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHlpMF93NXV0Tl9YRW1BVVhoRlJ4OUVJc2lfU0toZEtQbEV5WnhqRnU4VTlzRkJkT2dQLTR6aTB5YjNqa3o5d3FpQ0QxQ2xKQ1g3MWZKQ0hOeEZ2Mkpadjh4RnpRcmRMc0NNYnBVNzR4QjJqRkY5ckJONDN6cEdMRXhPTnZzRVMySVp1M3FHZTlwVEJIeWtaalhNZmI5TG85clhNVXU3U2JUeU1vQ1QxTGtwOXB2Q09UNW4zQnZEdDVhdw?oc=5",
-   "terbit_utc": "2026-12-09T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T09:59:00Z",
-   "kategori": [
-    "Perang",
-    "Iran"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (komoditas): HTTP Error 429: Too Many Requests"
+ ]
 }
