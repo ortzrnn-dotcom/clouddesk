@@ -1,9 +1,9 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-23T19:25:08Z",
+ "dibuat_utc": "2026-12-23T21:10:12Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 78,
+ "jumlah": 79,
  "jumlah_24j": 1,
  "kategori": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Riset (FEDS Notes)",
-   "n": 17
+   "n": 18
   }
  ],
  "topik": [
@@ -70,6 +70,16 @@
   }
  ],
  "item": [
+  {
+   "judul": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
+   "link": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html",
+   "terbit_utc": "2026-12-23T20:35:00Z",
+   "ringkas": "Sinem Hacıoğlu Hoke The recent resilience of US consumers' spending has received a lot of attention, and some discussions have focused on whether the strong stock market is supporting it. In this note, I ask whether families with more stock wealth spend more than similar…",
+   "kategori": "Riset (FEDS Notes)",
+   "feed": "feds_notes",
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-23T21:10:12Z"
+  },
   {
    "judul": "FEDS Note: Dealers' Treasury Market Activity and eSLR Rule Modification",
    "link": "https://www.federalreserve.gov/econres/notes/feds-notes/dealers-treasury-market-activity-and-eslr-rule-modification-20261222.html",
