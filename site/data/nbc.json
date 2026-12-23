@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-23T10:03:21Z",
+ "dibuat_utc": "2026-12-23T13:18:40Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 593,
- "jumlah_24j": 44,
+ "jumlah": 597,
+ "jumlah_24j": 43,
  "kategori": [
   {
    "nama": "Perang",
@@ -12,7 +12,7 @@
   },
   {
    "nama": "Iran",
-   "n": 18
+   "n": 19
   },
   {
    "nama": "Minyak",
@@ -28,15 +28,15 @@
   },
   {
    "nama": "Suku bunga",
-   "n": 11
+   "n": 10
   },
   {
    "nama": "The Fed",
-   "n": 13
+   "n": 12
   },
   {
    "nama": "Presiden AS",
-   "n": 164
+   "n": 166
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -44,14 +44,128 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 155
+   "n": 158
   },
   {
    "nama": "Lainnya",
-   "n": 158
+   "n": 159
   }
  ],
  "artikel": [
+  {
+   "judul": "Sale of Red Cross HQ to Trump Library Foundation Sparks Outcry",
+   "ringkas": "The iconic Red Cross building, a federal space gifted to the charity organization in 1913, has been bought by President Donald Trump’s library foundation for $25 million, below its assessed value of $111 million. Democrats, who will...",
+   "link": "https://www.today.com/video/trump-faces-backlash-over-sale-of-historic-red-cross-building-275780677509",
+   "terbit_utc": "2026-12-23T12:32:57Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T13:18:40Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump Says There Are ‘No Immediate Plans’ for Action Against Iran",
+   "ringkas": "After his first meeting with newly elected Israeli Prime Minister Gadi Eisenkot, President Donald Trump said there is “no immediate plan” to take military action against Iran. NBC’s Garrett Haake reports for TODAY.",
+   "link": "https://www.today.com/video/trump-says-there-are-no-immediate-plans-for-action-against-iran-275778629935",
+   "terbit_utc": "2026-12-23T12:27:08Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T13:18:40Z",
+   "kategori": [
+    "Perang",
+    "Iran",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Red Cross headquarters sale draws scrutiny and Hollywood pays tribute to Clint Eastwood: Morning Rundown",
+   "ringkas": "The Trump administration’s Red Cross headquarters sale draws scrutiny.",
+   "link": "https://www.nbcnews.com/news/us-news/red-cross-trump-eisenkot-clint-eastwood-morning-rundown-rcna616095",
+   "terbit_utc": "2026-12-23T12:11:24Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T13:18:40Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards",
+   "ringkas": "A Christmas winter storm was bringing snow to the Midwest, tornados and strong winds to the South, and heavy rain to New York and the East.",
+   "link": "https://www.nbcnews.com/weather/winter-weather/winter-weather-christmas-travel-storm-snow-rain-tornados-rcna616100",
+   "terbit_utc": "2026-12-23T11:35:07Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T13:18:40Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/winter-weather"
+  },
+  {
+   "judul": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkVuLTdSOGlLdEl5cXVlbHBoNDZrdUpiRkt2RllmRlFGcVZFTE9naVJ6dDJsYVFBWVNhZ3JYZTE5aHNXdGgzUlFiY1FOUTRUcDFfY0xFQ1RBeUZNUnhVdHRTSDhqcXlSOW1EcnRkQVMzbUsxODNna0hndFl5MldzMFlVZWNjRHV4WkFQRDNsOGhiZjZmUkZGQXRCeUF5VEU1RFRkV0hKUS0ydw?oc=5",
+   "terbit_utc": "2026-12-23T10:59:51Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T13:18:40Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Democrats vow to reverse Medicaid cuts and expand home care for disabled Americans",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbVcwOW5jVFJoSlMtcUhmbTNLcU50SFBZQzNIajYwU0pOc2FvRVNsS01pdjVZSFppWWtFR00yTm9tNTM2eXo3cG4yWGdoOU56amtoY2hIUEtrWkQweFJFQ0d5QTdVVHFBbWVIRXppMHFUemZXVmxjbDRRQ0JXVkJjVElIUnYtM1piLV9jd0xhWVFYdlE3TktJYmpFOTE5V2RUczYzb3ZiUjJyVFQ1aEE?oc=5",
+   "terbit_utc": "2026-12-23T10:30:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T13:18:40Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Ex-comedian approved as vice president by Philippine Congress after Duterte ouster",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXVROWw5cVpuWXEyUUM5Y2ZSSEFDbkIwNjNOcnd5QmY4YlRndGVLNXp5NGpmd2ViZVM1NjJWYk93R0hEamZYRkJmVm4tSjB2dk14WkpOZlJGbVE5OHI2OW5oTkw3UnVtdmN6R2NHWldOYnlfNGQ1NV9vcUJmNm41clBLTEtHN0I4NnFpcW1nRi1HVEU0TEM0N1FTdjJDaDB1MDhUZDU0ZkUwS3pfOTFNMlJFRl81Zw?oc=5",
+   "terbit_utc": "2026-12-23T08:22:32Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-23T13:18:40Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Trump says no ‘immediate plan’ for military action against Iran after meeting with Israeli PM",
    "ringkas": "",
@@ -76,6 +190,7 @@
    "terbit_utc": "2026-12-23T02:57:10Z",
    "feed": [
     "Google News",
+    "Top stories",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
@@ -141,6 +256,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/air-force-veteran-wages-new-battle-for-healthcare-coverage-275756613661",
    "terbit_utc": "2026-12-23T00:36:29Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
@@ -224,6 +340,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/major-storm-threatens-holiday-travel-coast-to-coast-275754053976",
    "terbit_utc": "2026-12-23T00:11:42Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -289,6 +406,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/spacex-makes-historic-rocket-catch-275755589572",
    "terbit_utc": "2026-12-22T23:41:22Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-23T04:05:58Z",
@@ -2581,6 +2699,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/justin-timberlake-s-abuse-revelations-275555397775",
    "terbit_utc": "2026-12-18T23:51:48Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
@@ -3235,21 +3354,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
-   "terbit_utc": "2026-12-18T09:35:50Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
@@ -4012,6 +4116,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
+  },
+  {
+   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
+   "terbit_utc": "2026-12-17T15:46:13Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Amid mountains of trash and frustrated residents, Cuba will charge for garbage collection",
@@ -9709,57 +9828,7 @@
    ],
    "jenis": "artikel",
    "seksi": "business/corporations"
-  },
-  {
-   "judul": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVFBtTzRYbjFwc21PbmpCdkdMbXRiTUJBcngxc0NhdEhYM3VNT1JuT2pKaWVDcUZ2QXJ5MS0zUlRLbDAwQUxJNnQ4a25pNURwWGZuWWgzWVpzalNFYXFOaU9TMmRiVXJRNTFHc2Vvd3VoSVJHNkZGWXV6QzhGeTVGRU9XcF8wemNuZmw1Qkt0XzNzTmt1dUo3N1IxbmlJT2FCYzJjQkhYV0g4TkFmS3AwdWQtd3NaeWVtWVE?oc=5",
-   "terbit_utc": "2026-12-09T12:00:24Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T12:00:24Z",
-   "kategori": [
-    "Suku bunga",
-    "The Fed",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "North Korea resumes missile tests, days after leader Kim’s visit to China",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHBFUFh1VG9rRExlTXpKR3dGZkxwNmhtYktxVjhRZUI2Z1JEeUlkWGYwdDZTbGR4eFQ1MUxiNkFvazdSTS1kNVFHQ0dabXMteGNfZC10M3o4MGRRM1loMVFnRDJpWG80TXBBY1dkYnZlQnNYbW04eTZBaHJTMnpyZ0IwZ0ZuQW4yb1hGX2NVSUVsREQteGNxaHpHOENKbzZQbTBqWVZDUmNiLXZoQWpBOC1SX2x4Zw?oc=5",
-   "terbit_utc": "2026-12-09T10:39:37Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T10:39:37Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump’s Medicaid cuts strip care from disabled refugees who fled war and persecution",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVBGdU9PbmNLcVNnZ0FZaWpvYVd4UnZaVk9xTVI3YzdzNFlmZUFRX2NvZS1RNUJXaHFBT3o1RXBITUdXR093YnY1bktULTNDejJBbkdBS1R3YmNYeDB2M0stbGtlVVZoMnhrTExZcFNBdTlEcVZ6UmNUTXU5QnljQllidnVCVzhLblUyWFFOWU5ZckxWN0tuRldHSWdQbDVUazZRVEhuVVJqSF9tall1aTR6LXFJS2RF?oc=5",
-   "terbit_utc": "2026-12-09T10:30:43Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T10:30:43Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
- "errors": [
-  "Google News RSS (komoditas): HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
