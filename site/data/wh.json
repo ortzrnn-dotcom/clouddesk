@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-24T19:19:34Z",
+ "dibuat_utc": "2026-12-24T21:08:58Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 92,
- "jumlah_24j": 9,
+ "jumlah": 93,
+ "jumlah_24j": 10,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -28,7 +28,7 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 21
+   "n": 22
   },
   {
    "nama": "Rilis",
@@ -82,6 +82,18 @@
   }
  ],
  "item": [
+  {
+   "judul": "Presidential Message on Christmas",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
+   "terbit_utc": "2026-12-24T19:34:39Z",
+   "ringkas": "Over 2,000 years ago, our Lord and Savior, Jesus Christ, was born in a humble manger in the city of Bethlehem. Two millennia later, this holy and joyous miracle remains the most precious and wonderous gift to mankind. This Christmas, we join our brothers and sisters in Christ…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-24T21:08:58Z"
+  },
   {
    "judul": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
    "link": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
