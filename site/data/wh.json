@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-24T17:14:33Z",
+ "dibuat_utc": "2026-12-24T19:19:34Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 89,
- "jumlah_24j": 6,
+ "jumlah": 92,
+ "jumlah_24j": 9,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -12,7 +12,7 @@
   },
   {
    "nama": "Memorandum presiden",
-   "n": 5
+   "n": 6
   },
   {
    "nama": "Proklamasi",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Fact sheet",
-   "n": 11
+   "n": 12
   },
   {
    "nama": "Briefing & pernyataan",
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Rilis",
-   "n": 27
+   "n": 28
   },
   {
    "nama": "Artikel",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 15
+   "n": 17
   },
   {
    "nama": "Suku bunga & moneter",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 13
+   "n": 14
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,49 @@
   }
  ],
  "item": [
+  {
+   "judul": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+   "terbit_utc": "2026-12-24T17:30:00Z",
+   "ringkas": "MEMORANDUM FOR THE SECRETARY OF COMMERCE THE SECRETARY OF LABOR THE DIRECTOR OF THE OFFICE OF MANAGEMENT AND BUDGET THE ASSISTANT TO THE PRESIDENT FOR DOMESTIC POLICY THE ASSISTANT TO THE PRESIDENT FOR ECONOMIC POLICY THE CHAIRMAN OF THE COUNCIL OF ECONOMIC ADVISERS SUBJECT:…",
+   "kategori": "Memorandum presiden",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "topik": [
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T19:19:34Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+   "terbit_utc": "2026-12-24T17:30:00Z",
+   "ringkas": "SAFEGUARDING AMERICAN JOBS: Today, President Donald J. Trump signed a Presidential Memorandum directing his Administration to identify Presidential authorities available to defend American white-collar jobs from offshoring. STOPPING THE OFFSHORING OF AMERICAN JOBS: Under…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T19:19:34Z"
+  },
+  {
+   "judul": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
+   "link": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
+   "terbit_utc": "2026-12-24T17:18:47Z",
+   "ringkas": "President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President Trump’s first term. After years of temporary extensions and Biden-era neglect, President Trump has once again delivered…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T19:19:34Z"
+  },
   {
    "judul": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
    "link": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
