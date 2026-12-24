@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-24T13:18:18Z",
+ "dibuat_utc": "2026-12-24T16:00:15Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 599,
+ "jumlah": 596,
  "jumlah_24j": 40,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 94
+   "n": 95
   },
   {
    "nama": "Iran",
@@ -16,7 +16,7 @@
   },
   {
    "nama": "Minyak",
-   "n": 4
+   "n": 2
   },
   {
    "nama": "Emas",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 66
+   "n": 61
   },
   {
    "nama": "Suku bunga",
@@ -40,7 +40,7 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 152
+   "n": 153
   },
   {
    "nama": "Partai & Kongres",
@@ -52,6 +52,55 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "Utah woman, headed home for Christmas, fatally shot by police in Oregon parking lot",
+   "ringkas": "A woman heading home to spend Christmas with her family in Utah was shot and killed by police in the parking lot of a general store in rural southeastern Oregon, authorities said Wednesday.",
+   "link": "https://www.nbcnews.com/news/us-news/utah-woman-headed-home-christmas-fatally-shot-police-rcna616293",
+   "terbit_utc": "2026-12-24T15:39:28Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T16:00:15Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Ukraine and Russia both claim violations to Christmas ceasefire",
+   "ringkas": "A two-day Christmas ceasefire has gone into effect between the Russian and Ukrainian militaries, but both sides are already accusing the other of violating the agreement. NBC News’ Raf Sanchez reports on what Ukraine’s President...",
+   "link": "https://www.nbcnews.com/video/ukraine-and-russia-both-claim-violations-to-christmas-ceasefire-275841093648",
+   "terbit_utc": "2026-12-24T15:29:23Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T16:00:15Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+   "ringkas": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
+   "link": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+   "terbit_utc": "2026-12-24T14:40:44Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T16:00:15Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/middle-east"
+  },
   {
    "judul": "Megaspeed is facing criminal charges in Singapore",
    "ringkas": "Prosecutors in Singapore are preparing to present criminal charges against Megaspeed International on Monday, the company at the center of the scandal involving Nvidia CEO Jensen Huang and his affair with a woman suspected of being a...",
@@ -172,6 +221,22 @@
    ],
    "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
    "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump has now appointed 1 in 3 federal judges in America",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSHVKeFBja2NWLWtlaFo0ZlJhQThpRUo2ZC1DM3FiRW92Q05QdFVISUJSUlhpOGhLSTZmWUNnVk8tYUQ4N3Q2SGNzYVdzRWxoZENXSEFFS3JrOGxTR0ZfWGtPUjdjb1VaUWFzSW94ZmJrZmt2RHZqRzRsV0stUTQ2T1hNZ00xVllMM3B4ekV2RGszd29ONGJkcjVWR25zZU9Oc2pYVmJtR2Zsc2U3aGc0Q3NzeENISmpjTENMUFc2eEE?oc=5",
+   "terbit_utc": "2026-12-24T10:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T16:00:15Z",
+   "kategori": [
+    "Presiden AS",
     "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
@@ -630,7 +695,7 @@
    "judul": "Trump on Trial: News, video, analysis and current events",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUnhCTk5YQ2htcHhjeW9sQzJGd3VrOTBvZGc1UkxGSWNtTkh4ampEcm9XSXJaakEtN1FfN0c2Sjd6STA1SE96RFdqR3NzeWs?oc=5",
-   "terbit_utc": "2026-12-23T15:49:52Z",
+   "terbit_utc": "2026-12-23T15:48:36Z",
    "feed": [
     "Google News"
    ],
@@ -9740,116 +9805,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/national-security"
-  },
-  {
-   "judul": "Unemployment insurance websites down in several states after suspected cyberattack",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObk5rcDl2TXVzYXBXS21LVVc1dU1xeTdsbVdYanVLdDlRSC10dllBVDhEbTFVay00eFFDWWRldTVsSVdwUkc2YkRfajZhc19uNklucUNpMlluWUlwQm9mang4THRjNUJtelAxV1hUdGRKenF1SGpnclEwdm1FLVM5QWxJT0V3bldhLTNscVF6UmN2dlJkMV9PZms5bG1uU25aU25fMHd1NkpsVElicjR4WFZsaGNwZXdSOGlMbHBvVXo5YkY3?oc=5",
-   "terbit_utc": "2026-12-10T15:29:19Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Mangione to face state murder trial after judge rejects double jeopardy argument",
-   "ringkas": "Luigi Mangione can be prosecuted on state murder and weapons charges in the killing of United Healthcare CEO Brian Thompson, a New York judge ruled Thursday, rejecting his lawyers’ argument that his guilty plea to federal stalking...",
-   "link": "https://www.nbcnews.com/news/us-news/judge-rejects-luigi-mangiones-bid-dismiss-state-murder-weapons-case-rcna613713",
-   "terbit_utc": "2026-12-10T14:42:14Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T14:42:14Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "November inflation rose 3.7% year over year and fell 0.1% month over month",
-   "ringkas": "Inflation cooled slightly last month as falling gas prices eased price pressures, the Bureau of Labor Statistics reported. Editor-in-Chief at Investopedia Caleb Silver reports on the inflation cool-off.",
-   "link": "https://www.nbcnews.com/now/video/november-inflation-rose-3-7-year-over-year-and-fell-0-1-month-over-month-275023941935",
-   "terbit_utc": "2026-12-10T14:31:31Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T14:31:31Z",
-   "kategori": [
-    "Minyak",
-    "Ekonomi"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Inflation cooled a little in November due to a decline in energy prices",
-   "ringkas": "Inflation cooled slightly as expected last month, as falling gas prices helped ease price pressures, the Bureau of Labor Statistics reported Thursday morning.",
-   "link": "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
-   "terbit_utc": "2026-12-10T13:39:48Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T13:39:48Z",
-   "kategori": [
-    "Minyak",
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/economy"
-  },
-  {
-   "judul": "Fake Vintage Jewelry Sales on the Rise: How to Avoid Scams",
-   "ringkas": "All that glitters may not be gold after all. With vintage jewelry sales on the rise at a fraction of the price, an NBC News investigation found some designer pieces may not be as authentic as retailers claim. NBC chief consumer...",
-   "link": "https://www.today.com/video/fake-vintage-jewelry-sales-on-the-rise-nbc-investigation-finds-275019845888",
-   "terbit_utc": "2026-12-10T13:31:31Z",
-   "feed": [
-    "Business"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T13:31:31Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Timeline: How and when Trump’s investment accounts traded millions in Nvidia stocks",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEJfUGxIcHBHR1VPQ0xLMzlSVDQtRmVoOU5vSmRCRWZhanN3NXI2Z0luNU9fRURNSVplNFJvT29oSTJ3bFU4SVNUNHpDdzFfeEwtVG8zb19LeXk3UDdoMENtWDlSWjhzQzlHLWRWN3F5WE1hdEZKeU9oYUNoX1NsSVd1ck53elFZMWlaMnFhdEdoZWVHZEVBTWxNdFZKM01GeFZOQURhLU9RM0RWS1I5S19NeGs?oc=5",
-   "terbit_utc": "2026-12-10T13:31:11Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T13:31:11Z",
-   "kategori": [
-    "Ekonomi",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Military admits to ‘entirely unacceptable’ healthcare failures and announces changes",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPclpFVFNPdDN0enptQTM0SzBWVnczcmhYTC1xelhIMFowUkFXNHd6bjRjRmlLQmNSX0dhU1dRYU1Ebnp3SXRHZ01aY0YwM015TVVKUlZEcUhaRFZ2ZlpiTWFMaUdMUDRnNzBJbF9NVFdUeUtvLVdVSlBOdEpHTXJkQzRwYlJ4U0JUb3VzQWpGWGFEQnZMWl8wRm1xWURNV2hRV2h5R0ZQT0NHLUFweFN1SQ?oc=5",
-   "terbit_utc": "2026-12-10T13:21:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T13:21:00Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
