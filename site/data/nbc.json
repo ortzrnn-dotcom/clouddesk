@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-23T21:53:38Z",
+ "dibuat_utc": "2026-12-24T01:22:43Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 597,
- "jumlah_24j": 43,
+ "jumlah": 599,
+ "jumlah_24j": 40,
  "kategori": [
   {
    "nama": "Perang",
@@ -12,7 +12,7 @@
   },
   {
    "nama": "Iran",
-   "n": 19
+   "n": 18
   },
   {
    "nama": "Minyak",
@@ -24,34 +24,192 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 70
+   "n": 68
   },
   {
    "nama": "Suku bunga",
-   "n": 6
+   "n": 4
   },
   {
    "nama": "The Fed",
-   "n": 8
+   "n": 5
   },
   {
    "nama": "Presiden AS",
-   "n": 167
+   "n": 168
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 152
+   "n": 151
   },
   {
    "nama": "Partai & Kongres",
-   "n": 159
+   "n": 156
   },
   {
    "nama": "Lainnya",
-   "n": 161
+   "n": 165
   }
  ],
  "artikel": [
+  {
+   "judul": "The rise & fall of Nike: Sales slump, stock slammed, and star-power shrinking",
+   "ringkas": "Despite still being the largest sportswear brand in the world, Nike’s stock has plummeted to its lowest price in over a decade, its sales are way down, and its star power is shrinking, parting ways with Kevin Durant this week. Experts...",
+   "link": "https://www.nbcnews.com/video/the-rise-fall-of-nike-sales-slump-stock-slammed-and-star-power-shrinking-275819589746",
+   "terbit_utc": "2026-12-24T00:51:43Z",
+   "feed": [
+    "Business",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Trump announces extension of Chinese trade deal",
+   "ringkas": "President Trump said the trade truce with China would extend another six months. The announcement coming on the heels of Congress passing a bill tightening export controls on chips. NBC News’ Julie Tsirken reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/trump-announces-extension-of-chinese-trade-deal-275819077937",
+   "terbit_utc": "2026-12-24T00:40:30Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Deadly holiday storm brings blizzard conditions across the U.S.",
+   "ringkas": "A sprawling storm system is wreaking havoc coast to coast as holiday travel hits its peak, bringing heavy snow, high winds and tornadoes across the country. NBC News’ Maggie Vespa and Jesse Kirsch report.",
+   "link": "https://www.nbcnews.com/nightly-news/video/deadly-holiday-storm-brings-blizzard-conditions-across-the-u-s-275816005825",
+   "terbit_utc": "2026-12-24T00:13:20Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
+   "ringkas": "A temporary holiday truce brokered with U.S. involvement comes just hours after a brutal wave of Russian strikes that killed at least 20 civilians in Ukraine. NBC News’ Daniele Hamamdjian reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/ukraine-and-russia-begin-christmas-ceasefire-after-deadly-barrage-275814469933",
+   "terbit_utc": "2026-12-24T00:10:59Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Major winter storm disrupts peak U.S. holiday travel",
+   "ringkas": "A sprawling storm system is wreaking havoc coast to coast as holiday travel hits its peak, bringing heavy snow, high winds and tornadoes across the country. NBC News’ Maggie Vespa reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/major-winter-storm-disrupts-peak-u-s-holiday-travel-275816005670",
+   "terbit_utc": "2026-12-23T23:57:30Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Deadly warehouse collapse in south Texas kills three",
+   "ringkas": "Authorities say a warehouse just outside Laredo collapsed, killing three and injuring two others. The terrifying moment caught on camera. NBC News’ Ryan Chandler reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/deadly-warehouse-collapse-in-south-texas-kills-three-275816005575",
+   "terbit_utc": "2026-12-23T23:46:31Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, sources say",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQmhxQjZKY00xVFJYRDdKTm9qVG8zdUs0eXJuX3FrN2FwR3YwNmZYdXpSbEpjTlU5XzR3eldmbGZwQndDNU1hTlVoT0ktZmdCdjRkdmVENVRIVExNOC1ZWE1NbXVlR2RsWTRXMVhqN2IxczZkVjRJc3pEbE13SUl0RTlCU1ZqbURvRUhvbEdCbkM0algzSXZyNWtqcE9rMXp5ZXJUdWNGdzRvQkpPRE5Dbzk0eFdhVGI2eXc?oc=5",
+   "terbit_utc": "2026-12-23T23:10:08Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Massachusetts Gov. Maura Healey opts in to Trump-backed school tax credit program",
+   "ringkas": "Massachusetts Gov. Maura Healey said Wednesday she would opt her state in to President Donald Trump’s federal scholarship program — but not until 2028.",
+   "link": "https://www.nbcnews.com/politics/trump-administration/massachusetts-gov-maura-healey-opts-trump-backed-school-tax-credit-pro-rcna616215",
+   "terbit_utc": "2026-12-23T23:00:59Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaVkwWDhNYktQM212b29qUXhlNjdDTlloYzNDYnYxaWwxUzEzTExIUjQtb0JoY3R6N01OZ1gtR1dRWGNReElPdFdWOXFGb3RTOXFvVFZIWm5RTW5Ia29KUXozbmNQLUVOLXZZUmJFMlpiOEMtS3cyRU01eWhyc19wbk52VkNzcUp6dFBIVnI1Ni1JMUtUcmkyR3hUcDNSMGZqeWY1cHpoVVNPaTJDQ25ZVkhxVThteGFmTzJzOUN4cHkyYXc0aVR4X1ZOQ2FlQzRw?oc=5",
+   "terbit_utc": "2026-12-23T22:57:11Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Minyak"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Watch: Texas warehouse collapses with workers inside",
+   "ringkas": "Video captures the moment a warehouse collapsed in seconds in Laredo, Texas. Several are dead and the injured have been taken to hospital. The cause of the collapse is unknown.",
+   "link": "https://www.nbcnews.com/video/watch-texas-warehouse-collapses-with-workers-inside-275812421589",
+   "terbit_utc": "2026-12-23T22:26:15Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "International Rescue Committee president warns about ‘new era of forever wars’",
    "ringkas": "The International Rescue Committee warns about a new era of forever wars in its annual Emergency Watchlist report. IRC President & CEO David Miliband joins Meet the Press NOW to break down the report and his biggest concerns heading...",
@@ -68,6 +226,21 @@
    "seksi": "meet-the-press/video"
   },
   {
+   "judul": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcUwxemhBVkN4ZlU0NnVSVFg1R21nMzlTTmN0QzJUNXBsTXBCXzF6bDc4WUVVbUNobEFJaWxocm9zUlJDbjNaVG9UdlI1cW9QcXZtcG1FSFJzTUZaaTdSaXlyRDNLa3VEQ21YMTViRXdxU2lQYjJOV0R6UlVaM2FRMHNZUU9hOXZZc1Fsc2VGdzdlaWVtVlBSUFB6TEhZM0FlVTFWQnE5dUFQZ1hiM0FJbXJMYkJ4Zw?oc=5",
+   "terbit_utc": "2026-12-23T21:32:35Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Three dead, two injured in Texas warehouse collapse",
    "ringkas": "Three people died and two were injured in a South Texas warehouse collapse, officials said Wednesday.",
    "link": "https://www.nbcnews.com/news/us-news/three-dead-two-injured-texas-warehouse-collapse-rcna616203",
@@ -77,6 +250,23 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-23T21:53:38Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Three dead, three injured in Texas warehouse collapse",
+   "ringkas": "Three people died and three were injured in a South Texas warehouse collapse, officials said Wednesday.",
+   "link": "https://www.nbcnews.com/news/us-news/three-dead-two-injured-texas-warehouse-collapse-rcna616203",
+   "terbit_utc": "2026-12-23T21:20:11Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
    "kategori": [
     "Lainnya"
    ],
@@ -102,7 +292,7 @@
   },
   {
    "judul": "U.S. and China extend trade truce by 6 months in surprise announcement",
-   "ringkas": "The United States and China agreed to a 6-month extension of their ongoing trade truce, Treasury Secretary Scott Bessent said Wednesday.",
+   "ringkas": "The United States and China agreed to a six-month extension of their ongoing trade truce, Treasury Secretary Scott Bessent said Wednesday.",
    "link": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
    "terbit_utc": "2026-12-23T21:03:54Z",
    "feed": [
@@ -118,6 +308,21 @@
    ],
    "jenis": "artikel",
    "seksi": "business/economy"
+  },
+  {
+   "judul": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdDZ3X3JiS3hMazV3ZGRLTFJQcmJSSk1GRVQ4d1lEdGZ6OG9LVkdZWVhiVkUyODZmdWFmaFMwQzl6Z2JOQmRONlBjY1BoYVE5UkxFdUhIaTBqVVVDM2tWUUpnZkVIT1hpTGI0OWpMNmJsdHFWWlNpY1lEbFFVMEZrb1A3SlBBY051cWVPaVdHQkxLSUE5SktoS0JSTXVET3g3b0toT1dYcDN6dk1NTU5BVTNFLTNZanQ4UlFDcjdvZDE?oc=5",
+   "terbit_utc": "2026-12-23T19:42:11Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "New pledge to help New York City residents ‘get home safe’ on trains, sidewalks",
@@ -376,21 +581,6 @@
    ],
    "jenis": "artikel",
    "seksi": "weather/winter-weather"
-  },
-  {
-   "judul": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkVuLTdSOGlLdEl5cXVlbHBoNDZrdUpiRkt2RllmRlFGcVZFTE9naVJ6dDJsYVFBWVNhZ3JYZTE5aHNXdGgzUlFiY1FOUTRUcDFfY0xFQ1RBeUZNUnhVdHRTSDhqcXlSOW1EcnRkQVMzbUsxODNna0hndFl5MldzMFlVZWNjRHV4WkFQRDNsOGhiZjZmUkZGQXRCeUF5VEU1RFRkV0hKUS0ydw?oc=5",
-   "terbit_utc": "2026-12-23T10:59:51Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-23T13:18:40Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Democrats vow to reverse Medicaid cuts and expand home care for disabled Americans",
@@ -720,6 +910,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Watch: Trump greets Israel's Eisenkot at Mar-a-Lago",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQmhHaWtYVzRVZ19xUDJuM2o1NDU3N2dIcVYxY0pTTmQtaldxWFRNemdHQmxjY3RycERaWTRKQy00NmdkQkF6bVpMdnVOd3pOTm9PVjBUOXZDNm9Yal84eXk5cWxaY1dsckZnZENLelhMVTlzbWNQcVU2RVFONUFSZy1NaXNQakQtblAtQl9tdlJhTXVXZmd4eQ?oc=5",
+   "terbit_utc": "2026-12-22T22:25:10Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
    "ringkas": "The voices calling for AI regulation are growing louder.",
    "link": "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768",
@@ -765,6 +970,22 @@
    "kategori": [
     "Presiden AS",
     "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
+   "terbit_utc": "2026-12-22T21:44:06Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -3641,22 +3862,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
-   "terbit_utc": "2026-12-18T07:29:24Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
-   "kategori": [
-    "Ekonomi",
-    "Suku bunga"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Latest U.S. military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
@@ -9646,190 +9851,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
-  },
-  {
-   "judul": "Potential progress as federal government shutdown looms",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTzVxcDVKUzFOeXZnUmZRWXZrcDFKNDNzSDJUUE12a0ZpSWtlV2VHamZjLW5NWTM4TS11anlEVDltVGZKNmJoVkluZ2YyNy1NN3pCQWwzR3NoOUlEaE02Y3JwRDMxMGRlNkZ6U0lIbmRRVlRaQVN6eWJmZkF0SDN2eGk2YXFtX3ZXeFBkYUl0bkVwUl9wcmRCOFdsdUdQRzRoWWVlTTJnNURjNkE3LURlaA?oc=5",
-   "terbit_utc": "2026-12-10T00:15:12Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T00:15:12Z",
-   "kategori": [
-    "Ekonomi",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump fumes after failed pressure campaign on Fed interest rates",
-   "ringkas": "The Federal Reserve raised rates Wednesday for the second time this year. The president had publicly lobbied for a “giant” cut.",
-   "link": "https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804",
-   "terbit_utc": "2026-12-10T00:14:27Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T00:14:27Z",
-   "kategori": [
-    "Suku bunga",
-    "The Fed",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/donald-trump"
-  },
-  {
-   "judul": "Fed raises interest rates despite pressure from President Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnlNY2NhQ1NBdVlGMElaU3kyT0xTTlZDanljaXpPaW94MUU2a1pBc1pURzlVNDJVaGdvblBweDlrMjlzRHR0R2JKU29JZlZLN1NCM0wyeGZIY2hMMDNNUjcwckxfQWNnWGEyUUt2WUtseC1YdEdXeVlubmlpbkROZGdheTUyMlhGRW9FNTIyM1BXVndrYTJQeW5tSTFmcmFXZGpRbzNqNFowcmdBamdVNmdObEJHZzV2blY0?oc=5",
-   "terbit_utc": "2026-12-10T00:05:35Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T00:05:35Z",
-   "kategori": [
-    "Suku bunga",
-    "The Fed",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "House passes bill to ban stock purchases by the president and certain elected officials",
-   "ringkas": "The House Wednesday evening passed a bill to ban the purchasing of stocks by members of Congress, the president, vice president and Supreme Court justices.",
-   "link": "https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818",
-   "terbit_utc": "2026-12-09T23:38:35Z",
-   "feed": [
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T23:38:35Z",
-   "kategori": [
-    "Ekonomi",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "Louisiana runoffs begin to draw national attention: From the Politics Desk",
-   "ringkas": "Saturday’s House runoffs in Louisiana, the last elections of the 2026 midterms, are starting to draw national attention from both parties.",
-   "link": "https://www.nbcnews.com/politics/politics-news/louisiana-runoffs-begin-draw-national-attention-politics-desk-rcna613793",
-   "terbit_utc": "2026-12-09T23:28:35Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T23:28:35Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "House passes a short-term bill to avert a shutdown as the Senate struggles for a deal",
-   "ringkas": "The House voted to pass a bill to keep the government funded through March 19 and avert a shutdown when money expires at the end of the week.",
-   "link": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
-   "terbit_utc": "2026-12-09T23:08:13Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T23:08:13Z",
-   "kategori": [
-    "Ekonomi",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "FBI Director Kash Patel travels to Russia",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOXVYRl83Nk5xdDB1RVJ4SUlPbkZVcWNrSEljTHN6bk0zbmJ5ejN0RHFEQ3dYUHdYYkV0T1VHU2dnNXJ4dlp4bUxEZ1ZJd1RNRDhCX29rRnFCSHRxMTZSUll3WC1Kb19ha3ViV3RqWTNJU2hOd09aRTA2WmZuZTI1Q0VsQmRnbHc5SlFWOA?oc=5",
-   "terbit_utc": "2026-12-09T23:07:31Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T23:07:31Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "The Fed gears up for a longer fight against inflation",
-   "ringkas": "Even with gas prices falling last month, overall inflation continues to dog consumers — and will for the next few years, according to the Federal Reserve.",
-   "link": "https://www.nbcnews.com/business/economy/cpi-preview-federal-reserve-inflation-rcna613368",
-   "terbit_utc": "2026-12-09T23:00:40Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T23:00:40Z",
-   "kategori": [
-    "Minyak",
-    "Ekonomi",
-    "The Fed"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/economy"
-  },
-  {
-   "judul": "Blanche says FBI Director Patel traveled to Russia for 'cybersecurity' matters",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYnJUMTFpN1UyM05HdjBFN2pUQmpEUE5OVE0wanhPSXFHb3k5eGZjaW9YVHFISzlycVNld21idXQxTjI4bTJVSm1aYS1ZWWhMTzZGd1FJZkczZG1mY2VVVEFWMnFBemFTLUg5UmhSdWp2MnhOSXp5WjI2ZndmaW5mSi1rekp5RmdzbTYtdFNtWTlRRDZiM1R2ODd0TW4wbzlseW5FTF9jQWN2MkhNZTFuRXczaEo4UDdSNnRN?oc=5",
-   "terbit_utc": "2026-12-09T22:36:18Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T22:36:18Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
-   "ringkas": "Nvidia acknowledged a broader swath of probes into its business and said it had cut CEO Jensen Huang’s salary to $1, according to securities filings Wednesday.",
-   "link": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
-   "terbit_utc": "2026-12-09T22:13:23Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T22:13:23Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/corporations"
-  },
-  {
-   "judul": "Senate Dem 'not sure’ restricting Iran funding as part of shutdown deal obtains ‘goal’ to end war",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYjhrT01tQ3pyN0JOWHZfRmVjYm9fSUo4RVRGQVlhZzFyX1o2endaVkZfSks2ekhWWENsVlFzZjFSMDdnWTRFblFJTDhqdUZYRkp1QVIxZ0V6YzdxWFc4YzJjZU90WVNCZ3ZqRURRbmUzNDNDQ3lQOHJycUVRelpGc3AyQjItbUFTNkNsUkZxb0VLNG5zNjdaVnUxTUNoR0JMZmljbWVFZU9hMklrX24yX0s4ck9FYUgydDJKeUdyaXM0WHBWWVV3OHFnb2xhYjRRQVBZN3dSYkRHakxWZUhpZFgwQXM3dw?oc=5",
-   "terbit_utc": "2026-12-09T22:07:58Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-09T22:07:58Z",
-   "kategori": [
-    "Perang",
-    "Iran",
-    "Ekonomi",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
