@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-24T01:22:43Z",
+ "dibuat_utc": "2026-12-24T04:06:53Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 599,
- "jumlah_24j": 40,
+ "jumlah": 598,
+ "jumlah_24j": 37,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 95
+   "n": 96
   },
   {
    "nama": "Iran",
@@ -28,30 +28,45 @@
   },
   {
    "nama": "Suku bunga",
-   "n": 4
+   "n": 3
   },
   {
    "nama": "The Fed",
-   "n": 5
+   "n": 4
   },
   {
    "nama": "Presiden AS",
-   "n": 168
+   "n": 166
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 151
+   "n": 150
   },
   {
    "nama": "Partai & Kongres",
-   "n": 156
+   "n": 155
   },
   {
    "nama": "Lainnya",
-   "n": 165
+   "n": 166
   }
  ],
  "artikel": [
+  {
+   "judul": "Virginia prosecutors drop charges against parents after teen birthday chaos",
+   "ringkas": "Prosecutors say there was no evidence of alcohol, drugs or illegal fireworks after a birthday party for eighth graders spilled into the street. A judge agreed to dismiss the charges. NBC News legal affairs reporter Gary Grumbach reports.",
+   "link": "https://www.nbcnews.com/video/virginia-prosecutors-drop-charges-against-parents-after-teen-birthday-chaos-275821125879",
+   "terbit_utc": "2026-12-24T01:50:44Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T04:06:53Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "The rise & fall of Nike: Sales slump, stock slammed, and star-power shrinking",
    "ringkas": "Despite still being the largest sportswear brand in the world, Nike’s stock has plummeted to its lowest price in over a decade, its sales are way down, and its star power is shrinking, parting ways with Kevin Durant this week. Experts...",
@@ -74,6 +89,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/trump-announces-extension-of-chinese-trade-deal-275819077937",
    "terbit_utc": "2026-12-24T00:40:30Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
@@ -91,6 +107,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/deadly-holiday-storm-brings-blizzard-conditions-across-the-u-s-275816005825",
    "terbit_utc": "2026-12-24T00:13:20Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
@@ -106,6 +123,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/ukraine-and-russia-begin-christmas-ceasefire-after-deadly-barrage-275814469933",
    "terbit_utc": "2026-12-24T00:10:59Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
@@ -310,6 +328,21 @@
    "seksi": "business/economy"
   },
   {
+   "judul": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3dIZk5VZHI5d3lTZE55a1M5N2dtaF9VM2h5SXBHN2xyRk0tS1Mzb0Fqb0RPc0lqNldXaGRxTlNBOFBIV19KbFpOelZrOTRZMTR5RlRjcWNGc1VFVUljWGpieVB2RmE3OGRHUk16bzZrSWtna09CM09VWHdmZjRGeXE1VnBuU3I4dDJIbmN1RU96NC15RnY2NTgtQWpfSGZlNFJ4TjRwV3dGUy0yS2YxbzJGYnE1WFE?oc=5",
+   "terbit_utc": "2026-12-23T20:04:30Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T04:06:53Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdDZ3X3JiS3hMazV3ZGRLTFJQcmJSSk1GRVQ4d1lEdGZ6OG9LVkdZWVhiVkUyODZmdWFmaFMwQzl6Z2JOQmRONlBjY1BoYVE5UkxFdUhIaTBqVVVDM2tWUUpnZkVIT1hpTGI0OWpMNmJsdHFWWlNpY1lEbFFVMEZrb1A3SlBBY051cWVPaVdHQkxLSUE5SktoS0JSTXVET3g3b0toT1dYcDN6dk1NTU5BVTNFLTNZanQ4UlFDcjdvZDE?oc=5",
@@ -330,6 +363,7 @@
    "link": "https://www.nbcnews.com/news/us-news/new-pledge-help-new-york-city-residents-get-home-safe-trains-sidewalks-rcna616138",
    "terbit_utc": "2026-12-23T19:16:44Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories",
     "U.S. news"
@@ -452,21 +486,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Ukrainians skeptical as U.S.-brokered Christmas ceasefires prepare to take effect",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
-   "terbit_utc": "2026-12-23T15:00:42Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-23T19:10:09Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "6 arrested in deaths of 2 American women found shot on Panama cacao farm",
    "ringkas": "Six people have been arrested in connection with the deaths of two American women who were found fatally shot on a cacao farm in Panama in November.",
    "link": "https://www.nbcnews.com/news/crime-courts/6-arrested-deaths-2-american-women-found-shot-panama-cacao-farm-rcna616117",
@@ -481,6 +500,21 @@
    ],
    "jenis": "artikel",
    "seksi": "news/crime-courts"
+  },
+  {
+   "judul": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
+   "terbit_utc": "2026-12-23T15:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T04:06:53Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "U.S. military kills 2 in strike on alleged drug boat in Caribbean",
@@ -1461,6 +1495,21 @@
    "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-22T02:42:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
+   "kategori": [
+    "Presiden AS"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -6933,21 +6982,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-15T10:47:12Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T11:38:58Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZldJakdlZFRyOWpRMWotUG5hbFVWV2ktNmtyZWxHYnRnak9LeXJwTXk1akVnR1Bnc3BnYUIxS2dhQnVHZW96a3B1SmdXQjFMQ3RCZlpWLXp4alNjUFpFWHJUTG5VOEc1Tmluck1pNXlOYUQ2OEJzTm9HSnVISnN3cjlNVTRGaWpQRFlPVHhBMmkycVNRVEpWSzJGWHhsMGRVLXVRNVVETWpfY001YUxmZ2VyTzRtaGk0?oc=5",
@@ -9802,55 +9836,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Trump administration revokes American Bar Association’s role accrediting law schools",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYUdweUthNXN6S2NFNjZrS2JYRzM0Wi0xa1M4RHBZTTM2STZGRDZOamRDeW14a05EZ2tWc1ZLZmRyZVRCLTFLRmdTWHJOMDQ3cXJBbUVjOUduN1ZfZmhJc3pSTk1XZXVpTEtTZ2tHYnhvZ0JjSjFUWWdaYTRmNUd3Q3JMVFA0c2tsaHRzbmFFNmxWWlhfcWdoRWx0MTlZUGlfRmNKeWQ5WlIxbUZHTzRUX0dQSFh0U3E0bWRmNmJJVEtVUWtUT2NJWU1meUM?oc=5",
-   "terbit_utc": "2026-12-10T03:23:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T03:23:00Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Dec. 9: Nvidia cuts Huang’s salary, Fed raises interest rates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdENtV0libllZZ3UyZG1UVHdXR1ZENDlkSzdzVXlOX0kwUWlvc3JWcHAzV3dSeE9uYmlONUFyMDM5LXEzWlVfa1FLT1Q3ZWdqUnpCNmdQMERsZzI3NERKU1p0U1JWZWg3S1pYT2w1Nkd1aFpJWlloNURUNjlnZTVlRGdBVnBwRmpGRDNvTnZ1LXlMU3RnaHU0TjB2WTJpazBw?oc=5",
-   "terbit_utc": "2026-12-10T02:35:58Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T02:35:58Z",
-   "kategori": [
-    "Suku bunga",
-    "The Fed"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "In parting shot, Sen. Bill Cassidy calls vote to convict Trump the ‘best’ of his life",
-   "ringkas": "In a farewell address Wednesday, Sen. Bill Cassidy, R-La., defended his vote to convict President Donald Trump after the Jan. 6, 2021, attack on the Capitol.",
-   "link": "https://www.nbcnews.com/politics/congress/parting-shot-cassidy-calls-vote-convict-trump-best-life-rcna613826",
-   "terbit_utc": "2026-12-10T01:44:11Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T01:44:11Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
   }
  ],
  "errors": []
