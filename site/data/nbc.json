@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-24T16:00:15Z",
+ "dibuat_utc": "2026-12-24T19:03:47Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 596,
+ "jumlah": 595,
  "jumlah_24j": 40,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 95
+   "n": 92
   },
   {
    "nama": "Iran",
@@ -24,19 +24,19 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 61
+   "n": 62
   },
   {
    "nama": "Suku bunga",
-   "n": 2
+   "n": 1
   },
   {
    "nama": "The Fed",
-   "n": 3
+   "n": 2
   },
   {
    "nama": "Presiden AS",
-   "n": 170
+   "n": 173
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -44,14 +44,100 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 153
+   "n": 154
   },
   {
    "nama": "Lainnya",
-   "n": 166
+   "n": 167
   }
  ],
  "artikel": [
+  {
+   "judul": "Trump tells NBC News he won't veto chip export controls bill",
+   "ringkas": "President Donald Trump told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
+   "link": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
+   "terbit_utc": "2026-12-24T18:45:53Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T19:03:47Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Woman charged after powder attacks on pregnant Netflix star, subway rider",
+   "ringkas": "A woman has been arrested after allegedly assaulting two women with a powder, including a pregnant reality TV star, in separate incidents in New York City just days before Christmas.",
+   "link": "https://www.nbcnews.com/news/us-news/woman-charged-powder-attacks-pregnant-netflix-star-subway-rider-rcna616309",
+   "terbit_utc": "2026-12-24T18:40:46Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T19:03:47Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump will sign sweeping export controls bill despite reservations",
+   "ringkas": "President Donald Trump told NBC News that despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
+   "link": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+   "terbit_utc": "2026-12-24T17:38:30Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T19:03:47Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
+   "judul": "How Medicaid cuts are impacting disabled Americans and straining state budgets",
+   "ringkas": "Democratic lawmakers are pledging to reverse major budget cuts made under the Trump administration as they prepare to take control of Congress in the new year. As part of the \"Disabled and Denied\" series, NBC News' Mike Hixenbaugh...",
+   "link": "https://www.nbcnews.com/video/how-medicaid-cuts-are-impacting-disabled-americans-and-straining-state-budgets-275847749667",
+   "terbit_utc": "2026-12-24T17:10:45Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T19:03:47Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
+   "ringkas": "Watch live as Santa Claus treks around the globe with Rudolph and crew, courtesy of the North American Aerospace Defense Command (NORAD).",
+   "link": "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932",
+   "terbit_utc": "2026-12-24T16:30:46Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T19:03:47Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "Utah woman, headed home for Christmas, fatally shot by police in Oregon parking lot",
    "ringkas": "A woman heading home to spend Christmas with her family in Utah was shot and killed by police in the parking lot of a general store in rural southeastern Oregon, authorities said Wednesday.",
@@ -152,10 +238,10 @@
    "seksi": "news/us-news"
   },
   {
-   "judul": "Trump faces a new challenge in his presidency: Sharing the spotlight",
+   "judul": "Trump faces a new challenge in his presidency: sharing the spotlight",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMzJUazV6QXIxNExlY0pGQXpkdXBnSDRWQUlpLWR3dVBUODlyeDBDZ2VRREpzcmR4TzRGakc4cjRIaGlfUXZMOWFtWk5nYmpXZ3lNd1Y4UnZDVk1wQXVneko1akFvb1U3M1FHTDlUMWUxLXVWTXJtalFsdkJJVVRGZ2wyc0IzQXk3UnJTdUFuX0JRVW91S1lPTzBtaDhUZGFoSU04empIbkxfSU1aQ0Q3VEYxakY1VlFHdEJMS1lUTW4?oc=5",
-   "terbit_utc": "2026-12-24T11:00:00Z",
+   "terbit_utc": "2026-12-24T11:00:41Z",
    "feed": [
     "Google News"
    ],
@@ -197,6 +283,22 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Trump has now appointed 1 in 3 federal judges in America",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSHVKeFBja2NWLWtlaFo0ZlJhQThpRUo2ZC1DM3FiRW92Q05QdFVISUJSUlhpOGhLSTZmWUNnVk8tYUQ4N3Q2SGNzYVdzRWxoZENXSEFFS3JrOGxTR0ZfWGtPUjdjb1VaUWFzSW94ZmJrZmt2RHZqRzRsV0stUTQ2T1hNZ00xVllMM3B4ekV2RGszd29ONGJkcjVWR25zZU9Oc2pYVmJtR2Zsc2U3aGc0Q3NzeENISmpjTENMUFc2eEE?oc=5",
+   "terbit_utc": "2026-12-24T10:00:40Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T16:00:15Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Alarmed New Jersey lawmakers seek restrictions on gambling following NBC News investigation",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPenhKbmFfSUNrLUU4LUZKdW54UlBRUmI3T1FxdHUycG1EQUlTclJONE5BNkhWU0tCeGJZSGxPTXVtOWtjcFBSWExhMGJ5dm1Bd0RsLUx0SXZYTlJHX25lUExmMzloU2R2OWMwQmhjT2w4M0RXYXNHbl9zQ01Ja2E3VWZvU3p2OFIwUnFaSDdFN2hCQUtwbjhuX1BOSnNjZ0lwUDgwemxyM09JbjV0Unc3MlRETjYtb0xV?oc=5",
@@ -221,22 +323,6 @@
    ],
    "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
    "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump has now appointed 1 in 3 federal judges in America",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSHVKeFBja2NWLWtlaFo0ZlJhQThpRUo2ZC1DM3FiRW92Q05QdFVISUJSUlhpOGhLSTZmWUNnVk8tYUQ4N3Q2SGNzYVdzRWxoZENXSEFFS3JrOGxTR0ZfWGtPUjdjb1VaUWFzSW94ZmJrZmt2RHZqRzRsV0stUTQ2T1hNZ00xVllMM3B4ekV2RGszd29ONGJkcjVWR25zZU9Oc2pYVmJtR2Zsc2U3aGc0Q3NzeENISmpjTENMUFc2eEE?oc=5",
-   "terbit_utc": "2026-12-24T10:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-24T16:00:15Z",
-   "kategori": [
-    "Presiden AS",
     "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
@@ -626,6 +712,21 @@
    "seksi": "now/video"
   },
   {
+   "judul": "Trump on Trial: News, video, analysis and current events",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUnhCTk5YQ2htcHhjeW9sQzJGd3VrOTBvZGc1UkxGSWNtTkh4ampEcm9XSXJaakEtN1FfN0c2Sjd6STA1SE96RFdqR3NzeWs?oc=5",
+   "terbit_utc": "2026-12-23T18:50:38Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
    "ringkas": "A group of United Arab Emirates investors led by the country’s national security adviser have left their position in the Trump family’s crypto group, as scrutiny of the president’s crypto dealings is expected to ramp up.",
    "link": "https://www.nbcnews.com/tech/crypto/uae-investors-donate-stake-trump-backed-crypto-venture-democratic-over-rcna616162",
@@ -687,21 +788,6 @@
    "pertama_dilihat_utc": "2026-12-23T19:10:09Z",
    "kategori": [
     "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump on Trial: News, video, analysis and current events",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUnhCTk5YQ2htcHhjeW9sQzJGd3VrOTBvZGc1UkxGSWNtTkh4ampEcm9XSXJaakEtN1FfN0c2Sjd6STA1SE96RFdqR3NzeWs?oc=5",
-   "terbit_utc": "2026-12-23T15:48:36Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
-   "kategori": [
-    "Presiden AS"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -9708,103 +9794,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Stocks tank after Fed hikes rates and signals more are on the way",
-   "ringkas": "Technology shares and the broad S&P 500 stock index tumbled a day after the Federal Reserve raised its benchmark interest rate by a quarter point.",
-   "link": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
-   "terbit_utc": "2026-12-10T18:29:29Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T18:29:29Z",
-   "kategori": [
-    "Ekonomi",
-    "Suku bunga",
-    "The Fed"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/markets"
-  },
-  {
-   "judul": "Key Democrat demands answers on Kash Patel’s handling of FBI database breaches",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVG9SNDdNMk8wSndjNTN3T0JKZDdLSm93UzlKTUQ1OEk0Rlg2Y1lUNGpqZmpySFpJVEIya2JHOFpFMFJLU0s2eXM0S0EyVWJKZ25zWlNuRFp2WFQ5YWVKNzZicU5pWUFreDlPdm9GOWRUbk9XOHhzSkN0eXRSZnNqdzdNZDM0Nld5N1lfRUZHUHY1ekZCalpXNlhSTWRCUmhGbWJ4X3lZeTNGR3hSUm56QjdYTlhLd2xUNmZPZ1k3eGZmd1NqQjJaazFWRG02QQ?oc=5",
-   "terbit_utc": "2026-12-10T18:15:55Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T18:15:55Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
-   "ringkas": "Anthropic co-founder and CEO Dario Amodei has been named TIME's 2026 Person of the Year amid a turbulent period for artificial intelligence. Anthropic is one of the world's leading AI companies, worth roughly $1.5 trillion.",
-   "link": "https://www.nbcnews.com/now/video/anthropic-ceo-dario-amodei-named-time-s-2026-person-of-the-year-275040837646",
-   "terbit_utc": "2026-12-10T17:40:07Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T17:40:07Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Gaza infant dies of hypothermia as storms flood tents and wreck buildings",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlJLZDIxR3AyMUI4MElyc3VfeGxnWjNDNmRRMnZHamZmR015TU1pYTZVQTQzdl9mbERBbVZJR1p1STN2TXVYZ0w5Mi1NWmtIVGRSa2ZwRXFyX1dPMHRORlhPZTB5TE1mS3B1M043X21GeU1DTXJxdjNGcnkwS3QteFJPNWF4cHRhZzhNYzdVUGh2TUc2LUpqU2xMek5qbjYwbUdmWEUtUkx4WWRtOVE?oc=5",
-   "terbit_utc": "2026-12-10T16:52:35Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T16:52:35Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Russian President Putin touts progress in Ukraine at annual news conference",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNFlJd2w2Sk8zeEtaVHpKbGdDaVp4aklkeWd6ZDJOTWJDZjlzNXFDVlFZdWJST1podHJnTFNBLXZpRGM4RW03a1pHQm9zaXBtMnhmOFFSdlB3MDNXUEdBRk1vcTFMZzVGOTZXUTlQV19iUWNXUlBxYnloY2N3dm5tTWFQTTFneU1sU2dDbnQ2R2FvR2traUVEQlRsRXFqVV8wWDdfazlGN2tSOTRNOHBxOFljXzVnS0xQelE?oc=5",
-   "terbit_utc": "2026-12-10T16:14:29Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T16:14:29Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Democrats introducing bill seeking to rebuild DOD effort to reduce civilian casualties",
-   "ringkas": "Democrats introducing bill that seeks to track civilian casualties by Pentagon",
-   "link": "https://www.nbcnews.com/politics/national-security/democrats-introducing-bill-seeking-rebuild-dod-effort-reduce-civilian-rcna613828",
-   "terbit_utc": "2026-12-10T16:00:41Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T16:00:41Z",
-   "kategori": [
-    "Perang",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/national-security"
   }
  ],
  "errors": []
