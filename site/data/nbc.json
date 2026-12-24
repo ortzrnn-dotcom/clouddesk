@@ -1,9 +1,9 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-24T07:28:13Z",
+ "dibuat_utc": "2026-12-24T10:03:19Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 597,
+ "jumlah": 596,
  "jumlah_24j": 38,
  "kategori": [
   {
@@ -44,7 +44,7 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 154
+   "n": 152
   },
   {
    "nama": "Lainnya",
@@ -52,6 +52,21 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
+   "terbit_utc": "2026-12-24T09:46:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T04:06:53Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Judge dismisses lawsuit to block Trump’s presidential library in Florida",
    "ringkas": "",
@@ -211,6 +226,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "A soldier’s viewpoint ahead of the planned Ukraine-Russia ceasefire",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQTF5bXFwc1NvQzhEVUw4VktFS0lQOEdlY05nVFNnU1JtWGlsUTJEbVY3X3FmV18zdzd4cUdEWllXWTIzdXdvVVlLRjM3V1hFMmRWUWhBaXo1WllWMGJUcnBvbGI3dXJiWG4tMC03XzFGYUM1Ry1iSGZSNGIwV3ZuSkhiUi1ueGM4QmdUdVcweXF3VW9PazlVdGZwM1lzaHdOdTFHTllRcE9pQQ?oc=5",
+   "terbit_utc": "2026-12-23T23:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T10:03:19Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
@@ -516,21 +546,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/crime-courts"
-  },
-  {
-   "judul": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
-   "terbit_utc": "2026-12-23T15:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-24T04:06:53Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "U.S. military kills 2 in strike on alleged drug boat in Caribbean",
@@ -1025,22 +1040,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
-   "terbit_utc": "2026-12-22T21:44:06Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
-   "kategori": [
-    "Ekonomi",
-    "Suku bunga"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "What’s next for Congress as Democrats prepare to take control of the agenda?",
    "ringkas": "Democrats are preparing to roll out a sweeping affordability agenda as they take control of both chambers of Congress in January. NBC News’ Sahil Kapur joins Meet the Press NOW to break down how the 119th Congress is wrapping up the...",
    "link": "https://www.nbcnews.com/meet-the-press/video/what-s-next-for-congress-as-democrats-prepare-to-take-control-of-the-agenda-275747909643",
@@ -1481,6 +1480,22 @@
    "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
    "kategori": [
     "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
+   "terbit_utc": "2026-12-22T06:36:50Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -9789,38 +9804,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Democratic governors say they are best positioned to chart the party’s course ahead of 2028",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXA4bXlmOFQ3X21zY0FKMUxKdjU2Nkk1aFFTUW0tQm1jWTByMW9JMEp6RTFuS25pN2hGOUNoblpWaEM5RUJBdm02bGtjZ3EyVElkejhMZ1V3RzVMd2VxQzlVZVRjUm0yY0lPM1llcU40X3dEVVpuYURYU1JLLUFvcktVajFXTmluZzRvOTRtMmNPcTBSX0dxSkVZa1UwR08xR2JLOGtfcXJpZUUzWFNBX3lQdWJVRFV1cC1v?oc=5",
-   "terbit_utc": "2026-12-10T10:00:41Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T10:00:41Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
-   "ringkas": "Former Israeli military chief Gadi Eisenkot became the country’s new leader Thursday after lawmakers voted to approve his minority coalition government and install him as prime minister.",
-   "link": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331",
-   "terbit_utc": "2026-12-10T08:41:00Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T08:41:00Z",
-   "kategori": [
-    "Perang",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/middle-east"
   }
  ],
  "errors": []
