@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-23T23:08:16Z",
+ "dibuat_utc": "2026-12-24T01:39:33Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 88,
- "jumlah_24j": 5,
+ "jumlah": 89,
+ "jumlah_24j": 6,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -12,7 +12,7 @@
   },
   {
    "nama": "Memorandum presiden",
-   "n": 4
+   "n": 5
   },
   {
    "nama": "Proklamasi",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 14
+   "n": 15
   },
   {
    "nama": "Suku bunga & moneter",
@@ -82,6 +82,21 @@
   }
  ],
  "item": [
+  {
+   "judul": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
+   "terbit_utc": "2026-12-23T23:25:06Z",
+   "ringkas": "MEMORANDUM FOR THE SECRETARY OF THE INTERIOR THE SECRETARY OF AGRICULTURE THE SECRETARY OF COMMERCE THE SECRETARY OF HEALTH AND HUMAN SERVICES THE ADMINISTRATOR OF THE ENVIRONMENTAL PROTECTION AGENCY THE DIRECTOR OF THE OFFICE OF MANAGEMENT AND BUDGET SUBJECT: Continuing to…",
+   "kategori": "Memorandum presiden",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "topik": [
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T01:39:33Z"
+  },
   {
    "judul": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
    "link": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
