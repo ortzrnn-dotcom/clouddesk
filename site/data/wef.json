@@ -1,10 +1,10 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-23T23:28:41Z",
+ "dibuat_utc": "2026-12-24T11:41:39Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 316,
- "jumlah_7h": 91,
+ "jumlah": 318,
+ "jumlah_7h": 79,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
@@ -20,7 +20,7 @@
   },
   {
    "nama": "Iklim & energi",
-   "n": 44
+   "n": 45
   },
   {
    "nama": "Davos",
@@ -36,6 +36,17 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "Annual Meeting 2027 - World Economic Forum events",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
+   "terbit_utc": "2026-12-24T07:59:43Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
+  },
   {
    "judul": "AM27 Trailer 2 - Watch the Latest Preview",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NR1pvTFQwOFB2bzBmOTNuMWUtcF9oVFVHRGE2d2NpQUV1b1UtTUFTMDBoUWFCdzd0YzZ0UXdMSk4wazNSZFc0Vnd0TlhqLW05aV9JMm94T20?oc=5",
@@ -129,17 +140,6 @@
    "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
   },
   {
-   "judul": "Annual Meeting 2027 - World Economic Forum events",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
-   "terbit_utc": "2026-12-23T07:28:52Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Davos"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
-  },
-  {
    "judul": "The future of AI depends on the future of energy",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0U3bU9IYnRFUFhKNEI2OHhYSk9RMzBYelZyU01nMUlfcmMxeXZSQUVLTkxuWEEzZEJweTZibmJOVlJYY0RNVjQ2b21ueGZ6ZDZ1ZmVOLWg3QWtuNm1Qd0E0VUZscnhPUWE5NU95MGFBNEVzMGdmNzVRX3hBY2tqNXVVdzdnOFJpcV83Wk5PdzlLNGRGV1p3QmtqNXVyRkJIUGhoRw?oc=5",
    "terbit_utc": "2026-12-22T19:13:35Z",
@@ -222,6 +222,16 @@
    "pertama_dilihat_utc": "2026-12-22T23:26:33Z"
   },
   {
+   "judul": "David Attenborough is on the cover of the BBC white paper – but climate change isn’t inside",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxObkFTZFJFWVdtWVFITEJLdFBzNmxFb2V1bXVXaFB4ejlPTENhejNpcXVIM2tEbHIwQzMtMTF3RndiYkE3bkpITnZ1dVNzcEtHV3N6YmU2dURZWnctVl9oajdPbFdNSU9uSllhSTFfQmZQQkZDVFZ6YmtWN3Z3RUxYOGM3VDUzSEw4dFh4bU5zMzFteEo3a3JfcC1SOHB0czNvelp4OVIwb0tGb2l5NElJNVRuWDJhQkhiNWFTOU9PMVBiUF84amtZQ2NSd0F2NUlVVVNVX2JveHR2S2NVMDBlcGUtM1A3eHBvaHhDMGZIVHdMZEtLWWdqbU5UYld3elZzZllJT05fVEdIeV9NOG5OamxFNkY2ZFdkNDROd29QV2IxNkRnSkZNRmhqQ2xtZTdOZ2hhcWtteGxXdFhCQ0NJdUJnbllabXpI?oc=5",
+   "terbit_utc": "2026-12-22T07:39:47Z",
+   "topik": [
+    "Iklim & energi"
+   ],
+   "jenis": "laporan",
+   "pertama_dilihat_utc": "2026-12-24T11:41:39Z"
+  },
+  {
    "judul": "The Boardroom Dilemma Playbook A practical guide to judgement, accountability and action under uncertainty",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16V3o2Zk1tM3pPbHNjMnM0c1VwUlhpSmNYZDZmZFhpdVVTNXQzX3Rsb3dFS3hWYkw0cFdqYlZEQmxKcGM1bktWeVRFTUJBYWNWYzZ2SkpLUk9xN0ZtLWRlSHBNUlo1aFdST1RkNEt1M0RNQQ?oc=5",
    "terbit_utc": "2026-12-21T15:54:50Z",
@@ -295,6 +305,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "The UK media is increasingly discussing net zero without even mentioning climate change – new report",
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOLW5FRXl1MWtIbXJOUG0xcEtMazhMSE9JZHJCeTdQVkVaLUhFMTBqSjNfVHI2SUNCb1BZMmlCVGZjei1seUNrd1BvWV9nX3ROUk93aXRiQ2lkYXRBbm9QMWxnM1c3dW5aaktFMlpzeE1qbURCUERXNDhFcERpcVZobGlEaVFscjktNmRfeVd1Vm93TktJeU5HbVM5dkVtdGZ1d1JoZ3F6TlhnUkh0SmFqbHNlNmdkOGFVUDdYMXBNZUE3amZVclpQSUo4T3RQZW9MbEJrYzZVWm1MR3JCOTNJMEVkclBkZ0dLZkdHdDhKN3dYalFGMHFBYnRIMHpSV2xZN2FRanVuOFp5eTRNVUZQTkVsWURQY0VsWWZOXzBYZ2tJTUZGZ1ZRVFphQmVJbjdJUHlHTnk0QTdjUUt6Sm5FQTVYd05wVFlLVm9ZZHE4VU8?oc=5",
+   "terbit_utc": "2026-12-21T08:00:00Z",
+   "topik": [
+    "Iklim & energi"
+   ],
+   "jenis": "laporan",
+   "pertama_dilihat_utc": "2026-12-24T11:41:39Z"
   },
   {
    "judul": "Sign in - World Economic Forum events",
@@ -615,6 +635,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-18T11:33:12Z"
+  },
+  {
+   "judul": "Can Latin America turn its advantages into growth?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdXF6WEVRd3F5dmkwWmc5OTM0d3otRVpuZ1BFdjFlQkZmYXlMY29EZks3N0tSMWhuRVFMUF85OVhLTVk5NHV6aVFoSDhWMTJWT1U4WUx1cXNjUXpRM18yNkw1VUg3X0Uyd29WaG5tOFN5XzN5aUE1QkxzWmx2VkJRX0JBd3FCZFQwOW5XcWR3U04zZlZBTVp5ajE1Y2RzWnFKUmtNcUhR?oc=5",
+   "terbit_utc": "2026-12-18T07:29:59Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-24T11:41:39Z"
   },
   {
    "judul": "Payments to Advance Growth for All (PAGA)",
@@ -3291,17 +3321,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
-  },
-  {
-   "judul": "Climate Resilience CFO Priority: Financial Planning Guide",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNnFRRkZTNzdDOTM3WWxjZENLaUFUcDVzZ1BvZWRfWHNxajVNQ2E3RWh4c3hrR3NYa3VHMzBhVUdvY29YR2UwdEtlbXpQSVRPNlA1dzAwM0ZkXzZGdUtZVlZjYW9OZElkajV5VXBrbk5aRWVvaE9xOXZqc2hnU1UwTFZPb2NSQkFjcXlrVkViMkZkblBQWVVURUxhSy1SN3BzRWUyWi1iZ3lmcnozUDZ5ZGRraHNtN01f?oc=5",
-   "terbit_utc": "2026-11-24T08:00:00Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Iklim & energi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-11-24T08:00:00Z"
   }
  ],
  "errors": []
