@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-24T19:03:47Z",
+ "dibuat_utc": "2026-12-24T21:52:28Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 595,
- "jumlah_24j": 40,
+ "jumlah": 593,
+ "jumlah_24j": 33,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 92
+   "n": 93
   },
   {
    "nama": "Iran",
@@ -40,7 +40,7 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 153
+   "n": 152
   },
   {
    "nama": "Partai & Kongres",
@@ -48,16 +48,33 @@
   },
   {
    "nama": "Lainnya",
-   "n": 167
+   "n": 166
   }
  ],
  "artikel": [
+  {
+   "judul": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M",
+   "ringkas": "The parents of a 7-year-old girl who survived an October school shooting have filed a $100 million lawsuit against the teenage suspect’s mother, alleging she was negligent when she bought her son the 12-gauge shotgun used to kill three...",
+   "link": "https://www.nbcnews.com/news/us-news/family-girl-wounded-oregon-school-shooting-sues-suspects-mother-rcna616341",
+   "terbit_utc": "2026-12-24T21:09:19Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T21:52:28Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "Trump tells NBC News he won't veto chip export controls bill",
    "ringkas": "President Donald Trump told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
    "link": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
    "terbit_utc": "2026-12-24T18:45:53Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -75,6 +92,7 @@
    "link": "https://www.nbcnews.com/news/us-news/woman-charged-powder-attacks-pregnant-netflix-star-subway-rider-rcna616309",
    "terbit_utc": "2026-12-24T18:40:46Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -84,6 +102,22 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXM1YUFHc1ZrSjlyb09WUUVMYXR5VWxjRW95OVZvdU9qWFNoLVlyS3BGTGgwTV91YUowd3FLWlN4YzlWNU9Ja3ZfampTTGNFc3UzSThXVE8xVFNCak9IcktzS21pM1BWcDB6RzhRZFRXSWhvWS1nYjNJY2NFVkJpZTFrdEFmSURZa0VGQjRLUnE2U3hfWWVWdTdEQm9EZGs?oc=5",
+   "terbit_utc": "2026-12-24T18:38:44Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T21:52:28Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Trump will sign sweeping export controls bill despite reservations",
@@ -111,6 +145,7 @@
    "link": "https://www.nbcnews.com/video/how-medicaid-cuts-are-impacting-disabled-americans-and-straining-state-budgets-275847749667",
    "terbit_utc": "2026-12-24T17:10:45Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-24T19:03:47Z",
@@ -149,6 +184,23 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-24T16:00:15Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Utah woman, headed home for Christmas, fatally shot by police in an Oregon store parking lot",
+   "ringkas": "A 26-year-old woman heading home to spend Christmas with her family in Utah was shot and killed by police in the parking lot of a general store in rural southeastern Oregon, authorities said Wednesday.",
+   "link": "https://www.nbcnews.com/news/us-news/utah-woman-headed-home-christmas-fatally-shot-police-rcna616293",
+   "terbit_utc": "2026-12-24T15:39:28Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T21:52:28Z",
    "kategori": [
     "Lainnya"
    ],
@@ -603,6 +655,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/trump-raises-economic-concerns-about-chips-bill-as-congress-warns-about-national-security-impact-275807813640",
    "terbit_utc": "2026-12-23T21:18:42Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-23T21:53:38Z",
@@ -3520,6 +3573,21 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Great Americans: A conversation with iconic singer Darlene Love",
+   "ringkas": "NBC News’ Tom Llamas sits down with singer Darlene Love to talk about her journey in music, and the iconic Christmas song that’s come to define her career.",
+   "link": "https://www.nbcnews.com/nightly-news/video/great-americans-a-conversation-with-iconic-singer-darlene-love-275556933731",
+   "terbit_utc": "2026-12-19T00:07:05Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T21:52:28Z",
    "kategori": [
     "Lainnya"
    ],
@@ -9701,99 +9769,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "Trump says there are ‘always limits’ to his support for Jensen Huang",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYk5CenhZa0VHNU5hbFI2c0Z1cnJOQWp3RXlxTHhUeVBPS1lkMFI1RmdxT0lCUVRWdkZHZFpNbGlxX3ktVE5zRlR0WlRqSzd1NVVOemQzQnI1c2VqdHJOS2h0MUJuZllZWWJrc2Nzd1pPQmlVb3k0d3ZpQ1lqRDNzR1NGOTdiWllCeGFmTS1aUkU3WmNZOWNHU1V2XzZRZlV0Sms4UzZUSjdKSGtUYWdMRFZMSEZacmJTcU9ZdzVsVnpJUQ?oc=5",
-   "terbit_utc": "2026-12-10T21:35:10Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T22:12:35Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Northwestern ignored warnings about student with history of sexual misconduct, lawsuit says",
-   "ringkas": "A Northwestern University student filed a federal lawsuit against the school Wednesday, alleging it failed to prevent the “extreme trauma and distress” she endured at the hands of a fellow student with a history of alleged sexual...",
-   "link": "https://www.nbcnews.com/news/us-news/northwestern-lawsuit-student-athlete-history-sexual-misconduct-rcna613909",
-   "terbit_utc": "2026-12-10T21:34:47Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T21:34:47Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Gadi Eisenkot becomes Israel’s new prime minister after coalition wins confidence vote",
-   "ringkas": "Gadi Eisenkot, leader of the Yashar party, is voted in as Israel’s new prime minister after a coalition was approved by the country’s parliament. Eisenkot’s win means the end of Benjamin Netanyahu’s controversial longtime tenure.",
-   "link": "https://www.nbcnews.com/now/video/gadi-eisenkot-becomes-israel-s-new-prime-minister-275054661519",
-   "terbit_utc": "2026-12-10T20:43:58Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T20:43:58Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Luigi Mangione placed in special housing unit after attempting to smuggle flash drive, sources say",
-   "ringkas": "Luigi Mangione was recently moved to the special housing unit of the Brooklyn Metropolitan Detention Center after attempting to smuggle in a USB flash drive from someone who was in the visitors center, two sources with knowledge of the...",
-   "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-placed-special-housing-unit-attempting-smuggle-flash-dr-rcna613950",
-   "terbit_utc": "2026-12-10T20:24:47Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T20:24:47Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Trial delayed for teen accused of provoking chef’s fatal NYC subway attack",
-   "ringkas": "A trial against the 15-year-old girl accused of instigating a fatal subway attack against immigrant chef Liang Jie Cai last month was delayed on Thursday as the suspect’s lawyers argued that she was actually a victim.",
-   "link": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781",
-   "terbit_utc": "2026-12-10T20:23:01Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T20:23:01Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Haitians who lost protected status turn to Zoom for refuge from deportation fears",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObDN0Ty14cTVhZTNRcktfSmFGdzFzWElBNjZFWGxmMXZSYkdtVHVzbEoxa0ljaVJSb1JXVnlKcUZGVFlPMTlEVGhla3ZXcklrdnh6VUo3TnBmckJNVldaZzVJSVRfNk82OFJnOWYtRm1XaWF3d0FHNEpxYXN5ZmlLQU9QdjF6QTJlZ1hkLW05TnM5SmczOEhzbE1zVzlNTnZLSnpDQ3NtQWJ6NGxMeUVpd21INkxsbmlaV1E?oc=5",
-   "terbit_utc": "2026-12-10T20:00:12Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T20:00:12Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
