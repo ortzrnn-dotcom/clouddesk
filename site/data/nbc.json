@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-24T10:03:19Z",
+ "dibuat_utc": "2026-12-24T13:18:18Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 596,
- "jumlah_24j": 38,
+ "jumlah": 599,
+ "jumlah_24j": 40,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 95
+   "n": 94
   },
   {
    "nama": "Iran",
@@ -24,27 +24,27 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 68
+   "n": 66
   },
   {
    "nama": "Suku bunga",
-   "n": 3
+   "n": 2
   },
   {
    "nama": "The Fed",
-   "n": 4
+   "n": 3
   },
   {
    "nama": "Presiden AS",
-   "n": 167
+   "n": 170
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 150
+   "n": 152
   },
   {
    "nama": "Partai & Kongres",
-   "n": 152
+   "n": 153
   },
   {
    "nama": "Lainnya",
@@ -53,16 +53,126 @@
  ],
  "artikel": [
   {
+   "judul": "Megaspeed is facing criminal charges in Singapore",
+   "ringkas": "Prosecutors in Singapore are preparing to present criminal charges against Megaspeed International on Monday, the company at the center of the scandal involving Nvidia CEO Jensen Huang and his affair with a woman suspected of being a...",
+   "link": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278",
+   "terbit_utc": "2026-12-24T12:40:02Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
+   "ringkas": "The Trump administration announced the trade agreement between the United States and China, set to expire in January, will last an additional six months through July 10. This comes as President Donald Trump weighs whether to sign or...",
+   "link": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967",
+   "terbit_utc": "2026-12-24T12:28:31Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
+   "ringkas": "A massive winter storm blankets large swaths of the U.S. Three people are killed in a Texas warehouse collapse. And Ukraine and Russia begin their Christmas ceasefire.",
+   "link": "https://www.nbcnews.com/news/us-news/winter-storm-us-russia-ukraine-christmas-ceasefire-morning-rundown-rcna616262",
+   "terbit_utc": "2026-12-24T12:06:37Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump faces a new challenge in his presidency: Sharing the spotlight",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMzJUazV6QXIxNExlY0pGQXpkdXBnSDRWQUlpLWR3dVBUODlyeDBDZ2VRREpzcmR4TzRGakc4cjRIaGlfUXZMOWFtWk5nYmpXZ3lNd1Y4UnZDVk1wQXVneko1akFvb1U3M1FHTDlUMWUxLXVWTXJtalFsdkJJVVRGZ2wyc0IzQXk3UnJTdUFuX0JRVW91S1lPTzBtaDhUZGFoSU04empIbkxfSU1aQ0Q3VEYxakY1VlFHdEJMS1lUTW4?oc=5",
+   "terbit_utc": "2026-12-24T11:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump and Xi brought hugs and handshakes, but little of substance, across a year of diplomacy",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb29BOERYbW10TDN0dm5LNXdReVhuU3didVhkd2s2eVRYX19ua0tZbzQ5VldyU011ZC05OFBiSTUwZTRwcHcwVjducDVVSW8wNDRWc2VhdE1yeUk4LThWeVdpRmJidHhMU05XdlVnenEzRzN3WVJ5Nk9Ya2FOSldtdUxWcVJod3pKcFlsT2RzOTdabkU2UklrQlBiNWNtbTBrY053LXBiZGRvdkE3MTlv?oc=5",
+   "terbit_utc": "2026-12-24T10:21:34Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
-   "terbit_utc": "2026-12-24T09:46:00Z",
+   "terbit_utc": "2026-12-24T10:03:00Z",
    "feed": [
     "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-24T04:06:53Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Alarmed New Jersey lawmakers seek restrictions on gambling following NBC News investigation",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPenhKbmFfSUNrLUU4LUZKdW54UlBRUmI3T1FxdHUycG1EQUlTclJONE5BNkhWU0tCeGJZSGxPTXVtOWtjcFBSWExhMGJ5dm1Bd0RsLUx0SXZYTlJHX25lUExmMzloU2R2OWMwQmhjT2w4M0RXYXNHbl9zQ01Ja2E3VWZvU3p2OFIwUnFaSDdFN2hCQUtwbjhuX1BOSnNjZ0lwUDgwemxyM09JbjV0Unc3MlRETjYtb0xV?oc=5",
+   "terbit_utc": "2026-12-24T10:00:39Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Venezuelan man shot by U.S. immigration agent in Texas released from custody",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGZ6bEhZT3FTWkRRLUZHWVdoYkVjNi1BVUUzQW9lQnVqb251dVpHZV9wVkFIWmRVcGNGQm1FdzFjZUxlQ0x3ajNhMVVGM29nVmdDOXhzVzhUQmEzdWQ1a1NaR1YyRTlURVlhNmlqcVBnZUJDVFBvclZYdDNqX2dtMFB3WXdqaE9IZnF2WUNScTFJNzRTbGt6QklNVmp6ZXZST2xvckpEV0s1MlBNNV92eQ?oc=5",
+   "terbit_utc": "2026-12-24T10:00:33Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -512,6 +622,21 @@
    "pertama_dilihat_utc": "2026-12-23T19:10:09Z",
    "kategori": [
     "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump on Trial: News, video, analysis and current events",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUnhCTk5YQ2htcHhjeW9sQzJGd3VrOTBvZGc1UkxGSWNtTkh4ampEcm9XSXJaakEtN1FfN0c2Sjd6STA1SE96RFdqR3NzeWs?oc=5",
+   "terbit_utc": "2026-12-23T15:49:52Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
+   "kategori": [
+    "Presiden AS"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -2458,21 +2583,6 @@
    "seksi": "politics/congress"
   },
   {
-   "judul": "Tim Scott says it’s ‘hard to tell’ if Lutnick’s Nvidia testimony was ‘truthful’: Full interview",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2F1OGVfcDBDOWQtNHdkeFp1VUhMVnZhZmdMTTBmdGE0dW5USmVDOVoxeHFVSXRJdmh2THVSN3VOcmFFS3pTR0xwR3NUU2hTeVNROElwdVdHYW5ndWJoLUYtRVNpcmpXNWpYLUZjR042dVEwenFRMHBUcUE3SzlDYWhOVTNPOWhtWnhDOUN1cVZMNVl3TTdCZkdJLWZtUy0xVmVZdEx3ZktvcV9ybjJWSG12SzdRcUcta1drZEt2X2pTUDhQUGs3bXA3ZlZGWHlRUFBoOGtFMWk1REVjWWxrYXJ3?oc=5",
-   "terbit_utc": "2026-12-20T15:47:11Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-21T01:45:25Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "‘He did nothing but shift blame’: Tina Smith calls Lutnick’s testimony ‘defiant’ and ‘defensive’",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVDhuUnJWVWtMaFVTa1FmdE1UTDByc0VLcW1BNG9TSDBFbHBXV1l6YlhfaTdPVkZINjJXOWR6RWlDVjlQMERVX1dRYkdWRjJQcE8yTzhfX3RaRVFVQzJKWXhUME56QlNRT3B1cG1pRWFETTZUbWhhOER6TnU4amo0NjlzeUhiYW5mWVc2Y2NySGRjQUI5Q0hyRHFoZlR6dzBwSnpjSWtXcGRKY2t4dm9oeV9fSFVpYW5NNUVTSjNhUjNyc0pDZ3ZTNGxGTkJhY055MFdpOEdjbnpnbXV4dEVBa3ZB?oc=5",
@@ -2616,6 +2726,21 @@
    "pertama_dilihat_utc": "2026-12-20T19:00:31Z",
    "kategori": [
     "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Tim Scott says it’s ‘hard to tell’ if Lutnick’s Nvidia testimony was ‘truthful’: Full interview",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2F1OGVfcDBDOWQtNHdkeFp1VUhMVnZhZmdMTTBmdGE0dW5USmVDOVoxeHFVSXRJdmh2THVSN3VOcmFFS3pTR0xwR3NUU2hTeVNROElwdVdHYW5ndWJoLUYtRVNpcmpXNWpYLUZjR042dVEwenFRMHBUcUE3SzlDYWhOVTNPOWhtWnhDOUN1cVZMNVl3TTdCZkdJLWZtUy0xVmVZdEx3ZktvcV9ybjJWSG12SzdRcUcta1drZEt2X2pTUDhQUGs3bXA3ZlZGWHlRUFBoOGtFMWk1REVjWWxrYXJ3?oc=5",
+   "terbit_utc": "2026-12-20T14:24:43Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T01:45:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -9720,85 +9845,6 @@
     "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-10T13:21:00Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Israeli parliament to vote on new coalition government led by Eisenkot",
-   "ringkas": "Israeli parliament will vote to formally usher in new leadership for the Jewish state, marking an end to Benjamin Netanyahu’s time as prime minister. NBC News’ Matt Bradley details what to expect from today’s vote.",
-   "link": "https://www.nbcnews.com/now/video/israeli-parliament-to-vote-on-new-coalition-government-led-by-eisenkot-275015749958",
-   "terbit_utc": "2026-12-10T12:39:21Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T12:39:21Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Trump Speaks out After Fed Raises Interest Rates to Slow Inflation",
-   "ringkas": "The Federal Reserve announced Wednesday it is hiking interest rates by a quarter point despite a failed pressure campaign from President Donald Trump. This decision means borrowing money will become more expensive, delivering an even...",
-   "link": "https://www.today.com/video/trump-speaks-out-after-fed-raises-interest-rates-to-slow-inflation-275016261905",
-   "terbit_utc": "2026-12-10T12:30:38Z",
-   "feed": [
-    "Business"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T12:30:38Z",
-   "kategori": [
-    "Ekonomi",
-    "Suku bunga",
-    "The Fed",
-    "Presiden AS"
-   ],
-   "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Why Hezbollah protesters have paralyzed parts of Lebanon for weeks",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXJUQ0pBRkdIV21Yb19mbmJuZTFJWVlNN1FBTWZIcnBsTm5LWjhDZURPb3MtNFQ1OGVRWjRyeEFxQzJpdEJWd0kzSHNHckhxYU13MmxVZXB2YUZBS3haV3h5NVBaSS16MDdmR2JHMmhvN2ZVemU1WEo0Znd3OFMyUlpWYU0yX3RRVHM3SHEycFBwU2ZEdkU5aFZXdXlGU1Z2UEUzczJn?oc=5",
-   "terbit_utc": "2026-12-10T12:26:29Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T12:26:29Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Israel votes on a new government and inflation shows few signs of abating: Morning Rundown",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUdtUkM5c2VVenViaUx5SGJhN2s5cE5kU2lSb3lZWk1EUTV1TnRRQXN3by0xZDN5cEF4eUFaMGJIZXZiNHRrclFTTHpQR21DQ3RsMHRzRkEtRktnQmpndDVJNzVGeUx4dkVrQnhveHBTdS16S0JLNC1WelRqYWc4czE5VWpEWGgzbHZGSF9QVzhIYmw3LXlGc2RQamUxc0RGUFJyWDdrOXlLNWxLNHNWaWd2MG9Tdw?oc=5",
-   "terbit_utc": "2026-12-10T12:06:24Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T12:06:24Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "North Korea fires short-range ballistic missiles for a second straight day, Seoul says",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3BHM3IzeWk2Y3FwXzNtc1J4ZzFWdU9KaWl2Z2dmenNGWjRleUtOOWRVRUt4dkUtczFtU0ZnT0R4QmtzTzQtN0lYWURuMWc5NHYtWTZhdEoxRU9YcWpSMzVBdDBQaEw0UHRrREdCMXNvUjZ6OGo3Q2k1TVp3cWQ5emxHdlVvMDMycDZINGd6M1YzMWFPcmJUbEN0NFltLUJfRTFMVUVZOTRocjZIUXp3dUI0Wms?oc=5",
-   "terbit_utc": "2026-12-10T10:40:30Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T10:40:30Z",
    "kategori": [
     "Perang"
    ],
