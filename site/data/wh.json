@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-25T11:10:09Z",
+ "dibuat_utc": "2026-12-25T13:26:11Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 93,
- "jumlah_24j": 4,
+ "jumlah": 94,
+ "jumlah_24j": 5,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -28,7 +28,7 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 22
+   "n": 23
   },
   {
    "nama": "Rilis",
@@ -82,6 +82,18 @@
   }
  ],
  "item": [
+  {
+   "judul": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
+   "terbit_utc": "2026-12-25T13:00:00Z",
+   "ringkas": "On this day 250 years ago, the cause of American Independence was gloriously rescued by General George Washington and 2,400 Patriots who braved the ice-choked Delaware River in the dead of night, shocked the world with Victory at Trenton, thereby saving the Revolution and…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-25T13:26:11Z"
+  },
   {
    "judul": "Presidential Message on Christmas",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
