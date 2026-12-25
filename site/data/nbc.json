@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-25T13:09:37Z",
+ "dibuat_utc": "2026-12-25T15:55:51Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 595,
- "jumlah_24j": 27,
+ "jumlah": 597,
+ "jumlah_24j": 25,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 95
+   "n": 97
   },
   {
    "nama": "Iran",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 169
+   "n": 171
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 152
+   "n": 153
   },
   {
    "nama": "Partai & Kongres",
@@ -52,6 +52,56 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "King Charles delivers Christmas message from his home for the first time",
+   "ringkas": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
+   "link": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
+   "terbit_utc": "2026-12-25T15:01:40Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T15:55:51Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/united-kingdom"
+  },
+  {
+   "judul": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
+   "ringkas": "President Donald Trump has questioned suggestions that Russia was behind huge and deadly blasts at an explosives plant in Serbia this month, after reports that U.S. and allied intelligence agencies had found evidence tying Moscow to the...",
+   "link": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
+   "terbit_utc": "2026-12-25T13:59:48Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T15:55:51Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/europe"
+  },
+  {
+   "judul": "Pope laments suffering of children in Gaza, Ukraine and Sudan on Christmas",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbXcyLXA2ZVo4NTk5MnFSN2c0amd2SGF4c2ZkbnhJX25oYV9oZTdyM0Rvem1OTEV6azJiWWFfOERERDM4OEZQYUdBOGwxOHJtLWdpVEk0VW9nLWVRVjNQazNDY3g0N19CbzBucEl3YzVFV0loYnQyRUEyeHZXV3luTFYtYVpnbGtVYVN4ZkVJa3FJNDRFeUNySXY0UldvaTNqQmJCalJOSllNNFZpQjZvNGVVMllOaXc?oc=5",
+   "terbit_utc": "2026-12-25T12:27:45Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T15:55:51Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Pope Leo XIV's 2026: A Look at His Year of Trials and Triumphs",
    "ringkas": "In 2026, Pope Leo XIV visited 11 countries, was diagnosed with cancer, and preached against war that drew the ire of President Donald Trump. Reporting for TODAY, NBC’s Anne Thompson looks back at the pontiff’s remarkable year of...",
@@ -89,6 +139,7 @@
    "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
    "terbit_utc": "2026-12-25T11:20:31Z",
    "feed": [
+    "Google News",
     "Top stories",
     "World"
    ],
@@ -523,6 +574,21 @@
     "Pemerintahan & kebijakan"
    ],
    "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump on Trial: News, video, analysis and current events",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUnhCTk5YQ2htcHhjeW9sQzJGd3VrOTBvZGc1UkxGSWNtTkh4ampEcm9XSXJaakEtN1FfN0c2Sjd6STA1SE96RFdqR3NzeWs?oc=5",
+   "terbit_utc": "2026-12-24T12:17:38Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
    "seksi": "google-news"
   },
   {
@@ -1052,21 +1118,6 @@
    "seksi": "now/video"
   },
   {
-   "judul": "Trump on Trial: News, video, analysis and current events",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUnhCTk5YQ2htcHhjeW9sQzJGd3VrOTBvZGc1UkxGSWNtTkh4ampEcm9XSXJaakEtN1FfN0c2Sjd6STA1SE96RFdqR3NzeWs?oc=5",
-   "terbit_utc": "2026-12-23T18:50:38Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
    "ringkas": "A group of United Arab Emirates investors led by the country’s national security adviser have left their position in the Trump family’s crypto group, as scrutiny of the president’s crypto dealings is expected to ramp up.",
    "link": "https://www.nbcnews.com/tech/crypto/uae-investors-donate-stake-trump-backed-crypto-venture-democratic-over-rcna616162",
@@ -1143,6 +1194,37 @@
    "pertama_dilihat_utc": "2026-12-23T16:00:32Z",
    "kategori": [
     "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump Administration News: Headlines and Video on Trump Officials",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KOHFMamY4UGI4OEhMcFlNcU5tQXJNSjhTM3J6YWFaSUtlQTNNY1hKcEVtOXdHc2ozY21YZHdaMWdkRWgxMFNuakJFZ2ZmeHZod0xyY1Brdw?oc=5",
+   "terbit_utc": "2026-12-23T15:21:29Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T15:55:51Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
+   "terbit_utc": "2026-12-23T15:17:04Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
+   "kategori": [
+    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -1227,21 +1309,6 @@
     "Presiden AS"
    ],
    "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
-   "terbit_utc": "2026-12-23T12:17:45Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
    "seksi": "google-news"
   },
   {
@@ -9773,38 +9840,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "26 states delay Medicaid work requirements, pushing enforcement to July",
-   "ringkas": "Twenty-six states plus Washington, D.C., are delaying federal Medicaid work requirements set to start on Jan. 1.",
-   "link": "https://www.nbcnews.com/health/health-care/medicaid-work-requirements-26-states-are-delaying-enforcement-new-rule-rcna613513",
-   "terbit_utc": "2026-12-11T15:24:31Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T15:24:31Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "health/health-care"
-  },
-  {
-   "judul": "Man in ICE detention for 2 years severely burns hands while doing electrical work",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb0NuNGxsS2NJNDB6OUVhbllKanFScThuOENoem9EdUk5d19MUHlsbGlkckhYZDY1ODhDNGdFV3JzeUZCTk81MHdHSW9HcTI1ZTdTTnVnZzJuSVRxZnNyaFlSbGF3X3haSmtQNHVlMFkzcU9NdEpjd21FNWs0Ti14Y1VwMkk3VWtsUXdXbG9KSC13eWtzMEVnaHY1cWJJSTlWYWc2c3lMS19oMlhPWmg4?oc=5",
-   "terbit_utc": "2026-12-11T15:18:38Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T15:18:38Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
