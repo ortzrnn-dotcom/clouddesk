@@ -1,6 +1,6 @@
 {
  "nama": "BLS",
- "dibuat_utc": "2026-12-24T23:40:58Z",
+ "dibuat_utc": "2026-12-25T14:29:19Z",
  "sumber": "BLS Public Data API (angka) + kalender rilis FRED dan jadwal resmi BLS (tanggal); PDF ditautkan ke bls.gov",
  "jadwal_disalin": "2026-12-13",
  "catatan": "www.bls.gov menolak pengambilan otomatis, jadi PDF tidak diunduh pipeline: tombol PDF membuka berkas resmi di bls.gov dari browser. Jam rilis ET dikonversi ke WIB.",
