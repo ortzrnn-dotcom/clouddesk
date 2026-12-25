@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-24T21:52:28Z",
+ "dibuat_utc": "2026-12-25T01:24:23Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 593,
- "jumlah_24j": 33,
+ "jumlah": 596,
+ "jumlah_24j": 29,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 93
+   "n": 94
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 62
+   "n": 61
   },
   {
    "nama": "Suku bunga",
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 173
+   "n": 172
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -44,14 +44,108 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 154
+   "n": 152
   },
   {
    "nama": "Lainnya",
-   "n": 166
+   "n": 170
   }
  ],
  "artikel": [
+  {
+   "judul": "‘Tripledemic’ fears with Flu, COVID, RSV cases",
+   "ringkas": "With flu cases far outpacing where they were this time last year, NBC News’ Emilie Ikeda reports on the concerns over three viruses spreading widely all at the same time.",
+   "link": "https://www.nbcnews.com/nightly-news/video/-tripledemic-fears-with-flu-covid-rsv-cases-275872325653",
+   "terbit_utc": "2026-12-25T00:23:08Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "There’s good news tonight: Amazon delivery driver hides Christmas gift",
+   "ringkas": "In a now viral video, a delivery driver in Massachusetts made sure one girl’s Christmas wish came true. NBC News’ Steve Patterson reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/there-s-good-news-tonight-amazon-delivery-driver-hides-christmas-gift-275872837965",
+   "terbit_utc": "2026-12-25T00:10:40Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Powerful storm brings severe flooding on Christmas Eve",
+   "ringkas": "Millions from the Jersey Shore to the Deep South are under flood and wind alerts as heavy rain inundates neighborhoods and washes out roads, while snow is expected to pile up across parts of the Great Lakes. NBC News’ Sam Brock reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275872837905",
+   "terbit_utc": "2026-12-25T00:03:41Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Trump says he will sign chips export control bill",
+   "ringkas": "President Trump says he will sign the chip export bill that sailed through Congress with unanimous votes in both chambers. NBC News Julie Tsirkin reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
+   "terbit_utc": "2026-12-24T23:52:34Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Winter storm delays thousands of flights on Christmas Eve",
+   "ringkas": "With a winter storm packing snow and ice, a Delta plane slid off the taxiway at Minneapolis-Saint Paul International Airport, delaying flights for hours. Adding to the misery, thousands of flights were delayed and hundreds cancelled...",
+   "link": "https://www.nbcnews.com/nightly-news/video/winter-storm-delays-thousands-of-flights-on-christmas-eve-275872837560",
+   "terbit_utc": "2026-12-24T23:37:14Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Ekonomi",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWJlOU1ZNHR6LWJDZWRsYmpCRVYwX1BZeTlkV285TFRxTGRnem9peklNeWU1LWVxaFdMNjJBUV9yeFp6R1RoWTBqZnNKUHlOcnNacTRZV0xPNkNyMU95VlNDdjFsTFo4LXBxQzlic0xrUnZSNXFVUEcxTkp5NlNKVEVyS05HQk9UaUxIZHluSlEyMGtzdUFsUlUwblQ5XzhnaENNMTh2Zm1hVW1oYW9FRjk3T3dPcC1rTG5ZSg?oc=5",
+   "terbit_utc": "2026-12-24T21:33:59Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M",
    "ringkas": "The parents of a 7-year-old girl who survived an October school shooting have filed a $100 million lawsuit against the teenage suspect’s mother, alleging she was negligent when she bought her son the 12-gauge shotgun used to kill three...",
@@ -107,7 +201,7 @@
    "judul": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXM1YUFHc1ZrSjlyb09WUUVMYXR5VWxjRW95OVZvdU9qWFNoLVlyS3BGTGgwTV91YUowd3FLWlN4YzlWNU9Ja3ZfampTTGNFc3UzSThXVE8xVFNCak9IcktzS21pM1BWcDB6RzhRZFRXSWhvWS1nYjNJY2NFVkJpZTFrdEFmSURZa0VGQjRLUnE2U3hfWWVWdTdEQm9EZGs?oc=5",
-   "terbit_utc": "2026-12-24T18:38:44Z",
+   "terbit_utc": "2026-12-24T18:38:00Z",
    "feed": [
     "Google News"
    ],
@@ -201,6 +295,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-24T21:52:28Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Woman headed home for Christmas fatally shot by police in store parking lot",
+   "ringkas": "A 26-year-old woman heading home to spend Christmas with her family in Utah was shot and killed by police in the parking lot of a general store in rural southeastern Oregon, authorities said Wednesday.",
+   "link": "https://www.nbcnews.com/news/us-news/utah-woman-headed-home-christmas-fatally-shot-police-rcna616293",
+   "terbit_utc": "2026-12-24T15:39:28Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
    "kategori": [
     "Lainnya"
    ],
@@ -477,6 +587,21 @@
    "seksi": "nightly-news/video"
   },
   {
+   "judul": "Russia strikes ICRC office in Kyiv hours before ceasefire",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUFvalJzeWxBeEpIdHN0bHBTaWVuVVdVNURZUkhNYzNoSEptSEJhd1BFTVdMbGdXaWhoMzFpZnh6aTJDUlJSb0loV3JBTkhUYlV2bUFWT1NCandDUFZtTHJIUmROR3FCbVBmQXluN3Fyc3VYRTlVTm55Y3Axc1gyRnc3R3F3NlllVlkwS0NYUTc1MW83WU55WWY2RGRvZkdSMzhqSnE5b0hsODQ?oc=5",
+   "terbit_utc": "2026-12-24T00:05:51Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Major winter storm disrupts peak U.S. holiday travel",
    "ringkas": "A sprawling storm system is wreaking havoc coast to coast as holiday travel hits its peak, bringing heavy snow, high winds and tornadoes across the country. NBC News’ Maggie Vespa reports.",
    "link": "https://www.nbcnews.com/nightly-news/video/major-winter-storm-disrupts-peak-u-s-holiday-travel-275816005670",
@@ -497,6 +622,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/deadly-warehouse-collapse-in-south-texas-kills-three-275816005575",
    "terbit_utc": "2026-12-23T23:46:31Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
@@ -2787,21 +2913,6 @@
    "seksi": "politics/congress"
   },
   {
-   "judul": "‘He did nothing but shift blame’: Tina Smith calls Lutnick’s testimony ‘defiant’ and ‘defensive’",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVDhuUnJWVWtMaFVTa1FmdE1UTDByc0VLcW1BNG9TSDBFbHBXV1l6YlhfaTdPVkZINjJXOWR6RWlDVjlQMERVX1dRYkdWRjJQcE8yTzhfX3RaRVFVQzJKWXhUME56QlNRT3B1cG1pRWFETTZUbWhhOER6TnU4amo0NjlzeUhiYW5mWVc2Y2NySGRjQUI5Q0hyRHFoZlR6dzBwSnpjSWtXcGRKY2t4dm9oeV9fSFVpYW5NNUVTSjNhUjNyc0pDZ3ZTNGxGTkJhY055MFdpOEdjbnpnbXV4dEVBa3ZB?oc=5",
-   "terbit_utc": "2026-12-20T15:31:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-21T19:05:25Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "New Ukrainian strikes fully halt transport across Crimea’s Kerch Bridge, Kyiv says",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2hjb1k5YnJQU0U3dmFfM3l5N1NGMENxcWlQaG00aGkxNF9DM2R1OTV0RWNsaHR1clZpc0U3R3VzYk1lZm9iVmo1bm85TmxsYXVpVTl6MWJwYlNBbFFYMnBuYzRoNVN2Rm1wcGNVUkFNbEk0M1N4Z2tYZHJDSzktc18yTjhnWF9IZTRXRDRmbExqazFxUE14WU5PSFdVOHF2RUtxRFlqdHE2dllZbm9sYWNB?oc=5",
@@ -2930,6 +3041,21 @@
    "pertama_dilihat_utc": "2026-12-20T19:00:31Z",
    "kategori": [
     "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "‘He did nothing but shift blame’: Tina Smith calls Lutnick’s testimony ‘defiant’ and ‘defensive’",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVDhuUnJWVWtMaFVTa1FmdE1UTDByc0VLcW1BNG9TSDBFbHBXV1l6YlhfaTdPVkZINjJXOWR6RWlDVjlQMERVX1dRYkdWRjJQcE8yTzhfX3RaRVFVQzJKWXhUME56QlNRT3B1cG1pRWFETTZUbWhhOER6TnU4amo0NjlzeUhiYW5mWVc2Y2NySGRjQUI5Q0hyRHFoZlR6dzBwSnpjSWtXcGRKY2t4dm9oeV9fSFVpYW5NNUVTSjNhUjNyc0pDZ3ZTNGxGTkJhY055MFdpOEdjbnpnbXV4dEVBa3ZB?oc=5",
+   "terbit_utc": "2026-12-20T14:33:42Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T19:05:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -9688,87 +9814,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Netanyahu voted out as Israel’s Prime Minister",
-   "ringkas": "Benjamin Netanyahu, the longest serving prime minister, was officially voted off the job, and replaced by former military general Gadi Eisenkot. NBC News’ Matt Bradley reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704",
-   "terbit_utc": "2026-12-11T00:19:22Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T00:19:22Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "State unemployment sites hacked",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0tBcUNsSHIzcUpFb1hxenc0eDhMOGJ0ckJDR2ZvTXhCdG5NZVhoMVhndjBpTmtaY24yMXpwSk1XS09fNm9TVDhUWkhSY0J6WjlJeTZIVl9zZFlLQmtVcFV0Z3VRYnBteDczcTVQSHdvaEtNSjVjV0t2UnRoNVUzZ3phZm9EV0xkcVFqeXdSeVM?oc=5",
-   "terbit_utc": "2026-12-11T00:18:19Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T00:18:19Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Critical Senate vote to avoid federal government shutdown",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDg1bDJrOWJfa2hMYWNUUFNQbmR6c3FkQ1BlelhRbVE3eFZ4YXVkWTk3cVBhZE13bzNKUHl1MFJ4azVQV3ZPVzlIMXRtNjhGenR1MU9paDFVeWdNcVgyXzRjeG1zYm9RVzIxclhtU0I3ZkJSTnZqSW9PMVUtS0FNY0t3bUEzRmZiN2JteHZFdnRkOUN0NVlaVUozbUZUWFVTTTAxSXkzRzdXZWQ2Q21nb3RWbw?oc=5",
-   "terbit_utc": "2026-12-10T23:56:02Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T23:56:02Z",
-   "kategori": [
-    "Ekonomi",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "President Trump says Epstein bill passed by Congress is 'a lot of time wasted'",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdDQ3T0VldmdRV2VLU0ZkV3J0V0puNVNQV29pYWMwNVNSV2tZd3lzY0V5dDFKaTN0QVNKMUZJMzRhUUROUkFneWU3M2c3bEJVdkM3QkVORFJnaGEyR3ZvNnFGTmRUc3JuTkJ1aGYwSzZPb3hpQ2Z6ZmlxY0RvWE44RmdfTVBZQ1RWcFQxY0pnS05kdTN5M0lPODdhdUU5TFdqclVrY0k0WFBFdXhiOVJmRXdydEFZR2g5Q0cw?oc=5",
-   "terbit_utc": "2026-12-10T23:46:25Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T23:46:25Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "The 2028 Democratic field could be dominated by men: From the Politics Desk",
-   "ringkas": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
-   "link": "https://www.nbcnews.com/politics/politics-news/2028-democratic-field-dominated-men-politics-desk-rcna613946",
-   "terbit_utc": "2026-12-10T22:00:00Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T22:00:00Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/politics-news"
   }
  ],
  "errors": []
