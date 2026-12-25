@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-25T15:55:51Z",
+ "dibuat_utc": "2026-12-25T19:00:01Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 597,
- "jumlah_24j": 25,
+ "jumlah": 591,
+ "jumlah_24j": 23,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 97
+   "n": 95
   },
   {
    "nama": "Iran",
-   "n": 19
+   "n": 18
   },
   {
    "nama": "Minyak",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 59
+   "n": 58
   },
   {
    "nama": "Suku bunga",
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 171
+   "n": 168
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -44,14 +44,80 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 154
+   "n": 149
   },
   {
    "nama": "Lainnya",
-   "n": 170
+   "n": 171
   }
  ],
  "artikel": [
+  {
+   "judul": "Trump posts Christmas message focused on crime, immigration and midterm elections",
+   "ringkas": "In a lengthy post pinned atop his Truth Social account, Trump maintained Republicans would not have suffered such heavy midterm losses if he had been on the ballot.",
+   "link": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
+   "terbit_utc": "2026-12-25T18:31:56Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T19:00:01Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/donald-trump"
+  },
+  {
+   "judul": "Virginia doctor shot in hospital parking lot by self-described ex-patient, police say",
+   "ringkas": "Jonathan John Heiser blamed the doctor he is accused of ambushing at Reston Hospital Center for problems with his recovery from a back issue, police said.",
+   "link": "https://www.nbcnews.com/news/us-news/virginia-doctor-shot-hospital-parking-lot-self-described-ex-patient-rcna616403",
+   "terbit_utc": "2026-12-25T17:31:36Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T19:00:01Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Russia strikes ICRC office in Kyiv hours before ceasefire",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUFvalJzeWxBeEpIdHN0bHBTaWVuVVdVNURZUkhNYzNoSEptSEJhd1BFTVdMbGdXaWhoMzFpZnh6aTJDUlJSb0loV3JBTkhUYlV2bUFWT1NCandDUFZtTHJIUmROR3FCbVBmQXluN3Fyc3VYRTlVTm55Y3Axc1gyRnc3R3F3NlllVlkwS0NYUTc1MW83WU55WWY2RGRvZkdSMzhqSnE5b0hsODQ?oc=5",
+   "terbit_utc": "2026-12-25T16:41:08Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "340 flights canceled and thousands without power as storms stretch into Christmas Day",
+   "ringkas": "A Christmas Eve storm that flooded parts of the East Coast and delayed flights stretched into Christmas morning, dumping heavy snow in western New York and leaving thousands of people without power.",
+   "link": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
+   "terbit_utc": "2026-12-25T16:06:25Z",
+   "feed": [
+    "Business",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T19:00:01Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "King Charles delivers Christmas message from his home for the first time",
    "ringkas": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
@@ -154,7 +220,7 @@
    "judul": "Five big questions looming over the 2028 battle for the Senate",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkVmYVZYWTlYUjNwaTRIcVUzVnU0dENudDBTbHFpOXZpcUU2Q0c1dlRSbmlqY3ZIVHlqaTgyQVpoQ2pmdkZBWTM1SklQU1ZEa0t5NFJxSWRlWmpJSHFFNFF2dzYzTVNhWmd5eVlSWFFqSGkzdUlpZjh2MGt1SjFicG9QdlBWWGJxRHZIRzFlQkQyMnBxMDYxUGNEWkdOTzZSOTFLZXV3?oc=5",
-   "terbit_utc": "2026-12-25T10:00:00Z",
+   "terbit_utc": "2026-12-25T10:00:40Z",
    "feed": [
     "Google News"
    ],
@@ -184,7 +250,7 @@
    "judul": "A Virginia zoo welcomes new baby pygmy hippo",
    "ringkas": "A 2-year-old pygmy hippo at a Virginia zoo welcomed a baby brother this week, just in time for the Christmas holiday.",
    "link": "https://www.nbcnews.com/news/us-news/baby-pygmy-hippo-born-metro-richmond-zoo-poppy-sibling-rcna616372",
-   "terbit_utc": "2026-12-25T03:30:00Z",
+   "terbit_utc": "2026-12-25T03:30:40Z",
    "feed": [
     "Google News",
     "Top stories",
@@ -407,6 +473,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
+   "terbit_utc": "2026-12-24T18:17:12Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Trump will sign sweeping export controls bill despite reservations",
    "ringkas": "President Donald Trump told NBC News that despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
    "link": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
@@ -516,6 +597,7 @@
    "link": "https://www.nbcnews.com/video/ukraine-and-russia-both-claim-violations-to-christmas-ceasefire-275841093648",
    "terbit_utc": "2026-12-24T15:29:23Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-24T16:00:15Z",
@@ -684,21 +766,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Iran: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-24T06:49:55Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T09:59:31Z",
-   "kategori": [
-    "Iran"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Judge dismisses lawsuit to block Trump’s presidential library in Florida",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUJqenV6ZVV6UENja2otVXBtYUFIVXV0cmN5Ym96V3VSYjRtcV9CYlRIcGNlNzJLU1BZT2hGbHRuaWhCR2VUQjBvb19hWTJVMi0xVXpDcWx5TTR5WU5qVkstVTdwTk1ITHJ6cXlUaHEzSzVDYkQxZDRCczhLZHY3bVlZNHZka1FLNlpEMzUtdnZ4aTJDQmJhc2pqVi00U215MzJfUFNHbHl1WlRWOTZHNktydy1IeHNmMXY4M2g0Yw?oc=5",
@@ -810,21 +877,6 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Russia strikes ICRC office in Kyiv hours before ceasefire",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUFvalJzeWxBeEpIdHN0bHBTaWVuVVdVNURZUkhNYzNoSEptSEJhd1BFTVdMbGdXaWhoMzFpZnh6aTJDUlJSb0loV3JBTkhUYlV2bUFWT1NCandDUFZtTHJIUmROR3FCbVBmQXluN3Fyc3VYRTlVTm55Y3Axc1gyRnc3R3F3NlllVlkwS0NYUTc1MW83WU55WWY2RGRvZkdSMzhqSnE5b0hsODQ?oc=5",
-   "terbit_utc": "2026-12-24T00:05:51Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Major winter storm disrupts peak U.S. holiday travel",
@@ -1118,6 +1170,22 @@
    "seksi": "now/video"
   },
   {
+   "judul": "Trump Administration News: Headlines and Video on Trump Officials",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KOHFMamY4UGI4OEhMcFlNcU5tQXJNSjhTM3J6YWFaSUtlQTNNY1hKcEVtOXdHc2ozY21YZHdaMWdkRWgxMFNuakJFZ2ZmeHZod0xyY1Brdw?oc=5",
+   "terbit_utc": "2026-12-23T18:17:50Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T15:55:51Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
    "ringkas": "A group of United Arab Emirates investors led by the country’s national security adviser have left their position in the Trump family’s crypto group, as scrutiny of the president’s crypto dealings is expected to ramp up.",
    "link": "https://www.nbcnews.com/tech/crypto/uae-investors-donate-stake-trump-backed-crypto-venture-democratic-over-rcna616162",
@@ -1194,37 +1262,6 @@
    "pertama_dilihat_utc": "2026-12-23T16:00:32Z",
    "kategori": [
     "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump Administration News: Headlines and Video on Trump Officials",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KOHFMamY4UGI4OEhMcFlNcU5tQXJNSjhTM3J6YWFaSUtlQTNNY1hKcEVtOXdHc2ozY21YZHdaMWdkRWgxMFNuakJFZ2ZmeHZod0xyY1Brdw?oc=5",
-   "terbit_utc": "2026-12-23T15:21:29Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T15:55:51Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
-   "terbit_utc": "2026-12-23T15:17:04Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
-   "kategori": [
-    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -9703,138 +9740,6 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-11T19:10:13Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Midterm losses spark a challenge for Trump’s RNC chair",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkE0WW12VjBuQjdjTE9HZVIwOVRyaXlpU1lkYzFkRUpOeWRGbmVnRTIzcVNCazY2UTBGcWh2YVFXc01FRFdCbUtlYTBPdjFFUWdXVUxHSER2WF93SUhEZDFBdmdnTDlfWjItZmpwSGY5ZEY3RkJTR1BsdmFCMUE1MkQwek1KbTk5WlZBN1dzN2JwbVZTTXlRaVdnbnFxNWtEWmpTeERrVDQ?oc=5",
-   "terbit_utc": "2026-12-11T18:33:34Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T18:33:34Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump says Putin has agreed to holiday ceasefires in Ukraine",
-   "ringkas": "Vladimir Putin has agreed to two brief ceasefires in Ukraine over the holiday period, President Donald Trump announced Friday after a call with his Russian counterpart.",
-   "link": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
-   "terbit_utc": "2026-12-11T18:23:20Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T18:23:20Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/russia"
-  },
-  {
-   "judul": "Trump signs short-term funding bill, averting a government shutdown",
-   "ringkas": "With a midnight deadline approaching, a short-term funding bill cleared a procedural hurdle in the Senate on Friday, paving the way for the Congress to pass it later in the day.",
-   "link": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
-   "terbit_utc": "2026-12-11T18:04:45Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T18:04:45Z",
-   "kategori": [
-    "Ekonomi",
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "Republicans agree to delay some SNAP and Medicaid cuts in Trump’s ‘big, beautiful bill’",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUThlZjBnTEx0bzBrcFVJNGdJQmcxLU5OenFDXzRHU0oyOTlld3JtejRBV3d1MFoyNDNqZ3QwSV8td0ZDRWVlV1RHdzV0dXVDOWJuclpzRjZQMkpVa2dQdGJXbV8zRWwwZ2JoWjJ3SjItMW10QWh0am80REVYVGQ3SDVVSkhjZzJLcDhveWoxLUdIX3VHMTRzZDM3U2tIbnRyX24zSzFTT0g4cWI2TldhYm9ST1RrMGFHTHZ1VFFR?oc=5",
-   "terbit_utc": "2026-12-11T17:08:51Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T17:08:51Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Hegseth can’t punish Mark Kelly for urging troops to disobey illegal orders, court says",
-   "ringkas": "An appeals court backed a federal judge who blocked Defense Secretary Pete Hegseth from retaliating against Sen. Mark Kelly for urging service members to “refuse illegal orders.”",
-   "link": "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075",
-   "terbit_utc": "2026-12-11T16:57:48Z",
-   "feed": [
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T16:57:48Z",
-   "kategori": [
-    "Perang",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "Mississippi Republicans pass state legislative redistricting plan",
-   "ringkas": "Republican lawmakers in Mississippi passed a new redistricting plan for state Senate and House seats Friday, diluting Black-majority districts in the state Legislature to draw more districts that are expected to elect Republicans.",
-   "link": "https://www.nbcnews.com/politics/elections/mississippi-republicans-pass-state-legislative-redistricting-plan-rcna613663",
-   "terbit_utc": "2026-12-11T16:50:03Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T16:50:03Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/elections"
-  },
-  {
-   "judul": "House passes farm bill that includes two-year delay to SNAP cuts",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzlTVXZJdkpkT1lBZnFJalZRbE1LdVNKOUhwUkZNcGV1OEdDTVJXbFlkY1NteTRWZ1l1eFlaU0F4OFd6QUFiYlRnNFRIQk1vNERnN0VzM1lYY3FTYllfWWdMbS1qT01ybFNzNU1xM3RFSUczWTZHU3RlaWxTUWNqajlYYWhVbzlOMnlUQnBPeXNZa0k4SFZQbEJlc2phaXZrUDFCSDAteVlDRGM?oc=5",
-   "terbit_utc": "2026-12-11T16:47:04Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T01:16:08Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Arkansas man accused of murdering missing wife",
-   "ringkas": "An Arkansas man was arrested on Thursday and accused of murdering his wife a week after she went missing.",
-   "link": "https://www.nbcnews.com/news/us-news/arkansas-man-accused-murdering-missing-wife-rcna614046",
-   "terbit_utc": "2026-12-11T16:04:22Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T16:04:22Z",
    "kategori": [
     "Lainnya"
    ],
