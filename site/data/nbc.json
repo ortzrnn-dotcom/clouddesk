@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-25T07:28:03Z",
+ "dibuat_utc": "2026-12-25T09:59:31Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 594,
- "jumlah_24j": 29,
+ "jumlah": 593,
+ "jumlah_24j": 30,
  "kategori": [
   {
    "nama": "Perang",
@@ -12,7 +12,7 @@
   },
   {
    "nama": "Iran",
-   "n": 18
+   "n": 19
   },
   {
    "nama": "Minyak",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 59
+   "n": 58
   },
   {
    "nama": "Suku bunga",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 171
+   "n": 169
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 153
+   "n": 152
   },
   {
    "nama": "Partai & Kongres",
-   "n": 152
+   "n": 153
   },
   {
    "nama": "Lainnya",
@@ -114,6 +114,21 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Christmas ceasefire brings brief pause to Ukraine War",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPay1OdnRhU1pVeE0ybkpMQTJqMkZ4dXZrVGFTZGpnNGlVZWpzNGlaWDc2aE1tSXd5eFBlc1FDYi1IYXdjM2tDMHNMWVY2V3JvWjhvQXVMYXBqOUQ1akVfcFl6MDM3alh4YU9fUHBZaThZaFhpOWYwQ21qRTQ2Z2hUenduNDRhalNMOW15NGpKWHh1ckM5eWFLSEx1MExMUW5FU1lYRl9qMDd0cTRoTnc?oc=5",
+   "terbit_utc": "2026-12-25T00:17:29Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T09:59:31Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "There’s good news tonight: Amazon delivery driver hides Christmas gift",
@@ -521,6 +536,21 @@
    "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
    "kategori": [
     "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-24T06:49:55Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T09:59:31Z",
+   "kategori": [
+    "Iran"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -1169,6 +1199,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
+   "terbit_utc": "2026-12-23T09:18:34Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Ex-comedian approved as vice president by Philippine Congress after Duterte ouster",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXVROWw5cVpuWXEyUUM5Y2ZSSEFDbkIwNjNOcnd5QmY4YlRndGVLNXp5NGpmd2ViZVM1NjJWYk93R0hEamZYRkJmVm4tSjB2dk14WkpOZlJGbVE5OHI2OW5oTkw3UnVtdmN6R2NHWldOYnlfNGQ1NV9vcUJmNm41clBLTEtHN0I4NnFpcW1nRi1HVEU0TEM0N1FTdjJDaDB1MDhUZDU0ZkUwS3pfOTFNMlJFRl81Zw?oc=5",
@@ -1177,21 +1222,6 @@
     "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-23T13:18:40Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
-   "terbit_utc": "2026-12-23T07:19:06Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
    "kategori": [
     "Partai & Kongres"
    ],
@@ -2350,6 +2380,21 @@
    "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
    "kategori": [
     "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Democrats delivered an ‘extraordinary shift’ in 2026 midterms",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnVxLTFhWUpXOXdmTVJYalZmY29TN3luaTRSUEhRblN6WUtwcHRqTUIyeDJuTExxa09NamxtRlR5V20ta29sU1l5WnoySzEycDFfbFR5WS1Ia25FMDF2em9BWDN6U1RiSTVHdnhoZDZKRk9aUnYxT1hFb3RhbFFVRWZZOERlUEpvSzJLamFmb2M0UW9ZRlBubWNpeUVJRDE2SlFSM2tjTzlxUmJ0bnNuc3FwdW5TeW10?oc=5",
+   "terbit_utc": "2026-12-21T22:12:21Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T09:59:31Z",
+   "kategori": [
     "Partai & Kongres"
    ],
    "jenis": "artikel",
@@ -9727,67 +9772,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/ukraine"
-  },
-  {
-   "judul": "Market sell-off in Asia as anxiety grows over inflation report and AI",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcnM4ZVNHZXNQc2kxNVJJQk42eHAxQ2trQjhuM19rTEV1M2hpYmhUb3pJaktsbUFZVGtlNzVMeDF2cUY1WmNuZFFVcXFwTmNhdVkzbHc1SzlXU3MwUHROR3BYR2UwNG01VzZETmc4c1U2aE1VZ0xxb3NfY1B0US1RT0FIWm03N1NSaHNlenJIN1BISHVQelQyUWdDZTM?oc=5",
-   "terbit_utc": "2026-12-11T09:31:42Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T09:31:42Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump says he spoke to Xi about killing of Chinese immigrant chef",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT05NMTh2RDgxYTE4TnhNQWpvaTV5VjhIWmh5dkR4S09MeFVMNERIdVNCb19CNDU4cjZtTGRKQVpLd1JxWms3N3JRSldpNHcyWXg3QVJCbzZ4aU1LZmlyVEk0V0UtN2lSNjRmWGZlTkR3Vi1hbjB5T2d3ckZoZ3RpZGxqUWNBalVLY3pKYzhNOXFULUVrdGZ2Q2ZpZEpHQQ?oc=5",
-   "terbit_utc": "2026-12-11T08:45:05Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T08:45:05Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump seeks adult prosecution of minors for violent crimes in new executive order",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDVncXVHRGV2bnI1MEIyOEFvUUsza3ZJUGxVNl9ib3BVUS1KZUlpeldsUmNReU94QjZuMUVhY2hmUnZvVVhDVDlwcVJuaXlOb3lPNVlYT2c5cjVqOGRvanNvWEl4WHRFN3k2UnZzZWZpVWIyOXVfN3RteWRtV1dqS21vNXpuckNkOFE2ZlhxU05PeElhWEloQi10Y0pGQktoVFlhSFlvakRMS2VTcEFlQ0lhT3c2eG4zLVB2cXh1Qjg2Zw?oc=5",
-   "terbit_utc": "2026-12-11T08:37:27Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T08:37:27Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Japan announces record defense spending to build up its military",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzdFR3VTRWE3c05QUFBBdWJ6eFJnUnR1VjJGVm9ZRWhBZFdReE5GdDc3eDNDNUNLV21JNUV3c3U3ZHZIbE02QVlQSnZqc014aVRoRlFYUEZWakFhSHQ2clFhMDJjdVlXdGlJdEpNa05PNGg0a0pGT1k3WElpSlJEQVptZlJ5UVM2dGFQWGJobm5DYV9ObFc2RzZxUzdSbVlMTThv?oc=5",
-   "terbit_utc": "2026-12-11T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T18:21:45Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
