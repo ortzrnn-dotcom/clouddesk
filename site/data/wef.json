@@ -1,14 +1,14 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-25T11:36:24Z",
+ "dibuat_utc": "2026-12-25T23:26:26Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 325,
- "jumlah_7h": 62,
+ "jumlah": 331,
+ "jumlah_7h": 54,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 116
+   "n": 117
   },
   {
    "nama": "Geopolitik & perdagangan",
@@ -24,15 +24,15 @@
   },
   {
    "nama": "Davos",
-   "n": 20
+   "n": 21
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 62
+   "n": 65
   },
   {
    "nama": "Lainnya",
-   "n": 83
+   "n": 84
   }
  ],
  "artikel": [
@@ -87,6 +87,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "AM27 Trailer 4 - Watch the Latest Preview",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pNzRoNmllRTVPdUVVTnRQXzRwT09RM1dtZVJmQ0lOb2FpemU1OGdHVjFNeUhQNnVxRzhoZHVFX2VMdjU1TXlGM29xVGpLVFNib1QyUFRmU1k?oc=5",
+   "terbit_utc": "2026-12-23T20:10:28Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-25T23:26:26Z"
   },
   {
    "judul": "Insights into key services trade barriers at the sector-specific level, including financial services, ICT services, transportation and logistics and tourism",
@@ -148,6 +158,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-25T11:36:24Z"
+  },
+  {
+   "judul": "Road To Davos | David Milliband: 'This new normal is not just inhumane, it's dangerous'",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5LUlTNXBwNVAzZzlQVFJBRzRfclVJdm9kQVp5SENib1RqVWN5NEJsM1ZGLURGS1F6RWJ4M0pXZHJveWY1VU90QkxBZUFmd3VfRVQwUGd3Um1FN0FFY3Nn?oc=5",
+   "terbit_utc": "2026-12-23T15:16:31Z",
+   "topik": [
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-25T23:26:26Z"
   },
   {
    "judul": "Sustainable Development Impact Meetings - World Economic Forum events",
@@ -377,6 +397,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-24T23:29:36Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - How LSE Business Review covered 2026",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSnk5RnhPTEZ2cWw0SDB0bGpMMGQyZkU5UldaSTRVTERlRmx0ZzA0SzJLRHZZTmJPSWYxOS1wdkJFOEVuT1o1MWN2UHJRTnIwcjZ5eW14NjBQVWhicEp1dUhOczZGQ09QcS1jZlBYelBIeEdyM1NrSW9FOWlXZWlOQzg0TzhsT3dEdHo4cHRWX3Vfb3o2dEJnRG9NWVRlNklCMEhYN2ttV1BUQ1BvMzVqY3puUTBMdHdxUUk5bkpYR1BzTzlYZEhpcVF5Q1lYVjhRdmY0SklWMFJOX1VISnBkYWZkaWVPOUxuU1E?oc=5",
+   "terbit_utc": "2026-12-21T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-25T23:26:26Z"
   },
   {
    "judul": "Sign in - World Economic Forum events",
@@ -912,17 +942,6 @@
    "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
   },
   {
-   "judul": "The science, technology and art of geopolitical scenario planning",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDJPWEFpb3RwSDNJSC1Ub2Y1NHh0RVFBZThvSWMwS3BMNFUtZldjWVZTbFdrdF9sZ0VBMlZESm9idkFadEh3d0E4WUctS01qRnAyMzJkYmdfMHJhT1RGWEVVOGFSZUc2a05aNjZtUjdXcmlVNWVZNWRHckQ4dm5CcGFCSlR0dEFQREVfSzVnZVJFQV9wcjB6UzVHYnlpVVdfSnJqVEQ3VWZyRjRQVXc?oc=5",
-   "terbit_utc": "2026-12-17T10:26:21Z",
-   "topik": [
-    "Geopolitik & perdagangan",
-    "AI & teknologi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-21T23:26:27Z"
-  },
-  {
    "judul": "The G20's most entrepreneurial countries",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdWpLOXZpNTVJZWxpWUtUTV95SWh0ZjgwMDYtQU9EZWd6c2c1UzUxb1JJMUFDc2c3dFJmMTFnOGM2QmcxbGhueTBKS0pJaXNqN0NTalYwbGpHSEQ3b0YtVVZoQ1JJRk50VFVlZklYN3EtN1RxM2Fvd2pWVUtrTXd3RnNUQlZfQQ?oc=5",
    "terbit_utc": "2026-12-17T09:05:40Z",
@@ -944,9 +963,20 @@
    "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
   },
   {
+   "judul": "The science, technology and art of geopolitical scenario planning",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDJPWEFpb3RwSDNJSC1Ub2Y1NHh0RVFBZThvSWMwS3BMNFUtZldjWVZTbFdrdF9sZ0VBMlZESm9idkFadEh3d0E4WUctS01qRnAyMzJkYmdfMHJhT1RGWEVVOGFSZUc2a05aNjZtUjdXcmlVNWVZNWRHckQ4dm5CcGFCSlR0dEFQREVfSzVnZVJFQV9wcjB6UzVHYnlpVVdfSnJqVEQ3VWZyRjRQVXc?oc=5",
+   "terbit_utc": "2026-12-17T08:00:00Z",
+   "topik": [
+    "Geopolitik & perdagangan",
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-21T23:26:27Z"
+  },
+  {
    "judul": "Same AI, different jobs: What impact employers expect on roles by 2032",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNkhPSWl3Y1U3ZDJwLTJhOHNDaE53SGpZdUVpVGRKMW8tWWJZZUxGSzk4UTY5eHdDbkNuZXVqSHpxZ0RScjdNQjR1OE9mbmQ3TFpodnVxa0Y0am9hUVNMRFJwLXQ1bkhKUVNVSE9nVHp3YlVTRFFhOTRld3oyUEQ1ZDltRURfdFRHY19YTllwcFM5clloWU45a1dqa2R3U1puR1dMNGJwN3F4UVk?oc=5",
-   "terbit_utc": "2026-12-17T08:46:40Z",
+   "terbit_utc": "2026-12-17T08:00:00Z",
    "topik": [
     "AI & teknologi",
     "Kerja & masyarakat"
@@ -1070,16 +1100,6 @@
    "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
   },
   {
-   "judul": "What's next after COP31 ended without consensus? 5 outcomes to build on at Davos and beyond",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORjNSMUZIVFJTVGxoUEs3Vm8yR0lfd1VKX2NaSVlXbkFqME5ROTYyQW9meUFvNFFXWExRdzloSEJ5bTZSbzVkdEN3MDBRbUxvZHg1cHhnMjBTOXlIbVBLTGlrelRqMmw1RG9FVVAxNVI2U2NHdWN0UVJJUkpNMG5YZzBfUDJHRWNaWGMzMzlVVWZZdUVraklPQW5aYUJGdWRuQjF3WFFtQWJlNndENXZFSmhJZmd4cjQ?oc=5",
-   "terbit_utc": "2026-12-16T23:20:32Z",
-   "topik": [
-    "Davos"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
-  },
-  {
    "judul": "Which African countries are battling the biggest food shortages?",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMmlGMEwzcWVIamlneVFlWWt0M1VtbnBHNWRxQlJMM0xjMGliQ2hmd2lpY1FzMWRyTnVLU2JIQWVvcWVuNi1GQmphNHowOWVNdjhXLUs1RnZHeE5CVEZ5aTNaR1ZJM0J5R3EwWUlsSURiWUFFakVXUlR1OW1sdXJLeXNpa3N5ZGNwSE1fY2ZHeHZ6R3hUWW9laWQtMV90MDk2bGp4bE9qOS1OYjFRaDRDZzY2UnZYUQ?oc=5",
    "terbit_utc": "2026-12-16T20:44:42Z",
@@ -1161,6 +1181,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-16T23:23:45Z"
+  },
+  {
+   "judul": "What's next after COP31 ended without consensus? 5 outcomes to build on at Davos and beyond",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORjNSMUZIVFJTVGxoUEs3Vm8yR0lfd1VKX2NaSVlXbkFqME5ROTYyQW9meUFvNFFXWExRdzloSEJ5bTZSbzVkdEN3MDBRbUxvZHg1cHhnMjBTOXlIbVBLTGlrelRqMmw1RG9FVVAxNVI2U2NHdWN0UVJJUkpNMG5YZzBfUDJHRWNaWGMzMzlVVWZZdUVraklPQW5aYUJGdWRuQjF3WFFtQWJlNndENXZFSmhJZmd4cjQ?oc=5",
+   "terbit_utc": "2026-12-16T08:00:00Z",
+   "topik": [
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
   },
   {
    "judul": "The New Corporate Diplomacy: How Companies Can Shape the Geopolitics of Trade and Investment",
@@ -1749,6 +1779,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
+  },
+  {
+   "judul": "Network of Global Future Councils",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RdGNxakJMaGhRbExIb1BBd204cmtJbzlGUXZmNUprZlZGWnZxV1o3WlVBb2hBQjJpcE5PWFYtT2VWeVg1RFRPQkZwM2ZXU2NvaHozeFRjUkZWeDE5elZsTGg0NzB2Y2xhMHJRR0NISDNBYklfeFE?oc=5",
+   "terbit_utc": "2026-12-14T08:00:00Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-25T23:26:26Z"
   },
   {
    "judul": "China's Economy: Consumer Growth & Economic Transition",
@@ -2592,6 +2632,16 @@
    "pertama_dilihat_utc": "2026-12-09T01:50:10Z"
   },
   {
+   "judul": "Americans who have been unemployed for a long time find it harder to get a job. Why?",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVkpuVFJBWTRmMGF6SGY1MDVRTUJNZEZFRFM0TlpqdVVxZTlsVXdMX0FkQ25zVDFWa1VJNXpfZHMwcWs3NFRhQWhSWVRxNEE1MGtRYk0wTWstSDdHTXFiUkFtbkRCOGV6b2VkNjF4My1UVTdra0Q4Sk81TGdwOGhpM2xZSzZsY013OGNRLUZkS0h2U0RsWFpPR1FuUW5KM0pjWWxreHFEZHJPYmQ0NVI0RFI4SDJWTFNnM2xpTHVYTmItWTVEWE9JRFlRdW1jNkR2MTZzaWpDZUs?oc=5",
+   "terbit_utc": "2026-12-09T01:44:10Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-25T23:26:26Z"
+  },
+  {
    "judul": "These are the habits that mentally strong people rely on",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS3FndER2WW5OSTdDOXBXNl9lUEZsZTd6Wmo2WlNCU3dfcE8xd0huei1uTmZFSGNaNktCWnBuXzF0cTRoZWtwWDk3ZGxXMjI3b0RUZXhROWU4cmdGUVV6Skc2RlkzQk95TzkzektNSUZwckVIV3NYNk9vNGZZdExselRhVjhzanNwd0IxMGQwV0hxYjZiaWI2NlA0ZzAzRTlsc2Nj?oc=5",
    "terbit_utc": "2026-12-09T00:31:48Z",
@@ -3073,6 +3123,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
+  },
+  {
+   "judul": "Future of Jobs Report 2027: 89 million net new jobs by 2032, but one-in-seven workers risk being left behind",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFlUdzk4NEpMWi1YZnIyMnF4dHdtSlFWaE02ekU0MEFLMGIyRlhFejRhdlJNU0gxZTkxX0RFQWNvcUkxWWk4em14TGVSd1ZIMWtMdlpWcUY2dUxyR1dRbnNRM0Z2VkVtVGdXTkxJMGZsekNpRFJUTmFJN1pCeW1YemFHejAyN202LWZodFpR?oc=5",
+   "terbit_utc": "2026-12-03T08:00:00Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "laporan",
+   "pertama_dilihat_utc": "2026-12-25T23:26:26Z"
   },
   {
    "judul": "Infographics | The Future of Jobs Report 2027",
