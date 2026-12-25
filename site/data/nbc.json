@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-25T09:59:31Z",
+ "dibuat_utc": "2026-12-25T13:09:37Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 593,
- "jumlah_24j": 30,
+ "jumlah": 595,
+ "jumlah_24j": 27,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 93
+   "n": 95
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 58
+   "n": 59
   },
   {
    "nama": "Suku bunga",
@@ -44,14 +44,91 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 153
+   "n": 154
   },
   {
    "nama": "Lainnya",
-   "n": 171
+   "n": 170
   }
  ],
  "artikel": [
+  {
+   "judul": "Pope Leo XIV's 2026: A Look at His Year of Trials and Triumphs",
+   "ringkas": "In 2026, Pope Leo XIV visited 11 countries, was diagnosed with cancer, and preached against war that drew the ire of President Donald Trump. Reporting for TODAY, NBC’s Anne Thompson looks back at the pontiff’s remarkable year of...",
+   "link": "https://www.today.com/video/pope-leo-xiv-s-2026-a-look-at-his-year-of-trials-and-triumphs-275884101827",
+   "terbit_utc": "2026-12-25T12:21:23Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T13:09:37Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Object shot down over Finland was likely a Russian cruise missile, president says",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOXhRUnBlRmRZY3dPNnF1VVJldnZXQ0FpMXJsZW4xa2xhSmItQTluUHRRRTZaNUtyTzVBYmxZX0F5VkRxTEpLMEpXeURCdWhiSXJJTk1yd1llTHFMWFdtMzdLQUhkbU9jU3M4QXpEU0t5dUdkWmZMOHphd3ZCb0cyMnc4emhaSno4TXlwaE5HRlVlS1dyZHdtWHlPblhfUW1PSW9HSlVGXy1zQzh5MHVLU3dpMTJ3Y2c?oc=5",
+   "terbit_utc": "2026-12-25T11:57:06Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T13:09:37Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+   "ringkas": "A Christmas ceasefire between Russia and Ukraine was largely holding ahead of its expiration on Friday evening although there were no indications of an extension.",
+   "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+   "terbit_utc": "2026-12-25T11:20:31Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T13:09:37Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Five big questions looming over the 2028 battle for the Senate",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkVmYVZYWTlYUjNwaTRIcVUzVnU0dENudDBTbHFpOXZpcUU2Q0c1dlRSbmlqY3ZIVHlqaTgyQVpoQ2pmdkZBWTM1SklQU1ZEa0t5NFJxSWRlWmpJSHFFNFF2dzYzTVNhWmd5eVlSWFFqSGkzdUlpZjh2MGt1SjFicG9QdlBWWGJxRHZIRzFlQkQyMnBxMDYxUGNEWkdOTzZSOTFLZXV3?oc=5",
+   "terbit_utc": "2026-12-25T10:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T13:09:37Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Japan approves a record $83B defense budget, ramping up drones and stealth strike",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU1QZTMtamNBTHlmRzJKOWFOT21hM1BCTTU3anpVVl9ydzhmNGpxSTdFZE5mZ0FxQmxrZ0RHVmhrVzJrSWRFaFJxSXFUOXM4ODBNQmRrY3ZpeG9GTkpZbERzeFZkT0RPS3YxbkxrVnpSYWkxeGQ4S3h1RlpnVGstX0dwODJHWVh1Q01GXzRzd20yVERIemJVemFjdVF3Mklaa2c1YVpOOFBXYmxUMkkyMDZLYi1CWUU?oc=5",
+   "terbit_utc": "2026-12-25T08:47:42Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T13:09:37Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "A Virginia zoo welcomes new baby pygmy hippo",
    "ringkas": "A 2-year-old pygmy hippo at a Virginia zoo welcomed a baby brother this week, just in time for the Christmas holiday.",
@@ -68,22 +145,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Powerful storm brings severe flooding on Christmas Eve",
-   "ringkas": "Millions from the Jersey Shore to the Deep South are under flood and wind alerts as heavy rain inundates neighborhoods and washes out roads, while snow is expected to pile up across parts of the Great Lakes. NBC News’ Sam Brock reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275880005531",
-   "terbit_utc": "2026-12-25T03:21:59Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
   },
   {
    "judul": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
@@ -138,6 +199,22 @@
    "feed": [
     "Google News",
     "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Powerful storm brings severe flooding on Christmas Eve",
+   "ringkas": "Millions from the Jersey Shore to the Deep South are under flood and wind alerts as heavy rain inundates neighborhoods and washes out roads, while snow is expected to pile up across parts of the Great Lakes. NBC News’ Sam Brock reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275872837905",
+   "terbit_utc": "2026-12-25T00:03:41Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
    "kategori": [
@@ -576,6 +653,7 @@
    "link": "https://www.nbcnews.com/video/virginia-prosecutors-drop-charges-against-parents-after-teen-birthday-chaos-275821125879",
    "terbit_utc": "2026-12-24T01:50:44Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-24T04:06:53Z",
@@ -783,6 +861,7 @@
    "link": "https://www.nbcnews.com/video/watch-texas-warehouse-collapses-with-workers-inside-275812421589",
    "terbit_utc": "2026-12-23T22:26:15Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -799,6 +878,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/international-rescue-committee-president-warns-about-new-era-of-forever-wars-275810885623",
    "terbit_utc": "2026-12-23T21:34:40Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-23T21:53:38Z",
@@ -1150,6 +1230,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
+   "terbit_utc": "2026-12-23T12:17:45Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Red Cross headquarters sale draws scrutiny and Hollywood pays tribute to Clint Eastwood: Morning Rundown",
    "ringkas": "The Trump administration’s Red Cross headquarters sale draws scrutiny.",
    "link": "https://www.nbcnews.com/news/us-news/red-cross-trump-eisenkot-clint-eastwood-morning-rundown-rcna616095",
@@ -1192,21 +1287,6 @@
     "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-23T13:18:40Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
-   "terbit_utc": "2026-12-23T09:18:34Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
    "kategori": [
     "Partai & Kongres"
    ],
@@ -9725,53 +9805,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "How Eisenkot could repair Israel’s ties with the U.S. and New Jersey faces gambling addiction crisis: Morning Rundown",
-   "ringkas": "Israel welcomes a new prime minister who appears open to working with U.S. leaders.",
-   "link": "https://www.nbcnews.com/news/us-news/eisenkot-israel-prime-minister-new-jersey-gambling-morning-rundown-rcna614027",
-   "terbit_utc": "2026-12-11T12:04:17Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T12:04:17Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Trump’s push to outsource veterans’ healthcare sends billions to private equity",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONFMzVGFfbkN6YzN2M0xjWXNRc3JhR0FfempGcFJFaV9GeGJvV1hnUjlWVzJuQUxVTHM0NjVHUkI1MERrTDA3N3NHLW9CRHBOdUJrMkJfTjF6UTMweTF2aXN3NzJfd2RsOEpWX2I2cnRMZzFPWUNUYnNIakE4LWEyUHVITlFHV2JaeE1rOEduR1F6R1oyb2xMbTNGWU1BTmlvLWZoVHVDcnNpblVCSXRVY2RKLTdZRHA3cHpYano0ekpEQVczSDhB?oc=5",
-   "terbit_utc": "2026-12-11T11:06:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T11:06:00Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Four dead after car blast and fire in central Kyiv, police say",
-   "ringkas": "Four people died after a “car explosion” set two vehicles on fire in downtown Kyiv on Friday, in what Ukrainian authorities have called a Russian “terrorist attack.”",
-   "link": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037",
-   "terbit_utc": "2026-12-11T10:37:16Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T10:37:16Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/ukraine"
   }
  ],
  "errors": []
