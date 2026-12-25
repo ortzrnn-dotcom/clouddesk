@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-25T19:00:01Z",
+ "dibuat_utc": "2026-12-25T21:49:58Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 591,
- "jumlah_24j": 23,
+ "jumlah": 590,
+ "jumlah_24j": 25,
  "kategori": [
   {
    "nama": "Perang",
@@ -44,14 +44,64 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 149
+   "n": 150
   },
   {
    "nama": "Lainnya",
-   "n": 171
+   "n": 169
   }
  ],
  "artikel": [
+  {
+   "judul": "King Charles calls for humanity amid the growth of AI in Christmas message",
+   "ringkas": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
+   "link": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
+   "terbit_utc": "2026-12-25T20:06:18Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "New law on Epstein files sparks fight between Democrats and DOJ",
+   "ringkas": "Rep. Robert Garcia accused the Trump administration of a “cover-up” after the Justice Department failed to provide requested documents on Jeffrey Epstein.",
+   "link": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
+   "terbit_utc": "2026-12-25T19:59:01Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/congress"
+  },
+  {
+   "judul": "Russia strikes ICRC office in Kyiv hours before ceasefire",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUFvalJzeWxBeEpIdHN0bHBTaWVuVVdVNURZUkhNYzNoSEptSEJhd1BFTVdMbGdXaWhoMzFpZnh6aTJDUlJSb0loV3JBTkhUYlV2bUFWT1NCandDUFZtTHJIUmROR3FCbVBmQXluN3Fyc3VYRTlVTm55Y3Axc1gyRnc3R3F3NlllVlkwS0NYUTc1MW83WU55WWY2RGRvZkdSMzhqSnE5b0hsODQ?oc=5",
+   "terbit_utc": "2026-12-25T19:42:01Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Trump posts Christmas message focused on crime, immigration and midterm elections",
    "ringkas": "In a lengthy post pinned atop his Truth Social account, Trump maintained Republicans would not have suffered such heavy midterm losses if he had been on the ballot.",
@@ -76,6 +126,7 @@
    "link": "https://www.nbcnews.com/news/us-news/virginia-doctor-shot-hospital-parking-lot-self-described-ex-patient-rcna616403",
    "terbit_utc": "2026-12-25T17:31:36Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -85,21 +136,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Russia strikes ICRC office in Kyiv hours before ceasefire",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUFvalJzeWxBeEpIdHN0bHBTaWVuVVdVNURZUkhNYzNoSEptSEJhd1BFTVdMbGdXaWhoMzFpZnh6aTJDUlJSb0loV3JBTkhUYlV2bUFWT1NCandDUFZtTHJIUmROR3FCbVBmQXluN3Fyc3VYRTlVTm55Y3Axc1gyRnc3R3F3NlllVlkwS0NYUTc1MW83WU55WWY2RGRvZkdSMzhqSnE5b0hsODQ?oc=5",
-   "terbit_utc": "2026-12-25T16:41:08Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "340 flights canceled and thousands without power as storms stretch into Christmas Day",
@@ -152,6 +188,21 @@
    ],
    "jenis": "artikel",
    "seksi": "world/europe"
+  },
+  {
+   "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+   "terbit_utc": "2026-12-25T13:00:21Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Pope laments suffering of children in Gaza, Ukraine and Sudan on Christmas",
@@ -210,6 +261,22 @@
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-25T13:09:37Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Russia-Ukraine Christmas truce ends despite requests for an extension",
+   "ringkas": "A Christmas ceasefire between Russia and Ukraine was largely holding ahead of its expiration on Friday evening although there were no indications of an extension.",
+   "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+   "terbit_utc": "2026-12-25T11:20:31Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
    "kategori": [
     "Perang"
    ],
@@ -406,6 +473,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
+   "terbit_utc": "2026-12-24T21:16:28Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M",
    "ringkas": "The parents of a 7-year-old girl who survived an October school shooting have filed a $100 million lawsuit against the teenage suspect’s mother, alleging she was negligent when she bought her son the 12-gauge shotgun used to kill three...",
    "link": "https://www.nbcnews.com/news/us-news/family-girl-wounded-oregon-school-shooting-sues-suspects-mother-rcna616341",
@@ -468,21 +550,6 @@
    "kategori": [
     "Perang",
     "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
-   "terbit_utc": "2026-12-24T18:17:12Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
-   "kategori": [
-    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -9665,86 +9732,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Supreme Court to hear Trump appeal over U.S. attorney appointments",
-   "ringkas": "WASHINGTON — The Supreme Court on Friday agreed to consider the Trump administration’s attempt to circumvent the Senate in appointing U.S. attorneys.",
-   "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290",
-   "terbit_utc": "2026-12-11T20:59:43Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T20:59:43Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/supreme-court"
-  },
-  {
-   "judul": "China shows new military tech at Zhuhai Airshow",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlFNRUoxVU9hSVlUOHo3ajRiQ3FVcGVYcUZ0UW9RTzk1OHI0S3JjblZJN1FHTnQ3Ym1pVEhMN19SRjN5NC1uTXhZOG5ETUNTcnhuREhRbWlEZU5Qd2pXakMwN0cyTFlyWTQyWTFRWThocE9ONjFnRmNFd1gwSTRIRVFBU1BoZmN4YWdkSGJ3UHlkMzY0N1ZkVUxIWlBJdw?oc=5",
-   "terbit_utc": "2026-12-11T20:46:07Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T21:02:02Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "DATELINE WEEKEND MYSTERY PREVIEW: The Ultimate Betrayal",
-   "ringkas": "Andrea Canning reports Saturday, December 19 at 9/8c on NBC.",
-   "link": "https://www.nbcnews.com/dateline/video/dateline-weekend-mystery-preview-the-ultimate-betrayal-275130949965",
-   "terbit_utc": "2026-12-11T20:46:00Z",
-   "feed": [
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "dateline/video"
-  },
-  {
-   "judul": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll",
-   "ringkas": "The CDC on Friday acknowledged all 17 measles deaths reported by states this year after months of disputing that several of the deaths were associated with the virus.",
-   "link": "https://www.nbcnews.com/health/health-news/cdc-acknowledges-17-measles-deaths-reported-states-disputing-toll-rcna614113",
-   "terbit_utc": "2026-12-11T19:30:09Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T19:30:09Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "health/health-news"
-  },
-  {
-   "judul": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating",
-   "ringkas": "Local organizations across the country will hold rallies and vigils Saturday to remember Liang Jie Cai, a 42-year-old chef who died after he was beaten at a Brooklyn subway station, and to call for safer public spaces.",
-   "link": "https://www.nbcnews.com/news/us-news/national-jacky-liang-day-rallies-nationwide-rcna614087",
-   "terbit_utc": "2026-12-11T19:10:13Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T19:10:13Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
   }
  ],
  "errors": []
