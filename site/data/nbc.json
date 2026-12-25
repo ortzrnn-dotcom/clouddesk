@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-25T01:24:23Z",
+ "dibuat_utc": "2026-12-25T04:08:21Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 596,
- "jumlah_24j": 29,
+ "jumlah": 594,
+ "jumlah_24j": 30,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 94
+   "n": 93
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 61
+   "n": 59
   },
   {
    "nama": "Suku bunga",
@@ -40,18 +40,65 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 152
+   "n": 153
   },
   {
    "nama": "Partai & Kongres",
-   "n": 152
+   "n": 151
   },
   {
    "nama": "Lainnya",
-   "n": 170
+   "n": 171
   }
  ],
  "artikel": [
+  {
+   "judul": "A Virginia zoo welcomes new baby pygmy hippo",
+   "ringkas": "A 2-year-old pygmy hippo at a Virginia zoo welcomed a baby brother this week, just in time for the Christmas holiday.",
+   "link": "https://www.nbcnews.com/news/us-news/baby-pygmy-hippo-born-metro-richmond-zoo-poppy-sibling-rcna616372",
+   "terbit_utc": "2026-12-25T03:30:00Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T04:08:21Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Powerful storm brings severe flooding on Christmas Eve",
+   "ringkas": "Millions from the Jersey Shore to the Deep South are under flood and wind alerts as heavy rain inundates neighborhoods and washes out roads, while snow is expected to pile up across parts of the Great Lakes. NBC News’ Sam Brock reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275880005531",
+   "terbit_utc": "2026-12-25T03:21:59Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
+   "terbit_utc": "2026-12-25T01:35:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T04:06:53Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "‘Tripledemic’ fears with Flu, COVID, RSV cases",
    "ringkas": "With flu cases far outpacing where they were this time last year, NBC News’ Emilie Ikeda reports on the concerns over three viruses spreading widely all at the same time.",
@@ -73,22 +120,8 @@
    "link": "https://www.nbcnews.com/nightly-news/video/there-s-good-news-tonight-amazon-delivery-driver-hides-christmas-gift-275872837965",
    "terbit_utc": "2026-12-25T00:10:40Z",
    "feed": [
+    "Google News",
     "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Powerful storm brings severe flooding on Christmas Eve",
-   "ringkas": "Millions from the Jersey Shore to the Deep South are under flood and wind alerts as heavy rain inundates neighborhoods and washes out roads, while snow is expected to pile up across parts of the Great Lakes. NBC News’ Sam Brock reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275872837905",
-   "terbit_utc": "2026-12-25T00:03:41Z",
-   "feed": [
-    "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
    "kategori": [
@@ -103,6 +136,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
    "terbit_utc": "2026-12-24T23:52:34Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -130,6 +164,21 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQajExNjdmT1otR0NpNkpPSmVzZXBDNndveDFITm1Pam9uZ1k4QXBfS3oxYlJaNVU2NGo5OUpIemRYYk5ELUR2T1I5OFhPMmZKNTJMVXo0dGY0NkE4d1Zxel9jMmVTeGY5TFNzcHh6T2ZabzZESUozSWFuWGtDcjFnSU5uUU9BY2xXcUtEejUtSXkzWWJBN25aSFJHcVRFZlFuVWpNR3VWbWdiY1dQak5oVEpQU2tUQQ?oc=5",
+   "terbit_utc": "2026-12-24T23:33:39Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T04:08:21Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
@@ -430,21 +479,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
-   "terbit_utc": "2026-12-24T10:03:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-24T04:06:53Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Trump has now appointed 1 in 3 federal judges in America",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSHVKeFBja2NWLWtlaFo0ZlJhQThpRUo2ZC1DM3FiRW92Q05QdFVISUJSUlhpOGhLSTZmWUNnVk8tYUQ4N3Q2SGNzYVdzRWxoZENXSEFFS3JrOGxTR0ZfWGtPUjdjb1VaUWFzSW94ZmJrZmt2RHZqRzRsV0stUTQ2T1hNZ00xVllMM3B4ekV2RGszd29ONGJkcjVWR25zZU9Oc2pYVmJtR2Zsc2U3aGc0Q3NzeENISmpjTENMUFc2eEE?oc=5",
@@ -535,6 +569,22 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
+   "terbit_utc": "2026-12-24T00:47:15Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Trump announces extension of Chinese trade deal",
@@ -1482,7 +1532,7 @@
    "judul": "Planned Red Cross HQ sale to Trump library ‘a bad optic,’ says outgoing GOP congressman",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTzFKX0dEaXFlZlhfVGlrT3IwbUo2WGpDYUtBV0pXNUlJV1UzaEo3bjAwa1hkRU5WWWRsMXBVb2FkOWtsYmxGWHM1YnlPWTZQMGNjb0FXNWJpVHQtUHhKUFd2SEV2dnZYZnNtZXU1bWphNFFYTGM5cGZUM01tWE03cjI4Z1hIX3g3enBUR0l1aHU5N0JHMnN1UUx6aTd0eDAxTGY3YnJycmhWeEt2ZnBWeTl3Z1RFWG90emdtQUFOZVB1R1N3bGpWTE92alpreHY4UGpFU2dHLThzQQ?oc=5",
-   "terbit_utc": "2026-12-22T21:52:49Z",
+   "terbit_utc": "2026-12-22T21:50:14Z",
    "feed": [
     "Google News"
    ],
@@ -1935,22 +1985,6 @@
    "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
    "kategori": [
     "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
-   "terbit_utc": "2026-12-22T06:36:50Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
-   "kategori": [
-    "Ekonomi",
-    "Suku bunga"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -9750,67 +9784,6 @@
    "pertama_dilihat_utc": "2026-12-11T18:21:45Z",
    "kategori": [
     "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "‘Counterintelligence catastrophe’: Lawmakers criticize Jensen Huang after his latest testimony",
-   "ringkas": "After listening to closed-door testimony from embattled Nvidia CEO Jensen Huang on Thursday, members of the House Intelligence Committee said they are still left with more questions than answers.",
-   "link": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005",
-   "terbit_utc": "2026-12-11T03:19:53Z",
-   "feed": [
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T03:19:53Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "Dec. 10: Mangione accused of smuggling, Stock market tanks",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMF9rREgwbWdfZ21XNTd2bVFxTDBGOV9iMGg5UlVSTjBPaDBSbk1FWHFHN0c4RnZvcDlFYXJlOWpHVlA1aFVGRE5UVHdYOG5HdGRDbHNUUDhqbmpBZmdkNkFFQXdCNGdsc1o0a0Rldm00UE1xSEdVakR4bWUyQV85RnAzeDc5ZzV4SDRjbTJrMjF0cTdNakpRQmJURVJOc1RMbUE?oc=5",
-   "terbit_utc": "2026-12-11T02:38:43Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T02:38:43Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Gadi Eisenkot sworn in as prime minister of Israel, ousting Netanyahu",
-   "ringkas": "Benjamin Netanyahu, Israel's longest-serving prime minister, is out, replaced by former general Gadi Eisenkot, who inherits a multi-front war and strained ties with the American public. NBC News' Matt Bradley reports.",
-   "link": "https://www.nbcnews.com/video/gadi-eisenkot-sworn-in-as-prime-minister-of-israel-ousting-netanyahu-275078213786",
-   "terbit_utc": "2026-12-11T02:22:40Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T02:22:40Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Stock market tanks over A.I. buildout concerns",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmRqM05GZG5tNi1lVzZORHJNUlhlQ0NKS09LTTdMNk1tWXhfSHZIUW1oNk1kS3R2Z1FQVVJFcVZXOGdEU2dqZEViUFItVHYzSFpjRmsyOWh0b3V6VEdnclpMUVpSSnF4R1VwM0lPakJBd0xlUzJ3azdMbUZKcktFWkI2cjBpODJpdHdwektCcGFyZVZPV1lPbWhMVHNqZWFFd2lZ?oc=5",
-   "terbit_utc": "2026-12-11T01:27:54Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-11T01:27:54Z",
-   "kategori": [
-    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
