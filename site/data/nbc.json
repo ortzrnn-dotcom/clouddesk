@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-26T09:52:10Z",
+ "dibuat_utc": "2026-12-26T13:04:37Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 589,
- "jumlah_24j": 25,
+ "jumlah": 587,
+ "jumlah_24j": 21,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 97
+   "n": 99
   },
   {
    "nama": "Iran",
@@ -36,22 +36,84 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 166
+   "n": 165
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 150
+   "n": 149
   },
   {
    "nama": "Partai & Kongres",
-   "n": 148
+   "n": 146
   },
   {
    "nama": "Lainnya",
-   "n": 169
+   "n": 168
   }
  ],
  "artikel": [
+  {
+   "judul": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+   "ringkas": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
+   "link": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+   "terbit_utc": "2026-12-26T11:17:02Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "No water, no power: When the essentials for daily life are unaffordable",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenp4TjBaZUxfZDJQcV94OEpKOENQWklzRXZjRkMtMHBHY3FOeWp1ekFJNjFJN3JqUjU5N0UzSXJwOW4wNmtKdkYtVWxJSnFGR3F5b2liQ3hRMDFnQ0FiVTFsLS1RMExxdmJORWNFZ01yNTgxTGZSci0zeFdweVdKeVp5Smw0MWU1LUk5MHpIMjJ3VXRkWlUwOVIzQ2RZQjZRaUYtTUlkQzFvcGVqeTVaWVJMZ3JtTUk?oc=5",
+   "terbit_utc": "2026-12-26T11:07:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Altered photos, no trial dates: DOJ’s sprawling anti-ICE protest case stalls",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb250d2hSeUVhSGY3RjFUYjdPMVB4OUs5N0h3cFB3c2I2WTd1SDE2Vk1YRTluc2hPWEl2b2VaejBCNTV4Umk0LTJfLV9hbmJLOVloWFN4aWt4OTU5cGlESkxPTGNRMkNTSDFVVE9rc3VxVnp2TlRoYWlaSHJNTHhxN2tDOVFuSzFYLWdESW5zM1hVdGhMUUVNZ2hfUkd0TW4yWW53UDUxb3RXMDJUd05WTGI1Ykl5OEg5aHdVZ1IxOU9FZ0xjczBrSlZWaGdrUQ?oc=5",
+   "terbit_utc": "2026-12-26T11:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Gaza: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rb1dTTUc2dG9KazZiM2tscF9DNjVKUTFKck15d2QybFFYay1NRWsxdVNYeHRvMEdmMDRzN1VNWmF2Zw?oc=5",
+   "terbit_utc": "2026-12-26T10:51:09Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
    "ringkas": "",
@@ -273,6 +335,7 @@
    "terbit_utc": "2026-12-25T16:06:25Z",
    "feed": [
     "Business",
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -285,7 +348,7 @@
   },
   {
    "judul": "Hundreds of flights canceled and thousands without power as storm tears through U.S.",
-   "ringkas": "A Christmas Eve storm that flooded parts of the East Coast and delayed flights stretched into Christmas Day, dumping heavy snow in western New York and leaving thousands of people without power.",
+   "ringkas": "A strengthening coastal storm is set to bring “a myriad of hazards” to the Mid-Atlantic and Northeast later in the weekend and into next week, the National Weather Service warned Saturday.",
    "link": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
    "terbit_utc": "2026-12-25T16:06:25Z",
    "feed": [
@@ -972,7 +1035,7 @@
    "judul": "Iran: Latest news and updates",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-24T06:53:11Z",
+   "terbit_utc": "2026-12-24T08:54:03Z",
    "feed": [
     "Google News"
    ],
@@ -9625,98 +9688,6 @@
     "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-12T13:55:43Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Why some lawmakers are pushing for firing squad executions as an alternative to lethal injection",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdTQxMU8tXzRHclU2U2NubnFYRXBhS016WFhNR3ctSXJZTVJWVXBDc0VxM245eDBzZDBMMDlmVXBBMmQwQ2I1cWlXX1JaWHp3V0FpUmNLS01nOVl2TXBZa29VYmdyRVpxc21hOXVkZWZhdjN3andzRGNCZUY3UGhOc3pLNGMtY1BCZzJ0NV80LW10YmRzaEVlNGNRZ0RTbjl4Wll4em1mWUd0VFR3WjM4aVlDalhNaGtySHc?oc=5",
-   "terbit_utc": "2026-12-12T13:00:41Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T13:00:41Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Federal prosecutors seek life sentence for Luigi Mangione",
-   "ringkas": "Federal prosecutors are urging a judge to sentence Luigi Mangione to life in prison over the killing of UnitedHealthcare CEO Brian Thompson.",
-   "link": "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190",
-   "terbit_utc": "2026-12-12T11:38:17Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T11:38:17Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "The NFL’s preseason Super Bowl favorite is playing for its playoff life",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXJYTUp5amVya19IWDNiZkcyN3p5alhObnpvNnEzRlRTT0gyelloQURMWnBkblNhUkwzM1RHN1RacngxT1VzOXlDRUJ6c3lxTWtTa29YX0RSQklncjRLanF1RXJwYVBXSjJ6M3FYVE5oVDZhcVAxQ0RQTm1mT0hQY29DVkx6Mk1TMXRUZFRGazB0T0Jmc29Na2t5R0xOZw?oc=5",
-   "terbit_utc": "2026-12-12T11:09:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump’s immigration policies are leading to population decline and leaving jobs unfilled, industry leaders say",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjNQZ0hneS1DejRJMmFLdjlHb1M0ZWdlemZyaTlIdWFQTVY1TTRJc2E1NnJxa0Q3RGNpQmtuLVJuZ204am84SjNfeEU5SUZKSWtxRG9BVEJIeGVraUN6UGtWazlLU3VaRzktalM3TDdSQWNLQWpzV0N4U0JfQWNReTlLQ0htR0ZDMl82LU1FOGdaRmhGdVJMV0RYczdmRm9Sc3lBVXdfVFlCdzdQSFcwSzF2b0lvRVV1QXc?oc=5",
-   "terbit_utc": "2026-12-12T11:00:40Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T11:00:00Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "How Israel’s new PM plans to navigate an ideologically divided Cabinet",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2YwVy1NSnJ0dlZJYjlTYW95OV9FNHlZb1VFUno1RGtKdnhiVFlNU3pONHY5VHpVM3hicVg1a2JZV3ZLZTVWZDJseTI5SVh2aEVvSnZtdEJJaEFQaVQ2bVhidmFlUWxMeWFUSkVJZWczR1doSldOMWNRS1JxeVA3RXNOMmc1RGZxcWk0aDFfSUJXTkZSNnZiSXU4RGFSQXNXTGtXbTZPYloxNm8?oc=5",
-   "terbit_utc": "2026-12-12T10:53:13Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T10:53:13Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW1WejBHVmVBTU1RRjhvQ280MzhWMnlEXzZ3YlNBc3NlMm9GM0Jpc1g3MFlYSDZtWS02Vjg2WlpScVdKbkMwQ2pFSmRQcmNXdWZVdGVGRU5BZmpraFItdHJyeV81WnZnLUpPRW9mTUUxQVplTW9qSXg0NTVNc244SjBYdURDa0JGRlhiWg?oc=5",
-   "terbit_utc": "2026-12-12T10:15:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T10:15:00Z",
    "kategori": [
     "Partai & Kongres"
    ],
