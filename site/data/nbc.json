@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-26T18:58:30Z",
+ "dibuat_utc": "2026-12-26T21:48:06Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 589,
- "jumlah_24j": 18,
+ "jumlah": 590,
+ "jumlah_24j": 16,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 166
+   "n": 165
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 149
+   "n": 150
   },
   {
    "nama": "Partai & Kongres",
@@ -48,7 +48,7 @@
   },
   {
    "nama": "Lainnya",
-   "n": 170
+   "n": 171
   }
  ],
  "artikel": [
@@ -78,6 +78,22 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-26T18:58:30Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
+  },
+  {
+   "judul": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+   "ringkas": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor’easter threatens the East Coast and a separate storm brings heavy rain and mountain snow to the West.",
+   "link": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
+   "terbit_utc": "2026-12-26T16:53:08Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T21:48:06Z",
    "kategori": [
     "Lainnya"
    ],
@@ -1486,6 +1502,21 @@
    ],
    "jenis": "video",
    "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Trans women asked for protection in male detention centers but ICE sent them to solitary confinement",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcmJzaC1wam10YjhkRjFYOE9YSjlTa2lRQVY1Y1hxNUpGc3VMQ0l5bm1ncmJZako4NUJFbVpreEliTy05R1JLT29udjhmb084RjUyU1dRRlhLbzdUdC16VVRydlFXZklhS2k3ZFhiZW5fa3RlMTNvM0tXN0NnYmF3XzZyZm1RVDB3Tml5QkFzUWZDckZ4UHEwazJXOE1mQnJ6Z1ZZNTg5S2FRbmlBcC1kaUstbVJLamc5WkJhMmVSWnpPdzR2bTdqcTZjZXJVZmxVM1pQQ2JjNlZYZGhHZ1JGYQ?oc=5",
+   "terbit_utc": "2026-12-23T21:17:30Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T21:48:06Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "U.S. and China extend trade truce by 6 months in surprise announcement",
@@ -9721,21 +9752,6 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Trump praises 'brave' security guard at Milwaukee mosque attack",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3AwT3hSdl9KajJTTzRhUU1tQXlSOF9aZGRYVllKSWNYRGE1N3lmYUdCSFUwS2V3aWNwUE5tLUdaemMxRVJVTUhwZ3lZQm0zSER3SE9iUHEwSFJ1WkViMHl0MUNfUDdUTTdwU1BiZ2xjYUhPdmRTSUNJMjJxMF9sZGVOWUQwRlBqeFVKcHFROGtNdmhfNFA1OVBDd01xRlZtUXVOM1E2dHdBNHpJWnBsQw?oc=5",
-   "terbit_utc": "2026-12-12T20:29:59Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
