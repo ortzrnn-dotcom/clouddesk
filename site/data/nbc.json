@@ -1,6 +1,6 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-26T07:17:14Z",
+ "dibuat_utc": "2026-12-26T09:52:10Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 589,
@@ -8,7 +8,7 @@
  "kategori": [
   {
    "nama": "Perang",
-   "n": 96
+   "n": 97
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 57
+   "n": 56
   },
   {
    "nama": "Suku bunga",
@@ -426,6 +426,23 @@
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
+   "ringkas": "Russia attacked the Ukrainian capital of Kyiv after the first of three 48-hour Christmas ceasefires ended Friday, dashing hopes that the truce would be extended.",
+   "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+   "terbit_utc": "2026-12-25T11:20:31Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T09:52:10Z",
    "kategori": [
     "Perang"
    ],
@@ -952,6 +969,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-24T06:53:11Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T07:17:14Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Judge dismisses lawsuit to block Trump’s presidential library in Florida",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUJqenV6ZVV6UENja2otVXBtYUFIVXV0cmN5Ym96V3VSYjRtcV9CYlRIcGNlNzJLU1BZT2hGbHRuaWhCR2VUQjBvb19hWTJVMi0xVXpDcWx5TTR5WU5qVkstVTdwTk1ITHJ6cXlUaHEzSzVDYkQxZDRCczhLZHY3bVlZNHZka1FLNlpEMzUtdnZ4aTJDQmJhc2pqVi00U215MzJfUFNHbHl1WlRWOTZHNktydy1IeHNmMXY4M2g0Yw?oc=5",
@@ -1200,21 +1232,6 @@
    "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
    "kategori": [
     "Minyak"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Iran: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-23T22:37:06Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-26T07:17:14Z",
-   "kategori": [
-    "Iran"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -5185,21 +5202,6 @@
    "seksi": "health/health-news"
   },
   {
-   "judul": "MLB, MLBPA continue non-economic discussions in final meeting of 2026",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM0M4YlJ2cDVUTXM0blp4V1huZjhvNjhzWGJjbTJqWXN1VVRRT3BpdGpDNmYyM3U2NG01WGw4clFWdnljaFBSZkZaMWpqbGN4cWRPRDBzYkdrMXJBTk1rV0pWV1JVYUx5NVpKVUd3V2RJVG5fZjRBMHI2ODNTQ3dDSkp6SHhzZW5hUG5YaExxMkx5TVNFdmZyNUVMWDhiaWEybmZHbzRLVlVQZkk?oc=5",
-   "terbit_utc": "2026-12-17T22:27:11Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T15:51:44Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Republicans break with Trump in historic fashion: From the Politics Desk",
    "ringkas": "In today’s edition, we dig into what Congress’ override of President Donald Trump’s veto on an Epstein bill reveals about his grip on the GOP.",
    "link": "https://www.nbcnews.com/politics/politics-news/republicans-break-trump-historic-fashion-politics-desk-rcna615249",
@@ -5886,6 +5888,21 @@
    "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
    "kategori": [
     "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "MLB, MLBPA continue non-economic discussions in final meeting of 2026",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM0M4YlJ2cDVUTXM0blp4V1huZjhvNjhzWGJjbTJqWXN1VVRRT3BpdGpDNmYyM3U2NG01WGw4clFWdnljaFBSZkZaMWpqbGN4cWRPRDBzYkdrMXJBTk1rV0pWV1JVYUx5NVpKVUd3V2RJVG5fZjRBMHI2ODNTQ3dDSkp6SHhzZW5hUG5YaExxMkx5TVNFdmZyNUVMWDhiaWEybmZHbzRLVlVQZkk?oc=5",
+   "terbit_utc": "2026-12-17T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-18T15:51:44Z",
+   "kategori": [
+    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -9702,21 +9719,6 @@
    "pertama_dilihat_utc": "2026-12-12T10:15:00Z",
    "kategori": [
     "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Belgian government collapses, Premier De Wever quits amid budget spat",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDFwczRMTmJzWURFdnRSRkRrXzVGcVVNT0JIb1hvX3luMTJqU3ZWdkNFbW1UdzFJSkxvT1M1ZG5adjJwVWhsNXVQN1dwNUNZNmRXUXp0R0hBaG9RdHhMRzFMY0w1alJjYURwN25tcTk4Zl94U2IzbFlpVjRsMnJyQUpNM3p2N3lhal9VTERRbzNjTm5YSGhMRXBPN0MyZWRiWTZTTA?oc=5",
-   "terbit_utc": "2026-12-12T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T15:14:02Z",
-   "kategori": [
-    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
