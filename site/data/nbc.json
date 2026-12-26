@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-26T15:48:36Z",
+ "dibuat_utc": "2026-12-26T18:58:30Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 587,
- "jumlah_24j": 21,
+ "jumlah": 589,
+ "jumlah_24j": 18,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 98
+   "n": 99
   },
   {
    "nama": "Iran",
@@ -32,11 +32,11 @@
   },
   {
    "nama": "The Fed",
-   "n": 2
+   "n": 3
   },
   {
    "nama": "Presiden AS",
-   "n": 165
+   "n": 166
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -48,10 +48,62 @@
   },
   {
    "nama": "Lainnya",
-   "n": 169
+   "n": 170
   }
  ],
  "artikel": [
+  {
+   "judul": "Florida police: 'One of the most horrific incidents we've had to deal with'",
+   "ringkas": "Three children and a woman were stabbed to death at an apartment complex in St. Petersburg, Florida, and two other children were wounded, police said",
+   "link": "https://www.nbcnews.com/video/florida-man-told-911-he-killed-his-family-over-christmas-weekend-275911237613",
+   "terbit_utc": "2026-12-26T18:12:51Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T18:58:30Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "More storms threaten post-Christmas travel, with 50 million under flood alerts in the East",
+   "ringkas": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as storms threaten both coasts with heavy rain, flooding, strong winds and snow through the beginning of the workweek.",
+   "link": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
+   "terbit_utc": "2026-12-26T16:53:08Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T18:58:30Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
+  },
+  {
+   "judul": "U.S. warship spotted near Cuba as Trump weighs military action",
+   "ringkas": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
+   "link": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+   "terbit_utc": "2026-12-26T16:37:42Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T18:58:30Z",
+   "kategori": [
+    "Perang",
+    "The Fed",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/cuba"
+  },
   {
    "judul": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say",
    "ringkas": "Three children and a woman were stabbed to death at an apartment complex in St.",
@@ -73,7 +125,7 @@
    "judul": "The U.S. jobs market is frozen. When it will thaw is anyone’s guess.",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2k2T3pNWWVoLXk2SkFFckZTY3pqN2FNQVJqLXFSN0lmUHVsT3RySHJlY05PVEZaOG84cEJkM0hhdXRPQWNqSGRnVzcweEpaTnJ0dnRtT0FwLVdlWElleV9EbUtEZXY2NTR5c2lnWjlEWjliSEtaaXVHMHNJelFJWmp1dGFZUEZ3NlVJQWQ1eWEyd3dhenB0Z29zdGFtUQ?oc=5",
-   "terbit_utc": "2026-12-26T15:00:00Z",
+   "terbit_utc": "2026-12-26T15:00:41Z",
    "feed": [
     "Google News"
    ],
@@ -262,6 +314,7 @@
    "link": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
    "terbit_utc": "2026-12-25T20:06:18Z",
    "feed": [
+    "Google News",
     "Top stories",
     "World"
    ],
@@ -612,6 +665,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/-tripledemic-fears-with-flu-covid-rsv-cases-275872325653",
    "terbit_utc": "2026-12-25T00:23:08Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
@@ -693,6 +747,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/winter-storm-delays-thousands-of-flights-on-christmas-eve-275872837560",
    "terbit_utc": "2026-12-24T23:37:14Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -1228,6 +1283,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/major-winter-storm-disrupts-peak-u-s-holiday-travel-275816005670",
    "terbit_utc": "2026-12-23T23:57:30Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
@@ -9680,22 +9736,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
-   "ringkas": "Thousands marched in cities across the nation on Saturday to remember Liang Jie Cai, a 42-year-old chef who died after he was beaten at a Brooklyn subway station, and to call for safer public spaces.",
-   "link": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
-   "terbit_utc": "2026-12-12T17:37:38Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T17:37:38Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
   }
  ],
  "errors": []
