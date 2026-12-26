@@ -1,6 +1,6 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-26T13:04:37Z",
+ "dibuat_utc": "2026-12-26T15:48:36Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 587,
@@ -8,7 +8,7 @@
  "kategori": [
   {
    "nama": "Perang",
-   "n": 99
+   "n": 98
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 56
+   "n": 57
   },
   {
    "nama": "Suku bunga",
@@ -44,14 +44,46 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 146
+   "n": 145
   },
   {
    "nama": "Lainnya",
-   "n": 168
+   "n": 169
   }
  ],
  "artikel": [
+  {
+   "judul": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say",
+   "ringkas": "Three children and a woman were stabbed to death at an apartment complex in St.",
+   "link": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
+   "terbit_utc": "2026-12-26T15:42:46Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T15:48:36Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "The U.S. jobs market is frozen. When it will thaw is anyone’s guess.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2k2T3pNWWVoLXk2SkFFckZTY3pqN2FNQVJqLXFSN0lmUHVsT3RySHJlY05PVEZaOG84cEJkM0hhdXRPQWNqSGRnVzcweEpaTnJ0dnRtT0FwLVdlWElleV9EbUtEZXY2NTR5c2lnWjlEWjliSEtaaXVHMHNJelFJWmp1dGFZUEZ3NlVJQWQ1eWEyd3dhenB0Z29zdGFtUQ?oc=5",
+   "terbit_utc": "2026-12-26T15:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T15:48:36Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
    "ringkas": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
@@ -73,7 +105,7 @@
    "judul": "No water, no power: When the essentials for daily life are unaffordable",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenp4TjBaZUxfZDJQcV94OEpKOENQWklzRXZjRkMtMHBHY3FOeWp1ekFJNjFJN3JqUjU5N0UzSXJwOW4wNmtKdkYtVWxJSnFGR3F5b2liQ3hRMDFnQ0FiVTFsLS1RMExxdmJORWNFZ01yNTgxTGZSci0zeFdweVdKeVp5Smw0MWU1LUk5MHpIMjJ3VXRkWlUwOVIzQ2RZQjZRaUYtTUlkQzFvcGVqeTVaWVJMZ3JtTUk?oc=5",
-   "terbit_utc": "2026-12-26T11:07:00Z",
+   "terbit_utc": "2026-12-26T11:07:42Z",
    "feed": [
     "Google News"
    ],
@@ -626,6 +658,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275872837905",
    "terbit_utc": "2026-12-25T00:03:41Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -2832,21 +2865,6 @@
    "seksi": "video"
   },
   {
-   "judul": "Chef José Andrés: ‘Every day is one day too late’ for the people in Gaza",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNC1nTVYtUUd0eFE5WGNWUU8taVZhNE5NMVVmZXFZMXhsd3l2YWhtc0g5N0hVNElwRDBPMFZrazVYcE9malVkbzA3a3E1MXVQdVZhSkhqcE5uNER0aXpjcEtFMkVLelowYkZhSXpwaEJfTHd1LUFvZk95cFJHdG1yS3RTUnZHV1Y2c3BfLUFvUGdXNFBKNlpLTVV6dnNXenFmTXBOMkw1ZF80VW56TjJCWUJ0N3BDLXlHMVRYcklvbC1zdWswaXc?oc=5",
-   "terbit_utc": "2026-12-21T22:45:52Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "The 5 most shocking results of the midterms: From the Politics Desk",
    "ringkas": "In today’s edition, Sahil Kapur recaps the most eye-popping outcomes from the 2026 elections.",
    "link": "https://www.nbcnews.com/politics/politics-news/5-shocking-results-midterms-politics-desk-rcna615879",
@@ -2907,6 +2925,21 @@
    "pertama_dilihat_utc": "2026-12-25T09:59:31Z",
    "kategori": [
     "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Chef José Andrés: ‘Every day is one day too late’ for the people in Gaza",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNC1nTVYtUUd0eFE5WGNWUU8taVZhNE5NMVVmZXFZMXhsd3l2YWhtc0g5N0hVNElwRDBPMFZrazVYcE9malVkbzA3a3E1MXVQdVZhSkhqcE5uNER0aXpjcEtFMkVLelowYkZhSXpwaEJfTHd1LUFvZk95cFJHdG1yS3RTUnZHV1Y2c3BfLUFvUGdXNFBKNlpLTVV6dnNXenFmTXBOMkw1ZF80VW56TjJCWUJ0N3BDLXlHMVRYcklvbC1zdWswaXc?oc=5",
+   "terbit_utc": "2026-12-21T22:06:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Perang"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -9663,36 +9696,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "A pause, not peace: Why Putin’s holiday ceasefire is unlikely to end the war in Ukraine",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdEJwbWR0SHgtREMxakQtTWF2eUhJLTkxVlBPNGRPYXI2bTMyYXI4b3FxU3JKa0Vvd09ORjdPYk91anRpcTBIVEJGc3NWaXp6VmhyVE1NSGxadkxGWmNPQlhScG1aR2N4VEVxOUFNZGV6em04c2doSU44VER0R0Vtamh1THIyNjV6cW5lRjdmbE96dGRtWS1BMFdoaG1JdWM0Vk1HWUZ5Qk5zbThicEJSSTVWN0Y?oc=5",
-   "terbit_utc": "2026-12-12T14:27:49Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T14:27:49Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Two runoffs in deep-red Louisiana districts cap off the 2026 elections",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnFVaXN6TXJfVS1OQkRZVFhucGdkcnJFNE9ISUpseXd1UTlsbXk0QTNvd0w3ZWY3cnEyREpORi1pNGxRTkptb0h1X2x4Vm9GNUNNNlRJTWxSakQtX28wUU1fazd2NFo1N045WWNZTzBUdmZUVmVfYnpBYU5qWDFqcktPUktsS3ozamJNRW1jLWQ2UXdzWWVHY1dXRmtqM0JfNWNJR2FjRGcwRkJGWEpwcThfZHJtQlhr?oc=5",
-   "terbit_utc": "2026-12-12T13:55:43Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T13:55:43Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
