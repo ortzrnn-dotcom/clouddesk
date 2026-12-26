@@ -1,18 +1,18 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-25T23:26:26Z",
+ "dibuat_utc": "2026-12-26T11:26:55Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 331,
- "jumlah_7h": 54,
+ "jumlah": 332,
+ "jumlah_7h": 57,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 117
+   "n": 116
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 36
+   "n": 35
   },
   {
    "nama": "AI & teknologi",
@@ -20,11 +20,11 @@
   },
   {
    "nama": "Iklim & energi",
-   "n": 44
+   "n": 43
   },
   {
    "nama": "Davos",
-   "n": 21
+   "n": 22
   },
   {
    "nama": "Kerja & masyarakat",
@@ -32,10 +32,30 @@
   },
   {
    "nama": "Lainnya",
-   "n": 84
+   "n": 86
   }
  ],
  "artikel": [
+  {
+   "judul": "Why successful leaders have peer mentors",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUFdna1p6bndhYXJnYjBmYW9KRkdRQkRxR2JHWGJiMGQtZXNZS1E3Z3pfWlg1UkxVSkh6bTV5Ny1TRU96cW9kMFlDSEk2bVhIRVA5aFpubEZ1dGpDd0JZLXN4MVlvVHBQakFCYnNad3l1bDA1dWNVYnVweldiRTNNS3kybVNPWGdVOHc?oc=5",
+   "terbit_utc": "2026-12-26T02:48:10Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
+  },
+  {
+   "judul": "Growth must be much more equitable, says Jim Yong Kim",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjg0dkhuanNqdF9rRXBwVDdLRVpUcHJxM0RSUUJCcUJEUEE3MUVSbHVkakY4MTdocjNva3N6NTJUN0luRFo5UndZRzJNaTBvYi1GWmtCc2t4cHZLN3hsY2xiY0Y3Uk5QYXZ4c1pzdHRJaV9VajhFQTh4ZGVmSk9OSFBsQ0RqcmpLdzFzUERkbGdRdFg5VWVtZUNZVE9RZ01F?oc=5",
+   "terbit_utc": "2026-12-26T02:25:20Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
+  },
   {
    "judul": "Annual Meeting 2027 - World Economic Forum events",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
@@ -178,6 +198,27 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "Learn at the Forum | Careers",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS2E3YnQ3b1hsRlkzZUZHdUI0UzlVRDlnQnV3NDdyV014elJjTGlPOEVvc0xTVmpJMTZPMEVEN251Zkl5NnhzMGN1M3RGVUd4T1F6MzhxWHNaYUJLclhr?oc=5",
+   "terbit_utc": "2026-12-23T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
+  },
+  {
+   "judul": "Road to Davos: geopolitics and security in 2027",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTGQ0RHRSZXJOTkFsb2NpUUM5Z2p5X1VYYTFRQ3ZCQkFYQWs2VnNtM2RKcUl2Sk1Gd01kTWF0Q2NOel94SG9mbXFIbzROZWxXQWdacHkxVVcwUE5DTENRZW5IVUpHMVcxS1p4anFua0NZamxrSGhZaVduQ1hTc2d3MmRRM0RtZWtVOGtSNQ?oc=5",
+   "terbit_utc": "2026-12-23T06:14:46Z",
+   "topik": [
+    "Geopolitik & perdagangan",
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
    "judul": "How can education aid economic development?",
@@ -440,6 +481,16 @@
    "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
+   "judul": "3 things that make a job great",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTExTUHdrWHNjNld2VnJTQWU0eHdXS1ZtRFp4X3FuNy1GN2lSQzdJZm1GZGVnRzBiR25TLWl5NWJDWG9hajZMV0VYc0RPRVdTTlNWSngxWnFzX0ZMY2t6Q0lSN2dJcTVSOXdQMmNyRUthbm5ydWR6Vjh5Q1cxeTdPU3N0a1B0T01nSG03Yk0xak9EYW8?oc=5",
+   "terbit_utc": "2026-12-20T09:53:12Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-19T23:18:54Z"
+  },
+  {
    "judul": "Why are fertility rates so high in Sub-Saharan Africa?",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMXVfYk10Q2psamduQ3haX3pWdHgwbVZUQ0R5SEticXREM3BydlZ1QjNScU5LSGU2VEJFVnB5RVFhNDhoM2x2RG1TbHA0RXdCaUM3VFMyTWJ3WmZMNGR0cHFCZTZ6RTVHZVA5akVobG93ZkZvV3BQZDhtay0xNHZfU2g4bDBIRW1RYmdzUFNFanhvdlFseVM1MGhUMmV1SFZYUG1DUTFxV3g?oc=5",
    "terbit_utc": "2026-12-20T09:51:02Z",
@@ -574,16 +625,6 @@
    "pertama_dilihat_utc": "2026-12-19T23:18:54Z"
   },
   {
-   "judul": "3 things that make a job great",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYTNQeUFQZXlYTXh0ekFsOU9CWW1wUUNUOHZqeDkzdVV4bjduMG9WdFdzUFRvdi1tWTRJbVNMS0lpNXZMaHFkTXZTbE5YSUU0eG5nc1JpMzY5THIzTnZVZzg1UXAtaVRYZm90LWRCTWRjUHZ0VjFhN0JTaXN5UVEtQ3d0c0pTbVdmbGZ3eHl5SktoMjA?oc=5",
-   "terbit_utc": "2026-12-19T17:04:00Z",
-   "topik": [
-    "Kerja & masyarakat"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-19T23:18:54Z"
-  },
-  {
    "judul": "Federal Ministry of Housing, Arts, Culture, Media and Sport of Austria",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUgzc05pS3hFTjdmWXYxVjRTZG52VHU3LVhOSzF4U2hzMDdfN294VHJSTXhOZnJoSy1oZERfb2R2LUxIdlB6SFJMazZDc0R5MWZac19qS1VHT05nTlpMa0QwS0VFZFo4dTZoZlhZSldsSzFXZWZTcXlRekFNTW96LWRpanFuV0RTSkRjOFFMak5HZzVTRFlJQkFmN0ZmN2x6S3VaRjhuWjk?oc=5",
    "terbit_utc": "2026-12-19T07:03:36Z",
@@ -695,6 +736,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
+  },
+  {
+   "judul": "Careers advice in the age of AI. Three experts give their tips for young people",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMRVhDOXA3N2haLWVySmN5aXZZcC0tanUxcE4xZWFvY3F5NFlqdDV2SV95aXFVNkZyaDdTQWFTYkFEVTNsV1p4Zzg2cWNkcEhyQ2ctd2tUZTRsVkZETEczSVF0TEpQbkU?oc=5",
+   "terbit_utc": "2026-12-18T12:27:20Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
    "judul": "How MENA can build a stronger pipeline for unicorn start-ups",
@@ -871,16 +922,6 @@
    "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
   },
   {
-   "judul": "The risks behind 2026's biggest stories, in charts",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNalNYTGdwN2NKOWxHQWRZd3dWbHFNSFhIOFVFQlJHQTVfTDFfcE9ZMUNHNnV0TXhZenpLQm1JWFRTNW8zX2k4ZFQwbFkyQkVUSW5PcnkzTFZraXRSVk5aM1EwT3ZJM2VYTEctOFJ4enJueDRONWFXOUhXX1VrOWFXWmdZQWZhYmVXVkU2cjBn?oc=5",
-   "terbit_utc": "2026-12-17T14:28:13Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
-  },
-  {
    "judul": "Why and where is the Zika virus causing alarm?",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQanRJUlBnWk0zd1ctSDJ0MVlwRVZIVEY3eUZNRUZ1TVhydjB0ZEs2V1pQNmptN1p5aGFmYUxrcVY5WXM1dHowa1RUVzIza2t0eEdSb2Y0Qm92b2lVRnJldFQ5S3U2RDZXTlVGZ1pwRGFsRVg2MHNYQjh5bFM0OXhCZzVVTmJzSE80d1ltNHNYOUM2WFk?oc=5",
    "terbit_utc": "2026-12-17T13:16:22Z",
@@ -961,6 +1002,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
+  {
+   "judul": "The risks behind 2026's biggest stories, in charts",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNalNYTGdwN2NKOWxHQWRZd3dWbHFNSFhIOFVFQlJHQTVfTDFfcE9ZMUNHNnV0TXhZenpLQm1JWFRTNW8zX2k4ZFQwbFkyQkVUSW5PcnkzTFZraXRSVk5aM1EwT3ZJM2VYTEctOFJ4enJueDRONWFXOUhXX1VrOWFXWmdZQWZhYmVXVkU2cjBn?oc=5",
+   "terbit_utc": "2026-12-17T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
   },
   {
    "judul": "The science, technology and art of geopolitical scenario planning",
@@ -1539,6 +1590,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-25T11:36:24Z"
+  },
+  {
+   "judul": "The operator advantage: why infrastructure needs investors who run it, not just own it",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFpROUVzSTI4WnNZRWdvNFQ3b1dfSEdoRkRKSndXek42bjJVSV9VNUc0aVZVYzRBcko5bFJXcHdNRkFFN2JvOXpKNzBDa2JUblhfc2s4YnQxQmpPeFBnZkdUcUNiTmo3alcyOWJmS2FJNlhqTnJ5aC1zcVZuZnhJQThud3dfcmpqZVNNcFJxWkFUR0tkVUJrM21qclJmcnhBLWsyLUxfYzZfNWt6ZUV5VXN6aVZUd0pPZngxNmdQb2htWFlTRzhzb3VuY21BbUtMQXhBOQ?oc=5",
+   "terbit_utc": "2026-12-15T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
    "judul": "Clinton claims nomination, Brussels bargains to solve migrant crisis and | World Economic Forum",
@@ -2623,8 +2684,8 @@
   },
   {
    "judul": "These are the best cities for women to start a business",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRjdmUnhXWG1HRzV5bzgxaGI2SExlV2xySUdJaFV0M2U1UkJpRGRNRFpiSXB2VnVKYXZPT213SmZUNzdKUGprR0k4cUxqb1UxRGsyblBYYnZUbW00Wi15ckhXVE5GQUZDMzR6T3FveFVVVC1rUDBuUzJDaURkenh0NUhIbFhvUjlmZVVkOURXdk04YlNkYWl6OUdEbXNIVFNxUl85YzdlbDdacnZ6NDYtYmRiaUo?oc=5",
-   "terbit_utc": "2026-12-09T01:50:10Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ08xenNzOENwcThNNzlON1JaZFZ2TmxRRVZCTEhLcTNCV081cEtVbTRFWV9hTGdhdVFKUlRackd1VWxYeWlucTJUbVp2Xy1mS01UZXYtSEk0TFdsUTBRbDJMa00yLVdxWUV0MWZra3V4RUgwYnRaQ25wWTNkYkRBV1ZPTmU0aUU3UTVpR253N1k3QXVMbFl5YTdGbFczS3Ytd1o5TnpscnRjMEl1NnFJa3d5OGI?oc=5",
+   "terbit_utc": "2026-12-09T01:50:02Z",
    "topik": [
     "Ekonomi & keuangan"
    ],
@@ -3399,58 +3460,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-20T11:26:11Z"
-  },
-  {
-   "judul": "Energy Transition Geopolitics: 5 Charts Show Key Shifts",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT3dMc2lsMXhWWG91MjVCSThHZi1SbWFDYlBGdHFfcWJ4TGVkYkZWSU1kM0pXV0JpVTQ0MGdBZTUtdDlkUlBOZUpveWFfdk9kc3FQQ1JQVEZyelBHSkppRDJHOEtaM1RieHh6V1ExQ2h1ckctWjNzd0piOU9HTlpjYUJaWE9GWU81UzNDTHhaYUoxYkJWWUk1SnBvTzFvSjdpTW53WDJ1ai13cVlvUEs1NkZB?oc=5",
-   "terbit_utc": "2026-11-26T08:00:00Z",
-   "topik": [
-    "Geopolitik & perdagangan",
-    "Iklim & energi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-11-26T08:00:00Z"
-  },
-  {
-   "judul": "How complementary strengths can build regional industrial resilience",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0RZa1lVYVVaUm9vbXVIczV2UXNCanYyMkZpdUo4LTRzLTFJOW1IMDV5d3V2M2J5NFlUMGh3bW5ZcFBrN2wzbk9SRHVfM3YteEp0clNoTmxnMXhycFNTSllKZVMtVEI0b3IxQXFwRERTYnk4V0phcnp0dW9zOVJUekZGWFl3OVRtQ3dHT1hmNUZnN1ptQnROTnZwMkdtRUJrU0tuWXphcWRIcXk3ZDdqRExtUjkxUkdEdHhB?oc=5",
-   "terbit_utc": "2026-11-26T08:00:00Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-11-26T08:00:00Z"
-  },
-  {
-   "judul": "Collateral damage: This is how a lot of countries are being buried in debt",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWxOUGNIU3luM3h4dXprZ1Jxd1ZPVzdUUHZVM3pCS3ltSFBmZ1dZbnZHam8yWTRUUllZb185YUlOS09BT3V4VmtxTnBxMTkxeGJfMGQ4cUE3MDY5VHJUa0pKcjlnb3N6X045Ti1KYXcyRUdDTmtaNG51dzdSQ1lhUElzbzY4blB3UW9HXzU2QXV5R0dneWRmSzNXbm8yRVU?oc=5",
-   "terbit_utc": "2026-11-26T08:00:00Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-11-26T08:00:00Z"
-  },
-  {
-   "judul": "US-China AI Competition: Superintelligence & Geopolitics",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDN2ZmFXTWNVRFh4cjRfSElnT0YxcFpMTHoyUmZad0ptdkc4Q1E5ekdmV0N6MmpCZWhpRXhWMGgyZkluMXZxVzUxd2loQmQxX1NDS1B4Y1ROdl9INmR5emZmeG5CXzBTYzZsQndLUV9jbU9Eb29JckdORjA5SnJ6SllzTVZvMUNvU2NBN2ZUcE1hRk5VdzlZM0kyMGNfYjZPWl9rWU9kcFF0b2czenc?oc=5",
-   "terbit_utc": "2026-11-26T08:00:00Z",
-   "topik": [
-    "Geopolitik & perdagangan",
-    "AI & teknologi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-13T23:51:51Z"
-  },
-  {
-   "judul": "Unlocking the Blue Economy: Building Investment Pathways for Sustainable Coastal Enterprises in the Philippines",
-   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNbE9kQk9kcElLN3ROTFZWTjhVWkVOcmpxR0tmQUdsY3Zya2xtcWRYUTJFeF92ZWJ6STdQOEg0d2lybDlJa2VMcXZlYXg4N2hmbXdXUjcxNEtJcVNNNlA5VU1aMG12WUdUMllYdDZDNWFqWjFSZ2hnR3h1NEtOa2dUNzR6bWlkV1RPMU1lY050Q1lZR1ZEc1NRVjg5NGs4bUFKUFlTNEdBSHVlTktwVlFtMWV2VTR5NWxMYkthaS1hWTZoU0RHVDhBY1dYeVhyN21fVlBKcUViSWJEZ08xMVIwT0ZzMV9oLW53S2VBLU9fdXE1Q3ljbnR0YllvdF9jRk5JU3F2ZGQtT2diNU1XUFRRSGY0UXNJR0ZKT0h5TjZMV25oaHppanN2V1J2N1Y5aFg5ZjdaRkx4M0RrUmU0WmFwVVVuZlB3VVMyNm9FOXVR?oc=5",
-   "terbit_utc": "2026-11-26T08:00:00Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-24T23:29:36Z"
   }
  ],
  "errors": []
