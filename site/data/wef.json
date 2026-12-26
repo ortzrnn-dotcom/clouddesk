@@ -1,22 +1,22 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-26T11:26:55Z",
+ "dibuat_utc": "2026-12-26T23:21:53Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 332,
- "jumlah_7h": 57,
+ "jumlah": 338,
+ "jumlah_7h": 61,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 116
+   "n": 117
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 35
+   "n": 36
   },
   {
    "nama": "AI & teknologi",
-   "n": 70
+   "n": 71
   },
   {
    "nama": "Iklim & energi",
@@ -28,14 +28,34 @@
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 65
+   "n": 66
   },
   {
    "nama": "Lainnya",
-   "n": 86
+   "n": 88
   }
  ],
  "artikel": [
+  {
+   "judul": "Sign in - World Economic Forum events",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UMkRwZ0haNlZpd1VFTXZqeTNsVTY1XzRZU0VGTEZjUW9Vek1rZ0FTNGk2VzhSN1U1VnB4NTZEdWxmOVlrdnVhcXNn?oc=5",
+   "terbit_utc": "2026-12-26T15:16:53Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-08T11:22:36Z"
+  },
+  {
+   "judul": "Das Jahrestreffen öffnet die Türen",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIT1Iwd1pPUHZTQ0FvSGRnM3ZqLTJLS3lnV1JVaU55bDMtWE9ROGxrWjVmNk0zelNqdE9nYTdDU2ItY0NTTkVwQWdTSlZVbDJVc3R3?oc=5",
+   "terbit_utc": "2026-12-26T14:18:42Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T23:21:53Z"
+  },
   {
    "judul": "Why successful leaders have peer mentors",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUFdna1p6bndhYXJnYjBmYW9KRkdRQkRxR2JHWGJiMGQtZXNZS1E3Z3pfWlg1UkxVSkh6bTV5Ny1TRU96cW9kMFlDSEk2bVhIRVA5aFpubEZ1dGpDd0JZLXN4MVlvVHBQakFCYnNad3l1bDA1dWNVYnVweldiRTNNS3kybVNPWGdVOHc?oc=5",
@@ -210,6 +230,16 @@
    "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
+   "judul": "Resources - Global Plastic Action Partnership - The year in review: ECFR readers’ top choices of 2026",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeS1CcVBwWTk3NHU0TUluZldnc1pveTFDWWdHeEdOM3kwVUdJOE40eF9qelF4RTZxOWtZYXQwcURjbFlhY3B6ck5WT2w0OUdrTWhKellaMGtjeE5zNXpIYkJHelhNWlVfNTc2MGNtUk5zRThWT1d1NFlPZmczZ3JRdmZyaXVnbmVDbm15UW1RRDVrV3E0RTYwRjRSWU5zNmpUcTVfWEUtMWo3U3A3YmcxdC1GaDhyVnFxUkpkWHBHV21ORjNKQ2luc3RBWmd5RjVRMVczeUZEWkFYc1lvUndpR05CRVlucmVCZlhGeUpOOURMQWc3X1plcFVfbTFRTjRvNjVpOW85ZXpTLU0?oc=5",
+   "terbit_utc": "2026-12-23T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T23:21:53Z"
+  },
+  {
    "judul": "Road to Davos: geopolitics and security in 2027",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTGQ0RHRSZXJOTkFsb2NpUUM5Z2p5X1VYYTFRQ3ZCQkFYQWs2VnNtM2RKcUl2Sk1Gd01kTWF0Q2NOel94SG9mbXFIbzROZWxXQWdacHkxVVcwUE5DTENRZW5IVUpHMVcxS1p4anFua0NZamxrSGhZaVduQ1hTc2d3MmRRM0RtZWtVOGtSNQ?oc=5",
    "terbit_utc": "2026-12-23T06:14:46Z",
@@ -302,6 +332,46 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "Trade Shocks, Shipping Quality, and the Hidden Costs of Global Reallocation",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNMjV3VkZmcnI3N09tcXcyNENxN3JaZHRHemZWZ2xpR0J2RmVqanItbERybEpvajdVOXE3cVAwZVZWS2JxcGNwaHF2ZThmRFY5UFZFYlZDVjZXWURNLVdOMEwxbHpYOTBsUk9CYUtGeHp2RmhhNV93cWNBYS1FOXV0aVdhOERUWEw4S1ZmZERKRVZYQUctMG1CYXBPdlllVVpzWkN5LVRMM1JvTU5vc2I3d0NrVU8wYmNDZmZ1Y2Rjc2w1enJScHVaMEVuTmtreW1XX0ZSRFZ0ZkJlTnNyWTFfSnYwZ1dhOGE3dTF3UGR0STlvN1BlclJxak56U1lXdjZuMEszcXdLMXFsUkhFLW1rMF9ETk56TWRuOUQzcWFB?oc=5",
+   "terbit_utc": "2026-12-22T08:00:00Z",
+   "topik": [
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T23:21:53Z"
+  },
+  {
+   "judul": "Development Asia: How Health Systems Can Drive Action on Extreme Heat",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNLVFfVVpteGlFNU1obDZVVHdDUXBVTUhQVmlZT2JuM1l4Z0RtdkJfWFE5a0VfNlhNTUx6WGNFak0ybS0xejYzUDBsaGFNUHdXVVpJaE9PMlBQeGVDTG95LS1QV01OVGRvaW51ajMzeWdMMlBuMUZ2UlM0dzdQbFlQMHRXNmlBemd4WnktSE1uWm11c2FJRWJ6WEFNUHVmRjBLSjBKUVA2YVgzVHVkS3Zfc0p2WWt6UjcyaTBlQWJ6VVNUb1pBMzJQTUVHaXk0d0JpeWx6WlZQWFEtaUN5Zzh4V2FmaGZqcUtoSGg2OUVPcnZEYmpkbUQtdDE2ZjVjMDMxeGJ0WGJGU0h1M2tsTm5yWFNKNTdmZw?oc=5",
+   "terbit_utc": "2026-12-22T08:00:00Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T23:21:53Z"
+  },
+  {
+   "judul": "A Primer on Green Building Development in Thailand: Policy, Market Trends, and Financing",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNbFNwSzJBVDZHTHZ2b2JTR1lZQjdxU0pHSlBaRzFSLWcxYTI2anZCY1ZMNXdsM29wRTRBbWEwOUNaRWpfSThhZVRTWF9MSGpXWi1WZTdQUU1MUG9DaWlubkdGWTJleXNIbXZUUDFlS1RlbFE0U2lQRGtRSmRhaGZ0anFrZFZtREtJTzkzN3Eyak1VSUVLelR5YWJvdFpGc0hXUTN0ZHVvcUpfMVhFX3hvSkwwVDNtZ2lwX192dDl4MURHVmQyaXE3TU1haUN5dlZkQkdtR25VdkZaQUZmLU9wck5ESnpISGVWLThxZ0pmVEJhN3U2R2UxOXJDdzM0UG81VnB5U3lqN2I4TjBoX1gtM21uN0tHbDhNcElwdkJhWmNRR1RYTjF4SWhGeVg0Z1E?oc=5",
+   "terbit_utc": "2026-12-22T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T23:21:53Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - Rethinking Technology Choices for a Sustainable Future",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVGJpWExmTmY1YUNJVl9GVE9TeTJTT1dqV2NxbnZ1NTI4eURfM2FyVkRlOWhlYkpaM0dreU5CMHJJWERlTGcwZ1M0RFBmUktwNzRmZHRzbmllSnFPV1NyYkR2ZFM3enRsUUJNejBZTWEwc2NjNTJfVzFDdXRpcTdObkQ5ckRuNWxKOTBMeEhnSzRYSjVKYS1vQ283NDlMbVU4dzZnNVY5OW5IWjdUenJjOWVkdDdsYk9NV3ROa0hHRWUxYWZrSmxWRnU2eUJ0Y0VqYzh6N3FQTXVLVElfWGpUVkt1UUk1X1NkUkVoZU1hNTJHMTBaR2ZONms3MDJYLS1ianc?oc=5",
+   "terbit_utc": "2026-12-22T08:00:00Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T23:21:53Z"
   },
   {
    "judul": "Resources - Global Plastic Action Partnership - Environment Agency charges consultation: Water resources charges",
@@ -448,16 +518,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-25T23:26:26Z"
-  },
-  {
-   "judul": "Sign in - World Economic Forum events",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UMkRwZ0haNlZpd1VFTXZqeTNsVTY1XzRZU0VGTEZjUW9Vek1rZ0FTNGk2VzhSN1U1VnB4NTZEdWxmOVlrdnVhcXNn?oc=5",
-   "terbit_utc": "2026-12-20T18:43:20Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-08T11:22:36Z"
   },
   {
    "judul": "How much screen time should children have?",
@@ -697,17 +757,6 @@
    "pertama_dilihat_utc": "2026-12-19T23:18:54Z"
   },
   {
-   "judul": "4 trade and investment trends that shaped 2026",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHBtRzJpMmtLQUotNEdOS3U4Y3NDX1dtMWt3TEFSNGNVYVRJMDlDdEhlZlJFRWljWUhQY0cxdHBpcC1PdnlkNWJfbE9YaDRLVDdxY3NpTlBDVUZGdlZhWWxHRmxTM1NZVjVkSUt3TXNpYVkyRmhrMEVXTWV2ME5rZw?oc=5",
-   "terbit_utc": "2026-12-18T13:52:30Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Geopolitik & perdagangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
-  },
-  {
    "judul": "How to find purpose in your career | World Economic Forum",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1VKeGhPd0Z1eDNIdlNHRm9weHd5akgwYjF3bUlmNFUzdFB6UUQ1Mjh0X09CTWhVVjZ5YXBGamFuSkswSXBSQ3NBWlJucVVjd043TGFMZmxZUzBsaFdZVlJSb0JnZXRTZzdld3BjQk9WMWtGcm1STjBzaW54UjM0ZnhLLXE5Z1BEMXIwV2ZwLVJvcEZYNGlGRg?oc=5",
    "terbit_utc": "2026-12-18T13:10:40Z",
@@ -738,16 +787,6 @@
    "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
   },
   {
-   "judul": "Careers advice in the age of AI. Three experts give their tips for young people",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMRVhDOXA3N2haLWVySmN5aXZZcC0tanUxcE4xZWFvY3F5NFlqdDV2SV95aXFVNkZyaDdTQWFTYkFEVTNsV1p4Zzg2cWNkcEhyQ2ctd2tUZTRsVkZETEczSVF0TEpQbkU?oc=5",
-   "terbit_utc": "2026-12-18T12:27:20Z",
-   "topik": [
-    "AI & teknologi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
-  },
-  {
    "judul": "How MENA can build a stronger pipeline for unicorn start-ups",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmdLcjBoMEJZQlBfMDMyZzBuNmRkYXFUSHdMUHpUM2VxUXB5WFh2T0w4OExfMjRJbFN6U3d2eU5lMkItQ1VCNERyT1JESl9oZC1VVDk4UEhtQ0JSNXByWEhaVzQ2TWN4V2QyWVpkam16emM0VURRYVJ0Wm56N2xNMEM3SExzODYyTHd3T0RndDU?oc=5",
    "terbit_utc": "2026-12-18T12:23:02Z",
@@ -756,6 +795,27 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
+  },
+  {
+   "judul": "4 trade and investment trends that shaped 2026",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHBtRzJpMmtLQUotNEdOS3U4Y3NDX1dtMWt3TEFSNGNVYVRJMDlDdEhlZlJFRWljWUhQY0cxdHBpcC1PdnlkNWJfbE9YaDRLVDdxY3NpTlBDVUZGdlZhWWxHRmxTM1NZVjVkSUt3TXNpYVkyRmhrMEVXTWV2ME5rZw?oc=5",
+   "terbit_utc": "2026-12-18T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
+  },
+  {
+   "judul": "Careers advice in the age of AI. Three experts give their tips for young people",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMRVhDOXA3N2haLWVySmN5aXZZcC0tanUxcE4xZWFvY3F5NFlqdDV2SV95aXFVNkZyaDdTQWFTYkFEVTNsV1p4Zzg2cWNkcEhyQ2ctd2tUZTRsVkZETEczSVF0TEpQbkU?oc=5",
+   "terbit_utc": "2026-12-18T08:00:00Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
    "judul": "Resources - Global Plastic Action Partnership - Iran, AI, Ukraine and the ‘New Yalta’: How 2026 changed the world",
