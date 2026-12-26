@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-26T01:20:17Z",
+ "dibuat_utc": "2026-12-26T03:59:36Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 590,
+ "jumlah": 588,
  "jumlah_24j": 22,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 95
+   "n": 97
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 58
+   "n": 57
   },
   {
    "nama": "Suku bunga",
@@ -40,18 +40,33 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 151
-  },
-  {
-   "nama": "Partai & Kongres",
    "n": 150
   },
   {
+   "nama": "Partai & Kongres",
+   "n": 148
+  },
+  {
    "nama": "Lainnya",
-   "n": 170
+   "n": 168
   }
  ],
  "artikel": [
+  {
+   "judul": "Dec. 25: Severe flooding, Russia-Ukraine ceasefire ends",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaEluMUVNQkFaZDVxZjZqOXVfOGUtak5RaUZqZUJiYk5vU2RzTldQNWtqYWZzSFZaLXg0RF9lRTNlbld4eV9fcjM1WWtiRDZEbnlnRmFYQ3FyNE5fbWg5RE9FUzhNV0N1dTgwRXBaSENDSXVzXzZrQTFZZzBlOWZROW1BdkV1cWVkRUhseVdzQnU4bUdjUV9TM2JKTk9tbVJUc1E?oc=5",
+   "terbit_utc": "2026-12-26T02:38:33Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
    "ringkas": "A man is in custody after allegedly stealing a tractor-trailer and leading authorities on a high-speed chase that spanned several Tennessee counties.",
@@ -152,21 +167,6 @@
    "seksi": "politics/congress"
   },
   {
-   "judul": "Russia strikes ICRC office in Kyiv hours before ceasefire",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUFvalJzeWxBeEpIdHN0bHBTaWVuVVdVNURZUkhNYzNoSEptSEJhd1BFTVdMbGdXaWhoMzFpZnh6aTJDUlJSb0loV3JBTkhUYlV2bUFWT1NCandDUFZtTHJIUmROR3FCbVBmQXluN3Fyc3VYRTlVTm55Y3Axc1gyRnc3R3F3NlllVlkwS0NYUTc1MW83WU55WWY2RGRvZkdSMzhqSnE5b0hsODQ?oc=5",
-   "terbit_utc": "2026-12-25T19:42:01Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Trump posts Christmas message focused on crime, immigration and midterm elections",
    "ringkas": "In a lengthy post pinned atop his Truth Social account, Trump maintained Republicans would not have suffered such heavy midterm losses if he had been on the ballot.",
    "link": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
@@ -229,6 +229,23 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-26T01:20:17Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Flights canceled and thousands without power as storms stretch into Christmas Day",
+   "ringkas": "A Christmas Eve storm that flooded parts of the East Coast and delayed flights stretched into Christmas Day, dumping heavy snow in western New York and leaving thousands of people without power.",
+   "link": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
+   "terbit_utc": "2026-12-25T16:06:25Z",
+   "feed": [
+    "Business",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
    "kategori": [
     "Lainnya"
    ],
@@ -344,6 +361,23 @@
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Russia attacks Ukraine after Christmas ceasefire ends, mayor says",
+   "ringkas": "A Christmas ceasefire between Russia and Ukraine was largely holding ahead of its expiration on Friday evening although there were no indications of an extension.",
+   "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+   "terbit_utc": "2026-12-25T11:20:31Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
    "kategori": [
     "Perang"
    ],
@@ -900,6 +934,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-24T02:49:52Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Virginia prosecutors drop charges against parents after teen birthday chaos",
    "ringkas": "Prosecutors say there was no evidence of alcohol, drugs or illegal fireworks after a birthday party for eighth graders spilled into the street. A judge agreed to dismiss the charges. NBC News legal affairs reporter Gary Grumbach reports.",
    "link": "https://www.nbcnews.com/video/virginia-prosecutors-drop-charges-against-parents-after-teen-birthday-chaos-275821125879",
@@ -914,21 +963,6 @@
    ],
    "jenis": "video",
    "seksi": "video"
-  },
-  {
-   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
-   "terbit_utc": "2026-12-24T01:16:28Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "The rise & fall of Nike: Sales slump, stock slammed, and star-power shrinking",
@@ -1026,6 +1060,21 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Russia strikes ICRC office in Kyiv hours before ceasefire",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUFvalJzeWxBeEpIdHN0bHBTaWVuVVdVNURZUkhNYzNoSEptSEJhd1BFTVdMbGdXaWhoMzFpZnh6aTJDUlJSb0loV3JBTkhUYlV2bUFWT1NCandDUFZtTHJIUmROR3FCbVBmQXluN3Fyc3VYRTlVTm55Y3Axc1gyRnc3R3F3NlllVlkwS0NYUTc1MW83WU55WWY2RGRvZkdSMzhqSnE5b0hsODQ?oc=5",
+   "terbit_utc": "2026-12-23T23:53:09Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Deadly warehouse collapse in south Texas kills three",
@@ -1317,22 +1366,6 @@
    ],
    "jenis": "video",
    "seksi": "now/video"
-  },
-  {
-   "judul": "Trump Administration News: Headlines and Video on Trump Officials",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KOHFMamY4UGI4OEhMcFlNcU5tQXJNSjhTM3J6YWFaSUtlQTNNY1hKcEVtOXdHc2ozY21YZHdaMWdkRWgxMFNuakJFZ2ZmeHZod0xyY1Brdw?oc=5",
-   "terbit_utc": "2026-12-23T18:17:50Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T15:55:51Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
@@ -9672,70 +9705,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "‘Unusual’ cyber activity disrupts health insurance marketplaces in multiple states",
-   "ringkas": "A cybersecurity issue disrupted the health insurance marketplace websites across multiple states, leading to an outage that for some continued into a third day.",
-   "link": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
-   "terbit_utc": "2026-12-12T03:33:12Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T03:33:12Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "tech/security"
-  },
-  {
-   "judul": "Senate passes funding bill to avoid government shutdown",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWRlTVJZNFVjWTZ5WGUtNFNMdkUtbTZxNmZmUWFLLWlDNnBXME11OWZSd013ZTN2SWFpMFNReVl6S0FmTGF3YkFQV2tGdDJNXzhyUnZXVFRkdzNiNDNjWnZXZVN5VlppVUVNSzJDTnNWTFNfNFJITFprVnJqSHpkbDBZUTdzNFFZVkUwVWUyNVRSbGdsNC16M0tzVHZuUV9oTUNXNQ?oc=5",
-   "terbit_utc": "2026-12-12T02:19:19Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T02:20:41Z",
-   "kategori": [
-    "Ekonomi",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "What we know about the deadly Milwaukee Islamic Da’wa Center shooting",
-   "ringkas": "Local and federal authorities are investigating what is believed to be a targeted attack on the Muslim community in Milwaukee after a teenager opened fire outside of a mosque.",
-   "link": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164",
-   "terbit_utc": "2026-12-12T01:57:09Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T01:57:09Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Arizona bus driver accused of driving under the influence with kids on board",
-   "ringkas": "An Arizona school bus driver is accused of driving under the influence with children on board after police received reports of reckless driving. The arrest comes amid calls for alcohol detection technology on school buses. NBC News'...",
-   "link": "https://www.nbcnews.com/video/arizona-bus-driver-accused-of-driving-under-the-influence-with-kids-on-board-275150917602",
-   "terbit_utc": "2026-12-12T01:50:50Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T01:50:50Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
   }
  ],
  "errors": []
