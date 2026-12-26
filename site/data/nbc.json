@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-25T21:49:58Z",
+ "dibuat_utc": "2026-12-26T01:20:17Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 590,
- "jumlah_24j": 25,
+ "jumlah_24j": 22,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 168
+   "n": 166
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 153
+   "n": 151
   },
   {
    "nama": "Partai & Kongres",
@@ -48,10 +48,74 @@
   },
   {
    "nama": "Lainnya",
-   "n": 169
+   "n": 170
   }
  ],
  "artikel": [
+  {
+   "judul": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
+   "ringkas": "A man is in custody after allegedly stealing a tractor-trailer and leading authorities on a high-speed chase that spanned several Tennessee counties.",
+   "link": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
+   "terbit_utc": "2026-12-26T00:28:48Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T01:20:17Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Russia launches new attack on Ukraine as Christmas ceasefire expires",
+   "ringkas": "After a 48 hour respite from the war, Russia took just moments to launch a new assault on Kyiv. NBC News’ Raf Sanchez reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/russia-launches-new-attack-on-ukraine-as-christmas-ceasefire-expires-275898437692",
+   "terbit_utc": "2026-12-25T23:50:18Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T01:20:17Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "New York family killed in car crash while driving wrongly accused son home from jail",
+   "ringkas": "A Brooklyn man cleared of rape charges was killed in a car crash along with his parents and one of his brothers Wednesday night as they headed home from the jail where he had been held, according to authorities.",
+   "link": "https://www.nbcnews.com/news/us-news/new-york-family-killed-car-crash-driving-wrongly-accused-son-home-jail-rcna616413",
+   "terbit_utc": "2026-12-25T21:47:18Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T01:20:17Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+   "terbit_utc": "2026-12-25T21:00:25Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "King Charles calls for humanity amid the growth of AI in Christmas message",
    "ringkas": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
@@ -155,6 +219,23 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "More than 400 flights canceled and thousands without power as storms stretch into Christmas Day",
+   "ringkas": "A Christmas Eve storm that flooded parts of the East Coast and delayed flights stretched into Christmas Day, dumping heavy snow in western New York and leaving thousands of people without power.",
+   "link": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
+   "terbit_utc": "2026-12-25T16:06:25Z",
+   "feed": [
+    "Business",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T01:20:17Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
    "judul": "King Charles delivers Christmas message from his home for the first time",
    "ringkas": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
    "link": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
@@ -188,21 +269,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/europe"
-  },
-  {
-   "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-   "terbit_utc": "2026-12-25T13:00:21Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Pope laments suffering of children in Gaza, Ukraine and Sudan on Christmas",
@@ -274,7 +340,8 @@
    "terbit_utc": "2026-12-25T11:20:31Z",
    "feed": [
     "Google News",
-    "Top stories"
+    "Top stories",
+    "World"
    ],
    "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
    "kategori": [
@@ -468,21 +535,6 @@
    "pertama_dilihat_utc": "2026-12-25T01:24:23Z",
    "kategori": [
     "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
-   "terbit_utc": "2026-12-24T21:16:28Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
-   "kategori": [
-    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -864,6 +916,21 @@
    "seksi": "video"
   },
   {
+   "judul": "Congress News: U.S. House, Senate Breaking Headlines and Video",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUEZUT09SaW5aQ3VJWXVLdmdOajVQUmtXZURBUDFJZjJ6RVA2NTNCdW00Y1kzc3FUdDZ0UVBiNWNDdEh3Z0xQU2RIZGwtbEc1RGpZ?oc=5",
+   "terbit_utc": "2026-12-24T01:16:28Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T07:28:03Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "The rise & fall of Nike: Sales slump, stock slammed, and star-power shrinking",
    "ringkas": "Despite still being the largest sportswear brand in the world, Nike’s stock has plummeted to its lowest price in over a decade, its sales are way down, and its star power is shrinking, parting ways with Kevin Durant this week. Experts...",
    "link": "https://www.nbcnews.com/video/the-rise-fall-of-nike-sales-slump-stock-slammed-and-star-power-shrinking-275819589746",
@@ -1157,6 +1224,21 @@
    ],
    "jenis": "artikel",
    "seksi": "business/economy"
+  },
+  {
+   "judul": "2026 Midterms: Latest News, Updates and Results of the Midterm Elections",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRkE0RU56MTU4ZThZQmZCOGo1UW8xQ0hsclZjVi1xdHhBckowdFd1WTV4RW1jX3ZpakRkOGhDbXNsWnFGTnZjT3lBXzZ2eTdCWGxnWktkQjFPQQ?oc=5",
+   "terbit_utc": "2026-12-23T20:46:45Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T01:20:17Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
@@ -1474,6 +1556,23 @@
    ],
    "pertama_dilihat_utc": "2026-12-23T13:18:40Z",
    "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Meet the Press: Latest Politics Stories with Kristen Welker on Trump Administration, Congress and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUaDJqZWZJUTVPWlM4UmNGRjU1MGNMbGdNbnlELW0tdDZMYWl4SEF6bGRLeWtqRllPcGJrOU5McVl2OWdkdjNMUUpNYWhYeDQ?oc=5",
+   "terbit_utc": "2026-12-23T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-10T08:00:00Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
     "Partai & Kongres"
    ],
    "jenis": "artikel",
@@ -5711,23 +5810,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Meet the Press: Latest Politics Stories with Kristen Welker on Trump Administration, Congress and More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUaDJqZWZJUTVPWlM4UmNGRjU1MGNMbGdNbnlELW0tdDZMYWl4SEF6bGRLeWtqRllPcGJrOU5McVl2OWdkdjNMUUpNYWhYeDQ?oc=5",
-   "terbit_utc": "2026-12-17T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-10T08:00:00Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Trump sends message to House after vetoing Epstein Files Transparency Act II",
    "ringkas": "The House clerk read a message from President Trump explaining why he vetoed the Epstein Files Transparency Act II. The president called the bill unconstitutional and added he had been “fully exonerated.”",
    "link": "https://www.nbcnews.com/video/trump-sends-message-to-house-after-vetoing-epstein-files-transparency-act-ii-275426885580",
@@ -9654,84 +9736,6 @@
    ],
    "jenis": "video",
    "seksi": "video"
-  },
-  {
-   "judul": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5",
-   "terbit_utc": "2026-12-12T01:00:22Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T01:00:22Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Dashcam video shows moment leading up to Tesla crash allegedly involving ‘Autopilot’ mode",
-   "ringkas": "Dashcam video shows the moments leading up to a fatal crash in Illinois allegedly involving Tesla’s “Autopilot” mode. The family of Dr. Syed Imam has filed a wrongful-death lawsuit, blaming Tesla for the collision.",
-   "link": "https://www.nbcnews.com/video/dashcam-video-shows-moment-leading-up-to-tesla-crash-allegedly-involving-autopilot-mode-275148357752",
-   "terbit_utc": "2026-12-12T00:54:53Z",
-   "feed": [
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-21T21:54:16Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Gunman kills one in targeted mosque attack",
-   "ringkas": "In Wisconsin, a terrifying attack on a Milwaukee mosque. Authorities say a 19-year-old man shot two people outside the Islamic Dawah Center, killing one of them. NBC News’ Maggie Vespa reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/gunman-kills-one-in-targeted-mosque-attack-275145797875",
-   "terbit_utc": "2026-12-12T00:40:42Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T00:40:42Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "President Trump works phones for holiday ceasefire in Ukraine",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUldYME1CWFhic0lEeHZ6bjFfdnYyRllraXNiVDhfOW1Zcmk3aFRFWUNBRGdWM3M1TWp3WGs2eVMydUpsTjZVRG02aWtqR3VQenh0cFNLdG5NZTRJZmg2cDQ4emw4VzhvRVNfVkFrZkFfbkZZbHpiS1JDNk9UektVZDB6dHI5a3JuSjZ6XzMwOXY1NXR4SW9HelRoaWpvQXh4YTB6b1lVVmVlYXhuUmxqdVh4U01tSGpF?oc=5",
-   "terbit_utc": "2026-12-12T00:34:10Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T00:34:10Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump administration’s new warning to Cuban regime",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeWRzcFBoTHRiSEpBZG1TTk9sbzdKVzhTa3MyenhDZW9wSl95U0hhRWhHQjliM1VSUjAyanNaVmU5c25yZU5ncVpFOWRWYVNNc3VCN2I0TERVbXZaX1JlcXdKRVRfZGZmcGtjVzJuYkZVbkZJaGNwMi15ZkRGV1JSdEZJcC1KSWxjTlN5NnlhMzRUakdOUDlfTk5ua0ozT21vandMNmwtZWlKdw?oc=5",
-   "terbit_utc": "2026-12-12T00:09:23Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T16:55:57Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
