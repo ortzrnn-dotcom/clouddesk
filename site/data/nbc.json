@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-26T03:59:36Z",
+ "dibuat_utc": "2026-12-26T07:17:14Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 588,
- "jumlah_24j": 22,
+ "jumlah": 589,
+ "jumlah_24j": 25,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 97
+   "n": 96
   },
   {
    "nama": "Iran",
-   "n": 18
+   "n": 19
   },
   {
    "nama": "Minyak",
@@ -48,10 +48,25 @@
   },
   {
    "nama": "Lainnya",
-   "n": 168
+   "n": 169
   }
  ],
  "artikel": [
+  {
+   "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+   "terbit_utc": "2026-12-26T05:00:21Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Dec. 25: Severe flooding, Russia-Ukraine ceasefire ends",
    "ringkas": "",
@@ -85,16 +100,47 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Suspect arrested in high-speed semi-truck chase",
+   "ringkas": "The chase saw speeds of more than 90 miles an hour and spanned across six counties in Tennessee. Now a suspect is in custody and facing multiple charges. NBC News’ Jesse Kirsch reports on the remarkable scenes captured on camera.",
+   "link": "https://www.nbcnews.com/nightly-news/video/suspect-arrested-in-high-speed-semi-truck-chase-275898949605",
+   "terbit_utc": "2026-12-26T00:17:07Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T07:17:14Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
    "judul": "Russia launches new attack on Ukraine as Christmas ceasefire expires",
    "ringkas": "After a 48 hour respite from the war, Russia took just moments to launch a new assault on Kyiv. NBC News’ Raf Sanchez reports.",
    "link": "https://www.nbcnews.com/nightly-news/video/russia-launches-new-attack-on-ukraine-as-christmas-ceasefire-expires-275898437692",
    "terbit_utc": "2026-12-25T23:50:18Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-26T01:20:17Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Severe flooding hits Northeast and South Georgia",
+   "ringkas": "A powerful holiday storm triggered major flooding across the country, leading to a state of emergency in Georgia and thousands of power outages in the Northeast. NBC News’ Sam Brock reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/severe-flooding-hits-northeast-and-south-georgia-275897925942",
+   "terbit_utc": "2026-12-25T23:36:48Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T07:17:14Z",
+   "kategori": [
+    "Lainnya"
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
@@ -115,21 +161,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-   "terbit_utc": "2026-12-25T21:00:25Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "King Charles calls for humanity amid the growth of AI in Christmas message",
@@ -246,6 +277,23 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Hundreds of flights canceled and thousands without power as storm tears through U.S.",
+   "ringkas": "A Christmas Eve storm that flooded parts of the East Coast and delayed flights stretched into Christmas Day, dumping heavy snow in western New York and leaving thousands of people without power.",
+   "link": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
+   "terbit_utc": "2026-12-25T16:06:25Z",
+   "feed": [
+    "Business",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T07:17:14Z",
    "kategori": [
     "Lainnya"
    ],
@@ -812,21 +860,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Trump on Trial: News, video, analysis and current events",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUnhCTk5YQ2htcHhjeW9sQzJGd3VrOTBvZGc1UkxGSWNtTkh4ampEcm9XSXJaakEtN1FfN0c2Sjd6STA1SE96RFdqR3NzeWs?oc=5",
-   "terbit_utc": "2026-12-24T12:17:38Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
    "ringkas": "A massive winter storm blankets large swaths of the U.S. Three people are killed in a Texas warehouse collapse. And Ukraine and Russia begin their Christmas ceasefire.",
    "link": "https://www.nbcnews.com/news/us-news/winter-storm-us-russia-ukraine-christmas-ceasefire-morning-rundown-rcna616262",
@@ -934,6 +967,37 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Trump on Trial: News, video, analysis and current events",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUnhCTk5YQ2htcHhjeW9sQzJGd3VrOTBvZGc1UkxGSWNtTkh4ampEcm9XSXJaakEtN1FfN0c2Sjd6STA1SE96RFdqR3NzeWs?oc=5",
+   "terbit_utc": "2026-12-24T05:19:58Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-24T13:18:18Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
+   "terbit_utc": "2026-12-24T04:47:37Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
+   "kategori": [
+    "Ekonomi",
+    "Suku bunga"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
@@ -979,22 +1043,6 @@
    ],
    "jenis": "video",
    "seksi": "video"
-  },
-  {
-   "judul": "Economy News and Videos: Latest on Tariffs, Stocks, Interest Rates and more",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9scjZwZlp1UUgya3hDcTJac1R3MGJjdTBxajA0aHNzTk1RVFlLVTVqeHl3RkVjNGFJcTc3eENwczNCVktYTkxGZ2hKbWtrWkFLR0E?oc=5",
-   "terbit_utc": "2026-12-24T00:47:15Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
-   "kategori": [
-    "Ekonomi",
-    "Suku bunga"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Trump announces extension of Chinese trade deal",
@@ -1152,6 +1200,21 @@
    "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
    "kategori": [
     "Minyak"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Iran: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
+   "terbit_utc": "2026-12-23T22:37:06Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T07:17:14Z",
+   "kategori": [
+    "Iran"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -2438,21 +2501,6 @@
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTFhYklVaUtjbEVqVHFBamNlQ1dmc3huSFBRNmtYZmgzalN5dHI5YVZHSDlzV0RMc29jdG10YlNSYWg3YjFZUzVJQnk5S0c5OXNZTDZKY293RDVxRk5ESTUzOWNnLTE0NGlUVE15eG9SM0ZfYnNmaU5JTldkZERFS1VQNEMwUWFTUjVFcnRkdjdUUlg0WklyaThyNi1SdGhobFE?oc=5",
    "terbit_utc": "2026-12-22T03:20:53Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Gaza: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rb1dTTUc2dG9KazZiM2tscF9DNjVKUTFKck15d2QybFFYay1NRWsxdVNYeHRvMEdmMDRzN1VNWmF2Zw?oc=5",
-   "terbit_utc": "2026-12-22T02:37:03Z",
    "feed": [
     "Google News"
    ],
@@ -9672,39 +9720,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
-   "ringkas": "A powerful explosion ripped through an ​area housing a chemical ‌industrial compound that includes an explosives factory in Belgrade ​early on Saturday, with ​the blast heard for ⁠kilometres around.",
-   "link": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184",
-   "terbit_utc": "2026-12-12T07:16:52Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T23:38:58Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/europe"
-  },
-  {
-   "judul": "Man killed in Islamic center shooting was a volunteer at the mosque",
-   "ringkas": "MILWAUKEE — The man killed in an attack at a Milwaukee Islamic center Friday was a volunteer working security at the mosque, a local Muslim leader and the man’s aunt said.",
-   "link": "https://www.nbcnews.com/news/us-news/man-killed-islamic-center-shooting-was-volunteer-was-involved-communit-rcna614172",
-   "terbit_utc": "2026-12-12T05:53:05Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T05:53:05Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
   }
  ],
  "errors": []
