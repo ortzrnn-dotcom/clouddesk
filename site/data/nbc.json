@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-27T09:53:55Z",
+ "dibuat_utc": "2026-12-27T13:07:43Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
  "jumlah": 589,
- "jumlah_24j": 17,
+ "jumlah_24j": 14,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 100
+   "n": 101
   },
   {
    "nama": "Iran",
@@ -32,11 +32,11 @@
   },
   {
    "nama": "The Fed",
-   "n": 3
+   "n": 4
   },
   {
    "nama": "Presiden AS",
-   "n": 164
+   "n": 165
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -44,20 +44,42 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 144
+   "n": 145
   },
   {
    "nama": "Lainnya",
-   "n": 175
+   "n": 174
   }
  ],
  "artikel": [
+  {
+   "judul": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+   "ringkas": "Lawmakers have urged President Donald Trump not to launch military action against Cuba, amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed...",
+   "link": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+   "terbit_utc": "2026-12-27T10:23:45Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T13:07:43Z",
+   "kategori": [
+    "Perang",
+    "The Fed",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/cuba"
+  },
   {
    "judul": "Millions set to shop in post-holiday surge",
    "ringkas": "While the Christmas holiday may be over, many people are still shopping and hoping to score some big deals in the days between Christmas and New Year’s. NBC News’ Steve Patterson reports.",
    "link": "https://www.nbcnews.com/nightly-news/video/millions-set-to-shop-in-post-holiday-surge-275915333815",
    "terbit_utc": "2026-12-27T00:45:52Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-27T01:20:20Z",
@@ -1006,7 +1028,7 @@
    "judul": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXM1YUFHc1ZrSjlyb09WUUVMYXR5VWxjRW95OVZvdU9qWFNoLVlyS3BGTGgwTV91YUowd3FLWlN4YzlWNU9Ja3ZfampTTGNFc3UzSThXVE8xVFNCak9IcktzS21pM1BWcDB6RzhRZFRXSWhvWS1nYjNJY2NFVkJpZTFrdEFmSURZa0VGQjRLUnE2U3hfWWVWdTdEQm9EZGs?oc=5",
-   "terbit_utc": "2026-12-24T18:38:00Z",
+   "terbit_utc": "2026-12-24T18:38:44Z",
    "feed": [
     "Google News"
    ],
@@ -9719,22 +9741,6 @@
    ],
    "jenis": "video",
    "seksi": "meet-the-press/video"
-  },
-  {
-   "judul": "Serbia mourns victims of devastating blasts that killed 13 and injured 1,700",
-   "ringkas": "Serbia began three days of national mourning on Sunday after a series of huge blasts at an explosives factory killed at least 14 people and injured more than 1,700, a tragedy that has rattled the Balkan state.",
-   "link": "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291",
-   "terbit_utc": "2026-12-13T12:10:03Z",
-   "feed": [
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T12:10:03Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/europe"
   }
  ],
  "errors": []
