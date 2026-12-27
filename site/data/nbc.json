@@ -1,9 +1,9 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-27T01:20:20Z",
+ "dibuat_utc": "2026-12-27T04:04:54Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 591,
+ "jumlah": 590,
  "jumlah_24j": 18,
  "kategori": [
   {
@@ -40,15 +40,15 @@
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 150
+   "n": 149
   },
   {
    "nama": "Partai & Kongres",
-   "n": 146
+   "n": 145
   },
   {
    "nama": "Lainnya",
-   "n": 172
+   "n": 173
   }
  ],
  "artikel": [
@@ -73,6 +73,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/storms-threaten-post-holiday-rush-home-275915333636",
    "terbit_utc": "2026-12-27T00:07:14Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-27T01:20:20Z",
@@ -140,7 +141,7 @@
    "judul": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamVXLVMyZjNHNWpfaS02YXdkZmJ6Tlo4ZTR3b010ZFNpYmJGTnFKMUJWZXBxeUxJSW5SVHhzUGNuZHNmSkE4dmRHWVRoMjNkRTBINFV5SURiQ0E2NEFiRk5rcDdMeGtOQWhFclNPQ09WdE84MzhKUzBHQ2xBQkhTWXZUUXlSUXhFVDRj?oc=5",
-   "terbit_utc": "2026-12-26T22:02:17Z",
+   "terbit_utc": "2026-12-26T21:10:00Z",
    "feed": [
     "Google News"
    ],
@@ -233,6 +234,22 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing, police say",
+   "ringkas": "Three children and a woman were stabbed to death at an apartment complex in St.",
+   "link": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
+   "terbit_utc": "2026-12-26T15:42:46Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T04:04:54Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
    "judul": "The U.S. jobs market is frozen. When it will thaw is anyone’s guess.",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2k2T3pNWWVoLXk2SkFFckZTY3pqN2FNQVJqLXFSN0lmUHVsT3RySHJlY05PVEZaOG84cEJkM0hhdXRPQWNqSGRnVzcweEpaTnJ0dnRtT0FwLVdlWElleV9EbUtEZXY2NTR5c2lnWjlEWjliSEtaaXVHMHNJelFJWmp1dGFZUEZ3NlVJQWQ1eWEyd3dhenB0Z29zdGFtUQ?oc=5",
@@ -283,7 +300,7 @@
    "judul": "Altered photos, no trial dates: DOJ’s sprawling anti-ICE protest case stalls",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb250d2hSeUVhSGY3RjFUYjdPMVB4OUs5N0h3cFB3c2I2WTd1SDE2Vk1YRTluc2hPWEl2b2VaejBCNTV4Umk0LTJfLV9hbmJLOVloWFN4aWt4OTU5cGlESkxPTGNRMkNTSDFVVE9rc3VxVnp2TlRoYWlaSHJNTHhxN2tDOVFuSzFYLWdESW5zM1hVdGhMUUVNZ2hfUkd0TW4yWW53UDUxb3RXMDJUd05WTGI1Ykl5OEg5aHdVZ1IxOU9FZ0xjczBrSlZWaGdrUQ?oc=5",
-   "terbit_utc": "2026-12-26T11:00:00Z",
+   "terbit_utc": "2026-12-26T11:00:40Z",
    "feed": [
     "Google News"
    ],
@@ -9733,38 +9750,6 @@
    ],
    "jenis": "video",
    "seksi": "now/video"
-  },
-  {
-   "judul": "Republicans win two House runoffs in Louisiana",
-   "ringkas": "Republicans won a pair of House runoffs in Louisiana on Saturday, NBC News projects, flipping a seat they redrew earlier this year and staving off any potential upset after a disappointing midterm cycle.",
-   "link": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
-   "terbit_utc": "2026-12-13T02:53:32Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T02:53:32Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/2026-election"
-  },
-  {
-   "judul": "Social Security Administration cuts off some computer connections from states to protect from cyberattacks",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3hYY0NZRzZvM1FyMTQ1REdIdWFPS0NqUGdEWlVxeXB5Y3lyNnRSSkpmcWRTbVR1dWVrUWFkRkFmVUdBU2RXWjRfZUdDbTUtY2ZDRDk5ZFB5ZVM2WnVDak1rLXlHUnAzTVpMb0RPTXZXWUY3ZFlidWtENEs1ZUpzWjJ3c1Vjc0F4WjhBNm9ZN1ZfWFRoVmltNm5sWHVyWG1Jb0dTR3ZIWTZYUEJwZ3MybXBhMTRpeHBaMWs4bQ?oc=5",
-   "terbit_utc": "2026-12-13T02:09:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T02:09:00Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
