@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-27T04:04:54Z",
+ "dibuat_utc": "2026-12-27T07:16:06Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 590,
- "jumlah_24j": 18,
+ "jumlah": 588,
+ "jumlah_24j": 17,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 165
+   "n": 164
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 149
+   "n": 148
   },
   {
    "nama": "Partai & Kongres",
-   "n": 145
+   "n": 144
   },
   {
    "nama": "Lainnya",
@@ -9717,40 +9717,9 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
-   "ringkas": "A federal judge on Saturday night ordered the government to keep East Potomac Park and its golf courses open indefinitely, putting a damper on President Donald Trump’s plans to swiftly transform it into a championship-style golf course.",
-   "link": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094",
-   "terbit_utc": "2026-12-13T05:09:58Z",
-   "feed": [
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T05:09:58Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/trump-administration"
-  },
-  {
-   "judul": "Republicans win two House runoffs in Louisiana, NBC News projects",
-   "ringkas": "Republicans Gabe Firment and Blake Miguez are projected to win the Louisiana runoff elections for House seats in the 5th and 6th Congressional Districts, finalizing the balance of power in Congress.",
-   "link": "https://www.nbcnews.com/now/video/republicans-win-two-house-runoffs-in-louisiana-nbc-news-projects-275181637711",
-   "terbit_utc": "2026-12-13T04:16:18Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T04:16:18Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (politik): HTTP Error 429: Too Many Requests"
+ ]
 }
