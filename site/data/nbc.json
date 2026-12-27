@@ -1,9 +1,9 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-27T07:16:06Z",
+ "dibuat_utc": "2026-12-27T09:53:55Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 588,
+ "jumlah": 589,
  "jumlah_24j": 17,
  "kategori": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 56
+   "n": 55
   },
   {
    "nama": "Suku bunga",
@@ -48,7 +48,7 @@
   },
   {
    "nama": "Lainnya",
-   "n": 173
+   "n": 175
   }
  ],
  "artikel": [
@@ -374,6 +374,22 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Stolen tractor-trailer takes police on a high-speed chase in Tennessee",
+   "ringkas": "A man is in custody after allegedly stealing a tractor-trailer and leading authorities on a high-speed chase that spanned several Tennessee counties.",
+   "link": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
+   "terbit_utc": "2026-12-26T00:28:48Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T09:53:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
    "judul": "Suspect arrested in high-speed semi-truck chase",
    "ringkas": "The chase saw speeds of more than 90 miles an hour and spanned across six counties in Tennessee. Now a suspect is in custody and facing multiple charges. NBC News’ Jesse Kirsch reports on the remarkable scenes captured on camera.",
    "link": "https://www.nbcnews.com/nightly-news/video/suspect-arrested-in-high-speed-semi-truck-chase-275898949605",
@@ -432,6 +448,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-26T01:20:17Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Man cleared of rape charges killed in crash with family on drive home from jail",
+   "ringkas": "A Brooklyn man cleared of rape charges was killed in a car crash along with his parents and one of his brothers Wednesday night as they headed home from the jail where he had been held, according to authorities.",
+   "link": "https://www.nbcnews.com/news/us-news/new-york-family-killed-car-crash-driving-wrongly-accused-son-home-jail-rcna616413",
+   "terbit_utc": "2026-12-25T21:47:18Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T09:53:55Z",
    "kategori": [
     "Lainnya"
    ],
@@ -4337,6 +4369,7 @@
    "link": "https://www.nbcnews.com/video/rihanna-home-shooting-suspect-allegedly-used-chatgpt-to-plan-attack-275561541564",
    "terbit_utc": "2026-12-19T01:31:47Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-19T03:55:54Z",
@@ -9702,24 +9735,7 @@
    ],
    "jenis": "artikel",
    "seksi": "world/europe"
-  },
-  {
-   "judul": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5",
-   "terbit_utc": "2026-12-13T07:51:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T07:51:00Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
- "errors": [
-  "Google News RSS (politik): HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
