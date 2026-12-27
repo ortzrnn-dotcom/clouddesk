@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-26T21:48:06Z",
+ "dibuat_utc": "2026-12-27T01:20:20Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 590,
- "jumlah_24j": 16,
+ "jumlah": 591,
+ "jumlah_24j": 18,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 99
+   "n": 100
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 57
+   "n": 56
   },
   {
    "nama": "Suku bunga",
@@ -44,14 +44,128 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 145
+   "n": 146
   },
   {
    "nama": "Lainnya",
-   "n": 171
+   "n": 172
   }
  ],
  "artikel": [
+  {
+   "judul": "Millions set to shop in post-holiday surge",
+   "ringkas": "While the Christmas holiday may be over, many people are still shopping and hoping to score some big deals in the days between Christmas and New Year’s. NBC News’ Steve Patterson reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/millions-set-to-shop-in-post-holiday-surge-275915333815",
+   "terbit_utc": "2026-12-27T00:45:52Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T01:20:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Storms threaten post-holiday rush home",
+   "ringkas": "Dangerous weather conditions were threatening the post-Christmas rush home on Saturday with two storm systems, including a nor’easter, putting both coasts on alert. NBC News’ Jesse Kirsch reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/storms-threaten-post-holiday-rush-home-275915333636",
+   "terbit_utc": "2026-12-27T00:07:14Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T01:20:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Good News Year-Ender: The moments of kindness and connection that inspired us in 2026",
+   "ringkas": "From unforgettable reunions to extraordinary acts of kindness, NBC Nightly News looks back at the moments that brought us together, lifted our spirits and reminded us of the good in one another in 2026. NBC News’ José Díaz-Balart and...",
+   "link": "https://www.nbcnews.com/nightly-news/video/good-news-year-ender-the-moments-of-kindness-and-connection-that-inspired-us-in-2026-275915845626",
+   "terbit_utc": "2026-12-27T00:00:37Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T01:20:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "U.S. warship spotted near Cuba as Trump weighs military action",
+   "ringkas": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area. Video showing the USS Hershel “Woody” Williams was captured on Thursday and uploaded to social...",
+   "link": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607",
+   "terbit_utc": "2026-12-26T23:41:02Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T18:58:30Z",
+   "kategori": [
+    "Perang",
+    "The Fed",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+   "ringkas": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a...",
+   "link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+   "terbit_utc": "2026-12-26T23:35:44Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T01:20:20Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamVXLVMyZjNHNWpfaS02YXdkZmJ6Tlo4ZTR3b010ZFNpYmJGTnFKMUJWZXBxeUxJSW5SVHhzUGNuZHNmSkE4dmRHWVRoMjNkRTBINFV5SURiQ0E2NEFiRk5rcDdMeGtOQWhFclNPQ09WdE84MzhKUzBHQ2xBQkhTWXZUUXlSUXhFVDRj?oc=5",
+   "terbit_utc": "2026-12-26T22:02:17Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T01:20:20Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Franklin: ‘I’ve never played dirty in my life’",
+   "ringkas": "Green Bay Packers linebacker Zaire Franklin said his family was threatened after he was involved in a play that resulted in a knee injury for Chicago Bears running back Kyle Monangai.",
+   "link": "https://www.nbcnews.com/video/packers-franklin-responds-to-play-with-bears-monangai-275911237819",
+   "terbit_utc": "2026-12-26T19:51:03Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T01:20:20Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "Florida police: 'One of the most horrific incidents we've had to deal with'",
    "ringkas": "Three children and a woman were stabbed to death at an apartment complex in St. Petersburg, Florida, and two other children were wounded, police said",
@@ -91,7 +205,8 @@
    "terbit_utc": "2026-12-26T16:53:08Z",
    "feed": [
     "Google News",
-    "Top stories"
+    "Top stories",
+    "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-26T21:48:06Z",
    "kategori": [
@@ -99,26 +214,6 @@
    ],
    "jenis": "artikel",
    "seksi": "weather/storms"
-  },
-  {
-   "judul": "U.S. warship spotted near Cuba as Trump weighs military action",
-   "ringkas": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
-   "link": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
-   "terbit_utc": "2026-12-26T16:37:42Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-26T18:58:30Z",
-   "kategori": [
-    "Perang",
-    "The Fed",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/cuba"
   },
   {
    "judul": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say",
@@ -267,6 +362,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/suspect-arrested-in-high-speed-semi-truck-chase-275898949605",
    "terbit_utc": "2026-12-26T00:17:07Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-26T07:17:14Z",
@@ -298,6 +394,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/severe-flooding-hits-northeast-and-south-georgia-275897925942",
    "terbit_utc": "2026-12-25T23:36:48Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-26T07:17:14Z",
@@ -4422,6 +4519,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/great-americans-a-conversation-with-iconic-singer-darlene-love-275556933731",
    "terbit_utc": "2026-12-19T00:07:05Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-24T21:52:28Z",
@@ -9667,91 +9765,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Family of slain Brooklyn chef arrives for funeral after joint effort by Trump and Mamdani",
-   "ringkas": "The family of Liang Jie Cai, who died after being beaten at a Brooklyn subway station, has arrived in New York City from China after President Donald Trump approved a request for their visas from Mayor Zohran Mamdani.",
-   "link": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263",
-   "terbit_utc": "2026-12-13T01:05:12Z",
-   "feed": [
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T01:05:12Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/donald-trump"
-  },
-  {
-   "judul": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
-   "ringkas": "Vice President JD Vance urged business leaders to do more to uplift working-class people during a G20 roundtable on Saturday, digging deeper into populist rhetoric he’s revived as speculation grows over a 2028 presidential bid.",
-   "link": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
-   "terbit_utc": "2026-12-13T00:18:46Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T00:18:46Z",
-   "kategori": [
-    "Ekonomi",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/jd-vance"
-  },
-  {
-   "judul": "Volunteer security guard hailed as hero after deadly mosque attack",
-   "ringkas": "A volunteer security guard is being hailed as a hero after he helped stop the gunman from Friday’s deadly shooting at a mosque in Milwaukee. NBC News’ Maggie Vespa reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708",
-   "terbit_utc": "2026-12-13T00:13:42Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T00:13:42Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Masked thieves burglarize LA mansions",
-   "ringkas": "In southern California, police are investigating back-to-back home burglaries at mansions in the Los Angeles area after masked thieves made off with thousands of dollars' worth of jewelry. NBC News' Dana Griffin reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/masked-thieves-burglarize-la-mansions-275176005833",
-   "terbit_utc": "2026-12-12T23:58:40Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T23:58:40Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Thousands march for chef who died after Brooklyn subway beating",
-   "ringkas": "Thousands marched in cities across the nation on Saturday to remember Jacky Liang, a 42-year-old chef who died after he was beaten at a Brooklyn subway station, and to call for safer public spaces. NBC News’ Valerie Castro reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832",
-   "terbit_utc": "2026-12-12T23:45:11Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-12T23:45:11Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
   }
  ],
  "errors": []
