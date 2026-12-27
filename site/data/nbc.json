@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-27T13:07:43Z",
+ "dibuat_utc": "2026-12-27T15:49:06Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 589,
- "jumlah_24j": 14,
+ "jumlah": 578,
+ "jumlah_24j": 17,
  "kategori": [
   {
    "nama": "Perang",
@@ -32,29 +32,95 @@
   },
   {
    "nama": "The Fed",
-   "n": 4
+   "n": 5
   },
   {
    "nama": "Presiden AS",
-   "n": 165
+   "n": 163
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 148
+   "n": 143
   },
   {
    "nama": "Partai & Kongres",
-   "n": 145
+   "n": 140
   },
   {
    "nama": "Lainnya",
-   "n": 174
+   "n": 170
   }
  ],
  "artikel": [
   {
+   "judul": "Israel’s new leader escalates abroad amid turmoil at home",
+   "ringkas": "Israeli Prime Minister Gadi Eisenkot , facing violent right-wing protests at home stoked by Netanyahu, oversaw the killing of a top Hezbollah commander in Lebanon",
+   "link": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
+   "terbit_utc": "2026-12-27T14:46:28Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T15:49:06Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/israel"
+  },
+  {
+   "judul": "Israel Launches Deadly Strikes Against Hezbollah Commander",
+   "ringkas": "Israel’s military launched a deadly strike against a senior leader of Hezbollah in Lebanon Saturday night. It is the first strike against the group under Israel’s new Prime Minister Gadi Eisenkot.",
+   "link": "https://www.today.com/video/israel-launches-deadly-strikes-against-hezbollah-commander-275920965763",
+   "terbit_utc": "2026-12-27T14:19:13Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T15:49:06Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Lawmakers Urge Trump to Not Launch Military Action in Cuba",
+   "ringkas": "Some lawmakers on both sides of the aisle are urging President Donald Trump to not launch military action against Cuba after a U.S. warship was spotted off the island’s coast. The bipartisan pushback comes as the president weighs...",
+   "link": "https://www.today.com/video/trump-weighs-military-action-in-cuba-lawmakers-push-back-275921989941",
+   "terbit_utc": "2026-12-27T14:09:49Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T15:49:06Z",
+   "kategori": [
+    "Perang",
+    "The Fed",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Nobel Peace laureate Maria Ressa calls Mark Zuckerberg a ‘dictator’",
+   "ringkas": "Nobel Peace Prize laureate and author of “The Fight Back” Maria Ressa sits down with Kristen Welker for a Meet the Moment conversation about her work standing up to former Philippine President Rodrigo Duterte and her perspective on...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/nobel-peace-laureate-maria-ressa-calls-mark-zuckerberg-a-dictator-275922501551",
+   "terbit_utc": "2026-12-27T14:00:09Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T15:49:06Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
    "judul": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-   "ringkas": "Lawmakers have urged President Donald Trump not to launch military action against Cuba, amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed...",
+   "ringkas": "Lawmakers have urged President Donald Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to...",
    "link": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
    "terbit_utc": "2026-12-27T10:23:45Z",
    "feed": [
@@ -72,6 +138,21 @@
    ],
    "jenis": "artikel",
    "seksi": "world/cuba"
+  },
+  {
+   "judul": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnZkS2FwRFZDcEdNdlVkdUVXbHBGSk1yR1BlZzhLUGFGVlFrWGtSclJ1Z1hiekZkY2pIMlRWb0xSWDJfWmp3VzFzbnpBSS1rMUpwV2QxUTdSZXg0U1ItNDFWZUEtVWlyNzV3Mmh2cUNRZTAyOE5FWTNYTmQ0Zm13ODdGeFpGSldTM044aDg1cEJZdW43Y25HQTRLU3AwZ2VTeTlzU2kyb2JqRU5uaHc?oc=5",
+   "terbit_utc": "2026-12-27T09:35:11Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T15:49:06Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Millions set to shop in post-holiday surge",
@@ -111,11 +192,29 @@
    "link": "https://www.nbcnews.com/nightly-news/video/good-news-year-ender-the-moments-of-kindness-and-connection-that-inspired-us-in-2026-275915845626",
    "terbit_utc": "2026-12-27T00:00:37Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-27T01:20:20Z",
    "kategori": [
     "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+   "ringkas": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefire ended late Friday, prompting urgent warnings across the country and dashing faint hopes that the first of three Christmas truces would be extended. NBC News’ Raf...",
+   "link": "https://www.nbcnews.com/nightly-news/video/russian-strikes-pummel-ukraine-as-christmas-ceasefire-expires-275915845617",
+   "terbit_utc": "2026-12-26T23:44:34Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
+   "kategori": [
+    "Perang"
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
@@ -142,7 +241,7 @@
   },
   {
    "judul": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
-   "ringkas": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a...",
+   "ringkas": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether President Donald Trump’s construction plans for several Washington, D.C., landmarks are approved before Democrats take control of...",
    "link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
    "terbit_utc": "2026-12-26T23:35:44Z",
    "feed": [
@@ -285,23 +384,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-   "ringkas": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
-   "link": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
-   "terbit_utc": "2026-12-26T11:17:02Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/ukraine"
   },
   {
    "judul": "No water, no power: When the essentials for daily life are unaffordable",
@@ -617,7 +699,7 @@
   },
   {
    "judul": "Hundreds of flights canceled and thousands without power as storm tears through U.S.",
-   "ringkas": "A strengthening coastal storm is set to bring “a myriad of hazards” to the Mid-Atlantic and Northeast later in the weekend and into next week, the National Weather Service warned Saturday.",
+   "ringkas": "A strengthening coastal storm is set to bring “a myriad of hazards” to the mid-Atlantic and Northeast later in the weekend and into next week, the National Weather Service warned Saturday.",
    "link": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
    "terbit_utc": "2026-12-25T16:06:25Z",
    "feed": [
@@ -9471,276 +9553,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
-   "ringkas": "Israel’s new foreign minister has signaled a major diplomatic reset with its Western allies and prominent critics, just days after Prime Minister Gadi Eisenkot took power.",
-   "link": "https://www.nbcnews.com/world/israel/israel-seeks-diplomatic-reset-west-eisenkot-continues-gaza-strikes-rcna614297",
-   "terbit_utc": "2026-12-13T15:44:34Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/israel"
-  },
-  {
-   "judul": "Post Game: While Harris leads 2028 polls, ‘the polls don’t matter’",
-   "ringkas": "Leigh Ann Caldwell, Jeh Johnson and Lanhee Chen join the Meet the Press Post Game for an extended conversation on the week’s biggest political stories.",
-   "link": "https://www.nbcnews.com/meet-the-press/video/post-game-while-harris-leads-2028-polls-the-polls-don-t-matter-275193925619",
-   "terbit_utc": "2026-12-13T15:36:07Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "meet-the-press/video"
-  },
-  {
-   "judul": "Cpl. Thomas H. Begay, WWII War Hero, Dies at 101",
-   "ringkas": "Cpl. Thomas H. Begay, a member of the U.S. Marines’ elite Navajo Code Talkers, has died at 101. While serving in the Marine Corps, Begay used his native language to transmit secret tactical messages about Japanese troop movements and...",
-   "link": "https://www.today.com/video/cpl-thomas-h-begay-navajo-code-talkers-member-dies-at-101-275190341906",
-   "terbit_utc": "2026-12-13T15:16:01Z",
-   "feed": [
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Thom Tillis says ‘all roads lead to Lutnick’ in Nvidia scandal: Full interview",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRkNtRTNtY2lza3IxTUhpZ2ljbnA4NUpKWGV1V0Q1eUFwUDRnRzNyWWpCWHRab2VEMk05VjRuMUFfb21KclpaTXNGMDZfWGRWTmk0SlRPOUFUV3pGUDZtSUNPUWFXZWdxN3lTWUxEbHpvR0ZjUV9kOHRsUHhObW1BNHRDQm44aTBkNjdGUmFYRzBBZ2ExTjNtRGdrTHl0LWdVT0g5di1ma0l1NlA0c3dHcGxxYy1BVkpoVXlXV1FrMGFrOHVSZlpTWGJZREVzUQ?oc=5",
-   "terbit_utc": "2026-12-13T15:02:46Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Thom Tillis: President Trump ‘made a bad bet early’ with Putin",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1N5ZkFNd0FyV3NpY0QwUC1CejdjMHc5cjJjQnFMaXQ5aTIzc3d1Y2lJTFQyM2dsYXNtc2RDa3h0OUdiSThLUkJvT2l0RzFFaVpjWG5hNXJDOTcyc2JyTktlSXdxTUpGeUpiSXFTTy1ucmZCa211R2pVa1d1ZFVQRkwycldPMU41S01VZlBiNE9qMTZlcWJ3aDZQVTE2SDBYUUY0LWJCZjZaMXlJYkh2dS1TeHBWZXh3?oc=5",
-   "terbit_utc": "2026-12-13T14:57:38Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Rahm Emanuel: Alexandria Ocasio-Cortez will ‘of course’ get his support, if she wins senate primary",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM1hsX2lUYk8yNXFOM0tOSUs1dEtHNDBMck8zTXF5MTczd2ZWWEw5MndiOVhEWFNaN2ZwdUNSaUZBbUtnUlJjb3RNem43bmMwTlVqRFo0T0dZeVRGUnYzWUFtSzREWndGNHluT3JZZFFmVkVlemloRG1RN0U4aDJMbnhDZVFUSWpudmpuUGY3NXpNSXhYQlZaSnZMODBQT3d0bklpdm83NkVDZUZsRWZIS193cDlEQnFuNVB3eVAtVlZrb1c3NGVmX2FHSERnT0pVUlVseFVteHR3RW5BNzM5WWktUldqRTh2?oc=5",
-   "terbit_utc": "2026-12-13T14:42:41Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T08:49:32Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal",
-   "ringkas": "Sen. John Kennedy, R-La., said the Senate may plan to ask Secretary of State Marco Rubio and Treasury Secretary Scott Bessent to testify about the ongoing fallout from the scandal surrounding Nvidia CEO Jensen Huang.",
-   "link": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
-   "terbit_utc": "2026-12-13T14:30:09Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
-   "ringkas": "Sen. John Kennedy, R-La., said the Senate may plan to ask Secretary of State Marco Rubio and Treasury Secretary Scott Bessent to testify about the ongoing fallout from the scandal surrounding Nvidia CEO Jensen Huang.",
-   "link": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
-   "terbit_utc": "2026-12-13T14:30:09Z",
-   "feed": [
-    "Business",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "NYC mayor says there’s been ‘no evidence’ to suggest subway attack on chef was a hate crime",
-   "ringkas": "New York City Mayor Zohran Mamdani said Sunday there was “no evidence” that the deadly subway attack on Liang “Jacky” Jie Cai was a hate crime.",
-   "link": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
-   "terbit_utc": "2026-12-13T14:15:09Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T16:23:14Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "Mamdani says there’s been ‘no evidence’ to suggest NYC subway attack was a hate crime",
-   "ringkas": "New York City Mayor Zohran Mamdani said Sunday there was “no evidence” that the deadly subway attack on Liang “Jacky” Jie Cai was a hate crime.",
-   "link": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
-   "terbit_utc": "2026-12-13T14:15:09Z",
-   "feed": [
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "Poll: Who’s ahead in the 2028 Democratic presidential primary? It depends how you ask",
-   "ringkas": "Former Vice President Kamala Harris is either the early front-runner for the 2028 Democratic presidential nomination, or one of a handful of possible contenders polling neck and neck in a wide-open primary.",
-   "link": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
-   "terbit_utc": "2026-12-13T14:00:40Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T14:00:00Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/2028-election"
-  },
-  {
-   "judul": "Poll: Americans split on top priorities for the next Congress after big Democratic wins",
-   "ringkas": "Americans want the new Congress to bring change and a greater willingness to compromise to Washington, but disagree on what policies matter most, according to a new national NBC News Decision Desk Poll powered by SurveyMonkey.",
-   "link": "https://www.nbcnews.com/politics/politics-news/poll-americans-split-top-priorities-congress-big-democratic-wins-rcna613281",
-   "terbit_utc": "2026-12-13T14:00:40Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T14:00:00Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "Mamdani says Milwaukee mosque shooting raised a ‘sense of fear’ among Muslims: Full interview",
-   "ringkas": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city and calls out what he describes as the “normalization...",
-   "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-says-milwaukee-mosque-shooting-raised-a-sense-of-fear-among-muslims-full-interview-275189317772",
-   "terbit_utc": "2026-12-13T14:00:10Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T14:00:10Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "meet-the-press/video"
-  },
-  {
-   "judul": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans",
-   "ringkas": "NBC News Chief Data Analyst Steve Kornacki joins Meet the Press to analyze NBC News’ latest Decision Desk poll and what voters have to say about the incoming Democratic-controlled Congress.",
-   "link": "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767",
-   "terbit_utc": "2026-12-13T14:00:07Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T14:00:07Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "meet-the-press/video"
-  },
-  {
-   "judul": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
-   "ringkas": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) discusses the outrage and fallout from the killing of Chinese chef Jacky Liang, saying he hasn’t seen evidence that the attack was driven by “hate...",
-   "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682",
-   "terbit_utc": "2026-12-13T14:00:06Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T14:00:06Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "meet-the-press/video"
-  },
-  {
-   "judul": "Mamdani reacts to Alexandria Ocasio-Cortez’s Senate bid and its impact on the presidential race",
-   "ringkas": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) expresses enthusiasm for a “new direction” in the 2028 Democratic presidential primary after Rep. Alexandria Ocasio-Cortez (D-N.Y.) announced her bid...",
-   "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-reacts-to-alexandria-ocasio-cortez-s-senate-bid-and-its-impact-on-the-presidential-race-275188805804",
-   "terbit_utc": "2026-12-13T14:00:05Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T14:00:05Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "meet-the-press/video"
   }
  ],
  "errors": []
