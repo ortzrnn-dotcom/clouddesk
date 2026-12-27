@@ -1,9 +1,9 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-27T19:13:42Z",
+ "dibuat_utc": "2026-12-27T21:01:46Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 94,
+ "jumlah": 93,
  "jumlah_24j": 0,
  "kategori": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "nama": "Proklamasi",
-   "n": 11
+   "n": 10
   },
   {
    "nama": "Nominasi & penunjukan",
@@ -50,7 +50,7 @@
  "topik": [
   {
    "nama": "Tarif & dagang",
-   "n": 11
+   "n": 10
   },
   {
    "nama": "Energi & minyak",
@@ -1324,21 +1324,6 @@
     "Proclamations"
    ],
    "topik": [],
-   "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
-  },
-  {
-   "judul": "ADJUSTING IMPORTS OF ROBOTICS, INDUSTRIAL MACHINERY, AND THEIR PARTS AND COMPONENTS INTO THE UNITED STATES",
-   "link": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/",
-   "terbit_utc": "2026-10-28T20:03:48Z",
-   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Within the past 90 days, the Secretary of Commerce (Secretary) transmitted to me a report on his investigation into the effects of imports of robotics and industrial machinery, as well as their parts and…",
-   "kategori": "Proklamasi",
-   "kategori_resmi": [
-    "Presidential Actions",
-    "Proclamations"
-   ],
-   "topik": [
-    "Tarif & dagang"
-   ],
    "pertama_dilihat_utc": "2026-12-13T14:57:57Z"
   }
  ],
