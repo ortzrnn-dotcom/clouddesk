@@ -1,14 +1,14 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-26T23:21:53Z",
+ "dibuat_utc": "2026-12-27T11:34:12Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 338,
- "jumlah_7h": 61,
+ "jumlah": 341,
+ "jumlah_7h": 53,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 117
+   "n": 118
   },
   {
    "nama": "Geopolitik & perdagangan",
@@ -16,11 +16,11 @@
   },
   {
    "nama": "AI & teknologi",
-   "n": 71
+   "n": 74
   },
   {
    "nama": "Iklim & energi",
-   "n": 43
+   "n": 44
   },
   {
    "nama": "Davos",
@@ -37,6 +37,36 @@
  ],
  "artikel": [
   {
+   "judul": "Bill Gates on Reddit: I agree with Elon Musk and Stephen Hawking about artificial intelligence",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWdCajhYOE5BODRlajlHZkZncDZIWUUwUkZjQnd5em0wXzl6dTJIdnNpRUV1STNCRFAtRF9zbVpqSGFpVnRoeGZFUnM1OXoycVZONDJJLUFPU2g0a252eU52UzlfWkJibXU4X1RYSENUVVZ5c0dZa3RPZHBZUDRfejNpMGs3RExKelAtQzRjREtORmRJUjR2NlcwRXhrVXVMamRZcFFFNjVjNlE?oc=5",
+   "terbit_utc": "2026-12-27T05:24:27Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
+  },
+  {
+   "judul": "Why it could take 1,000 years for men and women to be equal in South Asia",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTDJJeFBLczJkQWNlLWlxLWVLR3Vad3dJU1JPRkx4YmFyU1ZnbUJvRFN5QjRydjUwOUpzcnBWYmtYNTEzRHhhMWhMdThvNE56MU91WEpVVldaeVlJaTNwNFVEUHVndHdxaXdPWDVHV1dFRncxNjdqalFrX1RMdllpai1BQjRucDdaOVd2ZVpXTm9POGc?oc=5",
+   "terbit_utc": "2026-12-27T05:13:26Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
+  },
+  {
+   "judul": "Growth must be much more equitable, says Jim Yong Kim",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZlJob1NnTHRlZEszSWgxNzJRaWpjLVV5MEZDWmF6bjZVWWNJNjRtOGl2WFRQWHptNnNEU0lqRTVmM29xY2VmbE5TU1d2dW5xUUFwdGhJMWctYlRzWWRoU2N4MFdjVzBQakk3M0JNNjdpRnlZYjNsWHBER3VST1lyQkp6aUZmbDlDSTVQUkNQV2pzQXhKQ05XeV9uU2kzeVhf?oc=5",
+   "terbit_utc": "2026-12-26T18:55:24Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
+  },
+  {
    "judul": "Sign in - World Economic Forum events",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UMkRwZ0haNlZpd1VFTXZqeTNsVTY1XzRZU0VGTEZjUW9Vek1rZ0FTNGk2VzhSN1U1VnB4NTZEdWxmOVlrdnVhcXNn?oc=5",
    "terbit_utc": "2026-12-26T15:16:53Z",
@@ -49,7 +79,7 @@
   {
    "judul": "Das Jahrestreffen öffnet die Türen",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIT1Iwd1pPUHZTQ0FvSGRnM3ZqLTJLS3lnV1JVaU55bDMtWE9ROGxrWjVmNk0zelNqdE9nYTdDU2ItY0NTTkVwQWdTSlZVbDJVc3R3?oc=5",
-   "terbit_utc": "2026-12-26T14:18:42Z",
+   "terbit_utc": "2026-12-26T14:18:43Z",
    "topik": [
     "Lainnya"
    ],
@@ -62,16 +92,6 @@
    "terbit_utc": "2026-12-26T02:48:10Z",
    "topik": [
     "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
-  },
-  {
-   "judul": "Growth must be much more equitable, says Jim Yong Kim",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjg0dkhuanNqdF9rRXBwVDdLRVpUcHJxM0RSUUJCcUJEUEE3MUVSbHVkakY4MTdocjNva3N6NTJUN0luRFo5UndZRzJNaTBvYi1GWmtCc2t4cHZLN3hsY2xiY0Y3Uk5QYXZ4c1pzdHRJaV9VajhFQTh4ZGVmSk9OSFBsQ0RqcmpLdzFzUERkbGdRdFg5VWVtZUNZVE9RZ01F?oc=5",
-   "terbit_utc": "2026-12-26T02:25:20Z",
-   "topik": [
-    "Ekonomi & keuangan"
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
@@ -137,6 +157,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-25T23:26:26Z"
+  },
+  {
+   "judul": "How small language models can help bridge Africa’s AI language gap",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGRWSjdvUnVIMmhacTRmWUtvQmxMNEoxeDFYWVZ4QWd3OVBYalFQclBRSlpVRlFLemFoM3ZCYnVXTFBHS2Z0bms5UjZXMzEwQ3NWRm5zdEc3RnF6MEI3dGZTbndXWWs5dlcxdFlQRExDdzFHcTdVY1BCWTMxSHRCbmJXXzJnNG1XbDRqUWg1N1lTRzctd3NlUVBpLWRmX0c1UGUxRVJ3VldlV3doalE?oc=5",
+   "terbit_utc": "2026-12-23T19:21:33Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
   },
   {
    "judul": "Insights into key services trade barriers at the sector-specific level, including financial services, ICT services, transportation and logistics and tourism",
@@ -480,6 +510,27 @@
    "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
+   "judul": "Finland is aiming for the world's best digital financial literacy by 2030. Here's how it will do it",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0dzcTd4b2xBeXl1eE9OVnRkaFhqUFZad1k0OHBvbjRuNWt6RTl3aGZLOHByTE9Tcnl6OWFEcmNHN1dEMjJuUDNtOWdrRlVDLWVKM0ZmTFZRVy1GZnowM0RWNEtvT2dHdUFNSDBNRDBPTFlDUGlROTRmYkZwdDVIRXhCVExIeVNkcTFzaWdkSE04VG5Xa0QwWWhwaW13Z0doajBFYURwUXVwVUYzQ0pSWg?oc=5",
+   "terbit_utc": "2026-12-21T08:39:48Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
+  },
+  {
+   "judul": "What Hong Kong’s new five-year plan reveals about the future of global intermediary hubs",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRi1oQWRxTzFRRTdmM2lHaEsxMkFwbk0yQWhDMHd4SFRQVG85LWVnLTdiTFhoNXBPOUswZjZJRkpvUzlHbjdnMGQ4Zm5wNXROQTliMDA1THk0MDBpWHYwTDdNY25DVkNxSGtoWlNvelRqZlNHZDJxaUZQbHdMYUtLdWJQb1Y4WTN6S0lqdTZKM1E1elVFTi1TbEpZMVlKVDVWbm5QeGpabkt0MzFU?oc=5",
+   "terbit_utc": "2026-12-21T08:13:10Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
+  },
+  {
    "judul": "Resources - Global Plastic Action Partnership - East Coast Economic Corridor in West Bengal",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX2txRTlPcWJTQVY4bk0yZGFqRXVQNUFpLUtySm5QdFRnQWdGMUg2N3ZiX2xXM2xwc3M2Tmk4WkljNHE2cGVIY05KZVpIcWs4ZV9XbkN6aVF5MWtMdlRRSXhrbTlYN21iaVVWa0dHU1ROejdnOVBzYlpEeUNIT3RLMm16aDdKSGVRc1hocU4wRWNRT2FSd1FhWVpiLXhyMVVHbWpjWm8yZ2lFY2UyeTVCTmI1cnNrTXVNaldaNDhtbzg1ZmZCcFFJQjJTNkV4aTRnZGRORWVKYnluY0FibndnY0ZrZjRsZW45Qzh4enphRTVjaWs?oc=5",
    "terbit_utc": "2026-12-21T08:00:00Z",
@@ -498,16 +549,6 @@
    ],
    "jenis": "laporan",
    "pertama_dilihat_utc": "2026-12-24T11:41:39Z"
-  },
-  {
-   "judul": "Here's how we make the $9 trillion global food supply chain sustainable",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaVRneTMtcV96aldaMVVqaGgtVV84RnhvWGhoTERQN09Vd2NlY1cwdk9meFRQYUN5bXcxWlZkenotaWYzUURkTlE0Tm1UREFtTzVjVFJkX0hWTkJIdXpOVGRrV2VKdjU5VWRYVVZXNU1FUTZKbElkZndKM2d3MjUyMXhmVlpiNkNxTmpyb3dfYnpiS3B2Z1AyRjlVMVc3eTZxTlM4TVJkZUl0WGZZb3N6czl2UlZ2dThWTUg4ZE9EYmFrQm0wc1Z4dHBPa3V0WFZfZ0RXQVFERTdOZVQzbTlCRmZqYk5xSFVH?oc=5",
-   "terbit_utc": "2026-12-21T08:00:00Z",
-   "topik": [
-    "Geopolitik & perdagangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-24T23:29:36Z"
   },
   {
    "judul": "Resources - Global Plastic Action Partnership - How LSE Business Review covered 2026",
@@ -590,16 +631,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-22T23:26:33Z"
-  },
-  {
-   "judul": "Join us and help move the world forward",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pd0g2aVF2WjBpclhWS1dQVHVxWnBEb3hzbHNNRkdlcVliZFdRZ0JCRzloODlHd2U3REk4ZWdwUjkxUG9nV1E?oc=5",
-   "terbit_utc": "2026-12-20T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
   },
   {
    "judul": "Resources - Global Plastic Action Partnership - DP22339 Fertility and Growth: Past, Present, and Future",
@@ -717,16 +748,6 @@
    "pertama_dilihat_utc": "2026-12-19T23:18:54Z"
   },
   {
-   "judul": "Is an economy always about strength in numbers?",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeFpnNS1Nd2Y1WERlZ19kNXNibmx6MGh5MlpFSmZMUEZzNU9LZS14YjljZGdTVm1DTWJ3MHNYcmVvbUpwaWZTUmF1RnQ3RG8yTGVWS0dmQl9CRkZkTmtmVXE0Q0ROWVJsTXBwZVdrSXlSY2pHUWdpTG5PMWQ3NXRUYm1LWXZiSmM2OUdtTEhn?oc=5",
-   "terbit_utc": "2026-12-18T16:02:43Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
-  },
-  {
    "judul": "AI and tech are changing how space missions operate",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejMtUk02UEEtdlpFUHZPTmJTVndEaXY1ZDdsUWVXSXk5YlZ2NmpiTERiNGpQTHlycmhSNk01ZGtxNWNrTGxQUWI2bG5rVnBwLTd3NFNwY3ctc2RvU1NoNVg4dnRCY2pPUGFCU05sN25TV3VkcHBub2VCUUhNRVdFbmY1RHBXc1NPaWdwSkxxRV9PVTdJT0YtYVNHQW5pUWNlVm51RHRjUTA?oc=5",
    "terbit_utc": "2026-12-18T15:28:54Z",
@@ -795,6 +816,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
+  },
+  {
+   "judul": "Is an economy always about strength in numbers?",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeFpnNS1Nd2Y1WERlZ19kNXNibmx6MGh5MlpFSmZMUEZzNU9LZS14YjljZGdTVm1DTWJ3MHNYcmVvbUpwaWZTUmF1RnQ3RG8yTGVWS0dmQl9CRkZkTmtmVXE0Q0ROWVJsTXBwZVdrSXlSY2pHUWdpTG5PMWQ3NXRUYm1LWXZiSmM2OUdtTEhn?oc=5",
+   "terbit_utc": "2026-12-18T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
   },
   {
    "judul": "4 trade and investment trends that shaped 2026",
@@ -1263,16 +1294,6 @@
    "pertama_dilihat_utc": "2026-12-16T23:23:45Z"
   },
   {
-   "judul": "Faith leaders are converging on AI ethics. Here are the questions they want leaders to ask",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWxxTWdXTl8tbE1TTjJBV0ZqNDZUQnp1WncteDc3UGFieThQUnRpSU11UDY0M21OV3B2NngyU3ZXcV9EaTFmRXpwQ1hKT0dkU1R5OU9VdTRkc2RyWHZRcW9HSmdkRWxNdXVaRTNBNl9INnA5cnVqeC1OcGpRV1JhMm9YYnlsdnczQ3Jmcmk0NTVGLVRhRWFIcGJRNW5YOV9aQzQ3UmVn?oc=5",
-   "terbit_utc": "2026-12-16T14:06:08Z",
-   "topik": [
-    "AI & teknologi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
-  },
-  {
    "judul": "LNG Supply Shocks Asia: Stress Tests for Energy Security",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzI3WU1jVXk2bkR4ejRvdHFOVG5oZmp6VXZsMUhaTmx2YVJ3SEozVkxBTmZDWFl3Z3JTTGhnY1ZoV2hHRVFXVFJ3U3h3Ukt5VlFVTjVGT0hpcXdlT2tYZTdpMWR1ajR3N2RuNkNReW1wcmFBSWhSSWM1YWhrcjFQWWhFQmgzdGZNa0lOTWJ1QzJVY1ZVOC1CRE9CNjVtUnMwMUNZ?oc=5",
    "terbit_utc": "2026-12-16T12:23:49Z",
@@ -1292,6 +1313,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-16T23:23:45Z"
+  },
+  {
+   "judul": "Faith leaders are converging on AI ethics. Here are the questions they want leaders to ask",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWxxTWdXTl8tbE1TTjJBV0ZqNDZUQnp1WncteDc3UGFieThQUnRpSU11UDY0M21OV3B2NngyU3ZXcV9EaTFmRXpwQ1hKT0dkU1R5OU9VdTRkc2RyWHZRcW9HSmdkRWxNdXVaRTNBNl9INnA5cnVqeC1OcGpRV1JhMm9YYnlsdnczQ3Jmcmk0NTVGLVRhRWFIcGJRNW5YOV9aQzQ3UmVn?oc=5",
+   "terbit_utc": "2026-12-16T08:00:00Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
    "judul": "What's next after COP31 ended without consensus? 5 outcomes to build on at Davos and beyond",
@@ -1407,6 +1438,27 @@
    "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
   },
   {
+   "judul": "Built to last: how manufacturers can lead resilience across society",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekYxdVZXSGUzRG9iWElLNzJ4X0VNRG5GUFF4RFVMenQySHRQdzd4UmtxbUw0Q2JRUW5sV254RXlrVWhCNDFkdkRSdHhjSWZ4X2prVV8wUW5teE55UWNNT05MNWFicmpHNnZRQmU2bE5fVXIwM2FSVHMyakJfZUphT1JlMlYxVjNkTjk0LTVkZ0FtYmtOcUxHSWNWNllOMEU5TkhWRFBEMFZZRG9NUFJ6MnZTU28xTnBXcTdnaGdCZw?oc=5",
+   "terbit_utc": "2026-12-16T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-15T12:25:11Z"
+  },
+  {
+   "judul": "How stress tests can protect Asia's energy security from LNG supply shocks",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzI3WU1jVXk2bkR4ejRvdHFOVG5oZmp6VXZsMUhaTmx2YVJ3SEozVkxBTmZDWFl3Z3JTTGhnY1ZoV2hHRVFXVFJ3U3h3Ukt5VlFVTjVGT0hpcXdlT2tYZTdpMWR1ajR3N2RuNkNReW1wcmFBSWhSSWM1YWhrcjFQWWhFQmgzdGZNa0lOTWJ1QzJVY1ZVOC1CRE9CNjVtUnMwMUNZ?oc=5",
+   "terbit_utc": "2026-12-16T08:00:00Z",
+   "topik": [
+    "Geopolitik & perdagangan",
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
+  },
+  {
    "judul": "How can we hedge income fluctuations?",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUndibUp2YUMzSi0xYkZBMGZGNkpSWDdpVjY5UnQ1UUZJcnQ4SGh5ODh5OW5TRk8wdkJGbnV5c0dlaUNHMWVBZy1ObG9rY2hBYnU0Q2RWTzJsS1BWU3lyUlAtLVJXSzRnNmxQY2hZWHFVQzYzdzJNZHE4NDFqdUxvUlY0aGNaYS1pbXdR?oc=5",
    "terbit_utc": "2026-12-16T07:38:19Z",
@@ -1478,16 +1530,6 @@
    "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
-   "judul": "Can the UN still protect our human rights?",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15U3BuMUcxbDUtdGpPR0V6U1g4ZlNZWGxfMGZveFYtVVFaVlg4WjRkcEQ0LTdxclNNNzRLWG42Vlg0dGtqcnVfQXNWcXdrZTVNelR5ZUJ5R0RYT2tJalA1WloyLVk?oc=5",
-   "terbit_utc": "2026-12-15T15:35:18Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
-  },
-  {
    "judul": "Industrial resilience amid geopolitical fragmentation",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFYwN05SUENFellTNWsxbWtXVzdVcF9LNzE4TDVTTHc4UmdIRDhkY21yV0NCak1JUVhZX04tQ09tUnhfUXEzYTBSMzZaQnJsR0xPdm5uaTFGZlc5c3o4NWVzTHlxcmEtdTl2TmlKT3B2eU1EQk1sQTZiTTFXMXh6dDFkdlFqWnNNZE81UUpBNHZoNHRUUG1qT2JwRG9sWEhNWkFPMlRBWlpMV2hQNVU5bW9rNVd4UQ?oc=5",
    "terbit_utc": "2026-12-15T13:24:44Z",
@@ -1549,16 +1591,6 @@
    "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
   },
   {
-   "judul": "Built to last: how manufacturers can lead resilience across society",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekYxdVZXSGUzRG9iWElLNzJ4X0VNRG5GUFF4RFVMenQySHRQdzd4UmtxbUw0Q2JRUW5sV254RXlrVWhCNDFkdkRSdHhjSWZ4X2prVV8wUW5teE55UWNNT05MNWFicmpHNnZRQmU2bE5fVXIwM2FSVHMyakJfZUphT1JlMlYxVjNkTjk0LTVkZ0FtYmtOcUxHSWNWNllOMEU5TkhWRFBEMFZZRG9NUFJ6MnZTU28xTnBXcTdnaGdCZw?oc=5",
-   "terbit_utc": "2026-12-15T11:04:48Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-15T12:25:11Z"
-  },
-  {
    "judul": "Global health in 2026: 5 stories that defined the year",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdXhKOGxyM2RXd1p6VE5rd1FTVGJwellOcDZINC1hUGRLTF9tNUpMMXpqWWhKdmpyeGhrNV9SY2ZjVENJZFlfNExMMkN5X0tTZThJSWY5by1sYTJyejlVTHdvVHdSU3QtZDR4V3d3bjdrZWlTNDJ5RWVWZVZjM1RoQjg3Vll6cC1fd0JZMVlwdTlXZw?oc=5",
    "terbit_utc": "2026-12-15T10:58:34Z",
@@ -1587,6 +1619,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-20T11:26:11Z"
+  },
+  {
+   "judul": "Can the UN still protect our human rights?",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15U3BuMUcxbDUtdGpPR0V6U1g4ZlNZWGxfMGZveFYtVVFaVlg4WjRkcEQ0LTdxclNNNzRLWG42Vlg0dGtqcnVfQXNWcXdrZTVNelR5ZUJ5R0RYT2tJalA1WloyLVk?oc=5",
+   "terbit_utc": "2026-12-15T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
    "judul": "Climate Impacts on Oceans and Coastal Economies in Asia and the Pacific",
@@ -3510,16 +3552,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
-  },
-  {
-   "judul": "Risk taker? This is what's happening in your brain",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2ppcW03MzZCUmthTTVnLUwyU0dmYjF2R0lLUGdnQ1l3ZWlBdktqRzBsQTQtRjFJOW10c05JRi1BV0wxZl9Hb3pFNHBlRGQyeDBIc2RjT3B6MVg4eTE2MmJseDREc2t2Xzlsa0NERjZrekRtTkNyMklGaTFSNWZBTi1PbnF2Z1pUN0I2TlJRc3l3a3JPSGNHc203LWVlbWJqOE9IZ3BqZDlNcEk?oc=5",
-   "terbit_utc": "2026-11-27T04:05:15Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-20T11:26:11Z"
   }
  ],
  "errors": []
