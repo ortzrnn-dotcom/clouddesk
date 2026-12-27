@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-27T18:58:40Z",
+ "dibuat_utc": "2026-12-27T21:47:45Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 581,
- "jumlah_24j": 18,
+ "jumlah": 583,
+ "jumlah_24j": 19,
  "kategori": [
   {
    "nama": "Perang",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 161
+   "n": 160
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 142
+   "n": 141
   },
   {
    "nama": "Partai & Kongres",
@@ -48,16 +48,49 @@
   },
   {
    "nama": "Lainnya",
-   "n": 172
+   "n": 174
   }
  ],
  "artikel": [
   {
+   "judul": "Student movement declares victory of candidate Radomir Saicic in Serbia’s presidential election",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnZkS2FwRFZDcEdNdlVkdUVXbHBGSk1yR1BlZzhLUGFGVlFrWGtSclJ1Z1hiekZkY2pIMlRWb0xSWDJfWmp3VzFzbnpBSS1rMUpwV2QxUTdSZXg0U1ItNDFWZUEtVWlyNzV3Mmh2cUNRZTAyOE5FWTNYTmQ0Zm13ODdGeFpGSldTM044aDg1cEJZdW43Y25HQTRLU3AwZ2VTeTlzU2kyb2JqRU5uaHc?oc=5",
+   "terbit_utc": "2026-12-27T20:28:31Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T21:47:45Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Nancy Guthrie’s daughter and son-in-law speak out for the first time since her abduction",
+   "ringkas": "Ten months after Nancy Guthrie was abducted from her Arizona home, her eldest daughter and son-in-law say public scrutiny, speculation and harassment have compounded the pain of her disappearance.",
+   "link": "https://www.nbcnews.com/news/us-news/nancy-guthrie-new-york-times-interview-rcna616603",
+   "terbit_utc": "2026-12-27T20:22:42Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T21:47:45Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
    "judul": "16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone",
-   "ringkas": "A teenage girl is accused of fatally stabbing her father and injuring her mother and younger sister during a Christmas Day argument over her cell phone.",
+   "ringkas": "A teenage girl is accused of fatally stabbing her father and injuring her mother and younger sister during a Christmas Day argument over her cellphone.",
    "link": "https://www.nbcnews.com/news/us-news/teen-allegedly-killed-father-cellphone-dispute-rcna616599",
    "terbit_utc": "2026-12-27T18:41:21Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -78,6 +111,22 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-27T18:58:40Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
+  },
+  {
+   "judul": "Powerful nor’easter threatens millions with flooding, heavy snow and damaging winds Monday",
+   "ringkas": "A powerful nor’easter is expected to rapidly intensify off the East Coast on Sunday night and bring heavy rain, strong winds, coastal flooding and significant snowfall to parts of the mid-Atlantic and Northeast through Tuesday.",
+   "link": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595",
+   "terbit_utc": "2026-12-27T18:02:50Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T21:47:45Z",
    "kategori": [
     "Lainnya"
    ],
@@ -9579,25 +9628,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/obituaries"
-  },
-  {
-   "judul": "Trump set to meet with new Israeli PM Gadi Eisenkot",
-   "ringkas": "New Israeli Prime Minister Gadi Eisenkot is expected to meet with President Donald Trump at Mar-a-Lago next week, a senior White House official told NBC News.",
-   "link": "https://www.nbcnews.com/politics/trump-administration/trump-set-meet-new-israeli-pm-gadi-eisenkot-rcna614366",
-   "terbit_utc": "2026-12-13T21:37:56Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/trump-administration"
   }
  ],
  "errors": []
