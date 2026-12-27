@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-27T15:49:06Z",
+ "dibuat_utc": "2026-12-27T18:58:40Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 578,
- "jumlah_24j": 17,
+ "jumlah": 581,
+ "jumlah_24j": 18,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 101
+   "n": 102
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 55
+   "n": 57
   },
   {
    "nama": "Suku bunga",
@@ -36,11 +36,11 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 163
+   "n": 161
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 143
+   "n": 142
   },
   {
    "nama": "Partai & Kongres",
@@ -48,10 +48,72 @@
   },
   {
    "nama": "Lainnya",
-   "n": 170
+   "n": 172
   }
  ],
  "artikel": [
+  {
+   "judul": "16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone",
+   "ringkas": "A teenage girl is accused of fatally stabbing her father and injuring her mother and younger sister during a Christmas Day argument over her cell phone.",
+   "link": "https://www.nbcnews.com/news/us-news/teen-allegedly-killed-father-cellphone-dispute-rcna616599",
+   "terbit_utc": "2026-12-27T18:41:21Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T18:58:40Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow",
+   "ringkas": "A powerful nor’easter is expected to rapidly intensify off the East Coast on Sunday night and bring heavy rain, strong winds, coastal flooding and significant snowfall to parts of the mid-Atlantic and Northeast through Tuesday.",
+   "link": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595",
+   "terbit_utc": "2026-12-27T18:02:50Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T18:58:40Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
+  },
+  {
+   "judul": "Florida residents voted to cut property taxes. Now, local budgets are getting squeezed.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMUtnYm5ITmZrb3lvWTZhTkZJd1lDRkhoRUhNVDJmWDF5cXVHa2ZhcndfLUROS2JrNkJVSklXZDlUMXgzb3Ezc3NnclVsX3ZYV2pDNjlHQkNQMmVSdEZVWWNGYURvamJ4ME1WT0ZfVzhCbkU5eDlhNFNlaG4zVFV4Y3J2Y3F2czVrS3U2QXZ4ZXZ2YzJrUWpjSDkyWWpuY1J1dC00emFVSzhqYjI1bUxEYmkzbDAxaUFRNFBqWQ?oc=5",
+   "terbit_utc": "2026-12-27T15:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T18:58:40Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUTE2WTgwZU1vNmFTdFVBNllpckxfR0dTU05RaDJVSmV3eXBVNnhXZ1NQS1lEQ1hNMWVTaVRuVHFVOEUtUUJHOEE1SERxOEp4NmlPRXIzaTJoeEozMFhUWXllM1RCSVNxX0h6d1JjNFN5cW11NHpNMHVoUGlFaXJBZ2hCbkR3Ml9IX2xlbVVWdmxyekU0c2ZXMGU5Yi0tRUZKZWVRbzFUX0x0enB6UmFhYnFVVjlORTB3Z2c?oc=5",
+   "terbit_utc": "2026-12-27T14:52:07Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T18:58:40Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Israel’s new leader escalates abroad amid turmoil at home",
    "ringkas": "Israeli Prime Minister Gadi Eisenkot , facing violent right-wing protests at home stoked by Netanyahu, oversaw the killing of a top Hezbollah commander in Lebanon",
@@ -911,6 +973,21 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Virginia zoo welcomes new baby pygmy hippo",
+   "ringkas": "A 2-year-old pygmy hippo at a Virginia zoo welcomed a baby brother this week, just in time for the Christmas holiday.",
+   "link": "https://www.nbcnews.com/news/us-news/baby-pygmy-hippo-born-metro-richmond-zoo-poppy-sibling-rcna616372",
+   "terbit_utc": "2026-12-25T03:30:40Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T18:58:40Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
    "judul": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
@@ -988,6 +1065,21 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Cyber attacks delay critical unemployment checks",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHVmdmlzMC1XTDFSWW1xWkNmQzdSa2tiVERTWGJhbVpkMDgzcDc3ZWpxMnpTb3VrVlpfbTlPWjI5YThCR0VOOW5DSHJveW9KVjdGcTFBcnpwY05NMllITzN2T2tMaUtnQTNFOHFWeTZHNWE2R3ZtQ0lyZVlhSXJCTU1FN25rWmJNaG9BS19FQ04wYVNUSnV4X05OUEstVWJsX1FYTnJSbw?oc=5",
+   "terbit_utc": "2026-12-24T23:54:48Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T18:58:40Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Trump says he will sign chips export control bill",
@@ -9506,53 +9598,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/trump-administration"
-  },
-  {
-   "judul": "Thom Tillis says JD Vance can’t ‘recreate that magic’ of ‘what President Trump did’",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTE02RkN2cmFadWpnOXJSNF9YLTVwUWdtcjNPUF9paVk1cXFlb2FlSDJSbjRtNnNqMHBJR1EwanFabVFFeW1nZ0FOZWNiVW16U2JCRWxCWjlrTzZQRTdEbjVHNVpja2Q0QzJrRGNWR1ctOFp6b3VtNWFCOUdFUmVLWjRZSXFwaEhmMjBpQl9OS3BqdThvTzVSWF9pZkNnV2hBT01KV19DeTNuWlFMU2djLVFFclU5c3h5VTlPc2tsMGZvaGR4ZVo0RERkV3VtSWloaFpr?oc=5",
-   "terbit_utc": "2026-12-13T17:34:46Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump suggests U.S. could intervene in Cuba before end of his term",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSGtYUTJpSXktMS10SGVTbXZfSVZsYlRDdHZqYjRiQVBseUFGRkw1WjlnQVA0WDZkSXFRNlN2Q2M1VHFQM29ETXpEUHZIaWJRUXR4ZXZadkRKcVB2dkxJYi1VUlJKb2U5Ni05ZTlJa2dXeVQzR05lX1hBc1hrTU9tYkVMQ2huVFFOWFpXWklZREFCR3lKRHY1aC1pMDJDN1l1a0h3OEpEcWs4N2R6WHJGeVgyeXFVZHVmTDNvMA?oc=5",
-   "terbit_utc": "2026-12-13T16:32:19Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "San Francisco woman fatally shot by off-duty CBP officer identified by family",
-   "ringkas": "A family member has identified the woman who San Francisco police say was shot and killed by an off-duty U.S.",
-   "link": "https://www.nbcnews.com/news/us-news/san-francisco-woman-shot-killed-duty-cbp-officer-identified-family-rcna614314",
-   "terbit_utc": "2026-12-13T16:21:13Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T19:31:30Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
   }
  ],
  "errors": []
