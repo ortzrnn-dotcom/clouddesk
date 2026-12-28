@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-28T10:16:56Z",
+ "dibuat_utc": "2026-12-28T13:24:54Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 581,
- "jumlah_24j": 26,
+ "jumlah": 587,
+ "jumlah_24j": 36,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 105
+   "n": 107
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 55
+   "n": 54
   },
   {
    "nama": "Suku bunga",
@@ -36,29 +36,146 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 161
+   "n": 160
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 139
+   "n": 141
   },
   {
    "nama": "Partai & Kongres",
-   "n": 136
+   "n": 137
   },
   {
    "nama": "Lainnya",
-   "n": 175
+   "n": 177
   }
  ],
  "artikel": [
+  {
+   "judul": "What the US Strike on Cuba Means for the Region",
+   "ringkas": "Col. Steve Warren, an NBC News military analyst and former Pentagon spokesperson, joins TODAY to share his initial takeaways into the United States’ strike on Cuba, the chances of a retaliation, what the next phase may look like and more.",
+   "link": "https://www.today.com/video/will-cuba-retaliate-after-us-launches-strikes-on-havana-275947589871",
+   "terbit_utc": "2026-12-28T12:45:33Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump Announces US ‘Precision Strike’ on Havana, Cuba",
+   "ringkas": "President Donald Trump announced early Monday morning that the United States carried out what he calls a precision strike on Cuba, targeting the country’s drone and missile program in the port of Havana. NBC’s Tom Llamas reports for TODAY.",
+   "link": "https://www.today.com/video/united-states-launches-precision-strike-on-cuba-275947589834",
+   "terbit_utc": "2026-12-28T12:39:18Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump met with pushback after calling Taiwan part of China",
+   "ringkas": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
+   "link": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
+   "terbit_utc": "2026-12-28T12:36:22Z",
+   "feed": [
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/asia"
+  },
+  {
+   "judul": "U.S. strikes Cuba and nor’easter threatens year-end travel: Morning Rundown",
+   "ringkas": "The U.S. launches a “precision strike” on Cuba, Trump says. A looming nor’easter has millions under weather alerts. And which NFL team could get first pick at next spring’s draft.",
+   "link": "https://www.nbcnews.com/news/us-news/us-military-strength-cuba-marco-rubio-big-decision-morning-rundown-rcna616556",
+   "terbit_utc": "2026-12-28T12:04:47Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Cuban Americans describe hope: ‘I feel very emotional thinking about my family’",
+   "ringkas": "Following President Trump’s announcement that the U.S. military conducted strikes against Cuba, NBC News’ Jesse Kirsch spoke with Cuban Americans in Miami’s Little Havana about what they are feeling and how this impacts their hope for...",
+   "link": "https://www.nbcnews.com/video/cuban-americans-feeling-very-emotional-thinking-of-generations-who-hoped-for-a-free-cuba-275944517563",
+   "terbit_utc": "2026-12-28T11:07:04Z",
+   "feed": [
+    "Google News",
+    "U.S. news",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Rubio had been in direct contact with Cuban officials ahead of U.S. strikes",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1QyQk1JWGhLVXVXc3dVTjR1c2xvdHhiaUFiamtoRjlXUDMwdlctUk4xU2xZT0lNYjVONjdHazB3elF0VVRfRTJWTTI5bU5lWnNKN1NxSzBDeHgydlpQNjM4Z0lxQ2lqOHYtTFA0THY3Y1BDbFVodkppUFh0c2s2akFqMWd6UFQ3MzBHaGdMd0tod3VWT2Jfb3BBOE5ya2tjUmJyZXRTZ1dBTGZWb1hwNVU3NFpFVWdx?oc=5",
+   "terbit_utc": "2026-12-28T10:39:52Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "NBC News’ José Díaz-Balart examines past U.S.-Cuba military tensions",
+   "ringkas": "NBC News’ José Díaz-Balart reports on the tense history between the U.S. and Cuba, including their most direct military confrontation nearly 65 years ago.",
+   "link": "https://www.nbcnews.com/video/nbc-news-jose-diaz-balart-examines-past-u-s-cuba-military-tensions-275943493706",
+   "terbit_utc": "2026-12-28T10:17:27Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "Cuban Americans in Miami's Little Havana react to U.S. ‘precision’ strike on Cuba",
    "ringkas": "Cuban Americans in Miami's Little Havana gathered following the United States’ “precision military strike \" against Cuba. NBC News’ Jesse Kirsch speaks with Cuban Americans about their reactions to the news and what it means for them.",
    "link": "https://www.nbcnews.com/video/cuban-americans-in-miami-s-little-havana-react-to-u-s-precision-strike-on-cuba-275942981506",
    "terbit_utc": "2026-12-28T09:37:26Z",
    "feed": [
-    "U.S. news"
+    "Google News",
+    "U.S. news",
+    "World"
    ],
    "pertama_dilihat_utc": "2026-12-28T10:16:56Z",
    "kategori": [
@@ -68,8 +185,24 @@
    "seksi": "video"
   },
   {
+   "judul": "NBC News’ Tom Llamas sheds light on Cuban strife pre-U.S. strike",
+   "ringkas": "Amid a U.S. military strike against Cuba's military capabilities, NBC News anchor Tom Llamas provides context on the struggles of the Cuban people in recent years.",
+   "link": "https://www.nbcnews.com/video/nbc-news-tom-llamas-sheds-light-on-cuban-strife-pre-u-s-strike-275942469534",
+   "terbit_utc": "2026-12-28T09:18:41Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
    "judul": "U.S. launches military strike on Cuba",
-   "ringkas": "The United States has launched military strikes against Cuba, President Donald Trump announced early Monday, one of the most dramatic escalations in more than six decades of hostility between Washington and the island’s communist...",
+   "ringkas": "The United States launched military strikes against Cuba early Monday, one of the most dramatic escalations in more than six decades of hostility between Washington and the island’s communist leadership.",
    "link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
    "terbit_utc": "2026-12-28T07:24:25Z",
    "feed": [
@@ -80,8 +213,7 @@
    ],
    "pertama_dilihat_utc": "2026-12-28T07:46:21Z",
    "kategori": [
-    "Perang",
-    "Presiden AS"
+    "Perang"
    ],
    "jenis": "artikel",
    "seksi": "world/latin-america"
@@ -129,6 +261,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-28T07:46:21Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Six shot in targeted attack at California Sikh temple, authorities say",
+   "ringkas": "Six people were shot in what is believed to be a targeted attack at a Sikh temple in California’s San Joaquin Valley on Sunday, authorities said.",
+   "link": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700",
+   "terbit_utc": "2026-12-28T04:16:35Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
    "kategori": [
     "Lainnya"
    ],
@@ -284,6 +432,23 @@
    "seksi": "news/us-news"
   },
   {
+   "judul": "Democrats tell Trump not to take military action against Cuba",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMi1WN05JNWhWRDAzMUFfZzVGenBMR1R6UFFUa1E0djZMcTVPSXpPVUdtUDhkZFZyWVh3MWV1bEJrRFJjNG9JMUdrSXhrQTBwSFFGaktmUFdkUTZSNnZzbUpLeFFwOVlMSm9Eem1UQlVSVGhPTEdNU2dpQ0tudVVpUzRPa1hsZ19uWkZTajNJLVdfRWlkVm9Mcl9mSUxkdEdxOFhmOTI0Q0treGNGU08wVQ?oc=5",
+   "terbit_utc": "2026-12-27T19:45:48Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone",
    "ringkas": "A teenage girl is accused of fatally stabbing her father and injuring her mother and younger sister during a Christmas Day argument over her cellphone.",
    "link": "https://www.nbcnews.com/news/us-news/teen-allegedly-killed-father-cellphone-dispute-rcna616599",
@@ -343,6 +508,23 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-27T21:47:45Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
+  },
+  {
+   "judul": "Powerful nor’easter threatens millions with flooding, heavy snow and damaging winds",
+   "ringkas": "A powerful nor’easter is expected to rapidly intensify off the East Coast on Sunday night and bring heavy rain, strong winds, coastal flooding and significant snowfall to parts of the mid-Atlantic and Northeast through Tuesday.",
+   "link": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595",
+   "terbit_utc": "2026-12-27T18:02:50Z",
+   "feed": [
+    "Business",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
    "kategori": [
     "Lainnya"
    ],
@@ -9515,97 +9697,9 @@
    ],
    "jenis": "video",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Trump Hosts G20 Summit in Florida: Who’s Invited and Who’s Not",
-   "ringkas": "President Donald Trump is hosting this year’s gathering of leaders from the world’s largest economies at his own properties in South Florida. Included in the G20 summit is Xi Jinping amid questions over China’s role in the Nvidia...",
-   "link": "https://www.today.com/video/trump-hosts-g20-summit-in-florida-who-s-invited-and-who-s-not-275222597605",
-   "terbit_utc": "2026-12-14T13:14:18Z",
-   "feed": [
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
-   "kategori": [
-    "Ekonomi",
-    "Presiden AS"
-   ],
-   "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump urges respect for Putin at G20 and powerful earthquake kills more than 60 in rural China: Morning Rundown",
-   "ringkas": "The Trump-Xi relationship will face new strains at the G20 summit in Florida.",
-   "link": "https://www.nbcnews.com/news/us-news/trump-urges-respect-putin-g20-powerful-earthquake-kills-60-rural-china-rcna614290",
-   "terbit_utc": "2026-12-14T12:07:59Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
-   "ringkas": "The mood in Miami is likely to take a frosty turn when Russian President Vladimir Putin dials in to the G20 summit Monday, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
-   "link": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
-   "terbit_utc": "2026-12-14T11:23:53Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/russia"
-  },
-  {
-   "judul": "Putin’s virtual return to G20 fuels tensions as Trump urges respect and leaves out Zelenskyy",
-   "ringkas": "The mood in Miami took a frosty turn Monday when Russian President Vladimir Putin dialed in to the G20 summit, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
-   "link": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
-   "terbit_utc": "2026-12-14T11:23:53Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T19:43:58Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/russia"
-  },
-  {
-   "judul": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
-   "ringkas": "The mood in Miami took a frosty turn Monday when Russian President Vladimir Putin dialed in to the G20 summit, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
-   "link": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
-   "terbit_utc": "2026-12-14T11:23:53Z",
-   "feed": [
-    "Politics",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/russia"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (ekonomi): HTTP Error 429: Too Many Requests"
+ ]
 }
