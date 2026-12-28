@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-28T11:17:22Z",
+ "dibuat_utc": "2026-12-28T22:52:57Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 93,
- "jumlah_24j": 0,
+ "jumlah": 98,
+ "jumlah_24j": 5,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -24,15 +24,15 @@
   },
   {
    "nama": "Fact sheet",
-   "n": 12
+   "n": 15
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 23
+   "n": 24
   },
   {
    "nama": "Rilis",
-   "n": 28
+   "n": 29
   },
   {
    "nama": "Artikel",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 17
+   "n": 18
   },
   {
    "nama": "Suku bunga & moneter",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 14
+   "n": 15
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,70 @@
   }
  ],
  "item": [
+  {
+   "judul": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+   "terbit_utc": "2026-12-28T18:54:33Z",
+   "ringkas": "ELIMINATING A DIRECT THREAT TO THE AMERICAN HOMELAND: President Trump will never allow a hostile communist regime to develop and deploy lethal weapons capable of threatening Americans from within our own hemisphere. At his direction, the United States Military and U.S. Southern…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T22:52:57Z"
+  },
+  {
+   "judul": "President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act",
+   "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
+   "terbit_utc": "2026-12-28T17:19:17Z",
+   "ringkas": "Today, President Donald J. Trump signed the Major Richard Star Take Care of America’s Veterans Act, delivering the most significant expansion of veterans’ health care since President Trump’s first term when he signed the VA MISSION Act. This landmark legislation advances…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-28T22:52:57Z"
+  },
+  {
+   "judul": "Congressional Bills H.R. 8481 and H.R. 9237 Signed into Law",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/",
+   "terbit_utc": "2026-12-28T17:18:07Z",
+   "ringkas": "On Monday, December 28, 2026, the President signed into law: H.R. 8481, the “Kayleigh’s Law Act of 2026,” which allows victims of certain Federal sex and violent crimes to obtain permanent, lifelong no-contact injunctions against their perpetrator(s); and H.R. 9237, the “Major…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-28T22:52:57Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Signs Kayleigh’s Law",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law/",
+   "terbit_utc": "2026-12-28T16:57:54Z",
+   "ringkas": "SAFEGUARDING VICTIMS FROM THEIR ABUSERS: Today, President Donald J. Trump signed Kayleigh’s Law Act of 2026 (the Act) into law to protect victims of serious offenses involving violence or sexual abuse from their abusers. STRENGTHENING VICTIMS’ PROTECTIONS: President Trump is…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-28T22:52:57Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Signs the Major Richard Star Take Care of America’s Veterans Act into Law",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/",
+   "terbit_utc": "2026-12-28T16:57:52Z",
+   "ringkas": "EXPANDING HEALTHCARE ACCESS AND CREATING OPPORTUNITY FOR AMERICA’S HEROES: Today, President Donald J. Trump signed the Major Richard Star Take Care of America’s Veterans Act to accelerate and expand veterans’ access to healthcare and job opportunities – the most important bill…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T22:52:57Z"
+  },
   {
    "judul": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
