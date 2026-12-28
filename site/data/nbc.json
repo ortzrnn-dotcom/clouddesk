@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-28T04:16:45Z",
+ "dibuat_utc": "2026-12-28T07:46:21Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 578,
- "jumlah_24j": 21,
+ "jumlah": 582,
+ "jumlah_24j": 25,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 104
+   "n": 105
   },
   {
    "nama": "Iran",
@@ -32,15 +32,15 @@
   },
   {
    "nama": "The Fed",
-   "n": 6
+   "n": 7
   },
   {
    "nama": "Presiden AS",
-   "n": 159
+   "n": 161
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 140
+   "n": 139
   },
   {
    "nama": "Partai & Kongres",
@@ -48,10 +48,62 @@
   },
   {
    "nama": "Lainnya",
-   "n": 173
+   "n": 175
   }
  ],
  "artikel": [
+  {
+   "judul": "U.S. launches military strike on Cuba",
+   "ringkas": "The United States has conducted a military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
+   "link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+   "terbit_utc": "2026-12-28T07:24:25Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T07:46:21Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/latin-america"
+  },
+  {
+   "judul": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+   "ringkas": "Prosecutors in Singapore brought criminal charges Monday against Megaspeed International, accusing it of conspiring with another company to illegally transfer chips made by American tech giant Nvidia.",
+   "link": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+   "terbit_utc": "2026-12-28T04:26:21Z",
+   "feed": [
+    "Business",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T07:46:21Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/asia"
+  },
+  {
+   "judul": "6 shot in targeted attack at California Sikh temple, authorities say",
+   "ringkas": "Six people were shot in what is believed to be a targeted attack at a Sikh temple in California’s San Joaquin Valley on Sunday, authorities said.",
+   "link": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700",
+   "terbit_utc": "2026-12-28T04:16:35Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T07:46:21Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "Wishes for 2027 written on New Year’s confetti will rain down on Times Square",
    "ringkas": "As Times Square prepares to ring in the New Year for 2027, the flurry of confetti will carry messages of hope for the year ahead. All month long, people have visited New York City’s “Wishing Wall” to write down their dreams. NBC News’...",
@@ -64,27 +116,6 @@
    "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
    "kategori": [
     "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-   "ringkas": "Lawmakers have urged President Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft repositioned to...",
-   "link": "https://www.nbcnews.com/nightly-news/video/lawmakers-warn-trump-against-military-action-in-cuba-as-u-s-flexes-muscle-275929157711",
-   "terbit_utc": "2026-12-28T00:08:45Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-27T13:07:43Z",
-   "kategori": [
-    "Perang",
-    "The Fed",
-    "Presiden AS",
-    "Partai & Kongres"
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
@@ -112,6 +143,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/major-storm-threats-on-both-coasts-disrupt-holiday-travel-275929157657",
    "terbit_utc": "2026-12-27T23:47:43Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
@@ -166,6 +198,22 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/white-house"
+  },
+  {
+   "judul": "In reversal, Trump says he won’t sign export control bill but will allow it to become law",
+   "ringkas": "President Donald Trump said Sunday that he would not sign a set of new sweeping chip export control measures in a rapid about-face, after having said that he planned to do so.",
+   "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+   "terbit_utc": "2026-12-27T22:03:34Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T07:46:21Z",
    "kategori": [
     "Presiden AS"
    ],
@@ -260,7 +308,8 @@
    "terbit_utc": "2026-12-27T18:02:50Z",
    "feed": [
     "Google News",
-    "Top stories"
+    "Top stories",
+    "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-27T21:47:45Z",
    "kategori": [
@@ -382,6 +431,27 @@
    "seksi": "meet-the-press/video"
   },
   {
+   "judul": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+   "ringkas": "Lawmakers have urged President Donald Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to...",
+   "link": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+   "terbit_utc": "2026-12-27T10:23:45Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T13:07:43Z",
+   "kategori": [
+    "Perang",
+    "The Fed",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/cuba"
+  },
+  {
    "judul": "Serbia votes in presidential election in the wake of deadly factory blasts",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnZkS2FwRFZDcEdNdlVkdUVXbHBGSk1yR1BlZzhLUGFGVlFrWGtSclJ1Z1hiekZkY2pIMlRWb0xSWDJfWmp3VzFzbnpBSS1rMUpwV2QxUTdSZXg0U1ItNDFWZUEtVWlyNzV3Mmh2cUNRZTAyOE5FWTNYTmQ0Zm13ODdGeFpGSldTM044aDg1cEJZdW43Y25HQTRLU3AwZ2VTeTlzU2kyb2JqRU5uaHc?oc=5",
@@ -392,6 +462,21 @@
    "pertama_dilihat_utc": "2026-12-27T15:49:06Z",
    "kategori": [
     "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Cubans on edge after U.S. warships spotted",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUXVOakNwbHVNYk9JSlV0cG5nejV5bXRvYVRyMjB5Ynkwemd3bjhzWHp5dlM4RjBSdnFaNmZJdmM2c2VLN3hMR0lPN0JnUG82eDZULUNpUUNVV2QtSFhBZkdwclhabEp1RENqSl9sYUtUcGZwVHZ2NHRDUndtdDlYTnZhWHdXSngtOVd0WV9mQ3hxNC1DUUE?oc=5",
+   "terbit_utc": "2026-12-27T04:16:02Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T07:46:21Z",
+   "kategori": [
+    "The Fed"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -9535,23 +9620,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "San Francisco woman fatally shot by off-duty CBP officer",
-   "ringkas": "A family member has identified 50-year-old Olivia Kim Quinn as the woman who San Francisco police say was shot and killed by an off-duty U.S. Customs and Border Protection officer in a “road rage incident.” SFPD said the CBP officer is...",
-   "link": "https://www.nbcnews.com/video/san-francisco-woman-fatally-shot-by-off-duty-cbp-officer-275214405559",
-   "terbit_utc": "2026-12-14T04:19:39Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "video"
   }
  ],
  "errors": []
