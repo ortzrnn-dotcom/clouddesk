@@ -1,9 +1,9 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-28T01:28:53Z",
+ "dibuat_utc": "2026-12-28T04:16:45Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 581,
+ "jumlah": 578,
  "jumlah_24j": 21,
  "kategori": [
   {
@@ -44,11 +44,11 @@
   },
   {
    "nama": "Partai & Kongres",
-   "n": 138
+   "n": 136
   },
   {
    "nama": "Lainnya",
-   "n": 174
+   "n": 173
   }
  ],
  "artikel": [
@@ -58,6 +58,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/wishes-for-2027-written-on-new-year-s-confetti-will-rain-down-on-times-square-275929669545",
    "terbit_utc": "2026-12-28T00:20:37Z",
    "feed": [
+    "Top stories",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
@@ -95,6 +96,7 @@
    "terbit_utc": "2026-12-28T00:01:45Z",
    "feed": [
     "Business",
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
@@ -125,6 +127,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/anti-government-protests-in-israel-turn-violent-as-political-crisis-grows-275927621656",
    "terbit_utc": "2026-12-27T23:46:44Z",
    "feed": [
+    "Google News",
     "U.S. news",
     "World"
    ],
@@ -9546,55 +9549,6 @@
    "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
    "kategori": [
     "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Jake Reiner speaks out 1 year after Rob and Michele Reiner’s deaths",
-   "ringkas": "One year after Rob and Michele Reiner were killed in their Los Angeles home, their son Jake is speaking out about one of the most painful moments of his life. It comes as he has taken up a cause that his parents cared deeply about: the...",
-   "link": "https://www.nbcnews.com/nightly-news/video/jake-reiner-speaks-out-1-year-after-rob-and-michele-reiner-s-deaths-275213381553",
-   "terbit_utc": "2026-12-14T02:16:59Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Democratic socialist Nithya Raman sworn in as mayor of Los Angeles",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFJtaGl1bDRFZk03WWg5eTVwaDFSem1UZFIwN2tneGlPLU44TWxfazBzaHQ2WWJ5NzFVckxvdTlsQ19zV0xla0hoaDRMcjRwcXJCMVN6Q2ltdERxVWxYaDFkQ3JEbHY2cTJOLVE3VjJGd24xNklkOVhmQU9EaTV3VTVWX3BwTHJBejFPZC1ZdGNpOFlncWFKTVphc3N3bDBVeC02YjgySFY?oc=5",
-   "terbit_utc": "2026-12-14T01:55:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Nithya Raman sworn in as L.A. mayor, urges Angelenos to raise expectations",
-   "ringkas": "Nithya Raman was sworn in as Los Angeles’ 44th mayor. Her children administered the oath as she became the city’s first Democratic socialist to hold the office. In her inauguration address, Raman urged Angelenos to raise their...",
-   "link": "https://www.nbcnews.com/video/nithya-raman-sworn-in-as-l-a-mayor-urges-angelenos-to-raise-expectations-275210309999",
-   "terbit_utc": "2026-12-14T01:36:44Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Partai & Kongres"
    ],
    "jenis": "video",
    "seksi": "video"
