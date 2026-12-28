@@ -1,14 +1,14 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-28T11:43:30Z",
+ "dibuat_utc": "2026-12-28T23:31:07Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 364,
- "jumlah_7h": 56,
+ "jumlah": 365,
+ "jumlah_7h": 51,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 125
+   "n": 126
   },
   {
    "nama": "Geopolitik & perdagangan",
@@ -36,6 +36,17 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "Insights into key services trade barriers at the sector-specific level, including financial services, ICT services, transportation and logistics and tourism",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCQTl0bUxuY2NoT0Zrc0s1YllWVF9wVG5ZdnJsYVdyM1BBV1pocUpReW9UaWNnZmx6cTdxSmpwNnZhN29fckhEZWZIMlBBeDVXamhGQV91eU9xYzB5cXlEWE50Rk43UkUwOTN3?oc=5",
+   "terbit_utc": "2026-12-28T03:38:29Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-18T11:33:12Z"
+  },
   {
    "judul": "Even before you can read, your brain is ready to learn",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOW1iN3RIck80YThXSjFPdE54aENrb0hRN0ZmRUZXZ0ZjQUhXNGN3aHUxNF9PY1VLM3VuWk84ODk1ZFJyQkk4R0NqZnlIRmxjVmpIMjRWMEhKbVVodXJqbkZEbmFubUpRNzQ5bEZrNW0wTy1OWXhIdG5jcTJjaDJCcm9RTWlGNl9aekVxUlFQcDZDUFVhVDNCR282dEtsaHQyaGQ0VG5kY3d0b1MxTm0yV2d6RlZYMi1YcU1nbVI5UWhCeEFFX0dsVG1B?oc=5",
@@ -258,17 +269,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
-  },
-  {
-   "judul": "Insights into key services trade barriers at the sector-specific level, including financial services, ICT services, transportation and logistics and tourism",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCQTl0bUxuY2NoT0Zrc0s1YllWVF9wVG5ZdnJsYVdyM1BBV1pocUpReW9UaWNnZmx6cTdxSmpwNnZhN29fckhEZWZIMlBBeDVXamhGQV91eU9xYzB5cXlEWE50Rk43UkUwOTN3?oc=5",
-   "terbit_utc": "2026-12-23T15:54:29Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Geopolitik & perdagangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-18T11:33:12Z"
   },
   {
    "judul": "Kiara Winona Sweeney: 'Stop making sustainability a sacrifice'",
@@ -1641,6 +1641,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
+  },
+  {
+   "judul": "How the world’s first industrial city is greening its future",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcjFMeDRYWnFGVDN6Qm5udzFBZlRsdFROMFVvdXdrYTJNaVdIeUNrSHd3T2k1MnljU1BmdGg5RDFraFg3eWlVTFZxRDgybHFKNC1RSm5fZF9ZRmh4bEhxak1XLS1qYURPSF9GMV9idkFJNVZCU1hOZ2M4Q2g2YUtXbWQzWHBJYWFPSmRORkxjMjhnRnlqT3hYVi0yYU5naklDNzlMMDR3?oc=5",
+   "terbit_utc": "2026-12-16T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-28T23:31:07Z"
   },
   {
    "judul": "How can we hedge income fluctuations?",
@@ -3790,5 +3800,7 @@
    "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
   }
  ],
- "errors": []
+ "errors": [
+  "Google News RSS (semua): HTTP Error 429: Too Many Requests"
+ ]
 }
