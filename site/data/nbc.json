@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-27T21:47:45Z",
+ "dibuat_utc": "2026-12-28T01:28:53Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 583,
- "jumlah_24j": 19,
+ "jumlah": 581,
+ "jumlah_24j": 21,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 102
+   "n": 104
   },
   {
    "nama": "Iran",
@@ -32,19 +32,19 @@
   },
   {
    "nama": "The Fed",
-   "n": 5
+   "n": 6
   },
   {
    "nama": "Presiden AS",
-   "n": 160
+   "n": 159
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 141
+   "n": 140
   },
   {
    "nama": "Partai & Kongres",
-   "n": 140
+   "n": 138
   },
   {
    "nama": "Lainnya",
@@ -52,6 +52,123 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "Wishes for 2027 written on New Year’s confetti will rain down on Times Square",
+   "ringkas": "As Times Square prepares to ring in the New Year for 2027, the flurry of confetti will carry messages of hope for the year ahead. All month long, people have visited New York City’s “Wishing Wall” to write down their dreams. NBC News’...",
+   "link": "https://www.nbcnews.com/nightly-news/video/wishes-for-2027-written-on-new-year-s-confetti-will-rain-down-on-times-square-275929669545",
+   "terbit_utc": "2026-12-28T00:20:37Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+   "ringkas": "Lawmakers have urged President Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft repositioned to...",
+   "link": "https://www.nbcnews.com/nightly-news/video/lawmakers-warn-trump-against-military-action-in-cuba-as-u-s-flexes-muscle-275929157711",
+   "terbit_utc": "2026-12-28T00:08:45Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-27T13:07:43Z",
+   "kategori": [
+    "Perang",
+    "The Fed",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Inside the hidden cost of holiday returns",
+   "ringkas": "With nearly one in five holiday sales expected to be returned this year, NBC News went inside a returns facility to see where a bunch of unwanted items actually go. Shoppers could also face new hurdles returning their stuff this year,...",
+   "link": "https://www.nbcnews.com/nightly-news/video/inside-the-hidden-cost-of-holiday-returns-275928133863",
+   "terbit_utc": "2026-12-28T00:01:45Z",
+   "feed": [
+    "Business",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Major storm threats on both coasts disrupt holiday travel",
+   "ringkas": "Major storms were posing a double-threat to both coasts on Sunday as millions were already on the move during the holiday travel rush. NBC News’ Sam Brock reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/major-storm-threats-on-both-coasts-disrupt-holiday-travel-275929157657",
+   "terbit_utc": "2026-12-27T23:47:43Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Anti-government protests in Israel turn violent as political crisis grows",
+   "ringkas": "Violent clashes erupted in Israel over the weekend as anti-government protests intensified, raising concerns that the political crisis since Prime Minister Gadi Eisenkot took power could spiral further. NBC News’ Raf Sanchez reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/anti-government-protests-in-israel-turn-violent-as-political-crisis-grows-275927621656",
+   "terbit_utc": "2026-12-27T23:46:44Z",
+   "feed": [
+    "U.S. news",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Here’s the biggest news you missed this weekend",
+   "ringkas": "Video of a U.S. warship off the coast of Cuba emerged online as the military conducted a series of maritime and amphibious drills in the area.",
+   "link": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-27-rcna616374",
+   "terbit_utc": "2026-12-27T23:00:42Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
+   "kategori": [
+    "Perang",
+    "The Fed"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
+   "ringkas": "President Donald Trump said Sunday that he would not sign a set of new sweeping chip export control measures in a rapid about-face, after having said that he planned to do so.",
+   "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+   "terbit_utc": "2026-12-27T22:03:34Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/white-house"
+  },
   {
    "judul": "Student movement declares victory of candidate Radomir Saicic in Serbia’s presidential election",
    "ringkas": "",
@@ -95,6 +212,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-27T18:58:40Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "16-year-old girl allegedly killed father, stabbed mother and sister in dispute over cellphone",
+   "ringkas": "A teenage girl is accused of fatally stabbing her father and injuring her mother and younger sister during a Christmas Day argument over her cellphone.",
+   "link": "https://www.nbcnews.com/news/us-news/teen-allegedly-killed-father-cellphone-dispute-rcna616599",
+   "terbit_utc": "2026-12-27T18:41:21Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
    "kategori": [
     "Lainnya"
    ],
@@ -180,6 +313,22 @@
    "seksi": "world/israel"
   },
   {
+   "judul": "Israel’s new leader carries out first major escalation abroad amid turmoil at home",
+   "ringkas": "Israeli Prime Minister Gadi Eisenkot , facing violent right-wing protests at home stoked by Netanyahu, oversaw the killing of a top Hezbollah commander in Lebanon",
+   "link": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
+   "terbit_utc": "2026-12-27T14:46:28Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T01:28:53Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/israel"
+  },
+  {
    "judul": "Israel Launches Deadly Strikes Against Hezbollah Commander",
    "ringkas": "Israel’s military launched a deadly strike against a senior leader of Hezbollah in Lebanon Saturday night. It is the first strike against the group under Israel’s new Prime Minister Gadi Eisenkot.",
    "link": "https://www.today.com/video/israel-launches-deadly-strikes-against-hezbollah-commander-275920965763",
@@ -228,27 +377,6 @@
    ],
    "jenis": "video",
    "seksi": "meet-the-press/video"
-  },
-  {
-   "judul": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-   "ringkas": "Lawmakers have urged President Donald Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to...",
-   "link": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
-   "terbit_utc": "2026-12-27T10:23:45Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-27T13:07:43Z",
-   "kategori": [
-    "Perang",
-    "The Fed",
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/cuba"
   },
   {
    "judul": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -304,6 +432,7 @@
    "terbit_utc": "2026-12-27T00:00:37Z",
    "feed": [
     "Google News",
+    "Top stories",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-27T01:20:20Z",
@@ -326,26 +455,6 @@
    "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
    "kategori": [
     "Perang"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "U.S. warship spotted near Cuba as Trump weighs military action",
-   "ringkas": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area. Video showing the USS Hershel “Woody” Williams was captured on Thursday and uploaded to social...",
-   "link": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607",
-   "terbit_utc": "2026-12-26T23:41:02Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-26T18:58:30Z",
-   "kategori": [
-    "Perang",
-    "The Fed",
-    "Presiden AS"
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
@@ -390,6 +499,7 @@
    "link": "https://www.nbcnews.com/video/packers-franklin-responds-to-play-with-bears-monangai-275911237819",
    "terbit_utc": "2026-12-26T19:51:03Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-27T01:20:20Z",
@@ -447,6 +557,26 @@
    ],
    "jenis": "artikel",
    "seksi": "weather/storms"
+  },
+  {
+   "judul": "U.S. warship spotted near Cuba as Trump weighs military action",
+   "ringkas": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
+   "link": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+   "terbit_utc": "2026-12-26T16:37:42Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T18:58:30Z",
+   "kategori": [
+    "Perang",
+    "The Fed",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/cuba"
   },
   {
    "judul": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say",
@@ -2472,6 +2602,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/two-people-violently-attacked-in-west-hollywood-275754053894",
    "terbit_utc": "2026-12-22T23:50:38Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-23T01:25:10Z",
@@ -3899,22 +4030,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/congress"
-  },
-  {
-   "judul": "Here’s the biggest news you missed this weekend",
-   "ringkas": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president.",
-   "link": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-20-rcna615469",
-   "terbit_utc": "2026-12-20T23:00:00Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
   },
   {
    "judul": "Vance faces boos at TPUSA event, and ‘Dunesday’ has a record-setting open: Weekend Rundown",
@@ -9483,151 +9598,6 @@
    ],
    "jenis": "video",
    "seksi": "video"
-  },
-  {
-   "judul": "U.S.-China relations face new strains as Trump and Xi meet in Florida",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVZWei1ETzJhR25PSnRMWGZYZnVEMXZ3ZlRTWVdEUlN3QklOd0F5elQzR1BZWHZSRFlIQ2R1NTdObkFUNnpyMld2akNsc0FpNHBqZWMyZHEtemRXb3JxZUI5eGRla09kYV9peGZNQklnQ1pOT01XY0tsb3doMF9vY0NiNXRnLWl2RFJRWktDcGlOUVY0XzNFSjFwRmFyXzdTWmc5X0N3?oc=5",
-   "terbit_utc": "2026-12-14T01:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Oklahoma police chief and all officers resign amid backlash over elderly woman’s arrest",
-   "ringkas": "A small Oklahoma town is without a police force after its police chief and all of its officers resigned amid backlash over body camera footage showing an officer pepper-spraying a 70-year-old woman and using a Taser on her three times.",
-   "link": "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
-   "terbit_utc": "2026-12-13T23:55:27Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Oklahoma police chief and all officers resign amid backlash over 70-year-old woman’s arrest",
-   "ringkas": "A small Oklahoma town is without a police force after its police chief and all of its officers resigned amid backlash over body camera footage showing an officer pepper-spraying a 70-year-old woman and using a Taser on her three times.",
-   "link": "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
-   "terbit_utc": "2026-12-13T23:55:27Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Bodycam video captures officer tasing 70-year-old woman at traffic stop",
-   "ringkas": "Bodycam video captured an Oklahoma officer pepper spraying and tasing a 70-year-old woman during a traffic stop. The incident prompted the entire police force in the town to resign, according to town officials. NBC News’ Dana Griffin...",
-   "link": "https://www.nbcnews.com/nightly-news/video/bodycam-video-captures-officer-tasing-70-year-old-woman-at-traffic-stop-275203653914",
-   "terbit_utc": "2026-12-13T23:53:49Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "President Trump to host world leaders for G20 summit",
-   "ringkas": "President Trump is preparing to welcome world leaders, including Chinese President Xi Jinping, at his golf resort in Florida for the high-stakes G20 summit. NBC News’ Yamiche Alcindor reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/president-trump-to-host-world-leaders-for-g20-summit-275204677600",
-   "terbit_utc": "2026-12-13T23:44:54Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T05:05:11Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Violent protests in Israel over new government",
-   "ringkas": "Violent protests broke out in Israel as thousands of demonstrators rallied against Gadi Eisenkot’s new government. The new Israeli prime minister who ousted Benjamin Netanyahu is now set to travel to the U.S. for a first-ever meeting...",
-   "link": "https://www.nbcnews.com/nightly-news/video/violent-protests-in-israel-over-new-government-275204165604",
-   "terbit_utc": "2026-12-13T23:43:46Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "What America wants from the new Congress, and thousands march for slain NYC chef: Weekend Rundown",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRE1RalhxRUxOMkdURGs5eHpqalFUUXdJaE5UZjZ0Q3RTQmpNZFNBUk9fRUtsWjZyRU1VNWRJOEZYQURJc0VEbHc3ZXJSb1FlSERPLVBtTTBKZ3pBWkpWbWlzVmVlQ0dRdk1LRzZwbGdLMnFiUUl2X0NVV3czb3JjdA?oc=5",
-   "terbit_utc": "2026-12-13T23:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Democrats choose Philadelphia to host 2028 national convention",
-   "ringkas": "The 2028 Democratic National Convention will take place in Philadelphia, the party announced Sunday.",
-   "link": "https://www.nbcnews.com/politics/2028-election/democrats-choose-philadelphia-host-2028-national-convention-rcna614390",
-   "terbit_utc": "2026-12-13T22:54:00Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T02:02:13Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/2028-election"
-  },
-  {
-   "judul": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
-   "ringkas": "Lee Majors, the action star who captivated television audiences in “The Six Million Dollar Man” and “The Fall Guy,” died Saturday at the age of 87, The Associated Press reported, citing a statement from his wife.",
-   "link": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302",
-   "terbit_utc": "2026-12-13T22:15:01Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-13T22:27:29Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/obituaries"
   }
  ],
  "errors": []
