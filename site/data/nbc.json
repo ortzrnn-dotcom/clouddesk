@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-28T07:46:21Z",
+ "dibuat_utc": "2026-12-28T10:16:56Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 582,
- "jumlah_24j": 25,
+ "jumlah": 581,
+ "jumlah_24j": 26,
  "kategori": [
   {
    "nama": "Perang",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 57
+   "n": 55
   },
   {
    "nama": "Suku bunga",
@@ -53,12 +53,28 @@
  ],
  "artikel": [
   {
+   "judul": "Cuban Americans in Miami's Little Havana react to U.S. ‘precision’ strike on Cuba",
+   "ringkas": "Cuban Americans in Miami's Little Havana gathered following the United States’ “precision military strike \" against Cuba. NBC News’ Jesse Kirsch speaks with Cuban Americans about their reactions to the news and what it means for them.",
+   "link": "https://www.nbcnews.com/video/cuban-americans-in-miami-s-little-havana-react-to-u-s-precision-strike-on-cuba-275942981506",
+   "terbit_utc": "2026-12-28T09:37:26Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T10:16:56Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
    "judul": "U.S. launches military strike on Cuba",
-   "ringkas": "The United States has conducted a military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
+   "ringkas": "The United States has launched military strikes against Cuba, President Donald Trump announced early Monday, one of the most dramatic escalations in more than six decades of hostility between Washington and the island’s communist...",
    "link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
    "terbit_utc": "2026-12-28T07:24:25Z",
    "feed": [
     "Google News",
+    "Politics",
     "Top stories",
     "World"
    ],
@@ -69,6 +85,21 @@
    ],
    "jenis": "artikel",
    "seksi": "world/latin-america"
+  },
+  {
+   "judul": "Ousted Bangladesh PM Sheikh Hasina reaches Indian side of border for risky return amid unrest",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWFFEVXZqUkVEVldjSzhOVTVpQUhqenlOb0tuYTlaVWdZSkNyUk1FTDYxXy1WcF80Mi1qdFpEOW9QS3NuV04ybWZIQk8xSlV1Zk9PU3lYUTVvdnpmYzU2MDA3M2REdUE3TjFnVkZ0RzdkNzhZeFFwM01kYlYtYVJGZGJEbTdUYy1MeXpLcEFQenhJNlpjX0ZQcmtEcU5yTUdvQnc?oc=5",
+   "terbit_utc": "2026-12-28T06:30:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T10:16:56Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
@@ -709,6 +740,22 @@
    ],
    "pertama_dilihat_utc": "2026-12-26T15:48:36Z",
    "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Tracking U.S., state and county gas prices, in maps and charts. Updated daily.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWgwSVltbkxJVmRPeHZtbUNLb0wwcEFVUnpnc0MzdEsxSTVTd3NnVGI3TGQ5Y2t2RHVad05VZmF2UmlIZFhFSS00Q05xTEpJSW9nbnJXMndOLVU1bmFLUkJCeGtnSE9uODE0NnFWUmU2YS1rM2FfbjgzNDRObmZpYk9DMWoyUTlUMkZBMU04THAxTFFLdEJockxn?oc=5",
+   "terbit_utc": "2026-12-26T14:24:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
+   "kategori": [
+    "Minyak",
     "Ekonomi"
    ],
    "jenis": "artikel",
@@ -6249,22 +6296,6 @@
    "seksi": "health/mental-health"
   },
   {
-   "judul": "Tracking U.S., state and county gas prices, in maps and charts. Updated daily.",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWgwSVltbkxJVmRPeHZtbUNLb0wwcEFVUnpnc0MzdEsxSTVTd3NnVGI3TGQ5Y2t2RHVad05VZmF2UmlIZFhFSS00Q05xTEpJSW9nbnJXMndOLVU1bmFLUkJCeGtnSE9uODE0NnFWUmU2YS1rM2FfbjgzNDRObmZpYk9DMWoyUTlUMkZBMU04THAxTFFLdEJockxn?oc=5",
-   "terbit_utc": "2026-12-17T17:52:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-20T15:51:25Z",
-   "kategori": [
-    "Minyak",
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "House votes to approve Chinese car ban, sends to Trump",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaEdycVdXbUgxbEtlUm13cTFXZ3V0Vi1iUU9BenlLVUJXWVQ0QUN1QWNFTmpHa0w5b0dROUtnb0I0RUF6NzI4dWVYb3BHSkdZajRUTXI0V1N0cjZoTERiV0tfLTFkcHF1cHIzX2d2WlRJQm1CMlB1SHloaE5hUXN1LUVIV0Y4NDdlVzkzMm5rWHdlbld1clU2bHkyS293Zw?oc=5",
@@ -9574,52 +9605,6 @@
    ],
    "jenis": "artikel",
    "seksi": "world/russia"
-  },
-  {
-   "judul": "Merriam-Webster declares ‘agency’ its word of the year",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkQ5V3JBMzBXT01EQXNQTjZLOVdUMlIzSkR1U2lvdUlFWXZaZ05hOFp4cWswMGQxcjY4NVRqZ2QycG9ObWlSb05sb1RoREc0RGJzNDQ0ZFcwelFNX2JnekJCWUNaMWt5YllsbDdXWWdjdVp0cXhPaHlqSno4ODloc3gxXzNJMEdmc1k4cDZONEg3S2s?oc=5",
-   "terbit_utc": "2026-12-14T08:30:37Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T19:43:58Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom’s economy",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXRZdXIxQ0pVbFN1eXU5cXgwYWN0ekZNVlBobHlqSTZiWXdhSlMxTjVscGR3TjRSZXlHZUJNWFAyLXVkem5YUjZWbkpjQnNiWHliRkVQUkFpSkFWc2l5OEFqVnJDZUwzc2h3T1dzcERxMmVuQzhxMEZQSzNiTUp5ZUZmSXRDVTRBSUR5RzJlZUJUZm5lc1RxYTh2OUxqUXp0MHY3bTlqUkF4MFZKdGZrX3V4OXlaVE5GcFpfdTNYMkpXZw?oc=5",
-   "terbit_utc": "2026-12-14T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T22:31:05Z",
-   "kategori": [
-    "Perang",
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "OpenAI chief economist shares how user behavior is evolving: Full interview",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPejRTUWF1OHdMVlNNMUVxRnAyck5ieGg3VC1CWVBfd3JHRlNjTnZENjQ0dDlVcjBNeF92NGx5NlRFeTdXQ2VobUxWbVl2czM1VGFBMVVsa01QZ1p4Y1BCcl85bHF6THhsMmcyXzRvaTlINXpzel9KU3lHVTNwS0EzZWdLTFVmb29uVEVITEZib3k4LTR2cEg2Y05sUGUza3ZPMHRfY3Zmd3BmX1UtSTlKNnFySS1pdExr?oc=5",
-   "terbit_utc": "2026-12-14T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
