@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-29T17:20:36Z",
+ "dibuat_utc": "2026-12-29T23:43:55Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 574,
- "jumlah_24j": 33,
+ "jumlah": 568,
+ "jumlah_24j": 38,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 104
+   "n": 102
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 48
+   "n": 47
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,247 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 164
+   "n": 161
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 139
+   "n": 133
   },
   {
    "nama": "Partai & Kongres",
-   "n": 134
+   "n": 131
   },
   {
    "nama": "Lainnya",
-   "n": 177
+   "n": 183
   }
  ],
  "artikel": [
+  {
+   "judul": "U.N. Ambassador Mike Waltz declines to say Cuba posed an imminent threat to the U.S.",
+   "ringkas": "The U.S. ambassador to the U.N., who will be the new White House press secretary, said President Trump “wasn’t going to wait” for Cuba to take action against the U.S.",
+   "link": "https://www.nbcnews.com/politics/trump-administration/mike-waltz-declines-say-cuba-posed-imminent-threat-us-rcna616970",
+   "terbit_utc": "2026-12-29T23:33:45Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "How we reported on affordability in 2026 — with your help",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOUl6U0pyUHFiU2ZLZzNUbFNfTGctdHVxNjZ6S1MwRmZSX1JWZFp1WmNpYnhPTEpBQjY0WUpCVjRNVDU1NUN4V3d5cXFxSkhtWkt0cGlVRWNXWnpOdDdIVVNIRXJ6dHE5QjdfS3UyNGVGRFpUdU1vZjl4dDRlYml2R1lwU2tNM3M?oc=5",
+   "terbit_utc": "2026-12-29T23:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "CDC begins work to regain control of measles as cases close in on 10,000, with new hotspots recorded",
+   "ringkas": "Nearly 10,000 measles cases have been counted this year, making it the worst year for infections in the U.S. since 1990. NBC News medical contributor Dr. Natalie Azar discusses how the CDC intends to regain control of the virus.",
+   "link": "https://www.nbcnews.com/video/cdc-begins-work-to-regain-control-of-measles-as-cases-close-in-on-10-000-276058181609",
+   "terbit_utc": "2026-12-29T22:58:48Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Amb. Waltz says ‘all options’ remain on the table after U.S. strikes on Cuba",
+   "ringkas": "U.S. ambassador to the United Nations Mike Waltz defends President Trump’s decision to strike Cuba and argues the president could not wait to address growing threats to American interests.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/amb-waltz-says-all-options-remain-on-the-table-after-u-s-strikes-on-cuba-276055621735",
+   "terbit_utc": "2026-12-29T22:14:02Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "U.S. and Cuba spar over air strikes at the United Nations",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0ZSNzBOLUNTZXh4TTF4ckdITlVuZXlQenpTOXpIWHJfQVVPRlJpTF91RVYxRC1VMWRLd1pVT2c4TkhSc2U4OTVnUWVySjczWDBSenNqU3N1VUJUWTJiRFBrbGQtMmxzenlmQ3VTYndrMmZsNUFmQ2M0WmVZUVpoSzRWX0JRVWkyUjd4MmE1RTY?oc=5",
+   "terbit_utc": "2026-12-29T21:56:34Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Elizabeth Holmes’ partner Billy Evans says he is ‘optimistic’ about new evidence",
+   "ringkas": "Elizabeth Holmes’ partner Billy Evans praised the new legal team hired to defend the controversial Theranos founder, and said he was \"optimistic\" about \"groundbreaking\" new evidence uncovered in the trial.",
+   "link": "https://www.nbcnews.com/video/elizabeth-holmes-partner-billy-evans-says-he-is-optimistic-about-new-evidence-276053061939",
+   "terbit_utc": "2026-12-29T21:50:24Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Elizabeth Holmes' new defense team attempts last-ditch legal effort",
+   "ringkas": "Attorneys for Theranos founder Elizabeth Holmes asked to vacate her conviction after accessing what they described as critical data that is central to her defense. The judge has set another hearing for February 9. NBC News' Morgan...",
+   "link": "https://www.nbcnews.com/now/video/elizabeth-holmes-new-defense-team-attempts-last-ditch-legal-effort-276052549589",
+   "terbit_utc": "2026-12-29T21:02:24Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+   "terbit_utc": "2026-12-29T20:30:20Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Emilie Kiser says she was ‘blinded by rage’ at husband after 3-year-old son drowned",
+   "ringkas": "Social media influencer Emilie Kiser said she was “blinded by rage” at her husband after their 3-year-old son Trigg drowned in their backyard pool last year.",
+   "link": "https://www.nbcnews.com/news/us-news/emilie-kiser-says-was-blinded-rage-husband-3-year-old-son-drowned-rcna616935",
+   "terbit_utc": "2026-12-29T19:22:51Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Leaders of major AI companies to testify before Congress",
+   "ringkas": "Leaders from some of the top AI companies in the U.S. are set to testify before Congress amid concerns over AI safety. Elon Musk of SpaceX, Dario Amodei of Anthropic, Sundar Pichai of Google parent company Alphabet, Sam Altman of OpenAI...",
+   "link": "https://www.nbcnews.com/now/video/leaders-of-major-ai-companies-to-testify-before-congress-276043845624",
+   "terbit_utc": "2026-12-29T18:51:26Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Chowlelujah! Pope Leo welcomes a chow chow puppy, Max, to the Vatican",
+   "ringkas": "The Vatican confirmed that Pope Leo XIV has welcomed a puppy to the household after Italian media created a stir by posting photos of a cream-colored chow chow.",
+   "link": "https://www.nbcnews.com/world/pope-leo-xiv/chowlelujah-pope-leo-welcomes-chow-chow-puppy-max-vatican-household-rcna616879",
+   "terbit_utc": "2026-12-29T18:29:08Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/pope-leo-xiv"
+  },
+  {
+   "judul": "Starbucks planning new food items in a bid to boost afternoon sales",
+   "ringkas": "Starbucks said Tuesday it will soon be testing a new array of food items, including pizza-inspired bites and revamped sandwiches, in an effort to boost its afternoon sales.",
+   "link": "https://www.nbcnews.com/business/business-news/starbucks-planning-new-food-items-bid-boost-afternoon-sales-rcna616938",
+   "terbit_utc": "2026-12-29T18:17:21Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/business-news"
+  },
+  {
+   "judul": "Cuba strikes expose divisions among potential 2028 presidential candidates",
+   "ringkas": "Presidential hopefuls usually focus on domestic issues like the cost of living, crime or healthcare.",
+   "link": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906",
+   "terbit_utc": "2026-12-29T17:26:06Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Ekonomi",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/2028-election"
+  },
+  {
+   "judul": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies",
+   "ringkas": "The death of Ana Gabriela Esparza Flores, a model, social media content creator and wife of Mexican soccer superstar Julián Quiñones, is an “irreparable loss” that’s stunned those closest to the famed couple, officials said Monday.",
+   "link": "https://www.nbcnews.com/news/latino/ana-gabriela-esparza-flores-wife-mexican-soccer-star-julian-quinones-d-rcna616917",
+   "terbit_utc": "2026-12-29T17:21:43Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/latino"
+  },
   {
    "judul": "U.N. Ambassador Mike Waltz addresses Cuba strike in remarks to United Nations",
    "ringkas": "U.S. Ambassador to the United Nations Mike Waltz discussed the U.S. strike on Cuba during a U.N. Security Council meeting. He defended the Trump administration's decision to carry out the strike and ongoing embargo.",
@@ -69,12 +294,29 @@
    "seksi": "video"
   },
   {
+   "judul": "Ambassador Mike Waltz addresses Cuba strike in remarks to United Nations",
+   "ringkas": "U.S. Ambassador to the United Nations Mike Waltz discussed the U.S. strike on Cuba during a U.N. Security Council meeting. He defended the Trump administration's decision to carry out the strike and ongoing embargo.",
+   "link": "https://www.nbcnews.com/video/u-n-ambassador-mike-waltz-addresses-cuba-strike-in-remarks-to-united-nations-276038725991",
+   "terbit_utc": "2026-12-29T17:02:54Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
    "judul": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
-   "ringkas": "Elon Musk, Dario Amodei of Anthropic, Sundar Pichai of Alphabet, Sam Altman of OpenAI and Mark Zuckerberg of Meta, will appear before House lawmakers Feb. 9.",
+   "ringkas": "Elon Musk, Dario Amodei of Anthropic, Sundar Pichai of Alphabet, Sam Altman of OpenAI and Mark Zuckerberg of Meta will appear before House lawmakers Feb. 9.",
    "link": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
    "terbit_utc": "2026-12-29T16:50:33Z",
    "feed": [
     "Business",
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
@@ -128,6 +370,23 @@
     "Partai & Kongres"
    ],
    "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Democrats tell Trump not to take military action against Cuba",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMi1WN05JNWhWRDAzMUFfZzVGenBMR1R6UFFUa1E0djZMcTVPSXpPVUdtUDhkZFZyWVh3MWV1bEJrRFJjNG9JMUdrSXhrQTBwSFFGaktmUFdkUTZSNnZzbUpLeFFwOVlMSm9Eem1UQlVSVGhPTEdNU2dpQ0tudVVpUzRPa1hsZ19uWkZTajNJLVdfRWlkVm9Mcl9mSUxkdEdxOFhmOTI0Q0treGNGU08wVQ?oc=5",
+   "terbit_utc": "2026-12-29T12:54:58Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
    "seksi": "google-news"
   },
   {
@@ -186,6 +445,7 @@
    "link": "https://www.nbcnews.com/news/us-news/trumps-case-cuba-strike-odds-intel-assessments-sporting-moments-define-rcna616868",
    "terbit_utc": "2026-12-29T12:03:59Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
@@ -200,7 +460,7 @@
    "judul": "A year of extreme heat and storms draws to a close, with more El Niño-fueled extremes ahead",
    "ringkas": "A powerful combination of climate change and El Niño has made 2026 yet another year of extremes, with record-breaking high temperatures and potent storms.",
    "link": "https://www.nbcnews.com/news/us-news/weather-year-in-review-el-nino-2026-rcna612926",
-   "terbit_utc": "2026-12-29T11:03:00Z",
+   "terbit_utc": "2026-12-29T11:03:40Z",
    "feed": [
     "Top stories"
    ],
@@ -210,6 +470,21 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "Gaza: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rb1dTTUc2dG9KazZiM2tscF9DNjVKUTFKck15d2QybFFYay1NRWsxdVNYeHRvMEdmMDRzN1VNWmF2Zw?oc=5",
+   "terbit_utc": "2026-12-29T07:04:37Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "75-year-old man charged in 1970 cold case killing of Colorado teenager",
@@ -387,27 +662,12 @@
    "seksi": "nightly-news/video"
   },
   {
-   "judul": "Democratic Rep. Ro Khanna calls for Trump's impeachment after Cuba strike",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQamhZYVBwTUN5amJEMG1yWXNneE04RDdEeDh5X21LbWpEQ2pyaEh4bEFLbWFISkQ2WUJZeW9BMjU0SldQN3FRVmM3VUVLZ3pONXlWSEQ2ZUlFRTZoTjZ5WXFvbEJnWjhyMmVfcDI5a283VEhnSURUazRNOGozU2lzMUN0d1NiUlI0MGpQSWRXYWY1VUNwWkMwaEo1Mm9LdEFtcVlsaXBDSDFMM0QyZGdaMEFfdnRfZWNfVkpR?oc=5",
-   "terbit_utc": "2026-12-28T23:48:22Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-29T00:13:15Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Investigation finds lawmakers unwilling to curb rapid sports betting due to millions in tax revenue",
    "ringkas": "An NBC News investigation has found that lawmakers can't or won't put forth legislation to curb prop bets because sports gambling is funding crucial government services. NBC News' Jon Schuppe reports.",
    "link": "https://www.nbcnews.com/video/investigation-finds-lawmakers-unwilling-to-curb-rapid-sports-betting-due-to-millions-in-tax-revenue-275991621561",
    "terbit_utc": "2026-12-28T23:26:44Z",
    "feed": [
+    "Google News",
     "Politics",
     "U.S. news"
    ],
@@ -461,6 +721,21 @@
    "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
    "kategori": [
     "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "U.S. strikes on Cuba provide ‘perfect opportunity’ for Cubans to ‘rise up,’ says House Republican",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUNFTG02RklNaW4yX2pXYVFQTks2ak1ValdkZlRSZDctbWhnOTRuTExSSktRTHZIWXh3UG1vMS1IUTNmaFRMOTdVRWx0aUJjeGFsUVp5YndIOVRJenV0bW1KcXVsZklhblNHMXRIX1hMNWRtVjZlRUoyTkpzZHJvSnhIWlFBbGFNOUtwcFE4Q3diN1VoZ0RyRXFVZGZiWFJfdHFkWmx1M2RiYU54d09QSzUtUTNMUmNHRWJaYjk4M19xVzh3cG1NTEwzdzJLZVNOSldBRmxPRlRGUmpqUC1SY29tUQ?oc=5",
+   "terbit_utc": "2026-12-28T21:53:22Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
+   "kategori": [
     "Partai & Kongres"
    ],
    "jenis": "artikel",
@@ -577,6 +852,22 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "Democratic Rep. Ro Khanna calls for Trump's impeachment after Cuba strike",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQamhZYVBwTUN5amJEMG1yWXNneE04RDdEeDh5X21LbWpEQ2pyaEh4bEFLbWFISkQ2WUJZeW9BMjU0SldQN3FRVmM3VUVLZ3pONXlWSEQ2ZUlFRTZoTjZ5WXFvbEJnWjhyMmVfcDI5a283VEhnSURUazRNOGozU2lzMUN0d1NiUlI0MGpQSWRXYWY1VUNwWkMwaEo1Mm9LdEFtcVlsaXBDSDFMM0QyZGdaMEFfdnRfZWNfVkpR?oc=5",
+   "terbit_utc": "2026-12-28T17:30:22Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T00:13:15Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Democrats say they received no advance notice of Cuba strikes, contradicting Trump",
@@ -749,7 +1040,7 @@
    "judul": "Trump’s immigration agenda faces a Supreme Court showdown in 2027",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHlrU2xFX0dyRS1ncWpETEhuN0FIVDlaZE1YdUJYT1VNZ1g0SGVna0lhTVJpSkZPbEIzd1ZEWWg1R0JrSmVlV3VKNlZkN1pFajBnRmVrLURMVkxCd2lnd1BLNVoxVGZPU1hPWG43YnZ3SkhjckE4RHBXc2I5ZzNQdDZiMWRpRXZ4czdJeTlNTVBPRTBTNzRaTXAzampnV3lCQ0VBMENHN0pnZ2FmSkZ6c3YzVnhjSXBq?oc=5",
-   "terbit_utc": "2026-12-28T14:00:00Z",
+   "terbit_utc": "2026-12-28T14:00:41Z",
    "feed": [
     "Google News"
    ],
@@ -1158,18 +1449,16 @@
    "seksi": "news/us-news"
   },
   {
-   "judul": "Democrats tell Trump not to take military action against Cuba",
+   "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
    "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMi1WN05JNWhWRDAzMUFfZzVGenBMR1R6UFFUa1E0djZMcTVPSXpPVUdtUDhkZFZyWVh3MWV1bEJrRFJjNG9JMUdrSXhrQTBwSFFGaktmUFdkUTZSNnZzbUpLeFFwOVlMSm9Eem1UQlVSVGhPTEdNU2dpQ0tudVVpUzRPa1hsZ19uWkZTajNJLVdfRWlkVm9Mcl9mSUxkdEdxOFhmOTI0Q0treGNGU08wVQ?oc=5",
-   "terbit_utc": "2026-12-27T19:45:48Z",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92eEtGZFdSZmh2ZTI4amZ4dVFUSFZZZG5taWVZYWM5a28xRXF6SGo2OTV6NGZUckVGZW5iWmZoSkU0bDhTaldV?oc=5",
+   "terbit_utc": "2026-12-27T20:22:13Z",
    "feed": [
     "Google News"
    ],
-   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
    "kategori": [
-    "Perang",
-    "Presiden AS",
-    "Partai & Kongres"
+    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -1416,21 +1705,6 @@
    "pertama_dilihat_utc": "2026-12-27T15:49:06Z",
    "kategori": [
     "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92eEtGZFdSZmh2ZTI4amZ4dVFUSFZZZG5taWVZYWM5a28xRXF6SGo2OTV6NGZUckVGZW5iWmZoSkU0bDhTaldV?oc=5",
-   "terbit_utc": "2026-12-27T08:20:43Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
-   "kategori": [
-    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -1725,36 +1999,6 @@
    "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
    "kategori": [
     "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Gaza: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rb1dTTUc2dG9KazZiM2tscF9DNjVKUTFKck15d2QybFFYay1NRWsxdVNYeHRvMEdmMDRzN1VNWmF2Zw?oc=5",
-   "terbit_utc": "2026-12-26T10:51:09Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-   "terbit_utc": "2026-12-26T05:00:21Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
-   "kategori": [
-    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -6031,22 +6275,6 @@
    "seksi": "news/us-news"
   },
   {
-   "judul": "Trump administration considering intelligence-led mission against Cuba",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlldkpIUllCQXBIbEthdFpiTXZoVEFrM0pYdUstcWw0Z0hLQzhGVWhuYWNwOVhRU0YwRlczUlQ2MkltQllCQ1hFWVpSbGZhSVRnRHNfZkpfN19BWGJtUkZaNWp4YkV3M25Ia1B5Z2JfN3dBMFM0bXhIazRWU3QzQWVGTVBJWXBBclowNDMzS2lqSk1yTURwLUZBaTNfOVVzcmc2ZjZ5TDlBUDF2?oc=5",
-   "terbit_utc": "2026-12-18T23:43:52Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T09:51:16Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
    "ringkas": "In a federal courthouse in Manhattan, Gannon Van Dyke was convicted of wire fraud after earning $400,000 on bets about the raid of Venezuelan leader Nicolas Maduro. But the special forces soldier was acquitted on four of the five charges.",
    "link": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
@@ -6690,6 +6918,22 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump administration considering intelligence-led mission against Cuba",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlldkpIUllCQXBIbEthdFpiTXZoVEFrM0pYdUstcWw0Z0hLQzhGVWhuYWNwOVhRU0YwRlczUlQ2MkltQllCQ1hFWVpSbGZhSVRnRHNfZkpfN19BWGJtUkZaNWp4YkV3M25Ia1B5Z2JfN3dBMFM0bXhIazRWU3QzQWVGTVBJWXBBclowNDMzS2lqSk1yTURwLUZBaTNfOVVzcmc2ZjZ5TDlBUDF2?oc=5",
+   "terbit_utc": "2026-12-18T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-19T09:51:16Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Latest U.S. military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
@@ -9128,359 +9372,6 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Supreme Court rejects challenge to Washington state’s transgender-inclusive sports policy",
-   "ringkas": "The Supreme Court declined to weigh for now whether states can allow transgender girls to participate in girls’ sports in a case involving a high school wrestler in Washington state.",
-   "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-transgender-girls-sports-rcna603263",
-   "terbit_utc": "2026-12-15T23:35:52Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/supreme-court"
-  },
-  {
-   "judul": "Supreme Court rejects challenge to Washington state’s trans-inclusive sports policy",
-   "ringkas": "The Supreme Court declined to weigh for now whether states can allow transgender girls to participate in girls’ sports in a case involving a high school wrestler in Washington state.",
-   "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-transgender-girls-sports-rcna603263",
-   "terbit_utc": "2026-12-15T23:35:52Z",
-   "feed": [
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T10:06:22Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/supreme-court"
-  },
-  {
-   "judul": "Amazon continues to invest in sustainable packaging",
-   "ringkas": "This holiday season, Amazon shoppers may be noticing more paper pouches and less plastic from the consumer giant. NBC News' Vicky Nguyen got an exclusive look inside Amazon's innovation lab.",
-   "link": "https://www.nbcnews.com/now/video/amazon-continues-to-invest-in-sustainable-packaging-275336261897",
-   "terbit_utc": "2026-12-15T23:35:38Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Chipotle to remove nonstick grill covers after consumer backlash on social media",
-   "ringkas": "Chipotle Mexican Grill is removing a Teflon grill top coating after consumers on social media raised concerns about the material’s safety.",
-   "link": "https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761",
-   "terbit_utc": "2026-12-15T23:24:44Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/consumer"
-  },
-  {
-   "judul": "San Francisco teacher threatened to kill federal officer in fatal road rage confrontation",
-   "ringkas": "Dashcam video released Tuesday by San Francisco police shows school teacher Olivia Kim Quinn driving erratically and threatening to kill an off-duty federal officer before he fatally shoots her. The shooter is a Customs and Border...",
-   "link": "https://www.nbcnews.com/news/us-news/san-francisco-teacher-threatened-kill-federal-officer-fatal-road-rage-rcna614773",
-   "terbit_utc": "2026-12-15T23:15:14Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Trump says his relationship with Putin is a 'positive' for geopolitics",
-   "ringkas": "President Trump says his relationship with Russia's President Vladimir Putin is a \"positive\" for geopolitics, and that there could be \"a WWIII\" if it wasn't for him. Trump says Putin has the capacity to do \"really terrible\" things to...",
-   "link": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
-   "terbit_utc": "2026-12-15T22:47:44Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Why 2028 Democrats are grappling with how to approach Trump: From the Politics Desk",
-   "ringkas": "In today’s edition, Natasha Korecki explores an early dividing line in the nascent Democratic presidential primary.",
-   "link": "https://www.nbcnews.com/politics/politics-news/2028-democrats-are-grappling-approach-trump-politics-desk-rcna614808",
-   "terbit_utc": "2026-12-15T22:35:11Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
-   "ringkas": "WASHINGTON — A federal grand jury in the nation’s capital refused to indict James Comey on Friday over what the Trump administration claimed was an illegal leak to the press when Comey was FBI director in 2016, an official revealed in...",
-   "link": "https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804",
-   "terbit_utc": "2026-12-15T22:32:32Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/justice-department"
-  },
-  {
-   "judul": "GOP leaders pull foreign spy program bill as conservatives demand warrant provision",
-   "ringkas": "House Republican leaders on Tuesday yanked a bill off the floor that would have reauthorized a critical foreign surveillance program, potentially punting the issue to January when Democrats take control of Congress.",
-   "link": "https://www.nbcnews.com/politics/congress/gop-leaders-pull-foreign-spy-program-bill-conservatives-demand-warrant-rcna614795",
-   "terbit_utc": "2026-12-15T22:23:57Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "Minnesota official announces murder charges against immigration officer in shooting of Alex Pretti",
-   "ringkas": "Hennepin County Attorney Mary Moriarty describes the circumstances of the shooting of Alex Pretti and the charges brought against former Border Patrol agent Jesus Ochoa.",
-   "link": "https://www.nbcnews.com/video/minnesota-official-announces-murder-charges-against-immigration-officer-275329605959",
-   "terbit_utc": "2026-12-15T21:55:37Z",
-   "feed": [
-    "Politics",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "U.K. investigates leaked memo saying Trump’s ‘friendship’ with Putin is blocking Ukraine peace",
-   "ringkas": "Britain’s ambassador to the United States said President Donald Trump’s friendship with Russia’s Vladimir Putin was blocking peace in Ukraine.",
-   "link": "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769",
-   "terbit_utc": "2026-12-15T21:35:20Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/united-kingdom"
-  },
-  {
-   "judul": "‘Angry bird’ Trump’s friendship with Putin is blocking peace, according to leaked U.K. memo",
-   "ringkas": "Britain’s ambassador to the United States said President Donald Trump’s friendship with Russia’s Vladimir Putin was blocking peace in Ukraine.",
-   "link": "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769",
-   "terbit_utc": "2026-12-15T21:35:20Z",
-   "feed": [
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/united-kingdom"
-  },
-  {
-   "judul": "Pennsylvania Gov. Josh Shapiro opts in to Trump-backed school tax credit program",
-   "ringkas": "Pennsylvania Gov. Josh Shapiro said Tuesday that he would direct his state to opt in to a controversial federal scholarship program, breaking with several of his fellow Democratic governors.",
-   "link": "https://www.nbcnews.com/politics/politics-news/pennsylvania-gov-josh-shapiro-opts-out-trump-school-tax-credit-rcna614770",
-   "terbit_utc": "2026-12-15T20:47:54Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Ekonomi",
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "Hundreds of sick, oil-covered birds appear on California coast",
-   "ringkas": "Veterinary teams are working nonstop to help save hundreds of oil-covered birds that have appeared along the California coast, believed to be impacted by a shipwreck from decades ago that was disturbed by recent storms in the Pacific.",
-   "link": "https://www.nbcnews.com/video/hundreds-of-sick-oil-covered-birds-appear-on-california-coast-275325509532",
-   "terbit_utc": "2026-12-15T20:21:02Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Minnesota prosecutors charge immigration agent in Alex Pretti shooting",
-   "ringkas": "A federal immigration agent was charged with murder in the fatal shooting of Alex Pretti in Minneapolis earlier this year. State officials filed a complaint charging Jesus Ochoa of two counts of second-degree murder in the shooting of...",
-   "link": "https://www.nbcnews.com/now/video/minnesota-prosecutors-charge-immigration-agent-in-alex-pretti-shooting-275324485938",
-   "terbit_utc": "2026-12-15T20:16:10Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Police provide details about deadly attack by pet raccoon at Florida daycare",
-   "ringkas": "Florida police provide details about an attack by a pet raccoon at a Florida daycare that left a four-month-old girl dead. Police say the infant was left alone, and the animal allowed to roam the house before the attack took place. Two...",
-   "link": "https://www.nbcnews.com/video/police-provide-details-about-deadly-attack-by-pet-raccoon-at-florida-daycare-275322949713",
-   "terbit_utc": "2026-12-15T20:15:20Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "A rare inside look at Wisconsin Amish Country’s massive measles outbreak",
-   "ringkas": "Wisconsin is in the middle of the nation’s worst measles outbreak in more than three decades. Nonstop house calls from nurses are helping to keep some of the sickest measles patients out of the hospital. NBC News' Erika Edwards reports.",
-   "link": "https://www.nbcnews.com/now/video/a-rare-inside-look-at-wisconsin-amish-country-s-massive-measles-outbreak-275323461564",
-   "terbit_utc": "2026-12-15T20:02:28Z",
-   "feed": [
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
-   "ringkas": "A federal immigration agent has been charged with murder in the fatal shooting of Alex Pretti in Minneapolis earlier this year.",
-   "link": "https://www.nbcnews.com/news/us-news/minnesota-prosecutors-charge-immigration-agent-alex-pretti-shooting-rcna614781",
-   "terbit_utc": "2026-12-15T20:00:04Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "FBI investigating tasing incident involving 70-year-old Native American",
-   "ringkas": "The FBI is investigating a traffic stop in which an Oklahoma police officer tased a 70-year-old woman three times, a spokesperson for the agency’s Oklahoma City field office confirmed Tuesday.",
-   "link": "https://www.nbcnews.com/news/us-news/fbi-investigating-tasing-incident-involving-70-year-old-native-america-rcna614750",
-   "terbit_utc": "2026-12-15T19:34:11Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "House Democrats plan to continue Epstein investigation while in control of Congress",
-   "ringkas": "Democrats on the House Oversight Committee have previewed their plans to continue their investigation into Jeffrey Epstein when they assume control of Congress in the coming year.",
-   "link": "https://www.nbcnews.com/now/video/house-democrats-plan-to-continue-epstein-investigation-while-in-control-of-congress-275319877866",
-   "terbit_utc": "2026-12-15T19:10:56Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Rep. Mike Johnson delivers final floor speech as House speaker",
-   "ringkas": "Rep. Mike Johnson, R-La., delivered his final floor speech as speaker of the House of Representatives, thanking his colleagues, family and staff. He also addressed his hopes for the future of the country and what lawmakers were able to...",
-   "link": "https://www.nbcnews.com/video/rep-mike-johnson-delivers-final-floor-speech-as-house-speaker-275314245542",
-   "terbit_utc": "2026-12-15T17:36:08Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "video"
   }
  ],
  "errors": []
