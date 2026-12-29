@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-29T16:43:40Z",
+ "dibuat_utc": "2026-12-29T23:53:02Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 99,
- "jumlah_24j": 6,
+ "jumlah": 101,
+ "jumlah_24j": 2,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -28,11 +28,11 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 25
+   "n": 26
   },
   {
    "nama": "Rilis",
-   "n": 29
+   "n": 30
   },
   {
    "nama": "Artikel",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 15
+   "n": 16
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,32 @@
   }
  ],
  "item": [
+  {
+   "judul": "White House Christmas 2026: Volunteer Decorators and Performers",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers/",
+   "terbit_utc": "2026-12-29T22:41:35Z",
+   "ringkas": "First Lady Melania Trump and President Donald J. Trump continued the beloved annual tradition of welcoming volunteers from across the nation to the White House to help bring White House Christmas 2026: America in Bloom to life through festive décor and performances. Communities…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-29T23:53:02Z"
+  },
+  {
+   "judul": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
+   "link": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
+   "terbit_utc": "2026-12-29T16:33:44Z",
+   "ringkas": "On December 28, at President Donald J. Trump’s direction, the U.S. military and U.S. Southern Command carried out precision strikes that destroyed the communist Cuban regime’s offensive drone and missile program — a direct threat just 90 miles from America’s shores. President…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T23:53:02Z"
+  },
   {
    "judul": "Presidential Message on National Pledge of Allegiance Day",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/",
