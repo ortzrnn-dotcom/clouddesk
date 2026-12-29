@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-28T22:52:57Z",
+ "dibuat_utc": "2026-12-29T07:34:25Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 98,
- "jumlah_24j": 5,
+ "jumlah": 99,
+ "jumlah_24j": 6,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -28,7 +28,7 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 24
+   "n": 25
   },
   {
    "nama": "Rilis",
@@ -82,6 +82,18 @@
   }
  ],
  "item": [
+  {
+   "judul": "Presidential Message on National Pledge of Allegiance Day",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/",
+   "terbit_utc": "2026-12-28T23:34:59Z",
+   "ringkas": "For over 250 years, the founding values and unshakable spirit embodied in our Pledge of Allegiance have sustained our people, strengthened our Republic, and made America the most powerful force for good in the history of the world. This National Pledge of Allegiance Day, we…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-29T07:34:25Z"
+  },
   {
    "judul": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
    "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
