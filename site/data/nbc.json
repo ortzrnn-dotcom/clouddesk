@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-29T07:17:01Z",
+ "dibuat_utc": "2026-12-29T17:20:36Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 584,
- "jumlah_24j": 42,
+ "jumlah": 574,
+ "jumlah_24j": 33,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 106
+   "n": 104
   },
   {
    "nama": "Iran",
@@ -16,7 +16,7 @@
   },
   {
    "nama": "Minyak",
-   "n": 2
+   "n": 3
   },
   {
    "nama": "Emas",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 50
+   "n": 48
   },
   {
    "nama": "Suku bunga",
@@ -36,28 +36,188 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 168
+   "n": 164
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 138
+   "n": 139
   },
   {
    "nama": "Partai & Kongres",
-   "n": 136
+   "n": 134
   },
   {
    "nama": "Lainnya",
-   "n": 179
+   "n": 177
   }
  ],
  "artikel": [
+  {
+   "judul": "U.N. Ambassador Mike Waltz addresses Cuba strike in remarks to United Nations",
+   "ringkas": "U.S. Ambassador to the United Nations Mike Waltz discussed the U.S. strike on Cuba during a U.N. Security Council meeting. He defended the Trump administration's decision to carry out the strike and ongoing embargo.",
+   "link": "https://www.nbcnews.com/video/u-n-ambassador-mike-waltz-addresses-cuba-strike-in-remarks-to-united-nations-276038725991",
+   "terbit_utc": "2026-12-29T17:02:54Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+   "ringkas": "Elon Musk, Dario Amodei of Anthropic, Sundar Pichai of Alphabet, Sam Altman of OpenAI and Mark Zuckerberg of Meta, will appear before House lawmakers Feb. 9.",
+   "link": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
+   "terbit_utc": "2026-12-29T16:50:33Z",
+   "feed": [
+    "Business",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/corporations"
+  },
+  {
+   "judul": "Putin’s rare admission raises new questions over Russian missile incursion",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdV96WkppNjRlSlB2Zmx6V01GS1RTbEMyTDRhYVRYUVRUakw3QW9wYW9oSTF4TnJXd082TG4yTUdiS2ZJbVB4NU0yenVydGdBeUxFR2sxeGh6V2RTa2oxMlRhTjBFX3g4bkVRU2dXdjktQWJrZU1oZG1aUzkxOFF0b29iMXpRcXhzaklXcWQtS2NRYlExMUdHdjVXMWJqdUVudkx1b0NGeFotQ1JGUkR6QTd3?oc=5",
+   "terbit_utc": "2026-12-29T13:23:51Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "What Are the Political Implications of the US Strike on Cuba?",
+   "ringkas": "Meet the Press moderator Kristen Welker joins TODAY to discuss the growing political fallout from President Donald Trump’s strikes on Cuba and how it could further fracture the MAGA base, many of whom are already upset over the war with...",
+   "link": "https://www.today.com/video/inside-the-political-fallout-of-the-united-states-strike-on-cuba-276022341945",
+   "terbit_utc": "2026-12-29T13:19:14Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Bipartisan lawmakers question justification for strike on Cuba",
+   "ringkas": "The United States’ strike on Cuba drew swift criticism from Democrats and some Republicans, with lawmakers from both sides of the aisle calling for evidence that the island nation posed an imminent threat to the U.S. NBC’s Gabe...",
+   "link": "https://www.today.com/video/bipartisan-lawmakers-question-justification-for-strike-on-cuba-276019269998",
+   "terbit_utc": "2026-12-29T13:12:52Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
+   "ringkas": "BEIJING — China’s top diplomat on Tuesday hailed a “historic and landmark year” in U.S.-China relations, as President Donald Trump’s comments on Taiwan signal a possible shift in longtime U.S. policy on the Beijing-claimed island.",
+   "link": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
+   "terbit_utc": "2026-12-29T12:43:36Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/asia"
+  },
+  {
+   "judul": "What is the Ultimate Goal of the United States’ Strike on Cuba?",
+   "ringkas": "Jeremy Bash, NBC contributor and former chief of staff at both the Department of Defense and the CIA, joins TODAY with analysis on the United States’ strike on Cuba, including the Trump administration’s ultimate goal, what the next...",
+   "link": "https://www.today.com/video/what-is-the-ultimate-goal-of-the-united-states-strike-on-cuba-276018245566",
+   "terbit_utc": "2026-12-29T12:25:26Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "How Urgent Was the Threat of Cuban Drones to the United States?",
+   "ringkas": "President Donald Trump accused Cuba of building a sophisticated drone arsenal that threatens the United States, but defense experts say its fleet appears to be small and crudely built with limited range and speed that could easily be...",
+   "link": "https://www.today.com/video/how-urgent-was-the-threat-of-cuban-drones-to-the-united-states-276018245504",
+   "terbit_utc": "2026-12-29T12:20:26Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
+   "kategori": [
+    "Minyak",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump’s case for Cuba strike at odds with intel assessments and the sporting moments that defined 2026: Morning Rundown",
+   "ringkas": "Trump’s justification for striking Cuba has been undercut by experts and his administration’s own intelligence assessments.",
+   "link": "https://www.nbcnews.com/news/us-news/trumps-case-cuba-strike-odds-intel-assessments-sporting-moments-define-rcna616868",
+   "terbit_utc": "2026-12-29T12:03:59Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "A year of extreme heat and storms draws to a close, with more El Niño-fueled extremes ahead",
+   "ringkas": "A powerful combination of climate change and El Niño has made 2026 yet another year of extremes, with record-breaking high temperatures and potent storms.",
+   "link": "https://www.nbcnews.com/news/us-news/weather-year-in-review-el-nino-2026-rcna612926",
+   "terbit_utc": "2026-12-29T11:03:00Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "75-year-old man charged in 1970 cold case killing of Colorado teenager",
    "ringkas": "Marilee Burt was 15 years old when she was killed in February, 1970, after walking home from school in Littleton, Colorado. A 75-year-old man has now been charged with murder and kidnapping in the case. KUSA’s Kevin Vaughan reports.",
    "link": "https://www.nbcnews.com/video/75-year-old-man-charged-in-1970-cold-case-killing-of-colorado-teenager-276010053821",
    "terbit_utc": "2026-12-29T05:24:08Z",
    "feed": [
+    "Top stories",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
@@ -83,6 +243,21 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
+  },
+  {
+   "judul": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWxGek15eEEyU2E4dEpPNzZrYUdUcU8yRk0wUG5GSWN2bTBEZks5Y00xSFZLMlNzUF85RDNnRHBCb2E3UVpSWGJpcnUwOWY1NkdoSGthYktXeVJiaThiZ0ZsTkdaN2ZTa0hqanZYTTJrMUVzUndPczJUR1MybkNkLVRJZ0p6QXhMOVFuNkZQSmJxNGhTSEJTa3hXbWxkYmpJd2tod2Q1WlZGZw?oc=5",
+   "terbit_utc": "2026-12-29T03:31:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident",
@@ -142,21 +317,6 @@
    "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
    "kategori": [
     "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Rubio had been in direct contact with Cuban officials ahead of U.S. strikes",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1QyQk1JWGhLVXVXc3dVTjR1c2xvdHhiaUFiamtoRjlXUDMwdlctUk4xU2xZT0lNYjVONjdHazB3elF0VVRfRTJWTTI5bU5lWnNKN1NxSzBDeHgydlpQNjM4Z0lxQ2lqOHYtTFA0THY3Y1BDbFVodkppUFh0c2s2akFqMWd6UFQ3MzBHaGdMd0tod3VWT2Jfb3BBOE5ya2tjUmJyZXRTZ1dBTGZWb1hwNVU3NFpFVWdx?oc=5",
-   "terbit_utc": "2026-12-29T00:07:50Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -350,6 +510,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-29T00:13:15Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Brother of man wrongly accused of rape had impersonated him, DA says",
+   "ringkas": "A Brooklyn man was cleared of a rape charge after authorities learned his brother had impersonated him and was the actual suspect. A car crash killed both brothers.",
+   "link": "https://www.nbcnews.com/news/us-news/brother-new-york-man-wrongly-accused-rape-impersonated-was-actual-susp-rcna616804",
+   "terbit_utc": "2026-12-28T20:59:35Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T17:20:36Z",
    "kategori": [
     "Lainnya"
    ],
@@ -668,6 +844,21 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "Rubio had been in direct contact with Cuban officials ahead of U.S. strikes",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1QyQk1JWGhLVXVXc3dVTjR1c2xvdHhiaUFiamtoRjlXUDMwdlctUk4xU2xZT0lNYjVONjdHazB3elF0VVRfRTJWTTI5bU5lWnNKN1NxSzBDeHgydlpQNjM4Z0lxQ2lqOHYtTFA0THY3Y1BDbFVodkppUFh0c2s2akFqMWd6UFQ3MzBHaGdMd0tod3VWT2Jfb3BBOE5ya2tjUmJyZXRTZ1dBTGZWb1hwNVU3NFpFVWdx?oc=5",
+   "terbit_utc": "2026-12-28T10:39:52Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-28T13:24:54Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "NBC News’ José Díaz-Balart examines past U.S.-Cuba military tensions",
@@ -1225,6 +1416,21 @@
    "pertama_dilihat_utc": "2026-12-27T15:49:06Z",
    "kategori": [
     "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92eEtGZFdSZmh2ZTI4amZ4dVFUSFZZZG5taWVZYWM5a28xRXF6SGo2OTV6NGZUckVGZW5iWmZoSkU0bDhTaldV?oc=5",
+   "terbit_utc": "2026-12-27T08:20:43Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
+   "kategori": [
+    "Ekonomi"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -4589,21 +4795,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Business News: Reports and Video on Stocks, Inflation, Recalls and More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE92eEtGZFdSZmh2ZTI4amZ4dVFUSFZZZG5taWVZYWM5a28xRXF6SGo2OTV6NGZUckVGZW5iWmZoSkU0bDhTaldV?oc=5",
-   "terbit_utc": "2026-12-21T15:37:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-21T07:41:45Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Cyberattacks disrupt online services at Duke University and Carnegie Mellon University",
    "ringkas": "Cyberattacks interrupted online services at Duke University and Carnegie Mellon University over the weekend, leading both educational institutions to restrict access to computer systems.",
    "link": "https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772",
@@ -7752,6 +7943,7 @@
    "link": "https://www.nbcnews.com/video/warrant-issued-for-immigration-agent-charged-in-the-killing-of-alex-pretti-275406917556",
    "terbit_utc": "2026-12-16T23:39:49Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-17T01:19:20Z",
@@ -9289,363 +9481,6 @@
    ],
    "jenis": "video",
    "seksi": "video"
-  },
-  {
-   "judul": "Pet raccoon mauls 4-month-old girl to death at Florida daycare",
-   "ringkas": "The pet raccoon that mauled a 4-month-old girl to death at an unlicensed daycare facility in Florida had bitten another child last month, the local sheriff said Tuesday.",
-   "link": "https://www.nbcnews.com/news/us-news/pet-raccoon-mauls-4-month-old-girl-death-florida-daycare-rcna614721",
-   "terbit_utc": "2026-12-15T17:04:49Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Prison companies race to sell private facilities for Trump’s immigration agenda",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkNBT0hEemlubmRfSHdLUW1WSDNBRlM1bW9oNU5Ec0pHRFBfdnktQlFoRi03bmdKUDZBOG5ZWk1FaXBwYktDRnZIRW9TMENGV1VoV2N0aFFGS1d6VVlrclpGVV92ckZFb1pHcnZEc1hVVEFhV2U4dV9lOHZoWTNreFJhOE91Um1Odm9XRzgydGFDanRCWVhIeXdUcHBIMkFRaWJGVTFobWsyZTVXWlU1eUt5UnpVeHVHRlE?oc=5",
-   "terbit_utc": "2026-12-15T16:52:27Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’",
-   "ringkas": "The Justice Department is arguing in court papers that President Donald Trump’s planned triumphal arch is an absolute national security necessity, and if it’s not built, the public will face “dramatic risks of harm and death.”",
-   "link": "https://www.nbcnews.com/politics/justice-department/doj-argues-trumps-arch-isnt-built-public-risk-harm-death-rcna614713",
-   "terbit_utc": "2026-12-15T16:35:50Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/justice-department"
-  },
-  {
-   "judul": "Ukraine and Russia swap 1,000 POWs in first day of U.S.-brokered exchange",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGxwZWRqODluV1ZrbktUckVNNXJlM2FBSjlDWGVyVXFrOUVSczlkTDdzVnRqZVN3dE0zU1BjSEZIRmtBWlpPa3o2ODMwV0trem9qWGh3NXJ6akZlUmRwNW9UU0U3LXpRUEhHYzNIS1FDbF95Wk9JWVB3TjdPcnpWSVIyOWN0U2tsWms3Y0xCYWFqZnoxLWxqRUF6aGh4Rl96WTVDTzN1TWt6M005MVhfUGh3TQ?oc=5",
-   "terbit_utc": "2026-12-15T16:33:32Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T19:45:59Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Gov. Kathy Hochul boosts subway security amid concerns of NYC violence",
-   "ringkas": "New York state will invest $350 million to beef up city subway security, officials said Tuesday, amid growing safety fears following the brutal death of Brooklyn cook Jacky Liang who was attacked while riding the train home.",
-   "link": "https://www.nbcnews.com/news/us-news/gov-kathy-hochul-boosts-subway-security-concerns-nyc-violence-rcna614709",
-   "terbit_utc": "2026-12-15T15:50:08Z",
-   "feed": [
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Trump holds a press conference at G20 Summit",
-   "ringkas": "Watch live coverage as President Trump holds a press conference at the G20 Summit in Florida.",
-   "link": "https://www.nbcnews.com/video/watch-live-trump-holds-a-press-conference-at-g20-summit-275299909562",
-   "terbit_utc": "2026-12-15T14:02:31Z",
-   "feed": [
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Child safety advocates hoped TikTok settlement money would help kids. Trump is using it to remake D.C.",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWlmUzBGNWZpTGJzOGFfSlJpbmR6aGxnM1VTQ01FbkpFZi1lYnFYVk5WcVRCZVpBMm1obEhOeW5HbjFBdF9BSGpnUlVwaTE5VmVlc1p0dWhCMFc4djItZXZnNldBM0RwTEdmdm45V0xCeVRwMjNSTG9pTERyM0pLQWtQSHBQb3ZtMEgzLUZFZjdWeWNiWGRUdGtYMGtEQ3c1OERaVXM4dGdfaHFUdTRwd3YzMUU0bnJIYnc?oc=5",
-   "terbit_utc": "2026-12-15T14:00:17Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T22:35:50Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "New German far-right leader pledges sweeping deportations in first 100 days",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX1h5SGUyTTRNamtkZ3RvdDUxZ3cxWktWWDh3Tko2WDNkamlfRXRjRTZIZm1DaTF2b0oza0ZoT2hPNDhMaUU2ZGRyUmljZU9zYkRjc29VTXBSUVQzT1cwbHpiTU5XNUFhZzItQl9ZZVktN0tuVlJxUVRac3VxZmEyeVBtd0dNeF9NanBzOWtsTjQ3X0FxOE5lQUpmUWNCTW1kMjlRYWJMaXFmeWs?oc=5",
-   "terbit_utc": "2026-12-15T13:13:27Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "House Democrats release ‘road map’ of how they’ll continue the Epstein investigation",
-   "ringkas": "House Oversight Democrats released a roadmap of how they will continue the Jeffrey Epstein investigation when they take control of Congress.",
-   "link": "https://www.nbcnews.com/politics/congress/house-democrats-roadmap-investigate-jeffrey-epstein-congress-rcna614635",
-   "terbit_utc": "2026-12-15T13:00:40Z",
-   "feed": [
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "House Democrats release a road map of how they’ll continue the Epstein investigation",
-   "ringkas": "House Oversight Democrats released a roadmap of how they will continue the Jeffrey Epstein investigation when they take control of Congress.",
-   "link": "https://www.nbcnews.com/politics/congress/house-democrats-roadmap-investigate-jeffrey-epstein-congress-rcna614635",
-   "terbit_utc": "2026-12-15T13:00:40Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "Putin’s Controversial Return to G20 Summit Fuels Tensions",
-   "ringkas": "President Donald Trump will meet with Western political and tech leaders Tuesday for the final day of the G20 Summit after facing criticism from allies for inviting Russian President Vladimir Putin to speak via video call Monday amid...",
-   "link": "https://www.today.com/video/russia-s-putin-makes-speech-via-videoconference-at-g20-275292229518",
-   "terbit_utc": "2026-12-15T12:29:07Z",
-   "feed": [
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump chides world leaders at G20 dinner and 2 planes collide at JFK: Morning Rundown",
-   "ringkas": "Congressional Republicans race to tackle the farm bill and other priorities before Democrats take over.",
-   "link": "https://www.nbcnews.com/news/us-news/republican-congress-priorities-james-comey-case-dropped-morning-rundow-rcna614668",
-   "terbit_utc": "2026-12-15T12:12:24Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "I don’t like or respect some of you, Trump tells world leaders at G20",
-   "ringkas": "After an opening day that highlighted global divisions, President Donald Trump welcomed world leaders at the G20 summit for a group dinner — and declared he neither liked nor respected some of them.",
-   "link": "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
-   "terbit_utc": "2026-12-15T11:38:35Z",
-   "feed": [
-    "Politics",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/donald-trump"
-  },
-  {
-   "judul": "U.S. officials share drinks with Putin’s top diplomat as Trump chides world leaders",
-   "ringkas": "After an opening day that highlighted global divisions, President Donald Trump welcomed world leaders at the G20 summit for a group dinner — and declared he neither liked nor respected some of them.",
-   "link": "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
-   "terbit_utc": "2026-12-15T11:38:35Z",
-   "feed": [
-    "Politics",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/donald-trump"
-  },
-  {
-   "judul": "Russian court jails U.S. citizen for 7.5 years in drug smuggling case",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1hsamM0OEdJU0pZbHdBdTN3bmxHSGhTMWxmRm1UUGplWURvbml4TlQxb04ydnZaRU54b2wyNC1fNDQ0NHFMTFBWcEZHTWlzSUJ5RVZVT2g4ZExYREMwN1lER2pHQ1NTRzA1bkpBRVpZXzd4M1NvRkxWTllQYVItRnZSNXNHQVp2WWFTUFBhSXJ0M2NPWTVHeHdMVzBZU1lweU1xWGtveVRFZw?oc=5",
-   "terbit_utc": "2026-12-15T11:05:46Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZldJakdlZFRyOWpRMWotUG5hbFVWV2ktNmtyZWxHYnRnak9LeXJwTXk1akVnR1Bnc3BnYUIxS2dhQnVHZW96a3B1SmdXQjFMQ3RCZlpWLXp4alNjUFpFWHJUTG5VOEc1Tmluck1pNXlOYUQ2OEJzTm9HSnVISnN3cjlNVTRGaWpQRFlPVHhBMmkycVNRVEpWSzJGWHhsMGRVLXVRNVVETWpfY001YUxmZ2VyTzRtaGk0?oc=5",
-   "terbit_utc": "2026-12-15T10:18:20Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
-   "kategori": [
-    "Ekonomi",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Democrats with newfound power vow to speed up ballot counting in key battleground states",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNEVGZjE1dGJwTXBjQXBBSUZVamxqM1c4VW5QelhjcVhuU2hpVEdLYWVwR1dQN01hSUxqVEZqU2FsNzNRZXlRb2dDX2ZIY29sSnRSbkZQbVlzczRkX00zVUxld3p2SlRWY0x5NkthdHJucWlzVlZGaVQ0Y1prbG1ZOGFJMEYyeE1kRUpUZWpYZGhSSXp1YmdWd25mVmdRa21aN0pPRy0zVHFEVW5xd3JUakhPYw?oc=5",
-   "terbit_utc": "2026-12-15T10:00:41Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "China’s economy limps towards year-end as trade risks mount",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnRxUHJBMmhxWFNSc3Y0UEswWW9LSUJpSy10QnQzUE5ubEFldmFYeUVDc0tZelZiVU45N3J6OUdEM1UtZVpCWTF5WG5lWDlKNTFGdFBQV3IxV1RzejU3bzU5bmNVbUxzQzdXTmNKbkFWMm96VVhJMnVRZ0dMSjZ5b2VCRlM2UUdZUnRuUnlNM1VfRVYzSzg3b2pB?oc=5",
-   "terbit_utc": "2026-12-15T09:58:11Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Venezuela releases prisoners after issuing pardons for more than 1,000 people",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1RPYkREWTQtbzA3Mlp1eWxXSFc0Sjh0S044NUdjWlBwUXRmc1VrVmpMdkFfNk8yNXdZZlV0RUpFZzNrNF9zUzhMam9GLXFlemVRNVh6MWdnYlZwN3hXQTB3SGNMdEY2dTZlb2daYm1pbnVlbjNlRG94Y2pQc0VVbDkycHQ2MElQVll6c281ZzN2eWVHM0E4b3RzQ0MwbVpqdDdHWGV5Ti05ZVU?oc=5",
-   "terbit_utc": "2026-12-15T09:24:16Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T14:00:17Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Two planes collide on JFK airport tarmac, minor injuries reported",
-   "ringkas": "Two planes collided on a runway at New ‌York City’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
-   "link": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
-   "terbit_utc": "2026-12-15T09:05:43Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T10:58:37Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Three passengers injured after planes collide on JFK airport tarmac",
-   "ringkas": "Two planes collided on a terminal ramp at New ‌York City’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
-   "link": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
-   "terbit_utc": "2026-12-15T09:05:43Z",
-   "feed": [
-    "Business",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T16:53:36Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "National Security News: Latest News and Investigations on Homeland Security, Military, Foreign Intelligence & More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jTW91QTU0NXlINU5JUDVVNGpZc080OGFiQ0R6Mi1oMXppUG1jZTdhU2xNdG5PM05xSzhEVm1nMTJULTVkS3BjOVgtcl95dmlaazJqMThOYmttbGh4M3lr?oc=5",
-   "terbit_utc": "2026-12-15T08:57:30Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-14T14:12:33Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
