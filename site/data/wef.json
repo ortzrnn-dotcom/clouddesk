@@ -1,41 +1,72 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-28T23:31:07Z",
+ "dibuat_utc": "2026-12-29T18:38:28Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 365,
- "jumlah_7h": 51,
+ "jumlah": 371,
+ "jumlah_7h": 42,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 126
+   "n": 127
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 38
+   "n": 36
   },
   {
    "nama": "AI & teknologi",
-   "n": 76
+   "n": 77
   },
   {
    "nama": "Iklim & energi",
-   "n": 46
+   "n": 48
   },
   {
    "nama": "Davos",
-   "n": 23
+   "n": 24
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 69
+   "n": 70
   },
   {
    "nama": "Lainnya",
-   "n": 100
+   "n": 103
   }
  ],
  "artikel": [
+  {
+   "judul": "Annual Meeting 2027 - World Economic Forum events",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
+   "terbit_utc": "2026-12-29T12:28:08Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
+  },
+  {
+   "judul": "Is your office bad for your mental health? Here's what could help",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV2dqdDZoVGM0b2szVllvaVNhMXJxZUJKQkJEeVNGWFFlZUp3UzhqeVhxaEQwVm0zTDRvS0sxLVNzMGpsODNUNXVhODI1UThVb0VVbFozdTlfOFZVTW9tbmpLZUdhUFpDOThQc1JtRC1yUlRCLWxTVVdsbmxJdTNXTFBQTVBhQmFXdS02M3llblhHak1lSlVHSklvay1SVE5QVWc?oc=5",
+   "terbit_utc": "2026-12-28T13:03:59Z",
+   "topik": [
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
+  },
+  {
+   "judul": "Prepare for 2027 and beyond: Advice from a NATO Defense College futurist",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzI1VGlBcmhXdWNCVWtUVjBKcTBfUWhwakdHeEtab3dCVGJuMHJGVGFHdmhxdWZuOTJGOGR4WkpGNE1aS0xFS2ZtamdyTWVBYVhHWTM0XzI4WHN2QU4yOU9HYXVsaVFjZ3kzam9PWTVobUVzSjQ0S0ZEVzg4ZWItdXBwMHNZbmp5b0RPMFRqZHQ?oc=5",
+   "terbit_utc": "2026-12-28T07:04:31Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
+  },
   {
    "judul": "Insights into key services trade barriers at the sector-specific level, including financial services, ICT services, transportation and logistics and tourism",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCQTl0bUxuY2NoT0Zrc0s1YllWVF9wVG5ZdnJsYVdyM1BBV1pocUpReW9UaWNnZmx6cTdxSmpwNnZhN29fckhEZWZIMlBBeDVXamhGQV91eU9xYzB5cXlEWE50Rk43UkUwOTN3?oc=5",
@@ -56,6 +87,26 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-28T11:43:30Z"
+  },
+  {
+   "judul": "We've discovered over 3000 planets orbiting other stars. This is how we learn more about them",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWmxnZC1kOXF6RlBjclBRaGtkMUxnMXBveDlpZUNlTHRkcjZMWUI3aV9DLVNWTTVwMWhmZnBha0VSSG1yNkJCXy1ibS1vME1ISEZpSkJSRXFYNVZMRFEweDNDXy1KOVRwQm9remdXcEFoRnFPaXh5NUQtam11RXpZOGVyVmQyUm5wMkY5LW1BQnlRUlREYzAzTmNsTnZkZXNMS2N0Y2tGTjhxb0FYZmNZaHl4R3FQLURxSWNUc0Y2VkhWNHhhZ1FTdm5WY3N6bjNNN2NFbmRNcG5oajN2?oc=5",
+   "terbit_utc": "2026-12-27T11:29:44Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-27T23:23:28Z"
+  },
+  {
+   "judul": "Learn at the Forum | Careers",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS2E3YnQ3b1hsRlkzZUZHdUI0UzlVRDlnQnV3NDdyV014elJjTGlPOEVvc0xTVmpJMTZPMEVEN251Zkl5NnhzMGN1M3RGVUd4T1F6MzhxWHNaYUJLclhr?oc=5",
+   "terbit_utc": "2026-12-27T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
    "judul": "What happens when smartphones can 'see' as well as we do?",
@@ -88,6 +139,16 @@
    "pertama_dilihat_utc": "2026-12-28T11:43:30Z"
   },
   {
+   "judul": "Can we achieve sustainable energy by 2030?",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcG9FbDhYRWFYR0RaMXpOblN3VXNodVF1WXFybXRZNjJfaXlYYVhyS1JER2w2LVBBLVVRWDBKckN5bEYxNVpXc2ZzX1I1WFB2dkpFelRMT2syQXhRRWc3elJjeXctVzNIOHI5cUlqcThBMU43OHU1cDdXeXc0ODQ3LWVYRDRZZF8yM2FvZkd1WFpUdUhR?oc=5",
+   "terbit_utc": "2026-12-27T05:31:38Z",
+   "topik": [
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
+  },
+  {
    "judul": "Bill Gates on Reddit: I agree with Elon Musk and Stephen Hawking about artificial intelligence",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWdCajhYOE5BODRlajlHZkZncDZIWUUwUkZjQnd5em0wXzl6dTJIdnNpRUV1STNCRFAtRF9zbVpqSGFpVnRoeGZFUnM1OXoycVZONDJJLUFPU2g0a252eU52UzlfWkJibXU4X1RYSENUVVZ5c0dZa3RPZHBZUDRfejNpMGs3RExKelAtQzRjREtORmRJUjR2NlcwRXhrVXVMamRZcFFFNjVjNlE?oc=5",
    "terbit_utc": "2026-12-27T05:24:27Z",
@@ -96,6 +157,26 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
+  },
+  {
+   "judul": "In the future, OLED lighting could be printed straight onto your wall",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSGQwZDROYnZoMklDck4yajdqMWZTMTRrMTBKMEZjbHp0cEJrSFF0cmdxVXdvUjJqM2VpZ3lHV2R6YnZMbl9hVTltRmZsUjh3cmhWNkFTbURnQkJBLTZicUVpUndQcVpTMHdiN2FxMkExOHdWUlZKWjZRbDVHVUxVS0pXYlVOSDVvRlh4WWJzc2MwZWpiS1RyMy1rU2kwMFBWNGZDdDVpaHZ0azhfOHdwbERB?oc=5",
+   "terbit_utc": "2026-12-27T05:21:44Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
+  },
+  {
+   "judul": "Understanding the battle against extremism",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2UwcFB1WVJIOEItaGt2ajhpVnNKa01BRV80T2pDVS1pcGhwVXQ3UHJGWFZzZExrYUlFT0szaHZ6R1R2NnRpZGROY0l2eWdMYUJsVXo2OEhPSzlQUVVhT1ZudUpIZ3RJcFhSXzl2eUtxVU1WV0hBMDJpRS1JV2ttQWphZ0RwMXRael83Uzh1SFRmTmRUSXRxOWU0LTMybmEzeVE?oc=5",
+   "terbit_utc": "2026-12-27T05:16:26Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
   },
   {
    "judul": "Why it could take 1,000 years for men and women to be equal in South Asia",
@@ -118,6 +199,16 @@
    "pertama_dilihat_utc": "2026-12-27T23:23:28Z"
   },
   {
+   "judul": "What entrepreneurs can learn from failure",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbEFueDJGSkJOcWxSQlQ5bFRjOUtFUndQOHB6c3BqWFY2X3AyNGI3VWhhSkQ2R2ZMMmN0YmQtOXladUE4WHdyZlVVTW5kQmt3cHZGRmVmQzV0YzhHWHdhTWpncmNPUHZnX0RTN1JGeFByRzFJQXZfWEN5azRneW5OdHY5WkdUeldpaVFnZ0Zva2dTWDhwaTRSMFd3UjVTejNH?oc=5",
+   "terbit_utc": "2026-12-27T05:07:46Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
+  },
+  {
    "judul": "How can education aid economic development?",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM05qNUVXdEZQbi1rdlloV1ZhN3FBMTdqdWlKQnBUblY3S0pTaWY3S3hJRnNDR2Q5U1FzLVJvcFl5bTFFSmh5Q1kyWlU1Vmt0b1UwT1lSNjVjX3V6U3hvNndLMHNvdG9rNHVWRjl2MjZzUkVWVEFUVGpXYi1adk1YLWZKR0FyMWgwRXptZVJRMEJPb25oeThzay1R?oc=5",
    "terbit_utc": "2026-12-27T02:33:54Z",
@@ -127,26 +218,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-20T11:26:11Z"
-  },
-  {
-   "judul": "We've discovered over 3000 planets orbiting other stars. This is how we learn more about them",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR21wbXR6Y3RpbkQ3Tk42cFFqOGpqTk0wOWNIWGpJa3dDSXRHRWxtYUR2Mmw0LTNHWjh0T1I3XzRQYWJPMzFmcjYyY2NhbjJPV1RaTFhGYWM0dWl4REJNTU5OSmpuZ01PNllQN2V2a2hleUxuSVFZT2R6QUxVbVNXZnlLaDBTNVBUM2pzYjFvNGpDLTkyR0ZES1dacjQwYURoTnFTaGp0RjhERGFPcFYyNDY2VHAxRy1oMVJ4TXZoc1I0UDFON0R1eEhIR1VVUDBWa2xCSlRFRkM5Z2tx?oc=5",
-   "terbit_utc": "2026-12-27T01:01:33Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-27T23:23:28Z"
-  },
-  {
-   "judul": "Growth must be much more equitable, says Jim Yong Kim",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZlJob1NnTHRlZEszSWgxNzJRaWpjLVV5MEZDWmF6bjZVWWNJNjRtOGl2WFRQWHptNnNEU0lqRTVmM29xY2VmbE5TU1d2dW5xUUFwdGhJMWctYlRzWWRoU2N4MFdjVzBQakk3M0JNNjdpRnlZYjNsWHBER3VST1lyQkp6aUZmbDlDSTVQUkNQV2pzQXhKQ05XeV9uU2kzeVhf?oc=5",
-   "terbit_utc": "2026-12-26T18:55:24Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
    "judul": "Sign in - World Economic Forum events",
@@ -189,25 +260,24 @@
    "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
-   "judul": "Join us and help move the world forward",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pd0g2aVF2WjBpclhWS1dQVHVxWnBEb3hzbHNNRkdlcVliZFdRZ0JCRzloODlHd2U3REk4ZWdwUjkxUG9nV1E?oc=5",
+   "judul": "Growth must be much more equitable, says Jim Yong Kim",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjg0dkhuanNqdF9rRXBwVDdLRVpUcHJxM0RSUUJCcUJEUEE3MUVSbHVkakY4MTdocjNva3N6NTJUN0luRFo5UndZRzJNaTBvYi1GWmtCc2t4cHZLN3hsY2xiY0Y3Uk5QYXZ4c1pzdHRJaV9VajhFQTh4ZGVmSk9OSFBsQ0RqcmpLdzFzUERkbGdRdFg5VWVtZUNZVE9RZ01F?oc=5",
+   "terbit_utc": "2026-12-26T02:25:20Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - The new right and the greenlash",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON2dTU3B1YlEwT2NJRmpNTTJ1b1VzQVRJWEx2c01lMWdsOFNGLU5KWlBuOVBJNkhyejczakhhbFpPOER2YU5ENFlDVTFUOG90a1Jaa1BqRlVpQmFTNVR5ZUplamZnM0trY29zVVRjZTZEcDl4MDdEWUFLdkZIRWVMYnBqYzg4NVZQM1ZiOXY2dHBvX1NEV1MxQXZHSndTZWw3N1NZYzBaYkRNSEgxcUdpMnpNbmZUdE5ZNzdXbU1Na2tzTUp5VjdHS3pZdDVDWW1oRURpbHdzQXZ3MThZOTMzYjF4RQ?oc=5",
    "terbit_utc": "2026-12-24T08:00:00Z",
    "topik": [
     "Lainnya"
    ],
    "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-27T23:23:28Z"
-  },
-  {
-   "judul": "Annual Meeting 2027 - World Economic Forum events",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
-   "terbit_utc": "2026-12-24T07:59:43Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Davos"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
+   "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
   },
   {
    "judul": "AM27 Trailer 2 - Watch the Latest Preview",
@@ -339,16 +409,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
-  },
-  {
-   "judul": "Learn at the Forum | Careers",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS2E3YnQ3b1hsRlkzZUZHdUI0UzlVRDlnQnV3NDdyV014elJjTGlPOEVvc0xTVmpJMTZPMEVEN251Zkl5NnhzMGN1M3RGVUd4T1F6MzhxWHNaYUJLclhr?oc=5",
-   "terbit_utc": "2026-12-23T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
    "judul": "Resources - Global Plastic Action Partnership - The year in review: ECFR readers’ top choices of 2026",
@@ -553,6 +613,17 @@
    ],
    "jenis": "laporan",
    "pertama_dilihat_utc": "2026-12-24T11:41:39Z"
+  },
+  {
+   "judul": "What are the global economic effects of climate change?",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcEpFNW9EYzlqRFJjSDhMZ0NKNm80SGYzVmhyYmtFSGpzdUdmcGZBX0lZdkVVbHlqX1prMXNEc0JTSHJsSXhpNUQ1ek02UDdMY180bENoWm5icTV2Y3BhMnAtU1E2OEc5R09mRi1NNmRtbjItaF9PTGxIb1lZbnE5aC1TTjQ0QVhEaGhBaGlMY0ZkZHVPczhoRzhfZkVhekZpam5uQy04bjJpLXoyXzFYUm92VWpodjhOa2pCQg?oc=5",
+   "terbit_utc": "2026-12-22T02:18:02Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
   },
   {
    "judul": "Ernesto Zedillo Ponce de Leon",
@@ -920,16 +991,6 @@
    "pertama_dilihat_utc": "2026-12-19T11:26:57Z"
   },
   {
-   "judul": "AI and autonomy are poised to revolutionize space operations",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejMtUk02UEEtdlpFUHZPTmJTVndEaXY1ZDdsUWVXSXk5YlZ2NmpiTERiNGpQTHlycmhSNk01ZGtxNWNrTGxQUWI2bG5rVnBwLTd3NFNwY3ctc2RvU1NoNVg4dnRCY2pPUGFCU05sN25TV3VkcHBub2VCUUhNRVdFbmY1RHBXc1NPaWdwSkxxRV9PVTdJT0YtYVNHQW5pUWNlVm51RHRjUTA?oc=5",
-   "terbit_utc": "2026-12-18T15:28:54Z",
-   "topik": [
-    "AI & teknologi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
-  },
-  {
    "judul": "ICE - Institute of Climate and Environment",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUW9jbUxYcWxxN1hVWW4ySl8tQUQweEFIa3BJanh2TkowWFZVRjZjMG9Tb1JLU2x2aURMVVVrb0tZN010aHllUEhGMjdSLWtqZkUyZmZYVTNrN3hrZ05DbG9tMHVYOXRvQ0s0WEFkaXpGVzdIeUJHYlhqYVVXa3NfdU1ETQ?oc=5",
    "terbit_utc": "2026-12-18T14:31:19Z",
@@ -968,6 +1029,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
+  },
+  {
+   "judul": "AI and autonomy are poised to revolutionize space operations",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejMtUk02UEEtdlpFUHZPTmJTVndEaXY1ZDdsUWVXSXk5YlZ2NmpiTERiNGpQTHlycmhSNk01ZGtxNWNrTGxQUWI2bG5rVnBwLTd3NFNwY3ctc2RvU1NoNVg4dnRCY2pPUGFCU05sN25TV3VkcHBub2VCUUhNRVdFbmY1RHBXc1NPaWdwSkxxRV9PVTdJT0YtYVNHQW5pUWNlVm51RHRjUTA?oc=5",
+   "terbit_utc": "2026-12-18T08:00:00Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T11:37:53Z"
   },
   {
    "judul": "5 questions that shaped growth and competitiveness in 2026",
@@ -1044,14 +1115,15 @@
    "pertama_dilihat_utc": "2026-12-18T11:33:12Z"
   },
   {
-   "judul": "Can Latin America turn its advantages into growth?",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdXF6WEVRd3F5dmkwWmc5OTM0d3otRVpuZ1BFdjFlQkZmYXlMY29EZks3N0tSMWhuRVFMUF85OVhLTVk5NHV6aVFoSDhWMTJWT1U4WUx1cXNjUXpRM18yNkw1VUg3X0Uyd29WaG5tOFN5XzN5aUE1QkxzWmx2VkJRX0JBd3FCZFQwOW5XcWR3U04zZlZBTVp5ajE1Y2RzWnFKUmtNcUhR?oc=5",
-   "terbit_utc": "2026-12-18T07:29:59Z",
+   "judul": "WEF ASEAN DEAL's online depository of digital economy agreements",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wcjJfbHdpTHpvNTRLNGNLcTFWenpjc3R2MUVxaW5UY3VqVGJDMGZoSmhPN3pKT0tmNDgyM2lDYzk4MVI0RW9NTFM0V1NjUFd5MTdNRmJzRDc2UzhNZnJEYlhCdw?oc=5",
+   "terbit_utc": "2026-12-18T01:44:03Z",
    "topik": [
-    "Ekonomi & keuangan"
+    "Ekonomi & keuangan",
+    "AI & teknologi"
    ],
    "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-24T11:41:39Z"
+   "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
   },
   {
    "judul": "Payments to Advance Growth for All (PAGA)",
@@ -1266,6 +1338,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
+  {
+   "judul": "Can Latin America turn its advantages into growth?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdXF6WEVRd3F5dmkwWmc5OTM0d3otRVpuZ1BFdjFlQkZmYXlMY29EZks3N0tSMWhuRVFMUF85OVhLTVk5NHV6aVFoSDhWMTJWT1U4WUx1cXNjUXpRM18yNkw1VUg3X0Uyd29WaG5tOFN5XzN5aUE1QkxzWmx2VkJRX0JBd3FCZFQwOW5XcWR3U04zZlZBTVp5ajE1Y2RzWnFKUmtNcUhR?oc=5",
+   "terbit_utc": "2026-12-17T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-24T11:41:39Z"
   },
   {
    "judul": "The energy transition isn't just about emissions numbers. It's about economic resilience",
@@ -2616,6 +2698,16 @@
    "pertama_dilihat_utc": "2026-12-22T23:26:33Z"
   },
   {
+   "judul": "Road To Davos | Al Gore: ‘We have a crisis to solve - and the solutions to do it’",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PTmQ5RTJyR19Nek93V01HTW15SkFkVmZHY3RWVThFSElTQ1Q1SEVQaThYRnFWZ0pkc0tuTVpremJoRk1Bd01tR1lMbkV0QjR4bUlJOThxM2ZISXQxQVpNVW9zck94RHYxTy1heA?oc=5",
+   "terbit_utc": "2026-12-10T08:00:00Z",
+   "topik": [
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
+  },
+  {
    "judul": "There's a bright spot for coral reefs, say scientists",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZENzLWdHODFJdFV3RTFxSEJOTlpaU09mam05R2kwRFBhNVBBWi1uLXlGVTRQSnhSS2JLYXJfbHlheUpQQkNTeU1OYkZRV3pMOTNQeGNpdFFGQm9LNzlqZUlucTNfYlp3OHpxbUJJS2JlSFREWW5zRVZ4MW5kY1dmZWtJUmVjZklDaVA1Mk5HM09neW9HQkJvbHRHYU1kcWFPd01xQVJETUF4dw?oc=5",
    "terbit_utc": "2026-12-09T23:01:32Z",
@@ -3767,40 +3859,7 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-15T12:25:11Z"
-  },
-  {
-   "judul": "Geopolitics' impact on farming and food, with the CEO of fertilizer giant Yara",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQlJVWmZ2T1VsSFN2RWdDMENPb3p2QUFjNGt3X3E1NVRKc2VsVjZPZ1ZYSzNCVExKdVRlUVg5ejZtcml4UXpBTmZpSWxwSjNvVUV3OXlaZ3ptMVlyWjh1bWRKODhtc0NrNDkxNmd4cWR5MG9faDhRZm5jQk9CV3VReC1MVzNac0hQM0FrcEtmVE9KTlJUamc?oc=5",
-   "terbit_utc": "2026-11-29T08:00:00Z",
-   "topik": [
-    "Geopolitik & perdagangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-21T23:26:27Z"
-  },
-  {
-   "judul": "A Smart Mix for Forest Protection: The Role of Demand-Side Measures in Commodity Supply Chains",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaDFIbWJvUnhxMUl6cmVpSFF3Mk9UTUw5blBWLTVnM0tLM2EzQWswQmd2cWZnOXlLbnVfQS1VWF92TEJlQW1tdlEtU2FQQXB1NUZFM1VPQ3RVT29ONnhheXJNVDRQSzBFYmpLMWFDMUxOZjhiYXBUSGpJQUNKU29zTU9aYW5XNC1kalg0WmJDWEp1bzdjWXMzYUxndGZLMkNHTEttcHRNMEdJdDZJNklweEk1aFI4YXRwS2RFNjJjaW14WTBJMUhaS2p3?oc=5",
-   "terbit_utc": "2026-11-29T08:00:00Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Geopolitik & perdagangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-11-29T08:00:00Z"
-  },
-  {
-   "judul": "Strait of Hormuz Food Crisis: Fertilizer Supply Impact",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQlJVWmZ2T1VsSFN2RWdDMENPb3p2QUFjNGt3X3E1NVRKc2VsVjZPZ1ZYSzNCVExKdVRlUVg5ejZtcml4UXpBTmZpSWxwSjNvVUV3OXlaZ3ptMVlyWjh1bWRKODhtc0NrNDkxNmd4cWR5MG9faDhRZm5jQk9CV3VReC1MVzNac0hQM0FrcEtmVE9KTlJUamc?oc=5",
-   "terbit_utc": "2026-11-29T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-14T12:36:58Z"
   }
  ],
- "errors": [
-  "Google News RSS (semua): HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
