@@ -1,6 +1,6 @@
 {
  "nama": "BLS",
- "dibuat_utc": "2026-12-29T00:18:23Z",
+ "dibuat_utc": "2026-12-29T20:58:46Z",
  "sumber": "BLS Public Data API (angka) + kalender rilis FRED dan jadwal resmi BLS (tanggal); PDF ditautkan ke bls.gov",
  "jadwal_disalin": "2026-12-13",
  "catatan": "www.bls.gov menolak pengambilan otomatis, jadi PDF tidak diunduh pipeline: tombol PDF membuka berkas resmi di bls.gov dari browser. Jam rilis ET dikonversi ke WIB.",
@@ -1211,7 +1211,32 @@
      "pdf": "https://www.bls.gov/news.release/archives/cewqtr_03052025.pdf"
     }
    ],
-   "akan": [],
+   "akan": [
+    {
+     "tanggal": "2027-03-03",
+     "utc": "2027-03-03T15:00:00Z",
+     "wib": "2027-03-03 22:00",
+     "periode": null
+    },
+    {
+     "tanggal": "2027-05-27",
+     "utc": "2027-05-27T14:00:00Z",
+     "wib": "2027-05-27 21:00",
+     "periode": null
+    },
+    {
+     "tanggal": "2027-08-26",
+     "utc": "2027-08-26T14:00:00Z",
+     "wib": "2027-08-26 21:00",
+     "periode": null
+    },
+    {
+     "tanggal": "2027-12-08",
+     "utc": "2027-12-08T15:00:00Z",
+     "wib": "2027-12-08 22:00",
+     "periode": null
+    }
+   ],
    "angka": [],
    "pdf_terbaru": "https://www.bls.gov/news.release/pdf/cewqtr.pdf",
    "html_terbaru": "https://www.bls.gov/news.release/cewqtr.nr0.htm",
