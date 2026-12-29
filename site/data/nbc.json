@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-29T00:13:15Z",
+ "dibuat_utc": "2026-12-29T07:17:01Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 579,
- "jumlah_24j": 38,
+ "jumlah": 584,
+ "jumlah_24j": 42,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 105
+   "n": 106
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 52
+   "n": 50
   },
   {
    "nama": "Suku bunga",
@@ -36,15 +36,15 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 164
+   "n": 168
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 137
+   "n": 138
   },
   {
    "nama": "Partai & Kongres",
-   "n": 135
+   "n": 136
   },
   {
    "nama": "Lainnya",
@@ -52,6 +52,100 @@
   }
  ],
  "artikel": [
+  {
+   "judul": "75-year-old man charged in 1970 cold case killing of Colorado teenager",
+   "ringkas": "Marilee Burt was 15 years old when she was killed in February, 1970, after walking home from school in Littleton, Colorado. A 75-year-old man has now been charged with murder and kidnapping in the case. KUSA’s Kevin Vaughan reports.",
+   "link": "https://www.nbcnews.com/video/75-year-old-man-charged-in-1970-cold-case-killing-of-colorado-teenager-276010053821",
+   "terbit_utc": "2026-12-29T05:24:08Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+   "ringkas": "A 75-year-old man has been charged with murder and kidnapping in the 1970 killing of Colorado high school cheerleader Marilee Burt, prosecutors announced Monday.",
+   "link": "https://www.nbcnews.com/news/us-news/man-charged-1970-cold-case-killing-colorado-cheerleader-rcna616851",
+   "terbit_utc": "2026-12-29T04:19:23Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcnlkRkM5OE94V2ozdTRmeVF4TXVoR1JVRHpqRHp6ckpsckg0SXlBb1htZGNWbE9yZnJrN1doNFp3b0NfRURoaEM5M0ZFTjZxdTdJZzVtdEJ4SjFfOVBHWWFXTlFRb19leW13MTBHOUJsNUpNU0pUcUQwSFo2eHVVdi1PNDB5TkN6NlAxT1ZnUzg4NmlscFlsN080dEt5STBCMDVxQjQzV2tUWTE5aTUxbFJDeXBDZw?oc=5",
+   "terbit_utc": "2026-12-29T03:05:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Reaction pours in after U.S. launches 'precision strike' on Cuba",
+   "ringkas": "President Trump explained his reasoning for launching an attack on a military facility in a Havana port from his Mar-A-Lago resort in Florida. He warned Cuba that if the country retaliates, it will face an “overwhelming attack.” Many in...",
+   "link": "https://www.nbcnews.com/nightly-news/video/reaction-pours-in-after-u-s-launches-precision-strike-on-cuba-275994181838",
+   "terbit_utc": "2026-12-29T00:34:10Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Political fallout from Trump’s Cuba strikes likely hinges on ‘duration and outcome’",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnVlT3ZELU5UZE9OY01NU1FBWWR4cXlnQzdtZ2NqaWl2YWJ2alZlRVZzaHFxYnZaWm96dEZSZGpoamVBeGszczdiS3lrS1JiVTlRT3ZlY3BLRlVkV2RFTXpYQVNHcWtYMGZfWHZaU2wzWm5UcDNEUVQxSW9YVWg1WXdyaTFZMGV6ajVhZzNtX1BSZkZMd2Z2M3JGR04yb3R2N055X2lGandnRG5OOVBZLW93YTZNNC1LWlBtZ0tOdUE?oc=5",
+   "terbit_utc": "2026-12-29T00:34:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump says threat from drones reason for Cuba strike",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOazBMMTlMVWExbTFHQnBCOVdRYlc1aWEtSzlfRUQ4M2ZycDYweHpLR3JDeVpCNm9uc19oQ09LbkZzbjM5QUNQamdXNnBaNDJGRzFMQ183eEVZeS1tVWhjUU1MQXJzbzVMOF9BdXFiMjJCSVAtbThsajZvVHU3bEVSSVJXYUg5X2FTWHhQSWYwM2o5cWRucFpfN3lqUElEaU1aSkkzS0xqUWdoZy1f?oc=5",
+   "terbit_utc": "2026-12-29T00:15:45Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Rubio had been in direct contact with Cuban officials ahead of U.S. strikes",
    "ringkas": "",
@@ -68,11 +162,44 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Millions face flood alerts from Virginia to Maine",
+   "ringkas": "A powerful Nor’easter slammed the Northeast wreaking havoc on holiday travel. In Virginia, snow and ice caused dangerous road conditions as emergency crews in Massachusetts raced to rescue a stranded driver. NBC News’ Steve Patterson...",
+   "link": "https://www.nbcnews.com/nightly-news/video/millions-face-flood-alerts-from-virginia-to-maine-275993157572",
+   "terbit_utc": "2026-12-29T00:03:48Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Trump offers scattered rationale in defending Cuba strikes",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakt3Rkd1LUJoTW5ITFhjcXJNREtfQVdlZlNENE5mTHh2RWk3cUw4bl9jUEI2UnNrMF9NQjVtSmNnWVVWVm9RTGdIUzB5OXhZeFgza2wwNThTRnhDUlg5MnFlUnVEczFOMFBPUlFOVDEwZG9HWWFQTzZZT2J6Z2JDN1c5Q2djS2dkdEVMcURwaW1qbHlRQUxYVHVwLTJXRGQxR3E3SzRnelp3YmFsTHJvV1dmdHctVDdtQjk4?oc=5",
+   "terbit_utc": "2026-12-29T00:03:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Inside America’s decades-long conflict with Cuba",
    "ringkas": "From Fidel Castro’s 1959 revolution to the Cuban Missile Crisis to a brief diplomatic thaw under President Obama, NBC News’ Andrea Mitchell looks back at the defining moments in the turbulent relationship between the U.S. and Cuba.",
    "link": "https://www.nbcnews.com/nightly-news/video/inside-america-s-decades-long-conflict-with-cuba-275991621832",
    "terbit_utc": "2026-12-28T23:53:27Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-29T00:13:15Z",
@@ -88,6 +215,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/trump-faces-bipartisan-backlash-over-cuba-strikes-275992133989",
    "terbit_utc": "2026-12-28T23:49:31Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-29T00:13:15Z",
@@ -137,6 +265,7 @@
    "link": "https://www.nbcnews.com/video/suspicious-bets-from-61-polymarket-accounts-were-placed-right-before-the-cuba-strikes-275991109646",
    "terbit_utc": "2026-12-28T23:19:47Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-29T00:13:15Z",
@@ -160,6 +289,22 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "Trump’s strikes on Cuba are ‘literally unconstitutional,’ says House Democrat",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQnVpOVdhalBrLXk3TWlNUWtCZHpNTU93ek5CbHJ5MjJ4SzVJSjJRSWFxYWVtRmtqNnE3QTZBZmx4RkVZNnhsNTFZX3lYZll1TWx1YnpkOFJ0RUwwVGVmLVVLX2dndUNUVEN1Vjkxc3BZeENDWFZ0bzBaQ2g5eUJKR3A3ai1RamF0bmZRRnd1enpGNG9QeG0xbDZGRzJXZm9vbFVOb2JiUmxoSE5FY0N5VEp4UWlwQ2Q3bWNpV0R0aU1JcV9xMmQ4NXI2eS0?oc=5",
+   "terbit_utc": "2026-12-28T22:44:36Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Ohio mom whose 16 kids were removed from squalid home gives birth to 17th child",
@@ -247,6 +392,7 @@
    "link": "https://www.nbcnews.com/video/crowds-in-little-havana-shout-for-end-of-castro-after-u-s-strike-in-cuba-275967045703",
    "terbit_utc": "2026-12-28T18:08:21Z",
    "feed": [
+    "Google News",
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-29T00:13:15Z",
@@ -351,6 +497,24 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-29T00:13:15Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
+  },
+  {
+   "judul": "At least 3 dead as powerful nor’easter brings floods, high winds to the East Coast",
+   "ringkas": "At least three people were killed in crashes as a powerful nor’easter moved up the coast Monday, triggering flood alerts for an estimated 60 million from North Carolina to Maine.",
+   "link": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
+   "terbit_utc": "2026-12-28T15:11:21Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
    "kategori": [
     "Lainnya"
    ],
@@ -639,7 +803,7 @@
   },
   {
    "judul": "1 killed, 5 others injured in targeted attack at California Sikh temple, authorities say",
-   "ringkas": "At least one person was killed Sunday in what authorities described as an “isolated incident” at a Sikh temple in California’s San Joaquin Valley, authorities said.",
+   "ringkas": "At least one person was killed Sunday after someone opened fire in what authorities described as an “isolated incident” at a Sikh temple in California’s San Joaquin Valley, authorities said.",
    "link": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700",
    "terbit_utc": "2026-12-28T04:16:35Z",
    "feed": [
@@ -9482,89 +9646,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Havana residents decry mountains of rotting trash",
-   "ringkas": "As heaps of rotting garbage pile up, Cubans worry about the health hazards and are skeptical a new law that allows the government to charge a fee for garbage collection will bring them relief.",
-   "link": "https://www.nbcnews.com/video/havana-residents-decry-mountains-of-rotting-trash-275279941897",
-   "terbit_utc": "2026-12-15T04:24:20Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Fire traps residents in Jerusalem high-rise",
-   "ringkas": "NBC News’ Matt Bradley reports from Israel on the fire that broke out in the middle of the night at a 20 story building in the heart of Jerusalem.",
-   "link": "https://www.nbcnews.com/nightly-news/video/fire-traps-residents-in-jerusalem-high-rise-275275845782",
-   "terbit_utc": "2026-12-15T01:43:25Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T04:57:15Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "New Jersey town faces $3.3 million loss after cyber scam",
-   "ringkas": "A New Jersey borough is grappling with a $3.3 million loss after cybercriminals allegedly used fake emails to divert a payment intended for its school district. Now taxpayers could face higher property taxes as officials confront...",
-   "link": "https://www.nbcnews.com/video/new-jersey-town-faces-3-3-million-loss-after-cyber-scam-275275845512",
-   "terbit_utc": "2026-12-15T01:35:27Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured",
-   "ringkas": "A massive blast at an explosives factory outside Belgrade has killed more than a dozen people, injured hundreds, and destroyed large parts of a residential area. Residents are now picking up the pieces and looking for answers. NBC News’...",
-   "link": "https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946",
-   "terbit_utc": "2026-12-15T01:32:51Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Trump hosts high-stakes G-20 Summit in Florida",
-   "ringkas": "President Trump announced new trade deals, as world leaders pressed Russia’s Vladimir Putin who appeared by video. NBC News’ Garrett Haake reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/trump-hosts-high-stakes-g-20-summit-in-florida-275262533999",
-   "terbit_utc": "2026-12-15T00:14:33Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-15T01:59:11Z",
-   "kategori": [
-    "Perang",
-    "Ekonomi",
-    "Presiden AS"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
   }
  ],
  "errors": []
