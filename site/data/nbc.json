@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-30T06:40:38Z",
+ "dibuat_utc": "2026-12-30T17:04:55Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 560,
- "jumlah_24j": 36,
+ "jumlah": 551,
+ "jumlah_24j": 37,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 99
+   "n": 98
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 47
+   "n": 46
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,245 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 163
+   "n": 157
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 133
+   "n": 125
   },
   {
    "nama": "Partai & Kongres",
-   "n": 131
+   "n": 127
   },
   {
    "nama": "Lainnya",
-   "n": 176
+   "n": 182
   }
  ],
  "artikel": [
+  {
+   "judul": "Accident-prone California roller coaster shuttered and slated for demolition",
+   "ringkas": "Six Flags Magic Mountain will demolish a notorious roller coaster just outside of Los Angeles, months after it was shut down in the wake of escalating safety concerns, county building records showed.",
+   "link": "https://www.nbcnews.com/news/us-news/accident-prone-california-roller-coaster-shuttered-slated-demolition-rcna617056",
+   "terbit_utc": "2026-12-30T16:51:28Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
+   "ringkas": "A judge heard motions from prosecutors and defense attorneys for Lindsay Clancy ahead of her retrial. NBC News' Steven Romo and legal analyst Misty Marris have details on the judge's decisions about jurors and spectators and what comes...",
+   "link": "https://www.nbcnews.com/video/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retrial-276092997650",
+   "terbit_utc": "2026-12-30T16:36:23Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Meta AI chief apologizes after private comments calling humans ‘stupid’",
+   "ringkas": "Meta’s chief AI officer apologized Tuesday after The New York Times reported comments he made at a private conference in which he called humans “retards” that AI would supplant.",
+   "link": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
+   "terbit_utc": "2026-12-30T16:34:17Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "tech/tech-news"
+  },
+  {
+   "judul": "Your ‘mystery virus’ probably isn’t a mystery after all",
+   "ringkas": "Adenoviruses can cause a wide range of symptoms, from colds and gastrointestinal problems to pink eye. Nearly 50 different types infect humans.",
+   "link": "https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971",
+   "terbit_utc": "2026-12-30T16:03:55Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "health/cold-and-flu"
+  },
+  {
+   "judul": "2 Taiwanese military jets catch fire after ground collision at Tucson International Airport",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNDlvZFEtRFRzcmpnSXFPT2ZLWUVtY2d4aDNtUXNoMW9lcmZYVnlWc0hpSVNSQklNWE83LWsydEVTQmRnOGlwbVlZZ2Y3YWk4ZUFVOGNhNlRGVmpucnhpaVZuTWhlejNsZVFHY19iMHIxVThMR3dKYjAySzhvRURqX09kbDZYbm9nLVl4RjhpNG0zY3hHenhfSGRTVTB4VDkzV0NWMDdZaExGTXF5OTEzVG1B?oc=5",
+   "terbit_utc": "2026-12-30T14:02:59Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+   "terbit_utc": "2026-12-30T12:30:23Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump Remains Defiant as Key Allies Condemn US Strike on Cuba",
+   "ringkas": "President Donald Trump is standing by the strikes on Cuba even as the attack draws fiery criticism from key allies. Meanwhile, Democrats are promising to vote on a new war powers resolution when they take control of Congress. NBC’s...",
+   "link": "https://www.today.com/video/democrats-vow-to-vote-on-new-war-powers-resolution-next-week-276079685558",
+   "terbit_utc": "2026-12-30T12:28:14Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Iraq reports progress in talks to rein in powerful Iran-backed militia",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGVqRnAzY2lhcFFITjRxeFEyU1lIdTFZNXdsWVAxT2JCS3gxdC1kWnhhcll5aXRHNU8zdDRlN0tLRUVfV3VXR0wxQWNSdzl5QXpsZ2l2ZkVzeDc3TU1yYnRVbkhBQjF5Z0h0V19YTWtOeDBvc19TbDBnR2sxZUdXNzlFQ3loUTBzci1maW1yaWlpcW1nWWNDMEo3Rkl6b1MzdnFON29IZHVQNVU?oc=5",
+   "terbit_utc": "2026-12-30T12:22:22Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "California storms threaten New Year’s washout and Cuba strike influenced by Trump’s sea drone concern: Morning Rundown",
+   "ringkas": "Flash floods and extreme snow threaten parts of California and Nevada.",
+   "link": "https://www.nbcnews.com/news/us-news/california-storms-threaten-new-years-washout-cuba-strike-influenced-tr-rcna617004",
+   "terbit_utc": "2026-12-30T12:04:42Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "He deployed overseas 13 times. A glitch caused his military health benefits to vanish.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRXUzTEtJMWdNYnhiMmtXNXBiS2kzakVSS0JoZDlwMG84WHVWZVpaT1dCejRuczdpa3NmUjRjZlJWWmVSMmRuTU5YMElHdkxMWGhmdWJ6dXF3Q1NVMHhPLTFLUS04SC1uZC1FYllUSzdleWNxUUtOV0ZDR3BlVlBPczMwMXg0WmZhdFhaTzYzXzdvT29sNGhXdXVNRmxLNGE0cExEbGNwcEdRdk5veHBjbQ?oc=5",
+   "terbit_utc": "2026-12-30T11:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "‘Dune: Part Three’ set to hit Chinese theaters despite backlash over Dalai Lama comment",
+   "ringkas": "The release of “Dune: Part Three” appears to be going ahead in China after preview screenings were canceled following comments by the film’s costume designer about the Dalai Lama.",
+   "link": "https://www.nbcnews.com/world/asia/dune-part-three-set-release-china-previews-canceled-dalai-lama-rcna617008",
+   "terbit_utc": "2026-12-30T10:28:41Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/asia"
+  },
+  {
+   "judul": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+   "ringkas": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins.",
+   "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
+   "terbit_utc": "2026-12-30T10:19:31Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings",
+   "ringkas": "From Operation Metro Surge in Minnesota to record-high arrests, the administration amped up on its pledge to arrest and detain immigrants, though actual deportations dipped.",
+   "link": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654",
+   "terbit_utc": "2026-12-30T10:15:00Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Democratic lawmakers say Israel should release Palestinian U.S. citizen Hatem Mohtaseb",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdEZzY2lpNkhBOV9kVThVNjlueVdZSUkyamhIMTNoNmRJQ2t1SFdoUTB4cWczN19URldmYUlFaTlxNzVDd1l1dnlnd0xjckVNY2R1MmlEOUs3d0YzZ1FnS3laYzl1eXQxcmo2NTdsd2ozNmcweVFvNVNPWnl0cGNoTkJxa3dpNURrMnotOTE0d1hGVk56bVE2OUItdlV6M2R2SUUxeHV3VjdtbHp4UVd4NlY5M0FHOGhJMzdySlNRZXVaSkhPeUVzUE5B?oc=5",
+   "terbit_utc": "2026-12-30T09:22:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
    "ringkas": "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
@@ -69,11 +292,27 @@
    "seksi": "weather/storms"
   },
   {
+   "judul": "Atmospheric river storm threatens California with heavy rain and snow before New Year’s Day",
+   "ringkas": "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
+   "link": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992",
+   "terbit_utc": "2026-12-30T04:58:03Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
+  },
+  {
    "judul": "Trump says administration wants a ‘free Cuba’",
    "ringkas": "NBC News’ Monica Alba reports on President Donald Trump’s responses to questions from the press during a meeting with leaders of the Shield of Americas, including the president’s comments on Cuba and the response to the military actions...",
    "link": "https://www.nbcnews.com/now/video/trump-says-administration-wants-a-free-cuba-276067397524",
    "terbit_utc": "2026-12-30T02:29:17Z",
    "feed": [
+    "Google News",
     "Politics",
     "U.S. news",
     "World"
@@ -128,6 +367,7 @@
    "link": "https://www.nbcnews.com/video/special-report-trump-says-cuba-could-have-gotten-weapons-from-iran-276067909652",
    "terbit_utc": "2026-12-30T02:10:23Z",
    "feed": [
+    "Google News",
     "U.S. news",
     "World"
    ],
@@ -161,6 +401,7 @@
    "link": "https://www.nbcnews.com/video/oregon-woman-shot-and-killed-by-police-was-unarmed-investigators-say-276065861647",
    "terbit_utc": "2026-12-30T01:34:47Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-30T06:40:38Z",
@@ -315,21 +556,6 @@
    "seksi": "now/video"
   },
   {
-   "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-   "terbit_utc": "2026-12-29T20:30:20Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Emilie Kiser says she was ‘blinded by rage’ at husband after 3-year-old son drowned",
    "ringkas": "Social media influencer Emilie Kiser said she was “blinded by rage” at her husband after their 3-year-old son Trigg drowned in their backyard pool last year.",
    "link": "https://www.nbcnews.com/news/us-news/emilie-kiser-says-was-blinded-rage-husband-3-year-old-son-drowned-rcna616935",
@@ -480,6 +706,21 @@
    "seksi": "business/corporations"
   },
   {
+   "judul": "Gaza: Latest news and updates",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rb1dTTUc2dG9KazZiM2tscF9DNjVKUTFKck15d2QybFFYay1NRWsxdVNYeHRvMEdmMDRzN1VNWmF2Zw?oc=5",
+   "terbit_utc": "2026-12-29T13:31:46Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Putin’s rare admission raises new questions over Russian missile incursion",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdV96WkppNjRlSlB2Zmx6V01GS1RTbEMyTDRhYVRYUVRUakw3QW9wYW9oSTF4TnJXd082TG4yTUdiS2ZJbVB4NU0yenVydGdBeUxFR2sxeGh6V2RTa2oxMlRhTjBFX3g4bkVRU2dXdjktQWJrZU1oZG1aUzkxOFF0b29iMXpRcXhzaklXcWQtS2NRYlExMUdHdjVXMWJqdUVudkx1b0NGeFotQ1JGUkR6QTd3?oc=5",
@@ -623,21 +864,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Gaza: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rb1dTTUc2dG9KazZiM2tscF9DNjVKUTFKck15d2QybFFYay1NRWsxdVNYeHRvMEdmMDRzN1VNWmF2Zw?oc=5",
-   "terbit_utc": "2026-12-29T08:25:06Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Trump’s strikes on Cuba are ‘literally unconstitutional,’ says House Democrat",
@@ -981,6 +1207,7 @@
    "link": "https://www.nbcnews.com/now/video/6-people-shot-in-targeted-attack-at-sikh-temple-in-california-s-san-joaquin-valley-275969093853",
    "terbit_utc": "2026-12-28T18:45:17Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-29T00:13:15Z",
@@ -1150,6 +1377,22 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
+  },
+  {
+   "judul": "At least 6 dead as powerful nor’easter brings floods, high winds to the East Coast",
+   "ringkas": "At least six people were killed as a powerful nor’easter moved up the coast, triggering flood alerts for an estimated 60 million from North Carolina to Maine.",
+   "link": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
+   "terbit_utc": "2026-12-28T15:11:21Z",
+   "feed": [
+    "Business",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
    "kategori": [
     "Lainnya"
    ],
@@ -3142,21 +3385,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Iran: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwcDlhZjlzZzM3bVgxTVplOG04bkl3RVRQQktCOFJiR2o4bHpLdHcxdzMwb2tnU21RdTd6MHpqOGJNQQ?oc=5",
-   "terbit_utc": "2026-12-24T08:54:03Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-26T07:17:14Z",
-   "kategori": [
-    "Iran"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Judge dismisses lawsuit to block Trump’s presidential library in Florida",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUJqenV6ZVV6UENja2otVXBtYUFIVXV0cmN5Ym96V3VSYjRtcV9CYlRIcGNlNzJLU1BZT2hGbHRuaWhCR2VUQjBvb19hWTJVMi0xVXpDcWx5TTR5WU5qVkstVTdwTk1ITHJ6cXlUaHEzSzVDYkQxZDRCczhLZHY3bVlZNHZka1FLNlpEMzUtdnZ4aTJDQmJhc2pqVi00U215MzJfUFNHbHl1WlRWOTZHNktydy1IeHNmMXY4M2g0Yw?oc=5",
@@ -4737,21 +4965,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "The Protect College Sports Act passed Congress. What comes next for athletes?",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVy1ISVJqNi1zaUlNZWZ5a3NkY3Qzb0h2VjRjZXZqcEhWZkFSZFRlTkFjbERKSTVFdFFJNng5ZnZZZUUwOFgxSFBRNzU2WjR4am02VEVHaFA3UjhvZ2k0T1hyWFdBeXg3UjFfMkpmbXJaUWVXMVVmdHNmZjdOM2dTUTNjLXQ5Qm52aWJsbGJrTzV1OFNhdWFiOUxoS2hLWnhKUG9oMGJXRUFTdHhRS3pwM25lV2E?oc=5",
-   "terbit_utc": "2026-12-22T01:04:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-22T04:03:43Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Heavy snow brings Seattle airport to a standstill",
    "ringkas": "Passengers were stranded for hours on planes and inside terminals as a powerful winter storm disrupted holiday travel across the Pacific Northwest, with ripple effects at airports nationwide. NBC News’ Tom Costello reports.",
    "link": "https://www.nbcnews.com/nightly-news/video/heavy-snow-brings-seattle-airport-to-a-standstill-275690053840",
@@ -5334,6 +5547,21 @@
    "pertama_dilihat_utc": "2026-12-21T13:22:24Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "The Protect College Sports Act passed Congress. What comes next for athletes?",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVy1ISVJqNi1zaUlNZWZ5a3NkY3Qzb0h2VjRjZXZqcEhWZkFSZFRlTkFjbERKSTVFdFFJNng5ZnZZZUUwOFgxSFBRNzU2WjR4am02VEVHaFA3UjhvZ2k0T1hyWFdBeXg3UjFfMkpmbXJaUWVXMVVmdHNmZjdOM2dTUTNjLXQ5Qm52aWJsbGJrTzV1OFNhdWFiOUxoS2hLWnhKUG9oMGJXRUFTdHhRS3pwM25lV2E?oc=5",
+   "terbit_utc": "2026-12-21T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T04:03:43Z",
+   "kategori": [
+    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -8866,385 +9094,6 @@
    ],
    "jenis": "artikel",
    "seksi": "tech/tech-news"
-  },
-  {
-   "judul": "Supreme Court to weigh New Jersey gun magazine restrictions",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU3ExZ1hpMW1UZEVvaFJqMlROZjNEM0RYRmJHWWVDdTJjLWhoY3JBVXllM0pPN1dLZVhCUEpZXzEwaDFXRVpScXBtQjBIY3phZXF3MjhZc3kyVTQyZk0wUi1mWVl6QUthZWdFMDE0SEVxNFpPZEN3YVJicWZnQTFQelFDWFg3MEJFVlo4dkpQVGF3SU9MWVhwRERIR0RtMkhwNXFXdWNnbi03ZzZqMGlJZlQ2UkE?oc=5",
-   "terbit_utc": "2026-12-16T16:25:43Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Supreme Court to take up E. Jean Carroll case",
-   "ringkas": "The Supreme Court agreed to take up an appeal that could void an $83 million verdict against President Donald Trump for defaming writer E. Jean Carroll. NBC News’ Gary Grumbach explains what the justices will consider in this case.",
-   "link": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967",
-   "terbit_utc": "2026-12-16T15:06:36Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Trump administration extends Obamacare enrollment period",
-   "ringkas": "The Trump administration has extended the enrollment period for ACA plans after insurers and insurance agents complained of technical glitches disrupting customer sign-up.",
-   "link": "https://www.nbcnews.com/health/health-care/trump-administration-extends-obamacare-enrollment-period-rcna614901",
-   "terbit_utc": "2026-12-16T14:58:21Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "health/health-care"
-  },
-  {
-   "judul": "Supreme Court formally ends bitter Alabama redistricting fight",
-   "ringkas": "Ending a long-running saga that saw Republicans win in court but not at the ballot box, the Supreme Court on Wednesday formally terminated a legal challenge to congressional redistricting in Alabama.",
-   "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715",
-   "terbit_utc": "2026-12-16T14:56:53Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/supreme-court"
-  },
-  {
-   "judul": "Supreme Court agrees to hear Trump’s bid to toss $83 million E. Jean Carroll verdict",
-   "ringkas": "The Supreme Court on Wednesday took up an appeal that could void an $83 million verdict against President Donald Trump for defaming writer E. Jean Carroll.",
-   "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-agrees-hear-trump-e-jean-carroll-83-million-verdict-rcna610230",
-   "terbit_utc": "2026-12-16T14:39:13Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/supreme-court"
-  },
-  {
-   "judul": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
-   "ringkas": "President Donald Trump told Xi Jinping that the U.S. is willing to boost computing chip exports to China and does not support the “views and actions” of Taiwan’s leader.",
-   "link": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
-   "terbit_utc": "2026-12-16T14:19:19Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/asia"
-  },
-  {
-   "judul": "How Edible Arrangements is dealing with the cost of tariffs",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR?oc=5",
-   "terbit_utc": "2026-12-16T14:05:41Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
-   "ringkas": "Embattled Nvidia CEO Jensen Huang admitted to more extramarital relationships with foreign nationals in closed-door congressional testimony last week, two reports said.",
-   "link": "https://www.nbcnews.com/business/corporations/jensen-huang-admitted-sex-foreign-nationals-closed-testimony-rcna614878",
-   "terbit_utc": "2026-12-16T13:59:55Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/corporations"
-  },
-  {
-   "judul": "North Korea fires ballistic missile into sea in third weapons test this week",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTDd5MjA1Wnh4WmJ3bTlKamd0QUo2UWNBTl9aWDd4UlFZUFA1ZV8wYVBuRDNCSkItTy1rRkZfajNzdHZnUjNGU3BhdVdjNTdhT2pwSVFZQVNZaEZzV3pPWFNjcTlSVlRVc3N4OGJ3dW43c3NZckNLVTJIejFicm1oT1FJTDlmSlVWUENxUV92djBvTWVxZGdZdm9PdXlhdmtJWGdJcXg1ZjhLd0cyam1QSXVhQWFaZDg?oc=5",
-   "terbit_utc": "2026-12-16T13:46:51Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "House passes revised college sports bill with limits on international athletes and coaches’ buyouts",
-   "ringkas": "The House passed a revised version of a college sports bill late Tuesday that includes new limits on international athletes and coaches’ contract buyouts, as lawmakers race to overhaul the industry by establishing national rules...",
-   "link": "https://www.nbcnews.com/politics/congress/house-passes-college-sports-bill-international-athletes-coach-buyouts-rcna614888",
-   "terbit_utc": "2026-12-16T13:21:09Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "Racist violence targeting Arabs at Jerusalem protest tests Israel’s new government",
-   "ringkas": "Anti-government demonstrations in Jerusalem took a violent turn when hundreds of activists protesting against Israel’s new government fought with police.",
-   "link": "https://www.nbcnews.com/world/israel/israel-jerusalem-racist-protests-netanyahu-test-eisenkot-government-rcna614873",
-   "terbit_utc": "2026-12-16T12:59:11Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/israel"
-  },
-  {
-   "judul": "Four States Sue AI Giants to Stop Development of High-Risk Models",
-   "ringkas": "Major AI companies, including OpenAI, Anthropic, Google and Meta are facing a federal lawsuit in the wake of suspected AI-fueled cyberattacks on government agencies. Rhode Island, New Mexico, Kentucky and New Hampshire filed the suit on...",
-   "link": "https://www.today.com/video/4-states-sue-anthropic-openai-and-others-over-safety-concerns-275359813668",
-   "terbit_utc": "2026-12-16T12:56:47Z",
-   "feed": [
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump Meets With China’s Xi Jinping as G20 Summit Wraps Up",
-   "ringkas": "President Donald Trump hosted Chinese President Xi Jinping Tuesday night for a private dinner in Florida, primarily to discuss managing the rapid growth of artificial intelligence. Their fourth high-stakes meeting of the year comes at...",
-   "link": "https://www.today.com/video/trump-meets-with-china-s-xi-jinping-as-g20-summit-wraps-up-275358277779",
-   "terbit_utc": "2026-12-16T12:22:52Z",
-   "feed": [
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Jensen Huang Admits to More Affairs With Foreign Nationals",
-   "ringkas": "The New York Times is reporting that Nvidia CEO Jensen Huang admitted at a closed-door Congressional hearing last week to additional affairs with foreign nationals. The embattled chipmaker is now down 50% from its historic high, and is...",
-   "link": "https://www.today.com/video/jensen-huang-scandals-sends-nvidia-stock-plummeting-275358277770",
-   "terbit_utc": "2026-12-16T12:21:38Z",
-   "feed": [
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Democrats’ bill calls for ban on electric shock gloves by ICE, other federal officers",
-   "ringkas": "Senators Cory Booker and Alex Padilla said ICE needs more training, “not a new tool for inflicting pain.”",
-   "link": "https://www.nbcnews.com/news/us-news/democrats-bill-calls-ban-electric-shock-gloves-ice-federal-officers-rcna614698",
-   "terbit_utc": "2026-12-16T12:05:40Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Takeaways from G20 summit and student loan bills spike under new Trump rules: Morning Rundown",
-   "ringkas": "Student loan borrowers struggle navigate changing Trump administration rules — and rising payments.",
-   "link": "https://www.nbcnews.com/news/us-news/student-loan-bills-trump-takeaways-g20-summit-morning-rundown-rcna614860",
-   "terbit_utc": "2026-12-16T12:01:07Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "False testimony, fabricated records: U.S. judges call out ICE for pattern of deception",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGxoMmZWVkhweGxaTXBySWR1MEpWbnNmQTZid2k2dGZVeTcxZEViMzJ4RDlNRjZuM2h4OHp2TzZZRG85V3NWWU1WdFJwandaUG5SZy1aUU9UTFNqNm8tUTFIQUx1eFlIOUtlNWNNc0hiZ2NNQzlwV3ZWM1ZvZFJNU3JHLUdPN1RiREhIUUZjSmJaNkdrRW10VExybFFGeno3SHFhLURMbENJTUpzODRNMGxZa3NIYUI1?oc=5",
-   "terbit_utc": "2026-12-16T11:59:35Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
-   "ringkas": "President Donald Trump’s peace envoys traveled Wednesday to oversee the largest prisoner exchange of the war between Russia and Ukraine, in their latest effort to tout progress even as U.S. support for Moscow angers Kyiv and the Kremlin...",
-   "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871",
-   "terbit_utc": "2026-12-16T11:30:41Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/ukraine"
-  },
-  {
-   "judul": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
-   "ringkas": "President Donald Trump’s peace envoys oversaw the largest prisoner exchange of the war between Russia and Ukraine on Wednesday, in their latest effort to tout progress even as U.S. warmth toward Moscow angers Kyiv and the Kremlin...",
-   "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871",
-   "terbit_utc": "2026-12-16T11:30:41Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/ukraine"
-  },
-  {
-   "judul": "Sudanese mothers despair as hungry children die in a country upended by war",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0tGN25XOERmazlaZDh6NU5GSTZrTkQ3ZU11cUwteUJMa3MwVGtLOFRlWGxtdk1BNkcxUDhVcjkwaENXTTd5NXQyS1hjeWJXQnBQMVJOS2hoRUZ2QnFNSkhuNl9hQWtFVk9BYi1FaDdEdjVLVTdBa2NBOTl1RHBQd1BONmF0OFp0aTlVTnNzQkljenBmUlJDNEJUaFNyeVYxNDV5VkI3U2VCRlk5QmRxMmFB?oc=5",
-   "terbit_utc": "2026-12-16T11:03:14Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T15:55:08Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
-   "ringkas": "More than $200 million worth of stolen Nvidia chips have been recovered in southern California, local police said.",
-   "link": "https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868",
-   "terbit_utc": "2026-12-16T10:09:57Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Trump’s student loan overhaul leaves borrowers with higher bills and grim choices",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0xONEhsblJfNmt0LTM2WS02MnQ5ZmJwTHhzb2xvZ3JiVWxheGNZSlFkUmM5Q09RbFBjc3g0QnRVZ19GNnpkUGF4NUs4V0lyZVJIaGFYQ0NjR0ZOdGI4ai1HLVA0Y3lYRElsbHlwNnhwOUtZNmVqdmh0aHNsTDZUTWdMVzN6eE84T2NQaHlvc2pzUVpaOU1OVFZwcEhCVk0tbGxLSEFGTzIwMXFqNVdNUllIbjd0b2Y1LUE?oc=5",
-   "terbit_utc": "2026-12-16T10:00:40Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T13:16:12Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Oxygen tank explodes as firefighters battle house fire",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWpSWnV0dnNuOTkzekEyV0J6T1drWEg5aTdzRWpJNjVwcEZiSUg5RzNDenVxalNJNmtxYmRLQXoybWx5czZMNUMxNmdCY2R1WlJ6aTNNQTU2NmJ2ck4zUlc1VGx5cENQOUdPeVFvUU9nRFItb1YtSUd6NVJydlBFRW5nWE1uR0dDZTZtZGFYZm5uUUVQX3Bkc28tOWZ2cGwyS2phbHJrdw?oc=5",
-   "terbit_utc": "2026-12-16T09:33:01Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T18:59:28Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
