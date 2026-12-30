@@ -1,10 +1,10 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-29T18:38:28Z",
+ "dibuat_utc": "2026-12-30T03:14:33Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
  "jumlah": 371,
- "jumlah_7h": 42,
+ "jumlah_7h": 41,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
