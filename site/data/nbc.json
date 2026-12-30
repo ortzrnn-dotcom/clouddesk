@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-29T23:43:55Z",
+ "dibuat_utc": "2026-12-30T06:40:38Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 568,
- "jumlah_24j": 38,
+ "jumlah": 560,
+ "jumlah_24j": 36,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 102
+   "n": 99
   },
   {
    "nama": "Iran",
-   "n": 17
+   "n": 18
   },
   {
    "nama": "Minyak",
@@ -36,7 +36,7 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 161
+   "n": 163
   },
   {
    "nama": "Pemerintahan & kebijakan",
@@ -48,16 +48,167 @@
   },
   {
    "nama": "Lainnya",
-   "n": 183
+   "n": 176
   }
  ],
  "artikel": [
+  {
+   "judul": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+   "ringkas": "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
+   "link": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992",
+   "terbit_utc": "2026-12-30T04:58:03Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T06:40:38Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
+  },
+  {
+   "judul": "Trump says administration wants a ‘free Cuba’",
+   "ringkas": "NBC News’ Monica Alba reports on President Donald Trump’s responses to questions from the press during a meeting with leaders of the Shield of Americas, including the president’s comments on Cuba and the response to the military actions...",
+   "link": "https://www.nbcnews.com/now/video/trump-says-administration-wants-a-free-cuba-276067397524",
+   "terbit_utc": "2026-12-30T02:29:17Z",
+   "feed": [
+    "Politics",
+    "U.S. news",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T06:40:38Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "'It's not a town hall meeting': Rubio refuses details on talks with Cuba",
+   "ringkas": "Secretary of State Marco Rubio said that he would not discuss the details of who he is in talks with regarding Cuba after being asked, saying it was not a \"town hall meeting,\" during a meeting with the Shield of Americas leaders.",
+   "link": "https://www.nbcnews.com/video/rubio-says-he-won-t-discuss-details-on-talks-with-cuba-276068421518",
+   "terbit_utc": "2026-12-30T02:18:55Z",
+   "feed": [
+    "Politics",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T06:40:38Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Trump says weapons in Cuba could have come from Iran",
+   "ringkas": "President Trump said that Cuba could have obtained \"very powerful\" weapons from Iran during remarks at the Shield of Americas leaders meeting. This comes after indicating yesterday that Cuba was being armed by other nations.",
+   "link": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
+   "terbit_utc": "2026-12-30T02:11:45Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T06:40:38Z",
+   "kategori": [
+    "Iran",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Special Report: Trump says Cuba could have gotten weapons from Iran",
+   "ringkas": "President Trump took questions from reporters while hosting a meeting with leaders from the Shield of the Americas. He said that Cuba may have obtained weapons from Iran and that the administration wants a “free Cuba.\"",
+   "link": "https://www.nbcnews.com/video/special-report-trump-says-cuba-could-have-gotten-weapons-from-iran-276067909652",
+   "terbit_utc": "2026-12-30T02:10:23Z",
+   "feed": [
+    "U.S. news",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T06:40:38Z",
+   "kategori": [
+    "Iran",
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Trump’s concerns over sea drones influenced decision to strike Cuba, U.S. officials say",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSThnbU1wY0pKTU5JRUR4VlpqVGxSWmZqSzRXYkNEbE1VeWpIS25BZ2ZrazlfWVliNHJUX0I2VVlmY2R3LUVfYUpRNTgwa090MGZvOXJfM0YtMDN4MXJjMUxuV2RYSnZrZlJjV0lTXzljSUdaNHNBbHRZNFZ4MUpQZkxwWjZGVFpkZ1VvUnI1MEpuTHNhdmNRU21OdUh2ZDJiSWJyLWxLeDhnaF9RT1loQWZNRGg1VGM5ZngybXhsQkhFdGUxSEtKMnctLWxoYl9f?oc=5",
+   "terbit_utc": "2026-12-30T01:52:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T06:40:38Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Oregon woman shot and killed by police was unarmed, investigators say",
+   "ringkas": "Oregon investigators say 26-year-old Katie Timmerman was unarmed when a police officer shot and killed her in a parking lot. Her family is demanding answers as state police review video footage. NBC News' Shaquille Brewster reports.",
+   "link": "https://www.nbcnews.com/video/oregon-woman-shot-and-killed-by-police-was-unarmed-investigators-say-276065861647",
+   "terbit_utc": "2026-12-30T01:34:47Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T06:40:38Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Judge says Trump likely violates the Constitution with Truth Social posts fed first to Wall Street",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTkyM3BJYzV5akd2N1Y2OGhMS2x1b0VpMERUcmREOFVRU2lWNFRDaDNOVzU4dzA4dDdUM3k5cHgwNDZLY2F0M3dzSDZtLTdDVlFjcDhJNHJKeXNoeU1RamNlM0JBWUU1bnRSNDl1NGMxWlp6cDBsMlE1NDNNR2Fkd1NBVWtmdG52a0RYcmd2dHhMb3dzT0ZkZ2dVajE2SjJRanNyRnJFSDdnYnNKZTV5a3RQblFyRGo2SjBNdDhLMW5kMk0?oc=5",
+   "terbit_utc": "2026-12-30T00:46:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T06:40:38Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Two F-16 fighter jets collide at Tucson airport",
+   "ringkas": "Both pilots escaped safely after the fighter jets collided at Tucson International Airport, triggering a fire and emergency response. NBC News’ Courtney Kube reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/two-f-16-fighter-jets-collide-at-tucson-airport-276060229793",
+   "terbit_utc": "2026-12-29T23:41:12Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T06:40:38Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
   {
    "judul": "U.N. Ambassador Mike Waltz declines to say Cuba posed an imminent threat to the U.S.",
    "ringkas": "The U.S. ambassador to the U.N., who will be the new White House press secretary, said President Trump “wasn’t going to wait” for Cuba to take action against the U.S.",
    "link": "https://www.nbcnews.com/politics/trump-administration/mike-waltz-declines-say-cuba-posed-imminent-threat-us-rcna616970",
    "terbit_utc": "2026-12-29T23:33:45Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -106,6 +257,7 @@
    "link": "https://www.nbcnews.com/meet-the-press/video/amb-waltz-says-all-options-remain-on-the-table-after-u-s-strikes-on-cuba-276055621735",
    "terbit_utc": "2026-12-29T22:14:02Z",
    "feed": [
+    "Google News",
     "Politics",
     "Top stories"
    ],
@@ -210,7 +362,7 @@
    "seksi": "now/video"
   },
   {
-   "judul": "Chowlelujah! Pope Leo welcomes a chow chow puppy, Max, to the Vatican",
+   "judul": "Chowlelujah! Pope Leo welcomes a Chow Chow puppy, Max, to the Vatican",
    "ringkas": "The Vatican confirmed that Pope Leo XIV has welcomed a puppy to the household after Italian media created a stir by posting photos of a cream-colored chow chow.",
    "link": "https://www.nbcnews.com/world/pope-leo-xiv/chowlelujah-pope-leo-welcomes-chow-chow-puppy-max-vatican-household-rcna616879",
    "terbit_utc": "2026-12-29T18:29:08Z",
@@ -299,6 +451,7 @@
    "link": "https://www.nbcnews.com/video/u-n-ambassador-mike-waltz-addresses-cuba-strike-in-remarks-to-united-nations-276038725991",
    "terbit_utc": "2026-12-29T17:02:54Z",
    "feed": [
+    "Google News",
     "Politics"
    ],
    "pertama_dilihat_utc": "2026-12-29T23:43:55Z",
@@ -475,13 +628,29 @@
    "judul": "Gaza: Latest news and updates",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rb1dTTUc2dG9KazZiM2tscF9DNjVKUTFKck15d2QybFFYay1NRWsxdVNYeHRvMEdmMDRzN1VNWmF2Zw?oc=5",
-   "terbit_utc": "2026-12-29T07:04:37Z",
+   "terbit_utc": "2026-12-29T08:25:06Z",
    "feed": [
     "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump’s strikes on Cuba are ‘literally unconstitutional,’ says House Democrat",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQnVpOVdhalBrLXk3TWlNUWtCZHpNTU93ek5CbHJ5MjJ4SzVJSjJRSWFxYWVtRmtqNnE3QTZBZmx4RkVZNnhsNTFZX3lYZll1TWx1YnpkOFJ0RUwwVGVmLVVLX2dndUNUVEN1Vjkxc3BZeENDWFZ0bzBaQ2g5eUJKR3A3ai1RamF0bmZRRnd1enpGNG9QeG0xbDZGRzJXZm9vbFVOb2JiUmxoSE5FY0N5VEp4UWlwQ2Q3bWNpV0R0aU1JcV9xMmQ4NXI2eS0?oc=5",
+   "terbit_utc": "2026-12-29T05:50:43Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -711,22 +880,6 @@
    "seksi": "video"
   },
   {
-   "judul": "Trump’s strikes on Cuba are ‘literally unconstitutional,’ says House Democrat",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQnVpOVdhalBrLXk3TWlNUWtCZHpNTU93ek5CbHJ5MjJ4SzVJSjJRSWFxYWVtRmtqNnE3QTZBZmx4RkVZNnhsNTFZX3lYZll1TWx1YnpkOFJ0RUwwVGVmLVVLX2dndUNUVEN1Vjkxc3BZeENDWFZ0bzBaQ2g5eUJKR3A3ai1RamF0bmZRRnd1enpGNG9QeG0xbDZGRzJXZm9vbFVOb2JiUmxoSE5FY0N5VEp4UWlwQ2Q3bWNpV0R0aU1JcV9xMmQ4NXI2eS0?oc=5",
-   "terbit_utc": "2026-12-28T22:44:36Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-29T07:17:01Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "U.S. strikes on Cuba provide ‘perfect opportunity’ for Cubans to ‘rise up,’ says House Republican",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUNFTG02RklNaW4yX2pXYVFQTks2ak1ValdkZlRSZDctbWhnOTRuTExSSktRTHZIWXh3UG1vMS1IUTNmaFRMOTdVRWx0aUJjeGFsUVp5YndIOVRJenV0bW1KcXVsZklhblNHMXRIX1hMNWRtVjZlRUoyTkpzZHJvSnhIWlFBbGFNOUtwcFE4Q3diN1VoZ0RyRXFVZGZiWFJfdHFkWmx1M2RiYU54d09QSzUtUTNMUmNHRWJaYjk4M19xVzh3cG1NTEwzdzJLZVNOSldBRmxPRlRGUmpqUC1SY29tUQ?oc=5",
@@ -865,6 +1018,21 @@
    "kategori": [
     "Presiden AS",
     "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Trump claims Cuba has been building weapons program",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR05UeXI2cFlEMXUxUkxzWGNkcmFuVk80cDVZNEloNnd0cnUtV3pOdEZTclAydUtQZktyNXQtTnRKbFZWaTVkdFNPRTkwX2hpelRQc0hTZGE4Vzcwa2wtTnRkcTNCUDJRd3ZRbWV6WkdFd1YwVVU2TlNXSjlZZGQxZ3lqN3dpLXFwTTV3REFERkNSUkJiRm9aVk9LM0FwY1QyYldz?oc=5",
+   "terbit_utc": "2026-12-28T16:35:54Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T06:40:38Z",
+   "kategori": [
+    "Presiden AS"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -4857,21 +5025,6 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Chef José Andrés: ‘Every day is one day too late’ for the people in Gaza",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNC1nTVYtUUd0eFE5WGNWUU8taVZhNE5NMVVmZXFZMXhsd3l2YWhtc0g5N0hVNElwRDBPMFZrazVYcE9malVkbzA3a3E1MXVQdVZhSkhqcE5uNER0aXpjcEtFMkVLelowYkZhSXpwaEJfTHd1LUFvZk95cFJHdG1yS3RTUnZHV1Y2c3BfLUFvUGdXNFBKNlpLTVV6dnNXenFmTXBOMkw1ZF80VW56TjJCWUJ0N3BDLXlHMVRYcklvbC1zdWswaXc?oc=5",
-   "terbit_utc": "2026-12-21T22:06:46Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Congress clears AI chip export bill, sending it to Trump’s desk",
    "ringkas": "The House of Representatives approved a sweeping package of export controls on Monday, sending it on to President Donald Trump’s desk to be signed into law.",
    "link": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
@@ -5179,6 +5332,21 @@
     "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-21T13:22:24Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Chef José Andrés: ‘Every day is one day too late’ for the people in Gaza",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNC1nTVYtUUd0eFE5WGNWUU8taVZhNE5NMVVmZXFZMXhsd3l2YWhtc0g5N0hVNElwRDBPMFZrazVYcE9malVkbzA3a3E1MXVQdVZhSkhqcE5uNER0aXpjcEtFMkVLelowYkZhSXpwaEJfTHd1LUFvZk95cFJHdG1yS3RTUnZHV1Y2c3BfLUFvUGdXNFBKNlpLTVV6dnNXenFmTXBOMkw1ZF80VW56TjJCWUJ0N3BDLXlHMVRYcklvbC1zdWswaXc?oc=5",
+   "terbit_utc": "2026-12-21T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
    "kategori": [
     "Perang"
    ],
@@ -9077,301 +9245,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "L.A. model sentenced to 4 years for stealing from wealthy people using dating apps",
-   "ringkas": "Adva Lavie, a social media influencer who was also known as Mia Ventura, was sentenced to four years in prison after she pleaded no contest to several charges. Authorities say she stole money and other valuables from people she met on...",
-   "link": "https://www.nbcnews.com/video/l-a-model-sentenced-to-4-years-for-stealing-from-wealthy-people-using-dating-apps-275351109624",
-   "terbit_utc": "2026-12-16T04:32:09Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T07:18:41Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’",
-   "ringkas": "A Border Patrol agent from Texas was charged Tuesday with the murder of Alex Pretti, one of two U.S. citizens killed during the Trump administration’s immigration crackdown in Minnesota earlier this year.",
-   "link": "https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837",
-   "terbit_utc": "2026-12-16T03:33:56Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Crew member sues for negligence after injury from New Orleans riverboat collision",
-   "ringkas": "A crew member who was on a river cruise boat in New Orleans when it was struck by a wayward tanker last month is suing the operators of both ships for negligence.",
-   "link": "https://www.nbcnews.com/news/us-news/crew-member-sues-new-orleans-tanker-riverboat-crash-rcna614833",
-   "terbit_utc": "2026-12-16T03:29:59Z",
-   "feed": [
-    "Business",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Crew member sues, says she had to jump to safety and was seriously hurt when tanker slammed into riverboat in New Orleans",
-   "ringkas": "A crew member who was on a river cruise boat in New Orleans when it was struck by a wayward tanker last month is suing the operators of both ships for negligence.",
-   "link": "https://www.nbcnews.com/news/us-news/crew-member-sues-new-orleans-tanker-riverboat-crash-rcna614833",
-   "terbit_utc": "2026-12-16T03:29:59Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Stolen U-Haul with remains of 15 people inside found in Los Angeles area",
-   "ringkas": "Investigators in Southern California on Tuesday were working to identify the remains of 15 people whose bodies were discovered in a stolen U-Haul truck found abandoned with the engine running four days earlier.",
-   "link": "https://www.nbcnews.com/news/us-news/stolen-u-haul-remains-found-los-angeles-area-torrance-rcna614842",
-   "terbit_utc": "2026-12-16T03:01:23Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "U.S. government presses forward with deportations to Iran amid ongoing war",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUGM2dzVLM2FBRktFQk1GZWdrbWpFRzZSRzhKOVlFMjdEZ1JXY1Q1LV9nZ1ZWbWpWVXVEcDRXRFBZQkF2TTlReUZnSHNQYjJJdEN6SGZEMU42RnQwUGlhVkNqdVJyTHZGaUhNSW52TGFmSUppbU1SWHZ6VC10bjRTX01PbHNNZFZmZXQtTjcyaTBUY0hwUEZCUG0wSXc3enNMTXhBZWtQOW0?oc=5",
-   "terbit_utc": "2026-12-16T01:50:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T07:18:41Z",
-   "kategori": [
-    "Perang",
-    "Iran",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Praise for Putin and MAGA goodie bags: Trump wraps hosting the G20 summit at his golf club",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRkVwbU9mRnRyOHV6UnFjVzRKeVZ2eGozRTctOW5EN3lrZ2xoYW1kUXZzSTFiMnh3TTZXTnBXeEswZm54NGZQTUhoLUt6Mjc3cElMWHFuc1dQRWpkUG0xS2hSc3VWczVUSXR0TmphcG1hNUJzc3JxLUtGNWVsdW5wNnQ4VGp1ZV83QU52ajI1QTdDdHllcjByUXUwc3VWeWwzdmNReHZnVnoxSFUtdXhMSVRzek9LN1pLb2dta29HLWNfaTVXbkE?oc=5",
-   "terbit_utc": "2026-12-16T01:30:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Russian missile attack kills seven in Kyiv, Zelenskyy says Moscow hurting peace efforts",
-   "ringkas": "Russian forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10, and President Volodymyr Zelenskyy said Moscow’s actions showed it was doing everything to hurt moves towards...",
-   "link": "https://www.nbcnews.com/world/ukraine/russian-missile-attack-kills-seven-kyiv-zelenskyy-says-moscow-hurting-rcna614830",
-   "terbit_utc": "2026-12-16T01:20:27Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "world/ukraine"
-  },
-  {
-   "judul": "Chipotle removes nonstick coating on grills after public outrage with unclear safety risks",
-   "ringkas": "Chipotle says it will remove grills using a nonstick coating in more than 2,000 of its restaurants. It’s all in response to public complaints over taste and safety. NBC News’ Allie Canal breaks down how serious those fears are and what...",
-   "link": "https://www.nbcnews.com/video/chipotle-removes-nonstick-coating-on-grills-after-public-outrage-275344965819",
-   "terbit_utc": "2026-12-16T01:16:04Z",
-   "feed": [
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Dash cam shows San Francisco woman threaten off-duty CPB officer before shooting",
-   "ringkas": "Dash cam video released by San Francisco police shows school teacher Olivia Kim Quinn driving erratically and threatening to kill an off-duty federal officer before he fatally shoots her. NBC News’ Andres Gutierrez reports.",
-   "link": "https://www.nbcnews.com/video/dash-cam-shows-san-francisco-woman-threaten-off-duty-cpb-officer-before-shooting-275345989656",
-   "terbit_utc": "2026-12-16T01:08:56Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "IUD placement can be painful. There isn’t an easy answer.",
-   "ringkas": "IUD placement,” she said.",
-   "link": "https://www.nbcnews.com/health/womens-health/iud-placement-can-painful-isnt-easy-answer-rcna614792",
-   "terbit_utc": "2026-12-16T01:00:41Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "health/womens-health"
-  },
-  {
-   "judul": "Australia’s largest grocery store faces some empty shelves after cyberattack",
-   "ringkas": "Australia’s largest supermarket chain Woolworths was hacked earlier this month, leaking the personal information of roughly 14 million customers. Australia’s government is calling on companies to strengthen cybersecurity as hacks...",
-   "link": "https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525",
-   "terbit_utc": "2026-12-16T00:41:55Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Dangerous winter weather across the country",
-   "ringkas": "A powerful storm system is impacting much of the country. We’re already seeing a deadly pile-up in the Midwest and flooding rains in the South. NBC News’ Jesse Kirsch reports from the storm zone.",
-   "link": "https://www.nbcnews.com/nightly-news/video/dangerous-winter-weather-across-the-country-275338309945",
-   "terbit_utc": "2026-12-16T00:14:11Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Trump’s high-stakes meeting with Xi",
-   "ringkas": "President Trump is having a high-stakes dinner with China’s President Xi at the G20 summit in Florida. NBC News’ Garrett Haake reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/trump-s-high-stakes-meeting-with-xi-275338309905",
-   "terbit_utc": "2026-12-16T00:12:20Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Dow Jones and Nasdaq wipe out gains for 2026 as inflation and AI fears loom",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOEt5TU9KSWVWN21ySmZqRFB6b0lKR0JIQXdlQ0RBS012dE5TaGtrRENUQjMzempPWW5xUmVPbjNsamxUZVpNM1hVWlFKZ1lWY3NReDF2NjdqQllSRUUwaC1LUzRpSjNFdkhUcGJnNkRIaXJkU1JSZ3ViNm1iQ3BfX2dKVjZPQXdyZmhCd1Y2OWxUSzNzRUZaMUN0LW42QVFwWmpJN1VJQXhvTEwyazUwN29iT3NjXzZtX2c?oc=5",
-   "terbit_utc": "2026-12-16T00:04:40Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T03:57:18Z",
-   "kategori": [
-    "Ekonomi"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Planes collide on JFK tarmac",
-   "ringkas": "Three people were injured when two jets collided on the tarmac at New York’s JFK airport. NBC News’ Erin McLaughlin reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/planes-collide-on-jfk-tarmac-275337797817",
-   "terbit_utc": "2026-12-16T00:01:26Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "NBC News exclusive: U.S. military plans to send troops to Guantanamo Bay in Cuba",
-   "ringkas": "The Pentagon is planning to move potentially hundreds of troops to the military base at Guantanamo Bay to conduct training exercises, as President Trump ratchets up pressure on Cuban leaders to give up power and weighs potential action...",
-   "link": "https://www.nbcnews.com/video/u-s-military-plans-to-send-troops-to-guantanamo-bay-in-cuba-275338309714",
-   "terbit_utc": "2026-12-16T00:00:30Z",
-   "feed": [
-    "Top stories",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Perang",
-    "Presiden AS"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
-   "ringkas": "In Minnesota, prosecutors charged federal agent Jesus Ochoa with second-degree murder in the shooting death of ICU nurse Alex Pretti. Pretti had approached agents during an immigration enforcement operation in Minneapolis in January....",
-   "link": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
-   "terbit_utc": "2026-12-15T23:45:58Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-16T01:28:25Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
   }
  ],
  "errors": []
