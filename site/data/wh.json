@@ -1,10 +1,10 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-30T07:01:37Z",
+ "dibuat_utc": "2026-12-30T16:25:53Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 101,
- "jumlah_24j": 2,
+ "jumlah": 102,
+ "jumlah_24j": 3,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Rilis",
-   "n": 30
+   "n": 31
   },
   {
    "nama": "Artikel",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 16
+   "n": 17
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,20 @@
   }
  ],
  "item": [
+  {
+   "judul": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
+   "link": "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/",
+   "terbit_utc": "2026-12-30T04:30:00Z",
+   "ringkas": "Tonight, President Donald J. Trump convened the leaders of the Shield of the Americas, where partners across the hemisphere voiced strong support for his decisive precision strikes that destroyed the Communist Cuban regime’s offensive drone and missile program just 90 miles…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-30T16:25:53Z"
+  },
   {
    "judul": "White House Christmas 2026: Volunteer Decorators and Performers",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers/",
