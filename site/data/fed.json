@@ -1,14 +1,14 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-30T16:25:53Z",
+ "dibuat_utc": "2026-12-30T22:20:13Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
- "jumlah": 79,
- "jumlah_24j": 1,
+ "jumlah": 81,
+ "jumlah_24j": 2,
  "kategori": [
   {
    "nama": "Kebijakan moneter",
-   "n": 10
+   "n": 11
   },
   {
    "nama": "Kesaksian di Kongres",
@@ -32,7 +32,7 @@
   },
   {
    "nama": "Riset (FEDS Notes)",
-   "n": 18
+   "n": 19
   }
  ],
  "topik": [
@@ -70,6 +70,26 @@
   }
  ],
  "item": [
+  {
+   "judul": "FEDS Note: From steady buyers to amplifiers: Long-term investors and sovereign-bond stress",
+   "link": "https://www.federalreserve.gov/econres/notes/feds-notes/from-steady-buyers-to-amplifiers-long-term-investors-and-sovereign-bond-stress-20261230.html",
+   "terbit_utc": "2026-12-30T19:50:00Z",
+   "ringkas": "Sirio Aramonte , Juan M. Londono , and Viktors Stebunovs Liquidity imbalances in sovereign-bond markets can amplify yield volatility. Understanding how amplification operates matters for policymakers because the appropriate response may differ based on the underlying mechanisms.",
+   "kategori": "Riset (FEDS Notes)",
+   "feed": "feds_notes",
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-30T22:20:13Z"
+  },
+  {
+   "judul": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "terbit_utc": "2026-12-30T19:00:00Z",
+   "ringkas": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "kategori": "Kebijakan moneter",
+   "feed": "press_monetary",
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-30T22:20:13Z"
+  },
   {
    "judul": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
