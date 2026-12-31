@@ -1,9 +1,9 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-31T12:38:08Z",
+ "dibuat_utc": "2026-12-31T21:00:06Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 110,
+ "jumlah": 112,
  "jumlah_24j": 8,
  "kategori": [
   {
@@ -28,11 +28,11 @@
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 28
+   "n": 29
   },
   {
    "nama": "Rilis",
-   "n": 31
+   "n": 32
   },
   {
    "nama": "Artikel",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 20
+   "n": 21
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -78,10 +78,38 @@
   },
   {
    "nama": "Emas & logam",
-   "n": 2
+   "n": 3
   }
  ],
  "item": [
+  {
+   "judul": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
+   "link": "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/",
+   "terbit_utc": "2026-12-31T20:00:31Z",
+   "ringkas": "Democrats are siding with a communist regime and state sponsor of terrorism that jails dissidents, harbors terrorists, and gives our adversaries a foothold 90 miles from the American homeland. After President Donald J. Trump took decisive action to safeguard national security…",
+   "kategori": "Rilis",
+   "kategori_resmi": [
+    "Releases"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T21:00:06Z"
+  },
+  {
+   "judul": "President Trump Signed 7 Congressional Bills Into Law",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+   "terbit_utc": "2026-12-31T15:00:50Z",
+   "ringkas": "On Wednesday, December 30, 2026, the President signed into law: H.R. 1628, the “761st Tank Battalion Congressional Gold Medal Act,” which awards a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [
+    "Emas & logam"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T21:00:06Z"
+  },
   {
    "judul": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
    "link": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",

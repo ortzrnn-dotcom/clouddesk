@@ -1,10 +1,10 @@
 {
  "nama": "fed",
- "dibuat_utc": "2026-12-31T12:38:08Z",
+ "dibuat_utc": "2026-12-31T21:00:06Z",
  "sumber": "RSS resmi federalreserve.gov/feeds (siaran pers, pidato, kesaksian, FEDS Notes)",
  "catatan": "Kategori = feed resmi asal rilis. Pernyataan FOMC, notulen, dan dot plot ada juga di tab FOMC.",
  "jumlah": 81,
- "jumlah_24j": 2,
+ "jumlah_24j": 0,
  "kategori": [
   {
    "nama": "Kebijakan moneter",
