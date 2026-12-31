@@ -1,14 +1,14 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-31T03:23:19Z",
+ "dibuat_utc": "2026-12-31T18:29:48Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 376,
- "jumlah_7h": 33,
+ "jumlah": 371,
+ "jumlah_7h": 34,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 129
+   "n": 128
   },
   {
    "nama": "Geopolitik & perdagangan",
@@ -20,7 +20,7 @@
   },
   {
    "nama": "Iklim & energi",
-   "n": 48
+   "n": 49
   },
   {
    "nama": "Davos",
@@ -28,14 +28,36 @@
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 69
+   "n": 67
   },
   {
    "nama": "Lainnya",
-   "n": 104
+   "n": 102
   }
  ],
  "artikel": [
+  {
+   "judul": "Annual Meeting 2027 - World Economic Forum events",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
+   "terbit_utc": "2026-12-31T12:58:07Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Davos"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
+  },
+  {
+   "judul": "How will oil prices affect the US economy?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOamtJQjZyQWhRU2ItcVRNc0FnS1IzYWFPZHpzNVZmTnJjTUtCbEdxWDR5dy1HbkEyMmRhemwtNDlSN2hGZFNVTExFY3M0RnZ6aTRkdTE5UkRvTzRVVEliZ2RiaVFqS18wcktQWGZJVzZaS0JUTnVrMHNWcnNvbmFuTTRDNllidzhtS0xrOUlEYWhKZw?oc=5",
+   "terbit_utc": "2026-12-31T01:44:21Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-31T18:29:48Z"
+  },
   {
    "judul": "Resilient by Design: The CEO Case for Sustainability in an Age of Disruption",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTXBtSzVfM1JudzlZLUpLTzE4MmJJeEt1R19EaWMycTdtNnBGT3hrMkxVX05zWmFSRkYtY25Wcm5qa0t5STc3SXA2SXVKbnQxYVlwZGZzb2Q1TTlGcXhsWHFYMFprWV9TZUJzM2xOUXItVngwU1F1SlRsNUo2UGVxNldVcFgyc1hpLTk2NFNHZHRDNlVudmlZb2Faa3NBLW9tMkRSQmJ5RHh3VXdDSTFsb2hrTUdlYTdyUEI2U1FLZzdQaFZad25TRUxZZWV6QmliX1FzdWxlQlRDYnBx?oc=5",
@@ -65,17 +87,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-30T18:20:10Z"
-  },
-  {
-   "judul": "Annual Meeting 2027 - World Economic Forum events",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
-   "terbit_utc": "2026-12-29T12:28:08Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Davos"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
   },
   {
    "judul": "India's population will soon be bigger than China's. And the economic implications are huge.",
@@ -169,6 +180,27 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-31T03:23:19Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - Building a Single European Labour Market",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQc0lhY2VnV2NTSDhJYTBlNmZEdlpYVTNNNEgtaTRhc3NXNDhSdEd3R0hFTUxYTWNRNHVWWjl3RHdsaEM0enF5WDROQkU5ZVVROHkySHBPaWRsejlLYzdiMzc3bHJIZUFKOG1ocXE1aHNvb3BDX2RObHVGQV9rZFFCY2FlQVJINDRfUFg1QjJHWmJiZVFnMUF1OTJJdm96ZFRuclYxQXFZcGFqRzZJN3dpZnpmaTBoZXBYVXc0VzY2ZW1INkNWRDA4X0VTb0Ftbkx4TE9ZZXRuVms1aS1TR21jc1A0RVJ4OHU2WnhJTDh6bw?oc=5",
+   "terbit_utc": "2026-12-27T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-31T18:29:48Z"
+  },
+  {
+   "judul": "Resources - Global Plastic Action Partnership - Trade and Climate Initiatives in Georgia",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWktGdUxOT0RaYXRSQ2dFVGFMZnppNzd2VVRCbUZBdEhKZGNQNExFbUFTaFBWRDRtYVJSNDVKbG5Sb01zemlHVTM2RTBFaE9heFA3Ul9tVlVqMlh6bnJHNlhfeVAwTTEtRW9uMWtaM0x4d2pVWFE5NHFybHlBQkM1aFlFcDZiTUVDREpzNDQyN29vSWgyUzBreEZNZjlFaUJyOGliVERJajJSVndEdTMta0o3YVlZRlVwdGYtUVJUUXJmVjlrbDMzWnN4czQ5WGxmaE92bk1HalJkSjRrT2xxSGZ1NnBRbDBxNmtUVUZ2MA?oc=5",
+   "terbit_utc": "2026-12-27T08:00:00Z",
+   "topik": [
+    "Geopolitik & perdagangan",
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-31T18:29:48Z"
   },
   {
    "judul": "What happens when smartphones can 'see' as well as we do?",
@@ -567,16 +599,6 @@
    "pertama_dilihat_utc": "2026-12-22T23:26:33Z"
   },
   {
-   "judul": "Four trends that defined geopolitics in 2026",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzRfbEVpbGhYSVdZUHZ0c1Bmem5iMlNsMnZKN0JRVkJBbS00emV5N1h6OWktakxxZHo1N3FWY0xFeXFBQnFhS00weS1na2VuQ1g1ZlpuUWFsMl8tYlpTMHoyaVRDclJYZDFjTG9GWmh0NlhUdEdJaGVnQ05tbTRwaUVGQjFKa0ZXc05FUU1CTmtaZkNMMHlFdGR3ZGt4SU5pMVBz?oc=5",
-   "terbit_utc": "2026-12-22T15:43:21Z",
-   "topik": [
-    "Geopolitik & perdagangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-22T23:26:33Z"
-  },
-  {
    "judul": "AI can help book your trip. But travel will always be about people, says this CEO",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuRTBxdDhRd2NRMkZlWVdMb2RsUXMxemE1anUzNUdLQkNHbm15cWZHcHhTRC1sbUhEZXUtWjcyUUZGMTNjM3dLVU0tbHJNT19qdWNScEN3?oc=5",
    "terbit_utc": "2026-12-22T12:15:17Z",
@@ -605,6 +627,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "Four trends that defined geopolitics in 2026",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzRfbEVpbGhYSVdZUHZ0c1Bmem5iMlNsMnZKN0JRVkJBbS00emV5N1h6OWktakxxZHo1N3FWY0xFeXFBQnFhS00weS1na2VuQ1g1ZlpuUWFsMl8tYlpTMHoyaVRDclJYZDFjTG9GWmh0NlhUdEdJaGVnQ05tbTRwaUVGQjFKa0ZXc05FUU1CTmtaZkNMMHlFdGR3ZGt4SU5pMVBz?oc=5",
+   "terbit_utc": "2026-12-22T08:00:00Z",
+   "topik": [
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-22T23:26:33Z"
   },
   {
    "judul": "Curious about what happens at Davos? Here’s everything you need to know",
@@ -815,6 +847,16 @@
    "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
   },
   {
+   "judul": "What Hong Kong’s new five-year plan reveals about the future of global intermediary hubs",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRi1oQWRxTzFRRTdmM2lHaEsxMkFwbk0yQWhDMHd4SFRQVG85LWVnLTdiTFhoNXBPOUswZjZJRkpvUzlHbjdnMGQ4Zm5wNXROQTliMDA1THk0MDBpWHYwTDdNY25DVkNxSGtoWlNvelRqZlNHZDJxaUZQbHdMYUtLdWJQb1Y4WTN6S0lqdTZKM1E1elVFTi1TbEpZMVlKVDVWbm5QeGpabkt0MzFU?oc=5",
+   "terbit_utc": "2026-12-21T08:13:10Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
+  },
+  {
    "judul": "The 1:1,000 wealth adviser: How agentic AI can scale professional financial advice",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVNGZUpqQThGTWxxc2N3eEdMTW9QckZjc3ZPeHhpMTRibTNZRDhXazFOSVNHOVFVbkdsbExwUVNsYWJfbmVQM1ZDN2tYNmRnbFphdERjOEhHQURxZ2RPVUJYRU56UWk5ZFZJaTNJUEQzc3AtdkRtU01zV2NUVjFKRE1qQ3JZSl83MVBTRFprV1FJZm0yeUF2Qk1KSzBCbXFSUmZYNENMUThVaGxaRXc?oc=5",
    "terbit_utc": "2026-12-21T08:00:00Z",
@@ -824,16 +866,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-24T23:29:36Z"
-  },
-  {
-   "judul": "What Hong Kong’s new five-year plan reveals about the future of global intermediary hubs",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRi1oQWRxTzFRRTdmM2lHaEsxMkFwbk0yQWhDMHd4SFRQVG85LWVnLTdiTFhoNXBPOUswZjZJRkpvUzlHbjdnMGQ4Zm5wNXROQTliMDA1THk0MDBpWHYwTDdNY25DVkNxSGtoWlNvelRqZlNHZDJxaUZQbHdMYUtLdWJQb1Y4WTN6S0lqdTZKM1E1elVFTi1TbEpZMVlKVDVWbm5QeGpabkt0MzFU?oc=5",
-   "terbit_utc": "2026-12-21T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
   },
   {
    "judul": "Resources - Global Plastic Action Partnership - East Coast Economic Corridor in West Bengal",
@@ -3829,87 +3861,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
-  },
-  {
-   "judul": "Neurotechnology Trust: NeuroTrust Commitments & Index | WEF",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zTm1uOHJlLW8xak1ESF9pcUpHVXViMjQ1RmRUT25GQk5xb3A1T2JnWm1Pak9QUHh4dGlEbTYyd3doamVZVGo0UmlkZTBtc1pUUFdvYW9FaXpHaUlhVFpMU09nYkNWYW5aWFhLWG9nZS1Zcy1fN2FBbw?oc=5",
-   "terbit_utc": "2026-12-01T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "laporan",
-   "pertama_dilihat_utc": "2026-12-01T08:00:00Z"
-  },
-  {
-   "judul": "Alliance of CEO Climate Leaders Annual Report 2026",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXFRUzZUODBQSThGQkpwQXg3Q1VnODFHVlVsTGE2V0o4R2JGWlJXc1RvRV9tS1RsMmdta3Z2OWlsQzdjX2R6MVpjRFYwUlA4SkNEQWRGdjhueWlzQmxWS2VLUTNoLUtreEstMTJXRDZXOVlwZUkxWFB4RlYzanZlTV8tZVZWNEU1YnRERlB4aGg2VWsxR3BRNk1sQzhfdDJTZlh1QnA0MGtRMk1pRXhBNDJB?oc=5",
-   "terbit_utc": "2026-12-01T08:00:00Z",
-   "topik": [
-    "Iklim & energi"
-   ],
-   "jenis": "laporan",
-   "pertama_dilihat_utc": "2026-12-01T08:00:00Z"
-  },
-  {
-   "judul": "HIV AIDS Research: Power Couple Fighting the Pandemic",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZmkwczk4b0Y5UFJlblRXMDUtaU5YT3A1cVh6eldyTzB4UEphZzdxUWVQOGFKX2k1QUhDZ2Q3S1QwMUx0MWtFUDlBV0lYYmgzTDQzV3pINzR0RVpyVk0wbUI5bzdoX0Ntcnk1TmFkNkhQdjhDY19SWnFOSVRtQ0tjRnljZHU3VURzZjRCM2xsbmhLRHktcVBQQw?oc=5",
-   "terbit_utc": "2026-12-01T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-13T23:51:51Z"
-  },
-  {
-   "judul": "Trust in Capital Markets: Why It Matters for Investment",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzdKQ3R1OXVMUXZTRTZxdFFIRjFfQ3dhSjZvQzlRaHU4bFNOSkwtR3BnMTRIQ29TdHJkeUt3Q3ZjM01vR0lBTVd6c1ZydDZpaVZzSnVFMlpSbGx1V0ZCZmoyMkQwM014bnFkQVo2M2dBcGZkS1BTc1dfM1N1NUlwenNqN0w4MTI1UG9Lb1docHFZXzJraHdlamhONHY1WGxuLXpuQ3NwYko?oc=5",
-   "terbit_utc": "2026-12-01T08:00:00Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-16T00:03:33Z"
-  },
-  {
-   "judul": "Sustainability and business resilience: CEO priorities",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRGtvMDgtb2NVN21PdkZLYl93NTBGZVhCcmNVaUZqUU5mX0JTVzZ5aGljSm1VUUtLcXhQY0VkaE1PTFVfbWdCM3NIdHhpMFhmZVVjbHFNOWlfSEJYT2lfQWNhNWlhWUNsYTA4ay1pVWFfSzZOdHlSTUNOZ3hISnhEdExyR1NmeV93WVM2RmMtN2FYQWFISnhhZWNJZHVySnFiVHlpUTNkdElBQ3ZTWjJQT3pPQk8wZDk5aVdIOE5FZkxBSXIyaC1QU09lcU4?oc=5",
-   "terbit_utc": "2026-12-01T08:00:00Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
-  },
-  {
-   "judul": "5. Workforce strategies outlook | The Future of Jobs Report 2027",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRTBHX01BbC1aeEVQaUF5NWJtNHhzd2MwSk5iYU9ZMVhQTUdFZUg5TzhtemltRjg3NGpRQlBaQzVlQmx1TF81T3VyY0poNmxpaGpLXzBNMThRRGNmcmVTRFBzbHhWSVlIT0dTTF9QYUtlRlViM0VMTjIxVG9sdXFDcjlqMXZzTGd3ckh1cDVZcWt3TU9sZ1lEUGFvVTk3ZDQ?oc=5",
-   "terbit_utc": "2026-12-01T08:00:00Z",
-   "topik": [
-    "Kerja & masyarakat"
-   ],
-   "jenis": "laporan",
-   "pertama_dilihat_utc": "2026-12-18T11:33:12Z"
-  },
-  {
-   "judul": "Industrial Policy and Critical Minerals: Trade and Investment Dynamics in Asia and the Pacific",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPd1l3MmIwZG1KYWJ0c09rUmhUczB4ZHV1bWQyT3J0MGp6ak5kbWZnUHpldmZmUFlPWUpUeVgtOHRjcm5GN1NlMWtEN0NaZWJmSTByOEczb3hvdjZ3eWtnV3ZVa0ZzWjJibkc3UjVIVmIzRFB0NTg0Y0hMbFlZalhUaURhM1lGMGpaLXhuQUhoQnV3YmpZN2x2MWpkQ2FEbmozQlR5VGlqLXhxZzBieGdwdnVLUzFTbnJ3VDdhQXRoLTRTSUZIbHpIb3ItMzZPcE1YT3o5ZlR5MUJ6N3VTM3VkaDZZU0RGaWtJQ3BFa2ttTmdKRnYxVjFmWXdwTXc4aFQ1S0lJVS1MOFRQVzdXaGwtUjkzeURnV0hUdjF2Y1hhY0FMdHpBSFdDV2UwZWU2cmNTWTF0bDQwRQ?oc=5",
-   "terbit_utc": "2026-12-01T08:00:00Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "Geopolitik & perdagangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-20T11:26:11Z"
-  },
-  {
-   "judul": "Inequality is a 'ticking time bomb', says Nobel Peace laureate Muhammad Yunus",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUW1KTTRPZXRqZTFJbnh3bHUtZkotb19veko2dXo0d085em10T0JEQk9vc1d3bnlxUmZlekN2Vjg5WDJmam5za0dJWmpLTGItZ0txVmJLUFlVZnNyQXhnazBGLUNJNW9rTVQ0TE1VSEswQV9LRGROOEpwZ1RXZWhRVWFrbVAtYnJzZ01RdUtzQ2NjN2FSb2hidUYyeVRuSUhFYWtoZm4xay12UXFvNndTMWF6UThNbDU3UVIxT2xB?oc=5",
-   "terbit_utc": "2026-12-01T08:00:00Z",
-   "topik": [
-    "Kerja & masyarakat"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-21T11:42:08Z"
   }
  ],
  "errors": []
