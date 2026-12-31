@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-31T17:17:12Z",
+ "dibuat_utc": "2026-12-31T23:40:25Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 528,
- "jumlah_24j": 37,
+ "jumlah": 521,
+ "jumlah_24j": 39,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 102
+   "n": 105
   },
   {
    "nama": "Iran",
-   "n": 22
+   "n": 23
   },
   {
    "nama": "Minyak",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 39
+   "n": 40
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,245 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 154
+   "n": 159
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 113
-  },
-  {
-   "nama": "Partai & Kongres",
    "n": 105
   },
   {
+   "nama": "Partai & Kongres",
+   "n": 101
+  },
+  {
    "nama": "Lainnya",
-   "n": 174
+   "n": 173
   }
  ],
  "artikel": [
+  {
+   "judul": "Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington",
+   "ringkas": "Chief Justice John Roberts called for “mutual respect” between the courts, Congress and the White House as Washington enters a fractious new era of divided government.",
+   "link": "https://www.nbcnews.com/politics/supreme-court/chief-justice-john-roberts-calls-mutual-respect-divided-washington-rcna617257",
+   "terbit_utc": "2026-12-31T23:00:39Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/supreme-court"
+  },
+  {
+   "judul": "Trump announces 35% tariff on Canadian cars and auto parts",
+   "ringkas": "President Trump announced that Canadian cars and auto parts would be hit with a 35% tariff. The duty was lower than his initial threat of a 50% tariff and did not immediately appear to include large trucks, which he had originally done.",
+   "link": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768",
+   "terbit_utc": "2026-12-31T22:21:36Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Trump to slap 35% tariff on Canadian cars and auto parts",
+   "ringkas": "The White House announced a 35% tariff on cars and auto parts imported to the U.S. from Canada in Trump’s latest escalation against America’s northern neighbor.",
+   "link": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286",
+   "terbit_utc": "2026-12-31T21:48:13Z",
+   "feed": [
+    "Business",
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Ekonomi",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/economy"
+  },
+  {
+   "judul": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
+   "ringkas": "Environmental Protection Agency head Lee Zeldin will become acting U.S. ambassador to the United Nations, President Donald Trump announced on social media on Thursday.",
+   "link": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285",
+   "terbit_utc": "2026-12-31T21:45:44Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
+   "judul": "Incoming House Armed Services chair ‘deeply ambivalent’ about impeaching Trump",
+   "ringkas": "Incoming House Armed Services Committee Chair Rep. Adam Smith (D-Wash.) joins Meet the Press NOW to discuss congressional oversight of President Trump’s military actions in Cuba, the threat of further escalation and the possibility of...",
+   "link": "https://www.nbcnews.com/meet-the-press/video/incoming-house-armed-services-chair-deeply-ambivalent-about-impeaching-trump-276155973584",
+   "terbit_utc": "2026-12-31T21:33:34Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Actors from 'The Wire' have the police called on them during a photoshoot in Harlem",
+   "ringkas": "Black actors from the hit show \"The Wire\" had the police called on them by a woman during a photoshoot on a stoop in Harlem. The interaction was posted on YouTube, with a Black resident telling the crew that they were on private...",
+   "link": "https://www.nbcnews.com/video/actors-from-the-wire-have-the-police-called-on-them-during-a-photoshoot-in-harlem-276152389697",
+   "terbit_utc": "2026-12-31T19:47:19Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
+   "ringkas": "President Donald Trump told NBC News on Thursday he’d been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate but downplayed any potential danger.",
+   "link": "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265",
+   "terbit_utc": "2026-12-31T19:11:43Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/white-house"
+  },
+  {
+   "judul": "Wyoming woman who admitted to starving adopted teen son dies by suicide day before sentencing",
+   "ringkas": "A Wyoming woman who pleaded guilty to starving her adopted teenage son before dropping him off at a youth home died Sunday, a day before she was set to be sentenced.",
+   "link": "https://www.nbcnews.com/news/us-news/woman-admitted-starving-adopted-teen-son-dies-suicide-rcna617263",
+   "terbit_utc": "2026-12-31T19:09:06Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Cuban drone Trump cited as threat resembles model used for agricultural research",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1d3VWZZY1p3dzZPTmt4VnJZOTZEZ1dfcmxNZVZZMlptY3RBLWt5aVlrQk5lU2hlVHU1dXBKWXFfMGFtVndxT0h5WVUzNkRmcU0tYUZfRmhSYmxFSFZZZzgxbDg0NUZUeUh4RzdhZmItaFhlenJYRjZXSzlOTGdTUnlITm9pdlFIYkRfZzdEdFRKZlB2RVlHOWpHa2JDcGFLbXFDcGROakdET0JLcmJGRzlXdVFaTXhFS3c?oc=5",
+   "terbit_utc": "2026-12-31T18:42:16Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+   "ringkas": "It has been a busy year for the U.S. military.",
+   "link": "https://www.nbcnews.com/news/us-news/iran-cuba-trump-expanded-us-military-interventions-2026-rcna617035",
+   "terbit_utc": "2026-12-31T18:35:02Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Perang",
+    "Iran",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Virginia governor declares state of emergency over ‘escalating cyber threats’",
+   "ringkas": "Virginia Gov. Abigail Spanberger on Thursday declared a state of emergency over what her office described as “escalating cyber threats” and a wave of cyberattacks targeting government agencies.",
+   "link": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
+   "terbit_utc": "2026-12-31T18:19:46Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Lil Tony, Atlanta rapper with song ‘Thou Shalt Not Murder,’ charged with murder",
+   "ringkas": "FBI agents and Atlanta police arrested “Thou Shalt Not Murder” rapper Lil Tony in connection to a fatal shooting 18 months ago, authorities said this week.",
+   "link": "https://www.nbcnews.com/news/us-news/lil-tony-atlanta-rapper-song-thou-shalt-not-murder-charged-murder-rcna617249",
+   "terbit_utc": "2026-12-31T17:22:25Z",
+   "feed": [
+    "Google News",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
+   "ringkas": "Russia and Ukraine have exchanged more than a thousand prisoners in two days, but are accusing each other of violating a holiday ceasefire the United States helped negotiate. NBC News' Daniele Hamamdjian reports on the prisoner swaps...",
+   "link": "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625",
+   "terbit_utc": "2026-12-31T17:08:05Z",
+   "feed": [
+    "Google News",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
   {
    "judul": "Russia and Ukraine trade ceasefire violation accusations as POWs exchanged",
    "ringkas": "",
@@ -74,6 +297,7 @@
    "terbit_utc": "2026-12-31T13:19:42Z",
    "feed": [
     "Google News",
+    "Top stories",
     "World"
    ],
    "pertama_dilihat_utc": "2026-12-31T17:17:12Z",
@@ -94,6 +318,23 @@
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-31T17:17:12Z",
+   "kategori": [
+    "Iran",
+    "Ekonomi",
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "business/markets"
+  },
+  {
+   "judul": "Stocks end year on four-month losing streak for first time since 1941",
+   "ringkas": "Stocks fell while copper prices surged as President Donald Trump rolled out new tariffs. Oil jumped after reports said Trump was considering more Iran attacks.",
+   "link": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+   "terbit_utc": "2026-12-31T13:00:58Z",
+   "feed": [
+    "Business"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
    "kategori": [
     "Iran",
     "Ekonomi",
@@ -284,7 +525,7 @@
   },
   {
    "judul": "Trump signs order banning money transfers to Somalia from the U.S.",
-   "ringkas": "The executive order follows President Donald Trump’s barrage of criticisms against Somalia dating back to his first term.",
+   "ringkas": "The executive order follows President Donald Trump’s barrage of criticisms against Somalia dating to his first term.",
    "link": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189",
    "terbit_utc": "2026-12-31T04:29:23Z",
    "feed": [
@@ -441,6 +682,21 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-31T06:36:10Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Rose Parade is postponed by a day as giant storm drenches California",
+   "ringkas": "The storied Rose Parade will be staged on Saturday, instead of its normal Jan. 1 date, as Southern California braces for monster rains that would’ve turned the annual march into a soggy mess, organizers said on New Year’s Eve.",
+   "link": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128",
+   "terbit_utc": "2026-12-30T23:47:21Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
    "kategori": [
     "Lainnya"
    ],
@@ -4263,6 +4519,21 @@
    "seksi": "nightly-news/video"
   },
   {
+   "judul": "The rising toll of online sports gambling among young men",
+   "ringkas": "Across the country, the rise of online sports gambling is taking a heavy toll on young men. NBC News’ Sam Brock shares the story of one young man in Pennsylvania, now in recovery, who wagered as much as $10 million during his six-year...",
+   "link": "https://www.nbcnews.com/nightly-news/video/the-rising-toll-of-online-sports-gambling-among-young-men-275817541540",
+   "terbit_utc": "2026-12-24T00:22:07Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
    "judul": "Deadly holiday storm brings blizzard conditions across the U.S.",
    "ringkas": "A sprawling storm system is wreaking havoc coast to coast as holiday travel hits its peak, bringing heavy snow, high winds and tornadoes across the country. NBC News’ Maggie Vespa and Jesse Kirsch report.",
    "link": "https://www.nbcnews.com/nightly-news/video/deadly-holiday-storm-brings-blizzard-conditions-across-the-u-s-275816005825",
@@ -5575,6 +5846,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Ambitions were high for Trump Gold Card visas. Few have been approved.",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbUwyUXJrdFViOFVscVkwRWdheWZ0bTRtaTVhcE9SbC1VRUtCeTRobklHSkpDSWRDTGhjWVBHZl9ITkhkN0FXYnNBcHpSRjdJbDhFbFdDWWpjX2xMaGpPYi1PRTBteUVXdHJTODlZc1RRVy1RYkNoa3dnNXNRZWw3SWtBYlM5VmFHMEZnTXlTa21kZjIzTVRTTGVQTDFWd0l2NkNv?oc=5",
+   "terbit_utc": "2026-12-22T10:00:40Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Voters outline their hopes and fears about AI in new focus groups",
    "ringkas": "Fears of the unknown, cyberattacks, declining human interaction and the uncertain job market loom large as voters dwell on the rise of AI, even as there’s hope the technology could help make major strides against disease and poverty,...",
    "link": "https://www.nbcnews.com/politics/politics-news/voters-outline-hopes-fears-ai-new-focus-groups-rcna615431",
@@ -5600,21 +5886,6 @@
     "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-24T01:22:43Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Ambitions were high for Trump Gold Card visas. Few have been approved.",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbUwyUXJrdFViOFVscVkwRWdheWZ0bTRtaTVhcE9SbC1VRUtCeTRobklHSkpDSWRDTGhjWVBHZl9ITkhkN0FXYnNBcHpSRjdJbDhFbFdDWWpjX2xMaGpPYi1PRTBteUVXdHJTODlZc1RRVy1RYkNoa3dnNXNRZWw3SWtBYlM5VmFHMEZnTXlTa21kZjIzTVRTTGVQTDFWd0l2NkNv?oc=5",
-   "terbit_utc": "2026-12-22T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-22T13:19:29Z",
    "kategori": [
     "Presiden AS"
    ],
@@ -8308,390 +8579,6 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Epstein survivor reacts to historic move by Congress to override Trump veto of Epstein bill",
-   "ringkas": "Epstein survivor Annie Farmer says that she was \"surprised\" when President Trump vetoed the Epstein files enforcement bill which was overwhelmingly passed by Congress. In a historic move, lawmakers in both the House and the Senate voted...",
-   "link": "https://www.nbcnews.com/video/epstein-survivor-reacts-to-historic-move-by-congress-to-override-trump-veto-of-epstein-bill-275489349631",
-   "terbit_utc": "2026-12-17T23:36:36Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "FDA approves new weekly weight loss drug produced by Novo Nordisk",
-   "ringkas": "The Food and Drug Administration has approved a new weekly weight loss drug produced by Novo Nordisk, which has shown to help people lose more weight than just with a GLP-1 drug alone.",
-   "link": "https://www.nbcnews.com/video/fda-approves-new-weekly-weight-loss-drug-produced-by-novo-nordisk-275487301789",
-   "terbit_utc": "2026-12-17T23:17:16Z",
-   "feed": [
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "FDA approves new combination weight loss drug from Novo Nordisk",
-   "ringkas": "A next-generation GLP-1 weight loss drug from drugmaker Novo Nordisk has been approved in the U.S.",
-   "link": "https://www.nbcnews.com/health/health-news/fda-new-weight-loss-glp-1-novo-nordisk-segmaglutide-cagrilintide-rcna615209",
-   "terbit_utc": "2026-12-17T22:55:45Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "health/health-news"
-  },
-  {
-   "judul": "Republicans break with Trump in historic fashion: From the Politics Desk",
-   "ringkas": "In today’s edition, we dig into what Congress’ override of President Donald Trump’s veto on an Epstein bill reveals about his grip on the GOP.",
-   "link": "https://www.nbcnews.com/politics/politics-news/republicans-break-trump-historic-fashion-politics-desk-rcna615249",
-   "terbit_utc": "2026-12-17T22:06:17Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "Gov.-elect Hinojosa says Texas will ‘cooperate’ with extradition of Ochoa in Alex Pretti murder case",
-   "ringkas": "Texas Gov.-elect Gina Hinojosa tells NBC News her administration will continue allocating state resources to border security in some form, but maintains that Texas “will not facilitate” ICE immigration enforcement that brings “chaos to...",
-   "link": "https://www.nbcnews.com/meet-the-press/video/gov-elect-hinojosa-says-texas-will-cooperate-with-extradition-of-ochoa-in-alex-pretti-murder-case-275483205882",
-   "terbit_utc": "2026-12-17T22:05:44Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "meet-the-press/video"
-  },
-  {
-   "judul": "New York City moves to regulate Amazon deliveries as company threatens new fees",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUFCc3dXbHpKOEk2WmVPTlpzTVFxckVUbG5qbVRBVWV0Q0pJY2JNb0xXMl95VmhtWVNYNS0yOHhnaW1odUMwTEZfMk0tQlVLWFpwNk9aN0hzM1ZkNzlBdUNIUHV2aVZrX3hKRVQyY19GQTJUZHh3LUtNNm5PYzZYUnNmNnhobUZfcU1taVZOcVhUdXNTd0F1ZlJ1b1gtY0Zyc2dkM240VTVndlFra2Vhd1l3ZlVkTFNzbnFGdTJWbFJaRzUwcU9Z?oc=5",
-   "terbit_utc": "2026-12-17T22:00:37Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "‘No idea what he’s talking about’: Biden AI adviser reacts to Lutnick blaming Biden for chip exports",
-   "ringkas": "Former Biden AI adviser Ben Buchanan joins Meet the Press NOW as Commerce Secretary Howard Lutnick claims the Biden Administration may have been to blame for China accessing critical AI chips. NBC News’ Ryan Nobles, Kelly O’Donnell,...",
-   "link": "https://www.nbcnews.com/meet-the-press/video/-no-idea-what-he-s-talking-about-biden-ai-adviser-reacts-to-lutnick-blaming-biden-for-chip-exports-275482181565",
-   "terbit_utc": "2026-12-17T21:45:41Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "meet-the-press/video"
-  },
-  {
-   "judul": "2 Iranian spies sentenced to prison in U.K. for targeting London-based journalists",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYmVhMFJHdElHUl9LTVRaRTlSVUJrek1MaFJvTlI2R2x1bllmWGxaZlhDRWVLaTBqQ1kyMC1qbXZmeUlJU0hTYUQ5b25ZS0NFQVFMMm02VWwwdnlVN3g4ZFFkWUxjYWplcDg4ZEIxbnBPZHVpZkFnUG9FRjRqQU9VQU1XQS00Z19MYmVaM0huRENaaUdTY1VzSlJOdzVQX3pHWjZ5TFU3eklUQnVvU2JuU04tckUxUU1CRWQ1V3FuNnc3TWJo?oc=5",
-   "terbit_utc": "2026-12-17T21:35:41Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T07:23:26Z",
-   "kategori": [
-    "Iran"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Why Burnham's plan to abolish the House of Lords would be 'a major change'",
-   "ringkas": "Prime Minister Andy Burnham unveiled a proposal to replace Parliament’s 700-year-old upper chamber by 2030 as part of his new 10-year vision for the country. NBC News' Raf Sanchez details the potential political implications.",
-   "link": "https://www.nbcnews.com/now/video/why-burnham-s-plan-to-abolish-the-house-of-lords-would-be-a-major-change-275479621587",
-   "terbit_utc": "2026-12-17T21:33:41Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating released",
-   "ringkas": "A 15-year-old girl charged in connection with Liang ‘Jacky’ Jie Cai’s fatal subway beating is being released to the custody of her mother, a judge ruled on Thursday.",
-   "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
-   "terbit_utc": "2026-12-17T21:15:48Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating is released",
-   "ringkas": "A 15-year-old girl charged in connection with Liang “Jacky” Jie Cai’s fatal New York City subway beating was released to the custody of her mother after a judge’s ruling Thursday.",
-   "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
-   "terbit_utc": "2026-12-17T21:15:48Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street relieved",
-   "ringkas": "Commerce Sec. Howard Lutnick struck a defiant tone at a Senate panel on Nvidia chip-smuggling, blaming Scott Bessent and Jamieson Greer for delaying key rules.",
-   "link": "https://www.nbcnews.com/business/economy/lutnick-senate-nvidia-bessent-greer-wall-street-rcna615190",
-   "terbit_utc": "2026-12-17T20:09:03Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
-   "kategori": [
-    "Ekonomi",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/economy"
-  },
-  {
-   "judul": "Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’",
-   "ringkas": "The parents of a 4-month-old who was mauled and killed by a raccoon at a Florida daycare on Monday said in a statement they are “heartbroken over losing our beautiful baby girl.”",
-   "link": "https://www.nbcnews.com/news/us-news/parents-baby-girl-killed-pet-raccoon-florida-daycare-say-are-heartbrok-rcna615213",
-   "terbit_utc": "2026-12-17T19:58:25Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Florida couple charged with manslaughter after pet raccoon kills baby at daycare",
-   "ringkas": "In the wake of a pet raccoon mauling a child to death at a Florida daycare, Ron Magill, conservation liaison at the Miami Zoo Foundation, joins NBC News NOW to emphasize the dangers of attempting to domesticate wild animals.",
-   "link": "https://www.nbcnews.com/now/video/florida-couple-charged-with-manslaughter-after-pet-raccoon-kills-baby-at-daycare-275464773949",
-   "terbit_utc": "2026-12-17T19:22:14Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Senate and House override Trump's veto of Epstein files bill",
-   "ringkas": "The Senate voted to override President Trump's veto of the Epstein Files Transparency Act II, assuring that the bill will become law now that both chambers of Congress have approved of it. NBC News' Ryan Nobles and Gabe Gutierrez report...",
-   "link": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714",
-   "terbit_utc": "2026-12-17T19:17:53Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T21:52:30Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "5 charged in massive scheme to sell access to U.S. national security clearances",
-   "ringkas": "Federal prosecutors said Thursday they had unraveled a massive scheme to sell access to America’s national security clearance apparatus.",
-   "link": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
-   "terbit_utc": "2026-12-17T18:50:46Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/justice-department"
-  },
-  {
-   "judul": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
-   "ringkas": "U.S. stocks surged Thursday after testimony from Commerce Secretary Howard Lutnick appeared to relieve some of the public pressure on Nvidia and its embattled CEO, Jensen Huang.",
-   "link": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
-   "terbit_utc": "2026-12-17T18:50:11Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Ekonomi",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/markets"
-  },
-  {
-   "judul": "Warren says Lutnick seems 'incredibly ignorant' about his agency's responsibilities",
-   "ringkas": "Sen. Elizabeth Warren, D-Mass., questioned Commerce Secretary Howard Lutnick about his role in oversight of Nvidia's AI chips being diverted to China and accused him of being \"ignorant\" of the responsibilities of his department.",
-   "link": "https://www.nbcnews.com/video/warren-says-lutnick-seems-incredibly-ignorant-about-his-agency-s-responsibilities-275460677573",
-   "terbit_utc": "2026-12-17T18:45:32Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "New procrastination research reveals why we do it — and how to prevent it",
-   "ringkas": "Researchers at NYU developed a mathematical model to explore why we procrastinate, how perfectionism can result in delayed tasks and why certain habits could help.",
-   "link": "https://www.nbcnews.com/health/mental-health/procrastination-study-instant-gratification-deadlines-how-improve-rcna615028",
-   "terbit_utc": "2026-12-17T18:05:40Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "health/mental-health"
-  },
-  {
-   "judul": "House votes to approve Chinese car ban, sends to Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaEdycVdXbUgxbEtlUm13cTFXZ3V0Vi1iUU9BenlLVUJXWVQ0QUN1QWNFTmpHa0w5b0dROUtnb0I0RUF6NzI4dWVYb3BHSkdZajRUTXI0V1N0cjZoTERiV0tfLTFkcHF1cHIzX2d2WlRJQm1CMlB1SHloaE5hUXN1LUVIV0Y4NDdlVzkzMm5rWHdlbld1clU2bHkyS293Zw?oc=5",
-   "terbit_utc": "2026-12-17T17:40:01Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "What senators learned from Lutnick's testimony on Nvidia AI chip exports",
-   "ringkas": "During a Senate Banking Committee hearing, lawmakers questioned Commerce Secretary Howard Lutnick on his handling and oversight of Nvidia chip exports that may have been diverted to China. NBC News' reporters have details on what...",
-   "link": "https://www.nbcnews.com/video/what-senators-learned-from-lutnick-s-testimony-on-nvidia-ai-chip-exports-275454021816",
-   "terbit_utc": "2026-12-17T17:34:58Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Lutnick says Alice Huang indictment coming ‘very soon’ but charges do not appear imminent",
-   "ringkas": "Commerce Secretary Howard Lutnick said Thursday he expected Alice Huang, the woman with whom Nvidia CEO Jensen Huang admitted to having a multiyear affair, to be indicted “very soon.”",
-   "link": "https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
-   "terbit_utc": "2026-12-17T17:22:34Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/corporations"
-  },
-  {
-   "judul": "Howard Lutnick says Alice Huang indictment coming ‘very soon’ but charges do not appear imminent",
-   "ringkas": "Commerce Secretary Howard Lutnick said Thursday he expected Alice Huang, the woman with whom Nvidia CEO Jensen Huang admitted to having a multiyear affair, to be indicted “very soon.”",
-   "link": "https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
-   "terbit_utc": "2026-12-17T17:22:34Z",
-   "feed": [
-    "Business",
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/corporations"
   }
  ],
  "errors": []
