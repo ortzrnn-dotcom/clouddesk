@@ -1,18 +1,18 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-30T18:20:10Z",
+ "dibuat_utc": "2026-12-31T03:23:19Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 372,
- "jumlah_7h": 36,
+ "jumlah": 376,
+ "jumlah_7h": 33,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 127
+   "n": 129
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 37
+   "n": 38
   },
   {
    "nama": "AI & teknologi",
@@ -20,7 +20,7 @@
   },
   {
    "nama": "Iklim & energi",
-   "n": 47
+   "n": 48
   },
   {
    "nama": "Davos",
@@ -32,10 +32,20 @@
   },
   {
    "nama": "Lainnya",
-   "n": 103
+   "n": 104
   }
  ],
  "artikel": [
+  {
+   "judul": "Resilient by Design: The CEO Case for Sustainability in an Age of Disruption",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTXBtSzVfM1JudzlZLUpLTzE4MmJJeEt1R19EaWMycTdtNnBGT3hrMkxVX05zWmFSRkYtY25Wcm5qa0t5STc3SXA2SXVKbnQxYVlwZGZzb2Q1TTlGcXhsWHFYMFprWV9TZUJzM2xOUXItVngwU1F1SlRsNUo2UGVxNldVcFgyc1hpLTk2NFNHZHRDNlVudmlZb2Faa3NBLW9tMkRSQmJ5RHh3VXdDSTFsb2hrTUdlYTdyUEI2U1FLZzdQaFZad25TRUxZZWV6QmliX1FzdWxlQlRDYnBx?oc=5",
+   "terbit_utc": "2026-12-30T22:26:20Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-31T03:23:19Z"
+  },
   {
    "judul": "Road to Davos: why music, dance and art matter",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHRKNkZxVnFNZFRBMGxrLW1Ib2ZWTWJfMUhiRExEeU1tNGdlVFFyN2pjUk14X3NpaTlkUFEzNGNhSkcxUEozOG0tU3BpZFU3SlVzVXliRGs3bFBUWkQ0VFdqR0V2VW1GUU05WDR2OGRjS1Iyc3NIV1Uzekh4MDlpV253SEZva1hxbW8wM3JiWVpHSGU2bDlUSld4MA?oc=5",
@@ -68,6 +78,17 @@
    "pertama_dilihat_utc": "2026-12-18T23:20:50Z"
   },
   {
+   "judul": "India's population will soon be bigger than China's. And the economic implications are huge.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3FRaVlWMGFPaDFzRHV4TFJpVDdFd0RBRVFzZS1EeFNyQ1Z4WFNoTzlXQnpoeDg2SGdiUkVzbUV0TG9ZOTBtZndmNHFoWDhBSHBtLVVMTUIxMkwyamFrdTUyYzdhS2piRTdFS194YzBFNXhtWW1nYzRobG5sYktxbDJZcnRQMm9XQ2RzR1JXM1VOUEhZSUZCYVV5dw?oc=5",
+   "terbit_utc": "2026-12-29T05:44:41Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-31T03:23:19Z"
+  },
+  {
    "judul": "Is your office bad for your mental health? Here's what could help",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV2dqdDZoVGM0b2szVllvaVNhMXJxZUJKQkJEeVNGWFFlZUp3UzhqeVhxaEQwVm0zTDRvS0sxLVNzMGpsODNUNXVhODI1UThVb0VVbFozdTlfOFZVTW9tbmpLZUdhUFpDOThQc1JtRC1yUlRCLWxTVVdsbmxJdTNXTFBQTVBhQmFXdS02M3llblhHak1lSlVHSklvay1SVE5QVWc?oc=5",
    "terbit_utc": "2026-12-28T13:03:59Z",
@@ -86,6 +107,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-30T18:20:10Z"
+  },
+  {
+   "judul": "Learn at the Forum | Careers",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS2E3YnQ3b1hsRlkzZUZHdUI0UzlVRDlnQnV3NDdyV014elJjTGlPOEVvc0xTVmpJMTZPMEVEN251Zkl5NnhzMGN1M3RGVUd4T1F6MzhxWHNaYUJLclhr?oc=5",
+   "terbit_utc": "2026-12-28T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
    "judul": "Prepare for 2027 and beyond: Advice from a NATO Defense College futurist",
@@ -130,14 +161,14 @@
    "pertama_dilihat_utc": "2026-12-28T11:43:30Z"
   },
   {
-   "judul": "Learn at the Forum | Careers",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS2E3YnQ3b1hsRlkzZUZHdUI0UzlVRDlnQnV3NDdyV014elJjTGlPOEVvc0xTVmpJMTZPMEVEN251Zkl5NnhzMGN1M3RGVUd4T1F6MzhxWHNaYUJLclhr?oc=5",
-   "terbit_utc": "2026-12-27T08:00:00Z",
+   "judul": "杰夫·马萨| World Economic Forum",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMYjZjZGVzUUl6b1B6Qm0yX1NOZGp3MHBVZTJzSHRMYnpvcW1IenZ1XzRLTmFiaVNrMXN4ZHJkV2dueTNvc0pWZ2xJYV9YUmFkdjZv?oc=5",
+   "terbit_utc": "2026-12-27T10:52:56Z",
    "topik": [
-    "Lainnya"
+    "Ekonomi & keuangan"
    ],
    "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
+   "pertama_dilihat_utc": "2026-12-31T03:23:19Z"
   },
   {
    "judul": "What happens when smartphones can 'see' as well as we do?",
@@ -739,17 +770,6 @@
    "pertama_dilihat_utc": "2026-12-28T11:43:30Z"
   },
   {
-   "judul": "The 1:1,000 wealth adviser: How agentic AI can scale professional financial advice",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVNGZUpqQThGTWxxc2N3eEdMTW9QckZjc3ZPeHhpMTRibTNZRDhXazFOSVNHOVFVbkdsbExwUVNsYWJfbmVQM1ZDN2tYNmRnbFphdERjOEhHQURxZ2RPVUJYRU56UWk5ZFZJaTNJUEQzc3AtdkRtU01zV2NUVjFKRE1qQ3JZSl83MVBTRFprV1FJZm0yeUF2Qk1KSzBCbXFSUmZYNENMUThVaGxaRXc?oc=5",
-   "terbit_utc": "2026-12-21T09:09:19Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "AI & teknologi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-24T23:29:36Z"
-  },
-  {
    "judul": "HPE CEO Antonio Neri: What’s next for hybrid AI and how leaders can prepare for 2027",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0ZZNHhXbUJXcElHdjNJNVdBZDUyZ1Y5TzBqNGpPcXVfbFN4UlFVSl9WN3BVYkNoMnAxUDluV3VqZmRhTDJ3dk5falhGUTNxcGV4VXN6S05RWkllU0E2SFhsQU5icjlPQVA5dUV4bVJaYXZXMWNtQ2pTdmZvVlJBSXRCV2puQndrY1dKX2xES2hRWEUteUlnVi14MHM4X2tu?oc=5",
    "terbit_utc": "2026-12-21T09:08:28Z",
@@ -795,9 +815,20 @@
    "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
   },
   {
+   "judul": "The 1:1,000 wealth adviser: How agentic AI can scale professional financial advice",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVNGZUpqQThGTWxxc2N3eEdMTW9QckZjc3ZPeHhpMTRibTNZRDhXazFOSVNHOVFVbkdsbExwUVNsYWJfbmVQM1ZDN2tYNmRnbFphdERjOEhHQURxZ2RPVUJYRU56UWk5ZFZJaTNJUEQzc3AtdkRtU01zV2NUVjFKRE1qQ3JZSl83MVBTRFprV1FJZm0yeUF2Qk1KSzBCbXFSUmZYNENMUThVaGxaRXc?oc=5",
+   "terbit_utc": "2026-12-21T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-24T23:29:36Z"
+  },
+  {
    "judul": "What Hong Kong’s new five-year plan reveals about the future of global intermediary hubs",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRi1oQWRxTzFRRTdmM2lHaEsxMkFwbk0yQWhDMHd4SFRQVG85LWVnLTdiTFhoNXBPOUswZjZJRkpvUzlHbjdnMGQ4Zm5wNXROQTliMDA1THk0MDBpWHYwTDdNY25DVkNxSGtoWlNvelRqZlNHZDJxaUZQbHdMYUtLdWJQb1Y4WTN6S0lqdTZKM1E1elVFTi1TbEpZMVlKVDVWbm5QeGpabkt0MzFU?oc=5",
-   "terbit_utc": "2026-12-21T08:13:10Z",
+   "terbit_utc": "2026-12-21T08:00:00Z",
    "topik": [
     "Lainnya"
    ],
@@ -2050,6 +2081,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-28T11:43:30Z"
+  },
+  {
+   "judul": "Why carbon intelligence is the next revolution",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHo2VHBSa0RMdlZLeGxDOWp4RU9kQWFuUnpVX0YtX2hKUUwxX2o5S25vWDlRcXVxTkgtc2ZfTWt4WjFwU0lnckpTUjVkWWw1U3BSTFltS09ldWliNnpuZFBYYXJfa29nU0lDMjdDQkxnRWNrODNBR0QtNFRjbmx2b1R2cEcwNl92UGV2YVNQR0ZfbE9XUVVuVTFZOHBrRTdLbTBLVQ?oc=5",
+   "terbit_utc": "2026-12-15T08:00:00Z",
+   "topik": [
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-31T03:23:19Z"
   },
   {
    "judul": "Clinton claims nomination, Brussels bargains to solve migrant crisis and | World Economic Forum",
