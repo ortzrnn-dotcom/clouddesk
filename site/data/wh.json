@@ -1,14 +1,14 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-30T22:20:13Z",
+ "dibuat_utc": "2026-12-31T02:56:27Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 104,
- "jumlah_24j": 4,
+ "jumlah": 108,
+ "jumlah_24j": 7,
  "kategori": [
   {
    "nama": "Perintah eksekutif",
-   "n": 7
+   "n": 8
   },
   {
    "nama": "Memorandum presiden",
@@ -16,7 +16,7 @@
   },
   {
    "nama": "Proklamasi",
-   "n": 11
+   "n": 12
   },
   {
    "nama": "Nominasi & penunjukan",
@@ -24,11 +24,11 @@
   },
   {
    "nama": "Fact sheet",
-   "n": 15
+   "n": 16
   },
   {
    "nama": "Briefing & pernyataan",
-   "n": 27
+   "n": 28
   },
   {
    "nama": "Rilis",
@@ -50,7 +50,7 @@
  "topik": [
   {
    "nama": "Tarif & dagang",
-   "n": 10
+   "n": 12
   },
   {
    "nama": "Energi & minyak",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 18
+   "n": 19
   },
   {
    "nama": "Suku bunga & moneter",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 18
+   "n": 19
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -78,10 +78,68 @@
   },
   {
    "nama": "Emas & logam",
-   "n": 0
+   "n": 1
   }
  ],
  "item": [
+  {
+   "judul": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+   "terbit_utc": "2026-12-31T02:39:01Z",
+   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. In Proclamation 10962 of July 30, 2025 (Adjusting Imports of Copper Into the United States), I found, under section 232 of the Trade Expansion Act of 1962, as amended (19 U.S.C. 1862) (section 232), that copper…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Emas & logam"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T02:56:27Z"
+  },
+  {
+   "judul": "Addressing Threats to the United States Posed by the Situation in Somalia",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+   "terbit_utc": "2026-12-31T02:36:36Z",
+   "ringkas": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.) (IEEPA), the National Emergencies Act (50 U.S.C. 1601 et seq.), and section 301 of…",
+   "kategori": "Perintah eksekutif",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Executive Orders"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T02:56:27Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
+   "terbit_utc": "2026-12-31T02:15:35Z",
+   "ringkas": "BANNING REMITTANCES TO SOMALIA: Today, President Donald J. Trump signed an Executive Order prohibiting money transfers to the country of Somalia from or through the United States, or from a U.S. person, wherever located, to protect U.S. national security and stop the leakage of…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2026-12-31T02:56:27Z"
+  },
+  {
+   "judul": "President Trump Signed 65 Congressional Bills Into Law",
+   "link": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+   "terbit_utc": "2026-12-30T22:56:31Z",
+   "ringkas": "The President signed into law: H.R. 197, the “Lake Winnibigoshish Land Exchange Act of 2025,” which directs the equal value exchange of specified Federal Land located in the Chippewa National Forest, in Minnesota; H.R. 255, which names the Department of Veterans Affairs…",
+   "kategori": "Briefing & pernyataan",
+   "kategori_resmi": [
+    "Briefings & Statements"
+   ],
+   "topik": [],
+   "pertama_dilihat_utc": "2026-12-31T02:56:27Z"
+  },
   {
    "judul": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
    "link": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
