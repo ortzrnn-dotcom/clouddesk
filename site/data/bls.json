@@ -1,6 +1,6 @@
 {
  "nama": "BLS",
- "dibuat_utc": "2027-01-01T03:44:57Z",
+ "dibuat_utc": "2027-01-01T20:40:48Z",
  "sumber": "BLS Public Data API (angka) + kalender rilis FRED dan jadwal resmi BLS (tanggal); PDF ditautkan ke bls.gov",
  "jadwal_disalin": "2026-12-13",
  "catatan": "www.bls.gov menolak pengambilan otomatis, jadi PDF tidak diunduh pipeline: tombol PDF membuka berkas resmi di bls.gov dari browser. Jam rilis ET dikonversi ke WIB.",
@@ -101,13 +101,6 @@
      "wib": "2026-01-13 20:30",
      "periode": null,
      "pdf": "https://www.bls.gov/news.release/archives/cpi_01132026.pdf"
-    },
-    {
-     "tanggal": "2025-12-18",
-     "utc": "2025-12-18T13:30:00Z",
-     "wib": "2025-12-18 20:30",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/cpi_12182025.pdf"
     }
    ],
    "akan": [
@@ -615,13 +608,6 @@
      "wib": "2026-01-09 20:30",
      "periode": null,
      "pdf": "https://www.bls.gov/news.release/archives/empsit_01092026.pdf"
-    },
-    {
-     "tanggal": "2025-12-16",
-     "utc": "2025-12-16T13:30:00Z",
-     "wib": "2025-12-16 20:30",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/empsit_12162025.pdf"
     }
    ],
    "akan": [
@@ -797,13 +783,6 @@
      "wib": "2026-01-07 22:00",
      "periode": null,
      "pdf": "https://www.bls.gov/news.release/archives/jolts_01072026.pdf"
-    },
-    {
-     "tanggal": "2025-12-09",
-     "utc": "2025-12-09T15:00:00Z",
-     "wib": "2025-12-09 22:00",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/jolts_12092025.pdf"
     }
    ],
    "akan": [
@@ -1181,34 +1160,6 @@
      "wib": "2026-03-10 21:00",
      "periode": null,
      "pdf": "https://www.bls.gov/news.release/archives/cewqtr_03102026.pdf"
-    },
-    {
-     "tanggal": "2025-12-19",
-     "utc": "2025-12-19T15:00:00Z",
-     "wib": "2025-12-19 22:00",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_12192025.pdf"
-    },
-    {
-     "tanggal": "2025-09-09",
-     "utc": "2025-09-09T14:00:00Z",
-     "wib": "2025-09-09 21:00",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_09092025.pdf"
-    },
-    {
-     "tanggal": "2025-06-04",
-     "utc": "2025-06-04T14:00:00Z",
-     "wib": "2025-06-04 21:00",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_06042025.pdf"
-    },
-    {
-     "tanggal": "2025-03-05",
-     "utc": "2025-03-05T15:00:00Z",
-     "wib": "2025-03-05 22:00",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/cewqtr_03052025.pdf"
     }
    ],
    "akan": [
@@ -1275,34 +1226,6 @@
      "wib": "2026-02-10 20:30",
      "periode": null,
      "pdf": "https://www.bls.gov/news.release/archives/eci_02102026.pdf"
-    },
-    {
-     "tanggal": "2025-12-10",
-     "utc": "2025-12-10T13:30:00Z",
-     "wib": "2025-12-10 20:30",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/eci_12102025.pdf"
-    },
-    {
-     "tanggal": "2025-07-31",
-     "utc": "2025-07-31T12:30:00Z",
-     "wib": "2025-07-31 19:30",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/eci_07312025.pdf"
-    },
-    {
-     "tanggal": "2025-04-30",
-     "utc": "2025-04-30T12:30:00Z",
-     "wib": "2025-04-30 19:30",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/eci_04302025.pdf"
-    },
-    {
-     "tanggal": "2025-01-31",
-     "utc": "2025-01-31T13:30:00Z",
-     "wib": "2025-01-31 20:30",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/eci_01312025.pdf"
     }
    ],
    "akan": [
@@ -1442,13 +1365,6 @@
      "wib": "2026-01-13 20:30",
      "periode": null,
      "pdf": "https://www.bls.gov/news.release/archives/realer_01132026.pdf"
-    },
-    {
-     "tanggal": "2025-12-18",
-     "utc": "2025-12-18T13:30:00Z",
-     "wib": "2025-12-18 20:30",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/realer_12182025.pdf"
     }
    ],
    "akan": [
@@ -1544,34 +1460,6 @@
      "wib": "2026-01-28 22:00",
      "periode": null,
      "pdf": "https://www.bls.gov/news.release/archives/wkyeng_01282026.pdf"
-    },
-    {
-     "tanggal": "2025-12-04",
-     "utc": "2025-12-04T15:00:00Z",
-     "wib": "2025-12-04 22:00",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_12042025.pdf"
-    },
-    {
-     "tanggal": "2025-07-22",
-     "utc": "2025-07-22T14:00:00Z",
-     "wib": "2025-07-22 21:00",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_07222025.pdf"
-    },
-    {
-     "tanggal": "2025-04-16",
-     "utc": "2025-04-16T14:00:00Z",
-     "wib": "2025-04-16 21:00",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_04162025.pdf"
-    },
-    {
-     "tanggal": "2025-01-22",
-     "utc": "2025-01-22T15:00:00Z",
-     "wib": "2025-01-22 22:00",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/wkyeng_01222025.pdf"
     }
    ],
    "akan": [
@@ -1697,27 +1585,6 @@
      "wib": "2026-01-08 20:30",
      "periode": null,
      "pdf": "https://www.bls.gov/news.release/archives/prod2_01082026.pdf"
-    },
-    {
-     "tanggal": "2025-09-04",
-     "utc": "2025-09-04T12:30:00Z",
-     "wib": "2025-09-04 19:30",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/prod2_09042025.pdf"
-    },
-    {
-     "tanggal": "2025-08-07",
-     "utc": "2025-08-07T12:30:00Z",
-     "wib": "2025-08-07 19:30",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/prod2_08072025.pdf"
-    },
-    {
-     "tanggal": "2025-06-05",
-     "utc": "2025-06-05T12:30:00Z",
-     "wib": "2025-06-05 19:30",
-     "periode": null,
-     "pdf": "https://www.bls.gov/news.release/archives/prod2_06052025.pdf"
     }
    ],
    "akan": [
