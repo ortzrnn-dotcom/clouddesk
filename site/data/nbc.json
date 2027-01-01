@@ -1,14 +1,14 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2027-01-01T07:04:29Z",
+ "dibuat_utc": "2027-01-01T17:31:54Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 519,
- "jumlah_24j": 37,
+ "jumlah": 509,
+ "jumlah_24j": 28,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 106
+   "n": 107
   },
   {
    "nama": "Iran",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 40
+   "n": 41
   },
   {
    "nama": "Suku bunga",
@@ -36,28 +36,160 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 158
+   "n": 157
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 102
+   "n": 95
   },
   {
    "nama": "Partai & Kongres",
-   "n": 97
+   "n": 95
   },
   {
    "nama": "Lainnya",
-   "n": 174
+   "n": 171
   }
  ],
  "artikel": [
+  {
+   "judul": "Trump officials say China and possibly Russia are helping Cuba with drones",
+   "ringkas": "In a declassified letter, Trump officials say Cuba has been building up a drone program since at least 2019 while relying on components and support from China and possibly Russia. NBC News' Gabe Gutierrez has details on the report and...",
+   "link": "https://www.nbcnews.com/now/video/trump-officials-say-china-and-possibly-russia-are-helping-cuba-with-drones-276172357886",
+   "terbit_utc": "2027-01-01T17:14:04Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T17:31:54Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
+  {
+   "judul": "Michigan’s largest circuit court disrupted by cyberattack, jury trials postponed",
+   "ringkas": "A cyberattack targeting Michigan’s Third Judicial Circuit Court has disrupted court operations in Wayne County, forcing officials to postpone scheduled jury trials until mid-January.",
+   "link": "https://www.nbcnews.com/news/us-news/michigan-circuit-court-cyber-attack-jury-trials-rcna617353",
+   "terbit_utc": "2027-01-01T15:44:57Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T17:31:54Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Trump officials say China, possibly Russia are helping Cuba with drones",
+   "ringkas": "Cuba has been developing a drone program since at least 2019, and has been relying on China and possibly Russia for components and technical support, according to newly declassified intelligence sent by the Trump administration to...",
+   "link": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
+   "terbit_utc": "2027-01-01T15:31:51Z",
+   "feed": [
+    "Google News",
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T17:31:54Z",
+   "kategori": [
+    "Perang",
+    "Presiden AS",
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/white-house"
+  },
+  {
+   "judul": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
+   "ringkas": "Britain has banned the sale of cigarettes to anyone born after 2008, effectively raising the legal smoking age every year in a bid to phase out smoking.",
+   "link": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
+   "terbit_utc": "2027-01-01T12:52:29Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T17:31:54Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/united-kingdom"
+  },
+  {
+   "judul": "Pope Leo calls for peace and AI regulation in world dominated by ‘worship of power’ in New Year’s message",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGpFVGxxbHQ4T3BtWUlNOUE3NUZ1S2dMd19BNWVia3RnYzlwaGd3clFRT3NUSXdzVm1PbTBqRlFfSHg0S29pWFBXeGFodDZpZkEtNkRoOGJkT0VUYS1Nckk4aHZNQUJHdWZWVTdUMWNoTTkyUjlvcVZlZDMxbHZrdG1TZXo0eHlKSjdaZ3JNUzZlY0c1cmZBcXIyN0lHVWpVQ2I4aXhFd1ZNNUwxc3Rr?oc=5",
+   "terbit_utc": "2027-01-01T12:36:44Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T17:31:54Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "The Year Ahead: What to Expect in Politics in 2027",
+   "ringkas": "Washington is about to look very different with Democrats set to control Congress during the final two years of the Trump presidency. Reporting for TODAY, Meet the Press moderator Kristen Welker breaks down what to expect in the year...",
+   "link": "https://www.today.com/video/the-year-ahead-what-to-expect-in-politics-in-2027-276167237523",
+   "terbit_utc": "2027-01-01T12:14:19Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T17:31:54Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Israeli strikes in Gaza kill at least 18, highest toll since new PM took office",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPang0QzhaTmp4WW50UnZ5Q1Bnb3VUaDFEUUFzWEFENnJSRUtaT3hHN0JSajVqak4yMnpyTzh0NXhrLVJiZk16aVdXQUhrX3ZhcXNlWUJyOHIyUlB6d0hYRWNXMDh4bXducEtYVWZFX0E5bmFpLUVUbC1fWW9pcU5EQ0Z6WlFZLTd4UlRLZ1M3OXlHaTBtQTV2bDRhN01nb2J0TmJEY0l1Xzl0Y1REVENDeHNsYw?oc=5",
+   "terbit_utc": "2027-01-01T11:08:57Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T17:31:54Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Drones, inflation and anxiety: Inside Russia as Ukraine war nears 5th anniversary",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1pxOG5FaDdwc1dJS1IyMDNkY3BTLWR5WVdFME00bDQyZjBzdl8yMzNyc3JtdVpFc3hxV3o3SkpRT2hPajhGRWxYYjY2RGp3cHRqZmtDYmpWUUN1c25ZWXdhSmFUZVZqQUI0OXFnY1owT0ZISVR4eGU4QVRZY3FybkxJclZDTEQ5RU5kdkhEeGNWUjhDMDBVM2VHQWNJczRvWGZiYXlUenRYdw?oc=5",
+   "terbit_utc": "2027-01-01T10:15:34Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T17:31:54Z",
+   "kategori": [
+    "Perang",
+    "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Louie Pérez, Los Lobos co-founder, dies at age 73",
    "ringkas": "Louie Pérez, co-founder of the Grammy Award-winning East Los Angeles band Los Lobos, has died, the band said in a statement.",
    "link": "https://www.nbcnews.com/news/us-news/louie-perez-los-lobos-co-founder-dies-age-73-rcna617329",
    "terbit_utc": "2027-01-01T06:36:00Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -105,6 +237,7 @@
    "link": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656",
    "terbit_utc": "2027-01-01T00:42:49Z",
    "feed": [
+    "Google News",
     "Top stories",
     "World"
    ],
@@ -137,6 +270,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920",
    "terbit_utc": "2027-01-01T00:11:45Z",
    "feed": [
+    "Google News",
     "Politics",
     "World"
    ],
@@ -153,6 +287,7 @@
    "link": "https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724",
    "terbit_utc": "2026-12-31T23:53:54Z",
    "feed": [
+    "Google News",
     "Top stories",
     "World"
    ],
@@ -287,6 +422,21 @@
    ],
    "jenis": "video",
    "seksi": "video"
+  },
+  {
+   "judul": "Lawmakers in more than 20 states are planning new restrictions on AI toys",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVElEaGc0VmJySjhJa1pqYnZ0cmRvWmk2aExrOFRnNUhOUkkwekpQRTV3ak9UbVFJOUhMR0VLNDUxQU1BcWJqVXBSc0NLVmsxZUpWYUJaaDlkZ1ZJdnJaX19Sck5TSkM4T2NTV1RHdlV3aDl6UU55ZER2V3VON3BiaDFieFJfVzBvM3ZjWVVoMjdrbmJKUkdmbHJUVTk?oc=5",
+   "terbit_utc": "2026-12-31T19:23:21Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T17:31:54Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
@@ -699,6 +849,21 @@
    "seksi": "weather/storms"
   },
   {
+   "judul": "Torrential rain ushers California residents into New Year’s Day",
+   "ringkas": "A powerful dayslong atmospheric river rain event in California caused flooding, rescues and the unprecedented postponement of the Rose Parade, with the most powerful effects in Los Angeles forecast for New Year’s Eve.",
+   "link": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
+   "terbit_utc": "2026-12-31T05:11:51Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T17:31:54Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
+  },
+  {
    "judul": "Trump signs order banning money transfers to Somalia from the U.S.",
    "ringkas": "The executive order follows President Donald Trump’s barrage of criticisms against Somalia dating to his first term.",
    "link": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189",
@@ -790,6 +955,7 @@
    "link": "https://www.nbcnews.com/nightly-news/video/massive-storm-brings-heavy-rain-and-snow-to-california-276122693834",
    "terbit_utc": "2026-12-31T01:15:55Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-31T06:36:10Z",
@@ -1317,6 +1483,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-30T09:16:59Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
    "ringkas": "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
    "link": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992",
@@ -1361,21 +1542,6 @@
    ],
    "jenis": "artikel",
    "seksi": "weather/storms"
-  },
-  {
-   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-30T04:46:58Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
-   "kategori": [
-    "Presiden AS"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Trump says administration wants a ‘free Cuba’",
@@ -2128,21 +2294,6 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Gaza: Latest news and updates",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rb1dTTUc2dG9KazZiM2tscF9DNjVKUTFKck15d2QybFFYay1NRWsxdVNYeHRvMEdmMDRzN1VNWmF2Zw?oc=5",
-   "terbit_utc": "2026-12-28T23:29:49Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-26T13:04:37Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "Investigation finds lawmakers unwilling to curb rapid sports betting due to millions in tax revenue",
@@ -8234,315 +8385,6 @@
    ],
    "jenis": "artikel",
    "seksi": "weather/winter-weather"
-  },
-  {
-   "judul": "The company behind Cash App settles with DOJ for almost $1B over money laundering charges",
-   "ringkas": "Block Inc., the operator of Cash App, the popular money transmission service, has agreed to pay $964 million as part of a settlement with federal prosecutors announced Thursday over allegations that the company failed for years to...",
-   "link": "https://www.nbcnews.com/business/business-news/company-cash-app-settles-doj-almost-1b-money-laundering-charges-rcna615339",
-   "terbit_utc": "2026-12-18T17:26:10Z",
-   "feed": [
-    "Business",
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "business/business-news"
-  },
-  {
-   "judul": "Mayor Mamdani and Gov. Hochul pay tribute to Liang 'Jacky' Jie Cai",
-   "ringkas": "New York Mayor Zohran Mamdani and Gov. Kathy Hochul spoke in honor of Liang 'Jacky' Jie Cai outside of his funeral, offering their sympathies to his family and community. The Chinese immigrant chef was fatally beaten on a subway...",
-   "link": "https://www.nbcnews.com/video/mayor-mamdani-and-gov-hochul-pay-tribute-to-liang-jacky-jie-cai-275527237619",
-   "terbit_utc": "2026-12-18T16:48:30Z",
-   "feed": [
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "House Ethics Committee refers Cory Mills for criminal probe over receipt of $450K in cash",
-   "ringkas": "The committee’s investigation of Mills found “significant misconduct” by the outgoing lawmaker “in his campaign, his congressional career, and his personal life.”",
-   "link": "https://www.nbcnews.com/politics/congress/house-ethics-committee-doj-cory-mills-cash-misconduct-allegations-rcna615341",
-   "terbit_utc": "2026-12-18T16:23:01Z",
-   "feed": [
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "House Ethics Committee refers Cory Mills for criminal investigation over receipt of $450K in cash",
-   "ringkas": "The committee’s investigation of Mills found “significant misconduct” by the outgoing lawmaker “in his campaign, his congressional career, and his personal life.”",
-   "link": "https://www.nbcnews.com/politics/congress/house-ethics-committee-doj-cory-mills-cash-misconduct-allegations-rcna615341",
-   "terbit_utc": "2026-12-18T16:23:01Z",
-   "feed": [
-    "Google News",
-    "Politics"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
-   "ringkas": "The Senate voted 88-9 Friday to pass a sweeping farm bill setting agriculture and food assistance policy for the next five years, sending the measure to President Donald Trump to become law.",
-   "link": "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507",
-   "terbit_utc": "2026-12-18T15:48:34Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/congress"
-  },
-  {
-   "judul": "Japan’s biggest postwar military buildup reaches factories and homes",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcFUxSmNJRG9sc0JVOXlzTU5DMHdJcHJGdHp6dndhT2xmT0JLLVNDOUhnWGNNUThmaERDdF9wbGROQ2dTWDRUazhZTWt0YjBxQy1BMjNBVXdWRTVaZWgxWS0xOEhsdk9rNVBjNkNIaC1HSFE5bWplWWJfVVd0ZE5MeVNJX1dfVFJJMGJqRU5QdzlrbkhubGV2bHBmUU9Gb3BVam1RSnlKcmIxakZXaU00?oc=5",
-   "terbit_utc": "2026-12-18T14:42:19Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T15:51:44Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUY2Y1JiTGgyQVpzZWhtSkFha3ZTUzlpRFhEalF1T0xxd1NyRnpEN1E2LXJQSDVCV1NMajdHYmRMM180cThZdHJ4bnpqbmxJZ2ZYSGhHbkhUWHdQdV9Fb25HYnlVeHcxMWJscmRFMWUxcEcwVElfQTl5VkZjWFA2ODNxTGc0R05sejQ0N0p0cDgwbE1MXzNobHlhdWhzTEpZUTkyMXp4R2NLY1J1YW54WXd1dUdkTWJmaEZscTZSRQ?oc=5",
-   "terbit_utc": "2026-12-18T14:12:30Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Funeral to be held for Liang ‘Jacky’ Jie Cai, Chinese immigrant fatally beaten on New York subway platform",
-   "ringkas": "Family and friends will gather Friday to mourn Liang “Jacky” Jie, a 42-year-old Chinese immigrant and chef whose fatal November beating at a New York subway station has sparked national outrage.",
-   "link": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
-   "terbit_utc": "2026-12-18T12:47:29Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Funeral to be held for Liang ‘Jacky’ Jie Cai, Chinese immigrant chef fatally beaten on NYC subway platform",
-   "ringkas": "Family and friends filed into Wan Shou Funeral Home in the Brooklyn borough Friday to mourn Liang “Jacky” Jie Cai, a 42-year-old Chinese immigrant chef whose fatal November beating at a New York City subway station has sparked...",
-   "link": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
-   "terbit_utc": "2026-12-18T12:47:29Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T15:51:44Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
-   "ringkas": "Loved ones of a slain chef paid their final respects at a Brooklyn funeral home Friday while hundreds more honored him outside, seeing themselves in the man whose fatal beating on a subway platform galvanized the Chinese immigrant...",
-   "link": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
-   "terbit_utc": "2026-12-18T12:47:29Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
-   "ringkas": "Loved ones of a slain chef paid their final respects at a Brooklyn funeral home Friday while hundreds more honored him outside, seeing themselves in the man whose fatal beating on a subway platform galvanized the Chinese immigrant...",
-   "link": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181",
-   "terbit_utc": "2026-12-18T12:47:29Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T13:01:44Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Howard Lutnick Shifts Blame for Nvidia Chips Ending Up in China",
-   "ringkas": "A defiant Commerce Secretary Howard Lutnick faced a bipartisan grilling on Capitol Hill over how Nvidia’s AI chips ended up in China, repeatedly trying to blame other Trump administration officials for delaying export restrictions on...",
-   "link": "https://www.today.com/video/howard-lutnick-says-alice-huang-indictment-coming-very-soon-275511365915",
-   "terbit_utc": "2026-12-18T12:33:56Z",
-   "feed": [
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Congress challenges Trump twice and Howard Lutnick diverts blame in Senate hearing: Morning Rundown",
-   "ringkas": "Congress overrides Trump’s veto of the Epstein files bill.",
-   "link": "https://www.nbcnews.com/news/us-news/congress-defies-trump-epstein-howard-lutnick-senate-morning-rundown-rcna615303",
-   "terbit_utc": "2026-12-18T12:01:30Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Ukraine attacks Putin’s prized Crimean Bridge ahead of holiday ceasefires",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMzJLcHlSUHlSVm1nRkdMMzBKQnRrckZEM0xtUmoyaGtuS1djOTk5UGFESzlXazlBT0N4Mk1EM1E5aXVxOXlzdG5xclpoU2tFY19XczlLaEp6bmxLbG5ybE01TjBPYWtuM24ydUtkTWt3cHAxQnNwWWl5ZXFWcHo1ZzEzY3NFYjJKWHpGcUMxVDJjRzFfSXBDQURycFhLWVRoakpmcG03bU8xYnNCR2NZ?oc=5",
-   "terbit_utc": "2026-12-18T11:27:31Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Luigi Mangione to be sentenced in killing of UnitedHealthcare CEO",
-   "ringkas": "Luigi Mangione is set to be sentenced by a federal judge Friday after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York City street in December 2024, a killing that seized national attention.",
-   "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
-   "terbit_utc": "2026-12-18T11:00:41Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Luigi Mangione sentenced to more than 35 years in killing of UnitedHealthcare CEO",
-   "ringkas": "Luigi Mangione was sentenced to more than 35 years in prison by a federal judge Friday after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York street in December 2024, a killing that seized...",
-   "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
-   "terbit_utc": "2026-12-18T11:00:41Z",
-   "feed": [
-    "Google News",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzc3QXdsZmdqaHNsT1lYOGNnTkpCZkF3ZzBncl9VSjloMk80YTdCbHg3T0ZyM1U2NlZwU0gtNzFxWi01bXVmUFlwNzhxNjRLSnF0OGVkWDJDdTFERHlLa0c4QUpzN09tM2h3OEFfTnhHaEZJaUZwRTQ0dlNILVZFeFQ0SjZULXh5allqY1Fpd0xBWEREaUpZVnhJRkdIQ3dpaTFHSWowSngtZHc?oc=5",
-   "terbit_utc": "2026-12-18T09:35:50Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-17T19:00:26Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
-   "ringkas": "Theranos founder Elizabeth Holmes is asking to vacate her conviction and be freed after accessing what her attorneys described as critical data that is central to her defense, according to court documents filed Thursday.",
-   "link": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
-   "terbit_utc": "2026-12-18T08:12:48Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T09:59:43Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Trump administration considering intelligence-led mission against Cuba",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlldkpIUllCQXBIbEthdFpiTXZoVEFrM0pYdUstcWw0Z0hLQzhGVWhuYWNwOVhRU0YwRlczUlQ2MkltQllCQ1hFWVpSbGZhSVRnRHNfZkpfN19BWGJtUkZaNWp4YkV3M25Ia1B5Z2JfN3dBMFM0bXhIazRWU3QzQWVGTVBJWXBBclowNDMzS2lqSk1yTURwLUZBaTNfOVVzcmc2ZjZ5TDlBUDF2?oc=5",
-   "terbit_utc": "2026-12-18T08:00:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T09:51:16Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   }
  ],
  "errors": []
