@@ -1,10 +1,10 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2027-01-01T03:30:33Z",
+ "dibuat_utc": "2027-01-01T18:46:13Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 371,
- "jumlah_7h": 34,
+ "jumlah": 364,
+ "jumlah_7h": 35,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
@@ -12,11 +12,11 @@
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 38
+   "n": 37
   },
   {
    "nama": "AI & teknologi",
-   "n": 78
+   "n": 77
   },
   {
    "nama": "Iklim & energi",
@@ -28,14 +28,24 @@
   },
   {
    "nama": "Kerja & masyarakat",
-   "n": 67
+   "n": 66
   },
   {
    "nama": "Lainnya",
-   "n": 102
+   "n": 97
   }
  ],
  "artikel": [
+  {
+   "judul": "Trump and Clinton rack up wins, Europe’s border controls exact a toll and how to stay sane on business trips",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUmdnWUJ0cnZJc1BycXJJUmRUdW1XTUhzdE5oTnljS0txUUlJZkctUVpxUFFWa256aU05MEh1bTJhZFpfZXp3ZGVfSVJfSzN1ODdOOWxjRDltd09iemdvRHRRNGp1MkdwaE9sMkdGR19KUmlkMWhHdVNDbEJGd1l5dGNQZ3NKWXM2US1weHVqX1lJaV9QWnNLLTcyYTVRTndSaGxORF9XM3lWV0FkTkFNUnJVaV9QOTBXbzd5Y2xnWlY4eU00aTJUWmVSbU8ycUFaWm1tNzJhRGNaWnFrWnlXVERCdFdkcktVOHc?oc=5",
+   "terbit_utc": "2026-12-31T15:25:13Z",
+   "topik": [
+    "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
+  },
   {
    "judul": "Annual Meeting 2027 - World Economic Forum events",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xscGRoZkpuczBjaGRjLXl3WFpoUXZZZHB0NlFldGZZa1ZhRHdDY0dFSUdPRHV0SnBJWTVaVlBxYnVPVzZXa0hKb29PTWRSbURYaUdzRVpqb0FZdndXYjI5a2VjR0RSTmF1TzBPXzJDREIxM3dJWlJtWE42NHVNS0ViR0FhQQ?oc=5",
@@ -99,6 +109,16 @@
    "pertama_dilihat_utc": "2026-12-30T18:20:10Z"
   },
   {
+   "judul": "Learn at the Forum | Careers",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS2E3YnQ3b1hsRlkzZUZHdUI0UzlVRDlnQnV3NDdyV014elJjTGlPOEVvc0xTVmpJMTZPMEVEN251Zkl5NnhzMGN1M3RGVUd4T1F6MzhxWHNaYUJLclhr?oc=5",
+   "terbit_utc": "2026-12-29T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
+  },
+  {
    "judul": "India's population will soon be bigger than China's. And the economic implications are huge.",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3FRaVlWMGFPaDFzRHV4TFJpVDdFd0RBRVFzZS1EeFNyQ1Z4WFNoTzlXQnpoeDg2SGdiUkVzbUV0TG9ZOTBtZndmNHFoWDhBSHBtLVVMTUIxMkwyamFrdTUyYzdhS2piRTdFS194YzBFNXhtWW1nYzRobG5sYktxbDJZcnRQMm9XQ2RzR1JXM1VOUEhZSUZCYVV5dw?oc=5",
    "terbit_utc": "2026-12-29T05:44:41Z",
@@ -118,16 +138,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
-  },
-  {
-   "judul": "Learn at the Forum | Careers",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS2E3YnQ3b1hsRlkzZUZHdUI0UzlVRDlnQnV3NDdyV014elJjTGlPOEVvc0xTVmpJMTZPMEVEN251Zkl5NnhzMGN1M3RGVUd4T1F6MzhxWHNaYUJLclhr?oc=5",
-   "terbit_utc": "2026-12-28T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
    "judul": "Prepare for 2027 and beyond: Advice from a NATO Defense College futurist",
@@ -243,16 +253,6 @@
    "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
   },
   {
-   "judul": "Bill Gates on Reddit: I agree with Elon Musk and Stephen Hawking about artificial intelligence",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWdCajhYOE5BODRlajlHZkZncDZIWUUwUkZjQnd5em0wXzl6dTJIdnNpRUV1STNCRFAtRF9zbVpqSGFpVnRoeGZFUnM1OXoycVZONDJJLUFPU2g0a252eU52UzlfWkJibXU4X1RYSENUVVZ5c0dZa3RPZHBZUDRfejNpMGs3RExKelAtQzRjREtORmRJUjR2NlcwRXhrVXVMamRZcFFFNjVjNlE?oc=5",
-   "terbit_utc": "2026-12-27T05:24:27Z",
-   "topik": [
-    "AI & teknologi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
-  },
-  {
    "judul": "In the future, OLED lighting could be printed straight onto your wall",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSGQwZDROYnZoMklDck4yajdqMWZTMTRrMTBKMEZjbHp0cEJrSFF0cmdxVXdvUjJqM2VpZ3lHV2R6YnZMbl9hVTltRmZsUjh3cmhWNkFTbURnQkJBLTZicUVpUndQcVpTMHdiN2FxMkExOHdWUlZKWjZRbDVHVUxVS0pXYlVOSDVvRlh4WWJzc2MwZWpiS1RyMy1rU2kwMFBWNGZDdDVpaHZ0azhfOHdwbERB?oc=5",
    "terbit_utc": "2026-12-27T05:21:44Z",
@@ -271,6 +271,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
+  },
+  {
+   "judul": "Bill Gates on Reddit: I agree with Elon Musk and Stephen Hawking about artificial intelligence",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTE9sNGpoSF91TWlmb1lTWjdWcVRLLWp5Snk5a1dsQUdLbHo2YkhXWlJTYTZSLTViR1R6RFdXcEJTX3BFX0JxWTZRWlM2RXB4ZzNxeGdPTmltY29wdHNLbG10RERibFFIbjhUNXhhZk5LWklMOUVDSG9tQVFVNy1hdUE3ZVdxc1VnTDZWNW1QMENVdEZqS2JwTFdTRWpKaGx3Y2Z3UXRBWnUydGM?oc=5",
+   "terbit_utc": "2026-12-27T05:14:11Z",
+   "topik": [
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
   },
   {
    "judul": "Why it could take 1,000 years for men and women to be equal in South Asia",
@@ -621,7 +631,7 @@
   {
    "judul": "Five stories that shaped the world of work in 2026",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWZxcmtOOVlHY0tMOGRlYjVELTViUThIaThhcHQ5NldsR0FPTEEyR0VFZFZ0UDd4cE9wS2FOTkd5NFFTWnlOS19tV3cxbVlKYVpBbnI2Uk5RcXJPdGhQVFhxU3p6a0xpM0N2YVBmbmNNRGhPNFFVRWV3VFphZnZ3RndaUmxzX0ZGOEtEM09hbWtPZVNFQ0s2WnR2NkdNb2dPRFlQSU82aXAyVkNweXBuTkpCRmUxdw?oc=5",
-   "terbit_utc": "2026-12-22T11:48:37Z",
+   "terbit_utc": "2026-12-22T08:00:00Z",
    "topik": [
     "Kerja & masyarakat"
    ],
@@ -1662,16 +1672,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-20T11:26:11Z"
-  },
-  {
-   "judul": "Trump and Clinton rack up wins, Europe’s border controls exact a toll and how to stay sane on business trips",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUmdnWUJ0cnZJc1BycXJJUmRUdW1XTUhzdE5oTnljS0txUUlJZkctUVpxUFFWa256aU05MEh1bTJhZFpfZXp3ZGVfSVJfSzN1ODdOOWxjRDltd09iemdvRHRRNGp1MkdwaE9sMkdGR19KUmlkMWhHdVNDbEJGd1l5dGNQZ3NKWXM2US1weHVqX1lJaV9QWnNLLTcyYTVRTndSaGxORF9XM3lWV0FkTkFNUnJVaV9QOTBXbzd5Y2xnWlY4eU00aTJUWmVSbU8ycUFaWm1tNzJhRGNaWnFrWnlXVERCdFdkcktVOHc?oc=5",
-   "terbit_utc": "2026-12-16T15:02:07Z",
-   "topik": [
-    "Ekonomi & keuangan"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-17T11:31:50Z"
   },
   {
    "judul": "AI ethics: Faith leaders unite on human dignity framework",
@@ -3790,77 +3790,6 @@
    ],
    "jenis": "laporan",
    "pertama_dilihat_utc": "2026-12-03T03:48:04Z"
-  },
-  {
-   "judul": "Air Pollution Mongolia: Community Health Impact & Crisis",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TSlJEYW9MMXB3SHhQNmhVaFdCUWoxQmNoa1FBRUFJZ0t2cmFObGczUTktdkt5dXNCbm51VnRjemhTcUNDRnJjOW9ESzJSMlFSYWxMVUxzUVc1ai1mTFhMaUhLdGE0b183?oc=5",
-   "terbit_utc": "2026-12-02T18:42:54Z",
-   "topik": [
-    "Kerja & masyarakat"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-13T23:51:51Z"
-  },
-  {
-   "judul": "Couple Fighting AIDS: Inspiring Story of Hope and Resilience",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xc3lwb3djdF9tMXZEZzlRTUp3cXV3bVFwNlE1RFRHNTN1eGRpX0NEeHNRekROVDdENkhPaENHWE1rX3gxSjBpZEFzc3d1RTg0NFNmNVYzYUwtQjVMWlZFN0hjbFo1VTQ?oc=5",
-   "terbit_utc": "2026-12-02T18:00:42Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-02T18:00:42Z"
-  },
-  {
-   "judul": "Highly educated women are less likely to get married, aren't they?",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ3ZOMVRobWxjUzh6Z3dISG1Oa0wwOGtsWEpHM1RoRlFqbDVNNDJkeVd6YnRjeUZEOFJGUU52QnVsRmFQWldoTnRMWTBBblZpd3B0Q1NmMzdDTDlkZC10Tjh6S01lcnZJbVJRMkY2QklkMnhPZmdjSnM3QnlieFBpdVdfcE9qTHpKM3FCekNISEdxNUpOc243eVU5SFltRzRzMFRQNWhWRnVjWnpxRExUQXJUazdpYW9QTFJtN0Ruc1lhMjg?oc=5",
-   "terbit_utc": "2026-12-02T13:37:42Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-18T11:33:12Z"
-  },
-  {
-   "judul": "Arancha González: ‘None of this is inevitable’",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kRG5aNnU3VVV3cHVjbk82SHBid2U4ZjlpRTl6eW1LMEFHY2lrUTdYSUV4dFNOT0R2S0JNZFY5SHdtQ0J3RFE5b0hEZlczYndhemx3Slc2RTF5M1NLWHVqbnZOb2pjZ3ZkS0d2UF9B?oc=5",
-   "terbit_utc": "2026-12-02T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-16T23:23:45Z"
-  },
-  {
-   "judul": "ASEAN Summit: Regional Solidarity and Global Influence",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFV6WFNxWWE4SEhwRGZ1LUR3bVEzSHpCSVlUV2dZb3BxN2dSNWNPc2Y0QkZ4R3d3UDlEMC1QUVMzdG5QNlg1aUEwUGY1YkJadXI5TnZFZ0tLMHNMVTBrMHVwcUNhOHItYTNPeXkxOUNHbkwxZWhqSGRZbkpQUUxvV1dNZjAwVTY0OU5lRmFON1lrcnJSczlrWTY5aFd2RV9lUVE?oc=5",
-   "terbit_utc": "2026-12-02T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-16T11:40:10Z"
-  },
-  {
-   "judul": "ESG fund measurement: Why testing beats trusting labels",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamxpSF9kTjhyb3UwZnJjNDZpbDRDRWUzYjNJdC1zUGtDX1dpLUtST0RmYTdhVGxOZGZFRUhnUER0SzM1LTNXSmlCbU9Bd3E2REFqeHBWN3huSkJXTmZOSXc0X0VuRUdTdWI0UV9tc2VsUTZhRUlKdnhCWl9PSVpYWk1teC1taGNfQ1dseEUwVEhnc3BkbkxJcVdmaDc2YUQtU1BYU1lWZmlHQUZf?oc=5",
-   "terbit_utc": "2026-12-02T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
-  },
-  {
-   "judul": "Cyber Resilience Electricity Grid: Security & Operations",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDJTRlZ5am95STcxWWczVWZla1JkSFRKM0pGdDNyZ1p6WDZ0M3k3Sy1RUjlfQWtLbjJCWm9GTldjYTdFMzNyNkhhZDNaUkRhLVkwdm5iVkpHWHpqU1lmVldreTg5SW9LdjhwOFZ5OHNWT0dHQTdFODgwTDVQSjBRa2VhVENOSTIxZmpZdm9FRlJ6ak83VzAzd3dZM05FWnVsYS1aLU0wb0tOakE?oc=5",
-   "terbit_utc": "2026-12-02T08:00:00Z",
-   "topik": [
-    "Geopolitik & perdagangan",
-    "AI & teknologi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-17T23:25:04Z"
   }
  ],
  "errors": []
