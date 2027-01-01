@@ -1,6 +1,6 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2027-01-01T18:46:13Z",
+ "dibuat_utc": "2027-01-01T20:42:51Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
  "jumlah": 364,
@@ -846,22 +846,22 @@
    "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
-   "judul": "Finland is aiming for the world's best digital financial literacy by 2030. Here's how it will do it",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0dzcTd4b2xBeXl1eE9OVnRkaFhqUFZad1k0OHBvbjRuNWt6RTl3aGZLOHByTE9Tcnl6OWFEcmNHN1dEMjJuUDNtOWdrRlVDLWVKM0ZmTFZRVy1GZnowM0RWNEtvT2dHdUFNSDBNRDBPTFlDUGlROTRmYkZwdDVIRXhCVExIeVNkcTFzaWdkSE04VG5Xa0QwWWhwaW13Z0doajBFYURwUXVwVUYzQ0pSWg?oc=5",
-   "terbit_utc": "2026-12-21T08:39:48Z",
-   "topik": [
-    "Ekonomi & keuangan",
-    "AI & teknologi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
-  },
-  {
    "judul": "What Hong Kong’s new five-year plan reveals about the future of global intermediary hubs",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRi1oQWRxTzFRRTdmM2lHaEsxMkFwbk0yQWhDMHd4SFRQVG85LWVnLTdiTFhoNXBPOUswZjZJRkpvUzlHbjdnMGQ4Zm5wNXROQTliMDA1THk0MDBpWHYwTDdNY25DVkNxSGtoWlNvelRqZlNHZDJxaUZQbHdMYUtLdWJQb1Y4WTN6S0lqdTZKM1E1elVFTi1TbEpZMVlKVDVWbm5QeGpabkt0MzFU?oc=5",
    "terbit_utc": "2026-12-21T08:13:10Z",
    "topik": [
     "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
+  },
+  {
+   "judul": "Finland is aiming for the world's best digital financial literacy by 2030. Here's how it will do it",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0dzcTd4b2xBeXl1eE9OVnRkaFhqUFZad1k0OHBvbjRuNWt6RTl3aGZLOHByTE9Tcnl6OWFEcmNHN1dEMjJuUDNtOWdrRlVDLWVKM0ZmTFZRVy1GZnowM0RWNEtvT2dHdUFNSDBNRDBPTFlDUGlROTRmYkZwdDVIRXhCVExIeVNkcTFzaWdkSE04VG5Xa0QwWWhwaW13Z0doajBFYURwUXVwVUYzQ0pSWg?oc=5",
+   "terbit_utc": "2026-12-21T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "AI & teknologi"
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
