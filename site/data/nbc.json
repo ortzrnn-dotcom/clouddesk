@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2027-01-01T20:41:28Z",
+ "dibuat_utc": "2027-01-01T23:47:07Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 502,
- "jumlah_24j": 24,
+ "jumlah": 498,
+ "jumlah_24j": 26,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 107
+   "n": 109
   },
   {
    "nama": "Iran",
-   "n": 24
+   "n": 26
   },
   {
    "nama": "Minyak",
@@ -36,22 +36,134 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 154
+   "n": 151
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 94
+   "n": 90
   },
   {
    "nama": "Partai & Kongres",
-   "n": 93
+   "n": 92
   },
   {
    "nama": "Lainnya",
-   "n": 167
+   "n": 164
   }
  ],
  "artikel": [
+  {
+   "judul": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+   "ringkas": "The United States and Israel launched multiple strikes against Iran, a U.S. official confirmed to NBC News. It comes after explosions were reported across the Islamic Republic. NBC News' Yamiche Alcindor, Matt Bradley and Gordon Lubold...",
+   "link": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
+   "terbit_utc": "2027-01-01T23:35:16Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T23:47:07Z",
+   "kategori": [
+    "Iran"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Ground stop ordered after JetBlue flight crash lands at Florida airport",
+   "ringkas": "A Florida airport was closed Friday after a JetBlue plane landed with its nose gear up, officials said.",
+   "link": "https://www.nbcnews.com/news/us-news/ground-stop-ordered-jetblue-flight-crash-lands-florida-airport-rcna617413",
+   "terbit_utc": "2027-01-01T23:19:04Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T23:47:07Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Kornacki: 2027 elections set to test Democrats' momentum after historic midterm wins",
+   "ringkas": "In 2027, Minnesota has a Senate special election while Kentucky, Mississippi and Louisiana will hold elections for governor. NBC News' Steve Kornacki is at the big board to discuss trends heading into the post-midterm races.",
+   "link": "https://www.nbcnews.com/video/kornacki-2027-elections-set-to-test-democrats-momentum-after-historic-midterm-wins-276178501809",
+   "terbit_utc": "2027-01-01T22:34:31Z",
+   "feed": [
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T23:47:07Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "NYPD: One person in custody after box truck explodes in New York, injuring at least eight",
+   "ringkas": "Eight people were injured after a box truck exploded in downtown Manhattan, officials said, shattering the windows of nearby apartment buildings and scattering debris. The NYPD has one person in custody. NBC News' Valerie Castro reports...",
+   "link": "https://www.nbcnews.com/video/nypd-one-person-in-custody-after-box-truck-explodes-in-new-york-injuring-at-least-eight-276178501796",
+   "terbit_utc": "2027-01-01T22:33:12Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T23:47:07Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "‘Can’t take impeachment off the table,’ says House Democrat after Trump’s Cuba strikes",
+   "ringkas": "Rep. Debbie Dingell (D-Mich.) joins Meet the Press NOW to discuss Democrats’ plans to address key issues in the new Congress.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/-can-t-take-impeachment-off-the-table-says-house-democrat-after-trump-s-cuba-strikes-276177989633",
+   "terbit_utc": "2027-01-01T21:46:41Z",
+   "feed": [
+    "Google News",
+    "Politics"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T23:47:07Z",
+   "kategori": [
+    "Presiden AS",
+    "Partai & Kongres"
+   ],
+   "jenis": "video",
+   "seksi": "meet-the-press/video"
+  },
+  {
+   "judul": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+   "ringkas": "Minutes after the end of a U.S.-brokered New Year ceasefire, which both sides accused the other of violating, missile alerts were reported across Ukraine.",
+   "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+   "terbit_utc": "2027-01-01T21:27:18Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T23:47:07Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "world/ukraine"
+  },
+  {
+   "judul": "Rose Bowl game, parade postponed due to severe weather in Southern California",
+   "ringkas": "The Rose Bowl Game was postponed until Saturday after a dangerous winter storm pummeled parts of California, flooding streets and causing tornadoes. NBC News' Andres Gutierrez has the latest details.",
+   "link": "https://www.nbcnews.com/now/video/rose-bowl-game-parade-postponed-due-to-severe-weather-in-southern-california-276177989542",
+   "terbit_utc": "2027-01-01T21:22:49Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T23:47:07Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "now/video"
+  },
   {
    "judul": "California teen arrested in fatal shooting of his parents",
    "ringkas": "A California community was in shock Friday after a 17-year-old boy was arrested in connection with the fatal shooting of his parents, who were found dead in their bed.",
@@ -75,6 +187,7 @@
    "link": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
    "terbit_utc": "2027-01-01T17:32:57Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -109,6 +222,7 @@
    "link": "https://www.nbcnews.com/news/us-news/michigan-circuit-court-cyber-attack-jury-trials-rcna617353",
    "terbit_utc": "2027-01-01T15:44:57Z",
    "feed": [
+    "Google News",
     "Top stories",
     "U.S. news"
    ],
@@ -144,6 +258,7 @@
    "link": "https://www.nbcnews.com/weather/storms/new-year-starts-california-drenching-rains-blizzard-conditions-mountai-rcna617347",
    "terbit_utc": "2027-01-01T14:09:20Z",
    "feed": [
+    "Google News",
     "Top stories"
    ],
    "pertama_dilihat_utc": "2027-01-01T20:41:28Z",
@@ -228,6 +343,22 @@
    "kategori": [
     "Perang",
     "Ekonomi"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Iran War: Latest News, Live Coverage and Video",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vRFdEaTJrbkd5dmlGNzFrY19yTEJFZko2aXBSejFKbXNsbl95eFBsM2dSNkRjdVNudjhZTl9DSzFud3JoTTJ2R2ttX3lBNkE?oc=5",
+   "terbit_utc": "2027-01-01T09:29:29Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T23:47:07Z",
+   "kategori": [
+    "Perang",
+    "Iran"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -888,6 +1019,7 @@
    "link": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
    "terbit_utc": "2026-12-31T05:11:51Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
@@ -989,6 +1121,7 @@
    "link": "https://www.nbcnews.com/video/how-advanced-dna-testing-is-helping-police-solve-decades-old-cold-cases-276126277713",
    "terbit_utc": "2026-12-31T02:14:54Z",
    "feed": [
+    "Google News",
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-31T06:36:10Z",
@@ -1246,6 +1379,21 @@
     "Google News"
    ],
    "pertama_dilihat_utc": "2026-12-30T23:41:27Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-30T18:57:17Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
    "kategori": [
     "Presiden AS"
    ],
@@ -1527,21 +1675,6 @@
    "pertama_dilihat_utc": "2026-12-30T17:04:55Z",
    "kategori": [
     "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-30T09:16:59Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
-   "kategori": [
-    "Presiden AS"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -6620,22 +6753,6 @@
    "seksi": "video"
   },
   {
-   "judul": "Congressional AI Caucus co-chair warns ‘everything is at stake’ as lawmakers debate AI regulation",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeW5CWlVieFBHY1pkSmRnSjRIZzlhQWwwZ2lHTC1xT3lzaFNrbUQ4aVVSRmJtd1lsUVVDSWFaOExOT3lHb0RObkUyQmlVM0pSVjdTMHM1UEp1ZzYzOVJZWVU3UjdmanB5azRfeGoyR2JNeTBob2ZwQ3g4bUQtck8wVFdQajFseVFuN19OUjRyUWw1M05kUFNvcmtEOURRQkh5bDN1NjhNOThueG43QVlURXdyVmk4Sl9OaEtuOF93VEVFQVZjS2d5NDg3WVkwQmlaUnNacjlGbTUyZ0VZZFExS016d0lCNVVH?oc=5",
-   "terbit_utc": "2026-12-21T22:12:22Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
    "judul": "Democrats delivered an ‘extraordinary shift’ in 2026 midterms",
    "ringkas": "",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnVxLTFhWUpXOXdmTVJYalZmY29TN3luaTRSUEhRblN6WUtwcHRqTUIyeDJuTExxa09NamxtRlR5V20ta29sU1l5WnoySzEycDFfbFR5WS1Ia25FMDF2em9BWDN6U1RiSTVHdnhoZDZKRk9aUnYxT1hFb3RhbFFVRWZZOERlUEpvSzJLamFmb2M0UW9ZRlBubWNpeUVJRDE2SlFSM2tjTzlxUmJ0bnNuc3FwdW5TeW10?oc=5",
@@ -6960,6 +7077,22 @@
    "pertama_dilihat_utc": "2026-12-21T13:22:24Z",
    "kategori": [
     "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Congressional AI Caucus co-chair warns ‘everything is at stake’ as lawmakers debate AI regulation",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeW5CWlVieFBHY1pkSmRnSjRIZzlhQWwwZ2lHTC1xT3lzaFNrbUQ4aVVSRmJtd1lsUVVDSWFaOExOT3lHb0RObkUyQmlVM0pSVjdTMHM1UEp1ZzYzOVJZWVU3UjdmanB5azRfeGoyR2JNeTBob2ZwQ3g4bUQtck8wVFdQajFseVFuN19OUjRyUWw1M05kUFNvcmtEOURRQkh5bDN1NjhNOThueG43QVlURXdyVmk4Sl9OaEtuOF93VEVFQVZjS2d5NDg3WVkwQmlaUnNacjlGbTUyZ0VZZFExS016d0lCNVVH?oc=5",
+   "terbit_utc": "2026-12-21T08:00:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-22T21:53:25Z",
+   "kategori": [
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -8066,212 +8199,6 @@
    ],
    "jenis": "video",
    "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
-   "ringkas": "Luigi Mangione scrapped a prepared statement during his sentencing Friday for the fatal shooting of a health insurance executive and told the court he gunned down Brian Thompson because he believed the industry had grown too powerful.",
-   "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432",
-   "terbit_utc": "2026-12-18T23:44:29Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
-   "ringkas": "In a federal courthouse in Manhattan, Gannon Van Dyke was convicted of wire fraud after earning $400,000 on bets about the raid of Venezuelan leader Nicolas Maduro. But the special forces soldier was acquitted on four of the five charges.",
-   "link": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
-   "terbit_utc": "2026-12-18T23:42:52Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Trump administration claims Jack Smith needs DOJ permission to publish book",
-   "ringkas": "A top Trump administration official told former special counsel Jack Smith and his book publisher on Friday that he needs “pre-clearance” before publishing his book, and that he was “prohibited” from even sharing drafts with his...",
-   "link": "https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434",
-   "terbit_utc": "2026-12-18T23:32:58Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/justice-department"
-  },
-  {
-   "judul": "Ohio mom charged with killing 2 girls in fight with daughter is accused of firing at one who was running away",
-   "ringkas": "An Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as the girl ran away, a prosecutor said Friday.",
-   "link": "https://www.nbcnews.com/news/us-news/ohio-mom-charged-killing-2-girls-fight-daughter-accused-firing-one-was-rcna615424",
-   "terbit_utc": "2026-12-18T23:02:40Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Ohio mom charged with killing two girls accused of shooting one as she fled",
-   "ringkas": "An Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as the girl ran away, a prosecutor said Friday.",
-   "link": "https://www.nbcnews.com/news/us-news/ohio-mom-charged-killing-2-girls-fight-daughter-accused-firing-one-was-rcna615424",
-   "terbit_utc": "2026-12-18T23:02:40Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T09:51:16Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
-   "ringkas": "A U.S. special forces soldier who was involved in the operation to capture former Venezuelan leader Nicolás Maduro and placed Polymarket bets on the mission was found guilty Friday of wire fraud but acquitted on four other charges.",
-   "link": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
-   "terbit_utc": "2026-12-18T22:43:27Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "NBC News Exclusive: How the CIA missed years of fraud and lies by a former top official",
-   "ringkas": "Senior Homeland Security Correspondent Julia Ainsley joins Meet the Press NOW with newly obtained photos of gold bars and watches the FBI claims it found in former CIA official David Rush’s home.",
-   "link": "https://www.nbcnews.com/meet-the-press/video/nbc-news-exclusive-how-the-cia-missed-years-of-fraud-and-lies-by-a-former-top-official-275546181766",
-   "terbit_utc": "2026-12-18T22:01:13Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "meet-the-press/video"
-  },
-  {
-   "judul": "The Trump administration can’t escape Nvidia: From the Politics Desk",
-   "ringkas": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
-   "link": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
-   "terbit_utc": "2026-12-18T22:00:00Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "‘New Age Moses’ charged with defrauding his followers out of millions",
-   "ringkas": "A beachfront home in the California resort city of Laguna Beach.",
-   "link": "https://www.nbcnews.com/news/us-news/new-age-moses-charged-defrauding-followers-millions-rcna615363",
-   "terbit_utc": "2026-12-18T21:57:14Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "How low-propensity voters and Trump voters turned out for Democrats in deep red states",
-   "ringkas": "Syracuse University’s Margaret Talev presents midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast their ballots for Democratic Senator-elect Annie...",
-   "link": "https://www.nbcnews.com/meet-the-press/video/how-low-propensity-voters-and-trump-voters-turned-out-for-democrats-in-deep-red-states-275545157804",
-   "terbit_utc": "2026-12-18T21:55:06Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T03:55:54Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "meet-the-press/video"
-  },
-  {
-   "judul": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO Brian Thompson",
-   "ringkas": "Luigi Mangione was sentenced to more than 35 years in prison by a federal judge after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York street in December 2024. NBC News' Laura Jarrett and...",
-   "link": "https://www.nbcnews.com/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-brian-thompson-275545669585",
-   "terbit_utc": "2026-12-18T21:37:19Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T01:17:02Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Focus groups: Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
-   "ringkas": "Deep frustration with President Donald Trump and the direction of the country united two disparate groups of midterm voters behind Democrats last month.",
-   "link": "https://www.nbcnews.com/politics/2026-election/focus-groups-voters-explain-democratic-wins-south-carolina-kansas-want-rcna614917",
-   "terbit_utc": "2026-12-18T21:00:41Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/2026-election"
   }
  ],
  "errors": []
