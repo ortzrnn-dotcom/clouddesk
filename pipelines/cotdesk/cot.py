@@ -28,7 +28,7 @@ import os
 import sys
 import urllib.request
 import urllib.parse
-from datetime import datetime, timezone
+from datetime import date as Tanggal, datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(HERE, "data")
@@ -301,7 +301,12 @@ REPORTS = {
 DEFAULT_REPORTS = ["legacy_combined", "disagg_combined",
                    "legacy_futonly", "disagg_futonly", "tff_combined"]
 
+# Jendela COT index dalam minggu kalender, BUKAN jumlah laporan: sejak Desember
+# 2026 CFTC terbit dua kali sepekan, jadi 52 laporan tidak lagi berarti setahun.
+# Untuk riwayat mingguan hasilnya sama dengan hitungan 52/156 laporan yang lama.
 INDEX_WINDOWS = [("1y", 52), ("3y", 156)]
+# Riwayat minimal sebelum index dihitung: 51 minggu (toleransi 3 hari libur).
+MIN_RIWAYAT_HARI = 51 * 7 - 3
 
 
 # ---------------------------------------------------------------- util
@@ -398,13 +403,18 @@ def to_long(rows, contract, code, report):
     # COT index (Williams): posisi net dinormalisasi ke rentang min-maks jendela
     # berjalan. 0 = paling short dalam jendela, 100 = paling long. Dihitung di
     # sini, bukan di hilir, supaya definisinya cuma ada satu.
+    wide.sort(key=lambda t: t[0])
     hist = [v.get(index_on, (None,))[0] for _d, v in wide]
+    hari = [Tanggal.fromisoformat(d).toordinal() for d, _v in wide]
+    awal = next((h for h, x in zip(hari, hist) if x is not None), None)
+    kiri = {label: 0 for label, _w in INDEX_WINDOWS}
     for i, (date, vals) in enumerate(wide):
         for label, win in INDEX_WINDOWS:
-            lo = max(0, i - win + 1)
-            w = [x for x in hist[lo:i + 1] if x is not None]
-            if len(w) < min(52, win) or hist[i] is None:
+            while hari[kiri[label]] <= hari[i] - win * 7:
+                kiri[label] += 1
+            if hist[i] is None or hari[i] - awal < MIN_RIWAYAT_HARI:
                 continue
+            w = [x for x in hist[kiri[label]:i + 1] if x is not None]
             span = max(w) - min(w)
             if span <= 0:
                 continue
@@ -495,17 +505,17 @@ def dashboard(rows, contracts, reports, c):
             combined = "Futures + Options" if "combined" in report else "Futures only"
             L.append("")
             L.append(c.b("%s · %s · %s" % (label, combined, nama_laporan(report))))
-            L.append(c.d("posisi per %s · %d minggu riwayat (%s →)"
+            L.append(c.d("posisi per %s · %d laporan riwayat (%s →)"
                          % (dates[-1], len(dates), dates[0])))
             L.append("")
             oi = cur.get("oi")
             chg = cur.get("chg_oi")
             L.append("  Open interest %s%s" % (
                 c.b("{:>12,.0f}".format(oi) if oi else "n/a"),
-                ("  w/w {:+,.0f}".format(chg)) if chg is not None else ""))
+                ("  vs laporan lalu {:+,.0f}".format(chg)) if chg is not None else ""))
             L.append("")
             L.append("  %-14s %10s %10s %11s %8s %8s" %
-                     ("kategori", "long", "short", "net", "%OI", "w/w net"))
+                     ("kategori", "long", "short", "net", "%OI", "Δ net"))
             L.append("  " + c.d("-" * 65))
             for name, lo, sh in nets:
                 if name not in cur:
@@ -534,8 +544,8 @@ def dashboard(rows, contracts, reports, c):
             if any("index" in k for k in cur):
                 L.append(c.d("  (%s dinormalisasi; >80 crowded long, <20 crowded short)" % index_on))
     L.append("")
-    L.append(c.d("sumber: publicreporting.cftc.gov · rilis Jumat 15:30 ET "
-                 "untuk posisi Selasa (lag 3 hari, tidak bisa dipercepat)"))
+    L.append(c.d("sumber: publicreporting.cftc.gov · sejak Des 2026 terbit Rabu dan Jumat "
+                 "15:30 ET, lag 2 hari atau lebih (tidak bisa dipercepat)"))
     return "\n".join(L)
 
 
@@ -581,12 +591,12 @@ def export(rows, contracts, reports):
                   "Futures + Options" if "combined" in report else "Futures only",
                   nama_laporan(report)),
               "",
-              "Posisi per **%s** (Selasa). Open interest %s kontrak%s." % (
+              "Posisi per **%s**. Open interest %s kontrak%s." % (
                   latest[key]["report_date"],
                   "{:,.0f}".format(cur["oi"]) if cur.get("oi") else "n/a",
-                  (", w/w {:+,.0f}".format(cur["chg_oi"])) if cur.get("chg_oi") is not None else ""),
+                  (", vs laporan lalu {:+,.0f}".format(cur["chg_oi"])) if cur.get("chg_oi") is not None else ""),
               "",
-              "| Kategori | Long | Short | Net | % OI | Δ net w/w |",
+              "| Kategori | Long | Short | Net | % OI | Δ net vs laporan lalu |",
               "|---|---:|---:|---:|---:|---:|"]
         for name, lo, sh in nets:
             if name not in cur:
@@ -606,8 +616,8 @@ def export(rows, contracts, reports):
             L += ["COT index `%s` — %s. (>80 crowded long, <20 crowded short.)"
                   % (index_on, " · ".join(parts)), ""]
     L += ["---", "",
-          "Sumber: publicreporting.cftc.gov. Rilis Jumat 15:30 ET untuk posisi Selasa —",
-          "lag 3 hari yang tidak bisa dipercepat dari sumber mana pun.",
+          "Sumber: publicreporting.cftc.gov. Terbit Rabu dan Jumat 15:30 ET —",
+          "lag 2 hari atau lebih yang tidak bisa dipercepat dari sumber mana pun.",
           "Riwayat lengkap format long: `data/cot_long.csv`. Dihasilkan `cot.py`."]
     with open(os.path.join(EXPORT_DIR, "cot_%s.md" % stamp), "w") as f:
         f.write("\n".join(L) + "\n")

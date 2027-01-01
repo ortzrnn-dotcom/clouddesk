@@ -13,14 +13,14 @@ import csv
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 EXPORT = os.path.join(HERE, "export")
 OUT = os.path.join(ROOT, "site", "data", "cot.json")
 
-WEEKS = 156  # 3 tahun cukup untuk grafik; riwayat penuh tetap di cache Actions
+WEEKS = 156  # minggu kalender: 3 tahun cukup untuk grafik; riwayat penuh tetap di cache Actions
 
 REPORTS = {
     "disagg_combined": {
@@ -105,14 +105,15 @@ def ringkas(pasar, report, dengan_seri):
         "index_1y": cur.get(idx + "_index_1y"),
         "index_3y": cur.get(idx + "_index_3y"),
         "tabel": tabel,
-        "minggu_riwayat": len(rows),
+        "laporan_riwayat": len(rows),
         "mulai": rows[0]["report_date"],
     }
     if dengan_seri:
         # Seri hanya untuk laporan utama: grafik panel memakai kelompok utama saja.
         kolom = ["oi", idx, idx + "_index_1y", idx + "_index_3y"] + \
                 [k + "_net" for k, _ in cfg["kategori"]]
-        ekor = rows[-WEEKS:]
+        batas = (date.fromisoformat(cur["report_date"]) - timedelta(weeks=WEEKS)).isoformat()
+        ekor = [r for r in rows if r["report_date"] > batas]
         out["seri"] = {
             "tanggal": [r["report_date"] for r in ekor],
             **{k: [r.get(k) for r in ekor] for k in dict.fromkeys(kolom)},
@@ -141,7 +142,7 @@ def main():
         "kontrak": emas["kontrak"],
         "dibuat_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "sumber": "publicreporting.cftc.gov",
-        "catatan": "Rilis Jumat 15:30 ET untuk posisi Selasa (lag 3 hari). "
+        "catatan": "Terbit dua kali sepekan (Rabu dan Jumat 15:30 ET). Index memakai jendela 52 dan 156 minggu kalender. "
                    "COT index >80 crowded long, <20 crowded short. Catatan saja, bukan panutan arah.",
         "laporan": emas["laporan"],   # emas, dibaca tab Ringkasan
         "pasar": pasar,
