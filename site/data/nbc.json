@@ -1,10 +1,10 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2027-01-01T17:31:54Z",
+ "dibuat_utc": "2027-01-01T20:41:28Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 509,
- "jumlah_24j": 28,
+ "jumlah": 502,
+ "jumlah_24j": 24,
  "kategori": [
   {
    "nama": "Perang",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Ekonomi",
-   "n": 41
+   "n": 40
   },
   {
    "nama": "Suku bunga",
@@ -36,22 +36,55 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 157
+   "n": 154
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 95
+   "n": 94
   },
   {
    "nama": "Partai & Kongres",
-   "n": 95
+   "n": 93
   },
   {
    "nama": "Lainnya",
-   "n": 171
+   "n": 167
   }
  ],
  "artikel": [
+  {
+   "judul": "California teen arrested in fatal shooting of his parents",
+   "ringkas": "A California community was in shock Friday after a 17-year-old boy was arrested in connection with the fatal shooting of his parents, who were found dead in their bed.",
+   "link": "https://www.nbcnews.com/news/us-news/california-teen-arrested-fatal-shooting-parents-rcna617382",
+   "terbit_utc": "2027-01-01T19:50:11Z",
+   "feed": [
+    "Google News",
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T20:41:28Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Eight injured after truck explodes in New York City, fire official says",
+   "ringkas": "Eight people were injured after a box truck exploded in downtown Manhattan around 11:30 a.m. on Friday, officials said, shattering the windows of nearby apartment buildings and scattering debris.",
+   "link": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
+   "terbit_utc": "2027-01-01T17:32:57Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T20:41:28Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
   {
    "judul": "Trump officials say China and possibly Russia are helping Cuba with drones",
    "ringkas": "In a declassified letter, Trump officials say Cuba has been building up a drone program since at least 2019 while relying on components and support from China and possibly Russia. NBC News' Gabe Gutierrez has details on the report and...",
@@ -59,7 +92,8 @@
    "terbit_utc": "2027-01-01T17:14:04Z",
    "feed": [
     "Google News",
-    "Politics"
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2027-01-01T17:31:54Z",
    "kategori": [
@@ -103,6 +137,21 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/white-house"
+  },
+  {
+   "judul": "Rose Bowl postponed to Saturday as severe storms batter California",
+   "ringkas": "Another powerful winter storm battered California on New Year’s Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains.",
+   "link": "https://www.nbcnews.com/weather/storms/new-year-starts-california-drenching-rains-blizzard-conditions-mountai-rcna617347",
+   "terbit_utc": "2027-01-01T14:09:20Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T20:41:28Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
   },
   {
    "judul": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
@@ -1204,7 +1253,7 @@
    "seksi": "google-news"
   },
   {
-   "judul": "Meta’s AI chief apologizes for using slur to describe humans",
+   "judul": "Meta's AI chief apologizes for using slur to describe humans",
    "ringkas": "Meta's AI chief Alexandr Wang has apologized after a New York Times report revealed that he used a slur to describe humans when speaking about the future of artificial intelligence and the human race at a private event last summer.",
    "link": "https://www.nbcnews.com/now/video/meta-s-ai-chief-apologizes-for-using-slur-to-describe-humans-276097605788",
    "terbit_utc": "2026-12-30T18:39:47Z",
@@ -8223,168 +8272,6 @@
    ],
    "jenis": "artikel",
    "seksi": "politics/2026-election"
-  },
-  {
-   "judul": "The holidays are here and so are flu and Covid",
-   "ringkas": "The holiday season is in full swing and, with it, two uninvited guests: a fast, early surge in flu cases and a new Covid variant.",
-   "link": "https://www.nbcnews.com/health/cold-and-flu/holiday-season-flu-covid-spreading-rcna615366",
-   "terbit_utc": "2026-12-18T20:12:57Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "health/cold-and-flu"
-  },
-  {
-   "judul": "CDC is bringing back 250 employees the Trump administration tried to cut, per internal email",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1EzYlU2bE1PMzhycDdnSUlna1Fpc016RUt1NHhfWW1TbU85Vzk1VURkdW5hV3JaT0tXWFl0dERnS1J2Tk1nN2lSQldISE5tbF8xRTBjV2RScC1wUERIOGY0TTRlc2xtOURuX2NBUDJRcjAzNXJhbmhXRlJEY0ZWRVpFV3gwaXFZZmQydGR1bUFUVFdKRHRybzEydU1lMzZ6M0taZjJhbW53V0E?oc=5",
-   "terbit_utc": "2026-12-18T19:54:30Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Gov. Wes Moore opts Maryland out of federal education tax credit",
-   "ringkas": "Maryland Gov. Wes Moore on Friday became the latest Democratic governor to opt his state out of a federal scholarship program created by President Donald Trump.",
-   "link": "https://www.nbcnews.com/politics/politics-news/gov-wes-moore-opts-maryland-federal-education-tax-credit-rcna615391",
-   "terbit_utc": "2026-12-18T19:33:31Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
-   "kategori": [
-    "Ekonomi",
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/politics-news"
-  },
-  {
-   "judul": "Mourners gather to honor Chinese immigrant chef killed on New York subway platform",
-   "ringkas": "Funeral services were held for Liang \"Jacky\" Jie Chai as mourners, including New York City Mayor Mamdani and Gov. Hochul, paid their respects. NBC News' Valerie Castro and legal analyst Misty Marris have details on the services and what...",
-   "link": "https://www.nbcnews.com/now/video/mourners-gather-to-honor-chinese-immigrant-chef-killed-on-new-york-subway-platform-275535941514",
-   "terbit_utc": "2026-12-18T19:30:43Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Meet the Bangkok firefighter who catches snakes in one of the world's snakiest cities",
-   "ringkas": "Bangkok firefighter Pinyo Pukpinyo has caught snakes for 23 years and now takes about 250 calls a day. He also teaches residents how to stay safe and releases the snakes far from the city. NBC News' Janis Mackey Frayer reports.",
-   "link": "https://www.nbcnews.com/now/video/meet-the-bangkok-firefighter-who-catches-snakes-in-one-of-the-world-s-snakiest-cities-275529797870",
-   "terbit_utc": "2026-12-18T18:38:47Z",
-   "feed": [
-    "Google News",
-    "World"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Inside the MacKenzie-Childs workshop as CEO talks brand evolution",
-   "ringkas": "MacKenzie-Childs has been a fixture in American homes since the 1980s, but the brand is only growing as shopping ramps up this holiday season. The company granted NBC News' Chloe Melas access to its headquarters and artisan workshop in...",
-   "link": "https://www.nbcnews.com/now/video/inside-the-mackenzie-childs-workshop-as-ceo-talks-brand-evolution-275530821541",
-   "terbit_utc": "2026-12-18T18:31:10Z",
-   "feed": [
-    "Business"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "Congress passes a farm bill delaying some of Trump’s SNAP cuts. Here’s what that means for hunger.",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0tqQl9vc2RzMFE2Yjc2UWYyaFQyWVRObzNzTkJKcFRWOEJoSEJRMUpLbEJXNEQxMlNPLU5VLU9sMlllNWtGbnVTMlhVS0IwbnFrcm5CSHJLek5ubWhMS3czMWpKTzB5cDFJaWQyazFkUV95eTdDNXRfZzRwdGIxUFpiSGZscEROY3FENXZpZTRGMjZuUXFtYmF0Sl9vcjBuYXJLTVlJTEtIb20tNHdKX2Z0TS1oZU9FU0E?oc=5",
-   "terbit_utc": "2026-12-18T18:24:44Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T21:50:10Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Indiana appeals court overturns conviction in Delphi teen murders",
-   "ringkas": "An appeals court has overturned the murder conviction and ordered a new trial for Richard Allen who was sentenced to 130 years in prison for killing two teenage girls in the small Indiana community of Delphi.",
-   "link": "https://www.nbcnews.com/now/video/indiana-appeals-court-overturns-conviction-in-delphi-teen-murders-275530309603",
-   "terbit_utc": "2026-12-18T18:23:48Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "now/video"
-  },
-  {
-   "judul": "UnitedHealthcare CEO’s widow denounces Luigi Mangione at sentencing",
-   "ringkas": "The wife of slain UnitedHealthcare CEO Brian Thompson excoriated Luigi Mangione at the admitted killer’s federal sentencing hearing Friday.",
-   "link": "https://www.nbcnews.com/news/us-news/unitedhealthcare-ceos-widow-denounces-luigi-mangione-sentencing-rcna615381",
-   "terbit_utc": "2026-12-18T18:08:59Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "The 5 things you need to know about the holiday week storm",
-   "ringkas": "If you have holiday travel plans next week, now is the time to pay close attention to the forecast.",
-   "link": "https://www.nbcnews.com/weather/winter-weather/5-things-need-know-holiday-week-storm-rcna615334",
-   "terbit_utc": "2026-12-18T18:02:19Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T19:03:34Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "seksi": "weather/winter-weather"
   }
  ],
  "errors": []
