@@ -43,7 +43,7 @@ Sumber: API resmi CFTC (`publicreporting.cftc.gov`), Futures + Options gabungan.
 - **Emas** (COMEX 088691): Disaggregated (managed money) + Legacy; futures-only ikut disimpan untuk melihat porsi opsi.
 - **Mata uang**: Traders in Financial Futures (leveraged funds) + Legacy untuk EUR, GBP, JPY, AUD, NZD, CHF, CAD (CME) dan indeks USD (ICE).
   Kontrak CME dihargai dalam USD per unit mata uang, jadi net positif = long mata uang itu terhadap USD; indeks USD sebaliknya.
-- Tabel atas membandingkan semua pasar (net, Δ w/w, COT index 1 dan 3 tahun); tombol di bawahnya membuka rincian dan grafik tiap pasar.
+- Tabel atas membandingkan semua pasar (net, perubahan dari laporan sebelumnya, COT index 52 dan 156 minggu kalender); tombol di bawahnya membuka rincian dan grafik tiap pasar.
 - `cot.py` hanya meminta kolom yang dipakai (`$select`) supaya unduhan riwayat legacy menyusut lebih dari separuh.
 
 ## Peta live (tab Ringkasan)
