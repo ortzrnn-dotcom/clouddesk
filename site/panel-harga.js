@@ -1,4 +1,4 @@
-// Panel Harga — membaca data/harga.json (pipelines/harga/ringkas.py). Angka saja, tanpa sinyal.
+// Markets: reads data/harga.json (pipelines/harga/ringkas.py).
 "use strict";
 
 RENDER.harga = function (isi, d) {
@@ -8,9 +8,9 @@ RENDER.harga = function (isi, d) {
 
   const k1 = el("section", { class: "kartu lebar" });
   const per = d.aset.map((a) => a.tanggal).sort().pop();
-  k1.innerHTML = `<h2>Recap harga</h2><p class="ket">Penutupan harian Yahoo per ${per ? tglPendek(per) : "–"} · 5 hari / 21 hari = bar bursa · imbal hasil dalam basis poin</p>` +
-    `<div style="overflow-x:auto"><table><thead><tr><th>Aset</th><th class="n">Terakhir</th><th class="n">1 hari</th><th class="n">5 hari</th><th class="n">21 hari</th><th class="n">Sejak awal tahun</th></tr></thead><tbody>` +
-    d.aset.map((a) => `<tr><td>${esc(a.nama)} <small style="color:var(--text-secondary)">${esc(a.sym)}${a.tanggal !== per ? " · per " + tglPendek(a.tanggal) : ""}</small></td>` +
+  k1.innerHTML = `<h2>Market Prices</h2><p class="ket">Daily close as of ${per ? tglPendek(per) : "–"}</p>` +
+    `<div style="overflow-x:auto"><table><thead><tr><th>Asset</th><th class="n">Last</th><th class="n">1D</th><th class="n">5D</th><th class="n">1M</th><th class="n">YTD</th></tr></thead><tbody>` +
+    d.aset.map((a) => `<tr><td>${esc(T(a.nama))} <small style="color:var(--text-secondary)">${esc(a.sym)}${a.tanggal !== per ? " · " + tglPendek(a.tanggal) : ""}</small></td>` +
       `<td class="n"><b>${nilai(a)}</b></td><td class="n" style="white-space:nowrap">${ubah(a.d1, a.jenis)}</td><td class="n" style="white-space:nowrap">${ubah(a.d5, a.jenis)}</td><td class="n" style="white-space:nowrap">${ubah(a.d21, a.jenis)}</td><td class="n" style="white-space:nowrap">${ubah(a.ytd, a.jenis)}</td></tr>`).join("") +
     `</tbody></table></div>`;
   g.append(k1);
@@ -18,33 +18,31 @@ RENDER.harga = function (isi, d) {
   const e = d.emas;
   if (e) {
     const last = e.bar[0].c;
-    const jarak = (ma) => ma == null ? "–" : (last >= ma ? "di atas " : "di bawah ") + f1(Math.abs(last - ma));
+    const jarak = (ma) => ma == null ? "–" : (last >= ma ? "Price above by " : "Price below by ") + f1(Math.abs(last - ma));
+    const posisi = 100 * (last - e.rendah_52m) / (e.tinggi_52m - e.rendah_52m);
     const k2 = el("section", { class: "kartu lebar" });
-    k2.innerHTML = `<h2>Emas · struktur harian</h2><p class="ket">GC=F futures COMEX · penutupan ${tglPendek(e.bar[0].t)} = ${f1(last)} $/oz</p>` +
+    k2.innerHTML = `<h2>Gold Futures (GC=F)</h2><p class="ket">Close ${tglPendek(e.bar[0].t)}: $${f1(last)}/oz</p>` +
       `<div class="tile-baris">` +
-      `<div class="tile"><div class="lab">ATR 14 hari</div><div class="hero">${f1(e.atr14)}</div><div class="dlt">$/oz · ${f2(100 * e.atr14 / last)}% dari harga</div></div>` +
-      `<div class="tile"><div class="lab">MA50</div><div class="hero">${f1(e.ma50)}</div><div class="dlt">harga ${jarak(e.ma50)}</div></div>` +
-      `<div class="tile"><div class="lab">MA200</div><div class="hero">${f1(e.ma200)}</div><div class="dlt">harga ${jarak(e.ma200)}</div></div>` +
-      `<div class="tile"><div class="lab">Return 12 bulan</div><div class="hero">${ubah(e.ret_12b, "pct")}</div><div class="dlt">252 bar bursa</div></div>` +
-      `<div class="tile"><div class="lab">Rentang 52 minggu</div><div class="hero" style="font-size:1.15rem">${f1(e.rendah_52m)}–${f1(e.tinggi_52m)}</div>` +
-        `<div class="dlt">harga di ${f0(100 * (last - e.rendah_52m) / (e.tinggi_52m - e.rendah_52m))}% rentang</div>` +
-        `<div class="meter"><span style="width:${100 * (last - e.rendah_52m) / (e.tinggi_52m - e.rendah_52m)}%"></span></div></div>` +
+      `<div class="tile"><div class="lab">Average True Range (14D)</div><div class="hero">${f1(e.atr14)}</div><div class="dlt">${f2(100 * e.atr14 / last)}% of price</div></div>` +
+      `<div class="tile"><div class="lab">50-Day Moving Average</div><div class="hero">${f1(e.ma50)}</div><div class="dlt">${jarak(e.ma50)}</div></div>` +
+      `<div class="tile"><div class="lab">200-Day Moving Average</div><div class="hero">${f1(e.ma200)}</div><div class="dlt">${jarak(e.ma200)}</div></div>` +
+      `<div class="tile"><div class="lab">12-Month Return</div><div class="hero">${ubah(e.ret_12b, "pct")}</div></div>` +
+      `<div class="tile"><div class="lab">52-Week Range</div><div class="hero" style="font-size:1.15rem">${f1(e.rendah_52m)}–${f1(e.tinggi_52m)}</div>` +
+        `<div class="meter"><span style="width:${posisi}%"></span></div></div>` +
       `</div>`;
     g.append(k2);
 
-    const c1 = el("section", { class: "kartu" }, `<h2>Emas · 1 tahun</h2><p class="ket">penutupan harian, $/oz</p>`);
-    grafikGaris(c1, { x: e.seri.tanggal, y: e.seri.nilai, judul: "Emas GC=F", satuan: "$/oz", fmtY: f0 });
+    const c1 = el("section", { class: "kartu" }, `<h2>Gold · 1 Year</h2>`);
+    grafikGaris(c1, { x: e.seri.tanggal, y: e.seri.nilai, judul: "Gold GC=F", satuan: "$/oz", fmtY: f0 });
     g.append(c1);
 
     const k3 = el("section", { class: "kartu" });
-    k3.innerHTML = `<h2>Emas · 10 hari terakhir</h2><p class="ket">OHLC harian $/oz · rentang = high − low</p>` +
-      `<div style="overflow-x:auto"><table><thead><tr><th>Tanggal</th><th class="n">Open</th><th class="n">High</th><th class="n">Low</th><th class="n">Close</th><th class="n">Rentang</th></tr></thead><tbody>` +
+    k3.innerHTML = `<h2>Gold · Last 10 Sessions</h2>` +
+      `<div style="overflow-x:auto"><table><thead><tr><th>Date</th><th class="n">Open</th><th class="n">High</th><th class="n">Low</th><th class="n">Close</th><th class="n">Range</th></tr></thead><tbody>` +
       e.bar.map((x) => `<tr><td>${tglPendek(x.t)}</td><td class="n">${f1(x.o)}</td><td class="n">${f1(x.h)}</td><td class="n">${f1(x.l)}</td><td class="n"><b>${f1(x.c)}</b></td><td class="n">${f1(x.rentang)}</td></tr>`).join("") +
       `</tbody></table></div>`;
     g.append(k3);
   }
 
-  g.append(el("section", { class: "kartu lebar" }, `<p class="ket" style="margin:0">${esc(d.catatan)} Sumber: ${esc(d.sumber)} · dibuat ${jamWIB(d.dibuat_utc)}.` +
-    (d.errors.length ? ` <b style="color:var(--critical)">Gagal: ${esc(d.errors.join("; "))}</b>` : "") + `</p>`));
   isi.append(g);
 };
