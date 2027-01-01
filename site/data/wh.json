@@ -1,9 +1,9 @@
 {
  "nama": "wh",
- "dibuat_utc": "2026-12-31T21:00:06Z",
+ "dibuat_utc": "2027-01-01T03:02:18Z",
  "sumber": "RSS resmi whitehouse.gov (news + presidential-actions)",
  "catatan": "Kategori = kategori resmi di situs White House. Topik ditebak dari kata kunci, hanya untuk menyaring.",
- "jumlah": 112,
+ "jumlah": 117,
  "jumlah_24j": 8,
  "kategori": [
   {
@@ -12,11 +12,11 @@
   },
   {
    "nama": "Memorandum presiden",
-   "n": 6
+   "n": 7
   },
   {
    "nama": "Proklamasi",
-   "n": 13
+   "n": 15
   },
   {
    "nama": "Nominasi & penunjukan",
@@ -24,7 +24,7 @@
   },
   {
    "nama": "Fact sheet",
-   "n": 17
+   "n": 19
   },
   {
    "nama": "Briefing & pernyataan",
@@ -50,7 +50,7 @@
  "topik": [
   {
    "nama": "Tarif & dagang",
-   "n": 14
+   "n": 18
   },
   {
    "nama": "Energi & minyak",
@@ -62,7 +62,7 @@
   },
   {
    "nama": "Ekonomi & fiskal",
-   "n": 20
+   "n": 23
   },
   {
    "nama": "Suku bunga & moneter",
@@ -70,7 +70,7 @@
   },
   {
    "nama": "Pertahanan & keamanan",
-   "n": 21
+   "n": 24
   },
   {
    "nama": "Imigrasi & perbatasan",
@@ -82,6 +82,84 @@
   }
  ],
  "item": [
+  {
+   "judul": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+   "terbit_utc": "2026-12-31T22:00:24Z",
+   "ringkas": "MEMORANDUM FOR THE ATTORNEY GENERAL THE SECRETARY OF STATE THE DIRECTOR OF NATIONAL INTELLIGENCE THE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS THE DIRECTOR OF THE CENTRAL INTELLIGENCE AGENCY SUBJECT: Investigation and Enforcement of the Communist Control Act…",
+   "kategori": "Memorandum presiden",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Presidential Memoranda"
+   ],
+   "topik": [
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T03:02:18Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+   "terbit_utc": "2026-12-31T21:36:33Z",
+   "ringkas": "ADVANCING AMERICA’S ECONOMIC AND NATIONAL SECURITY: Today, President Donald J. Trump signed a proclamation that will increase tariffs on Canadian passenger vehicles and core automobile parts imported from Canada in response to actions taken by Canada that undermine the national…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Ekonomi & fiskal",
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T03:02:18Z"
+  },
+  {
+   "judul": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+   "terbit_utc": "2026-12-31T21:30:00Z",
+   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION It is important that this proclamation be signed in that our Trade Deficit with Canada is 90 Billion Dollars, and rising. Many companies are coming back into our Country because of the TARIFFS. They’re building in…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T03:02:18Z"
+  },
+  {
+   "judul": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing",
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
+   "terbit_utc": "2026-12-31T21:25:49Z",
+   "ringkas": "FORTIFYING AMERICA’S AUTOMOTIVE INDUSTRIAL BASE: Today, President Donald J. Trump signed a trade proclamation to safeguard our national security by accelerating new large-scale investment in American automotive manufacturing and strengthening domestic production capacity of…",
+   "kategori": "Fact sheet",
+   "kategori_resmi": [
+    "Fact Sheets"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Pertahanan & keamanan"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T03:02:18Z"
+  },
+  {
+   "judul": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+   "terbit_utc": "2026-12-31T21:22:31Z",
+   "ringkas": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. The United States pioneered modern automobile manufacturing and built the world’s most formidable automotive industrial base. American automotive manufacturing has been a cornerstone of our economic strength,…",
+   "kategori": "Proklamasi",
+   "kategori_resmi": [
+    "Presidential Actions",
+    "Proclamations"
+   ],
+   "topik": [
+    "Tarif & dagang",
+    "Ekonomi & fiskal"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T03:02:18Z"
+  },
   {
    "judul": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
    "link": "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/",
@@ -294,7 +372,7 @@
    "pertama_dilihat_utc": "2026-12-28T22:52:57Z"
   },
   {
-   "judul": "President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act",
+   "judul": "President Trump Delivers for Our Nation’s Heroes by Signing the Historic Take Care of America’s Veterans Act",
    "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
    "terbit_utc": "2026-12-28T17:19:17Z",
    "ringkas": "Today, President Donald J. Trump signed the Major Richard Star Take Care of America’s Veterans Act, delivering the most significant expansion of veterans’ health care since President Trump’s first term when he signed the VA MISSION Act. This landmark legislation advances…",
