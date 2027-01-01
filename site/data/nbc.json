@@ -1,18 +1,18 @@
 {
  "nama": "NBC News",
- "dibuat_utc": "2026-12-31T23:40:25Z",
+ "dibuat_utc": "2027-01-01T07:04:29Z",
  "sumber": "RSS resmi NBC News (feeds.nbcnews.com: news, politics, business, world, us-news) + Google News RSS site:nbcnews.com",
  "catatan": "Judul, ringkasan feed, dan tautan; kategori ditebak dari kata dan seksi URL. Feed NBC hanya memuat 25 item terakhir, jadi riwayat 14 hari dikumpulkan tiap 3 jam; judul dari Google News tanpa ringkasan.",
- "jumlah": 521,
- "jumlah_24j": 39,
+ "jumlah": 519,
+ "jumlah_24j": 37,
  "kategori": [
   {
    "nama": "Perang",
-   "n": 105
+   "n": 106
   },
   {
    "nama": "Iran",
-   "n": 23
+   "n": 24
   },
   {
    "nama": "Minyak",
@@ -36,22 +36,148 @@
   },
   {
    "nama": "Presiden AS",
-   "n": 159
+   "n": 158
   },
   {
    "nama": "Pemerintahan & kebijakan",
-   "n": 105
+   "n": 102
   },
   {
    "nama": "Partai & Kongres",
-   "n": 101
+   "n": 97
   },
   {
    "nama": "Lainnya",
-   "n": 173
+   "n": 174
   }
  ],
  "artikel": [
+  {
+   "judul": "Louie Pérez, Los Lobos co-founder, dies at age 73",
+   "ringkas": "Louie Pérez, co-founder of the Grammy Award-winning East Los Angeles band Los Lobos, has died, the band said in a statement.",
+   "link": "https://www.nbcnews.com/news/us-news/louie-perez-los-lobos-co-founder-dies-age-73-rcna617329",
+   "terbit_utc": "2027-01-01T06:36:00Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "California Supreme Court rejects Newsom’s request to commute all death sentences",
+   "ringkas": "Gov. Gavin Newsom’s blanket proposal to grant clemency to all 548 convicted murderers on California’s death row failed Thursday after a key majority of justices in the state’s highest court did not back him.",
+   "link": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
+   "terbit_utc": "2027-01-01T03:06:15Z",
+   "feed": [
+    "Top stories",
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
+   "kategori": [
+    "Pemerintahan & kebijakan"
+   ],
+   "jenis": "artikel",
+   "seksi": "news/us-news"
+  },
+  {
+   "judul": "Newsom opts California into federal school choice program dividing Democrats",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOGhCMVVyVUo3azdCNXdlWE9HcGQ5MnFPSHFDSEpES1ZQVHJoa21rSkpYWnFLV3dNZ1ZjS0RSbDRmUldDOWM0b1JHeEpOcHVnUkZmVTVSWXVpMWFlcEtkVzExeGI2Ty1ESnZtT2tuSl9CWGtCYUdJclI3ZFRMTGpJZmpEWGwyaDBuRTZuRV9xVFY4R3NhZWVnd09xREVPRHVGUlFXQ3ZGWTE4UnZNaG5hNURVekZfanpiUkxzY2JCdFZtTEh0enVjc05KaUVpSnZC?oc=5",
+   "terbit_utc": "2027-01-01T02:29:00Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
+   "judul": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
+   "ringkas": "From Dubai to London to Times Square, crowds cheered as fireworks burst across the night sky, lighting up the world in a shared celebration to welcome 2027.",
+   "link": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656",
+   "terbit_utc": "2027-01-01T00:42:49Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Monster storm hits West Coast",
+   "ringkas": "A deluge of pounding rain is now slamming Southern California with treacherous travel conditions and flash flood concerns across the region. NBC News’ Steve Patterson reports.",
+   "link": "https://www.nbcnews.com/nightly-news/video/monster-storm-hits-west-coast-276160069799",
+   "terbit_utc": "2027-01-01T00:26:56Z",
+   "feed": [
+    "Google News",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago",
+   "ringkas": "President Donald Trump told NBC News Thursday that he’d been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate, and said why he still felt comfortable hosting hold the G20 there a few weeks ago. NBC...",
+   "link": "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920",
+   "terbit_utc": "2027-01-01T00:11:45Z",
+   "feed": [
+    "Politics",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "nightly-news/video"
+  },
+  {
+   "judul": "Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago",
+   "ringkas": "President Trump told NBC News that he was briefed on Israeli intelligence that Cuban drones could potentially target his Mar-a-Lago estate in Florida. Trump’s comments come just days after he launched a “precision strike” against Cuba...",
+   "link": "https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724",
+   "terbit_utc": "2026-12-31T23:53:54Z",
+   "feed": [
+    "Top stories",
+    "World"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "video",
+   "seksi": "video"
+  },
+  {
+   "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+   "terbit_utc": "2026-12-31T23:30:24Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
+   "kategori": [
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
   {
    "judul": "Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington",
    "ringkas": "Chief Justice John Roberts called for “mutual respect” between the courts, Congress and the White House as Washington enters a fractious new era of divided government.",
@@ -59,7 +185,8 @@
    "terbit_utc": "2026-12-31T23:00:39Z",
    "feed": [
     "Google News",
-    "Politics"
+    "Politics",
+    "Top stories"
    ],
    "pertama_dilihat_utc": "2026-12-31T23:40:25Z",
    "kategori": [
@@ -363,6 +490,21 @@
    "seksi": "google-news"
   },
   {
+   "judul": "A military plane crashes near an airport in Ecuador",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnZtQTBwbnJHblcwc21ZVmR1Um1VNXBIck1aZ3A1NFhYOHQxbjIwM2FvZ0k1QTJGdkFwQUlkRF94dnRmWjFLUXNOMTBRU1h6MnpOZnRRRlNNdGFEYkhrNUFjY1cwd3V5cmY3Z0ZqZnd5YXdKUmYyZFBsTFUyM3FzeUFzZkxzU0RaUnpHZG5nM2lSN082MjY2cVBUbDIyUGhSTHZj?oc=5",
+   "terbit_utc": "2026-12-31T12:42:58Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
+   "kategori": [
+    "Perang"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Growing Concern for Stranded Americans in Cuba After US Strike",
    "ringkas": "Americans stranded in Cuba are now being warned by The State Department to shelter in place after the U.S. strikes on the island on Monday. This comes as President Donald Trump warns the U.S. remains ready to respond if Cuba retaliates....",
    "link": "https://www.today.com/video/growing-concern-for-stranded-americans-in-cuba-after-us-strike-276134981882",
@@ -474,6 +616,24 @@
    "seksi": "politics/trump-administration"
   },
   {
+   "judul": "Trump-aligned panel approves his D.C. golf course renovation plan",
+   "ringkas": "The National Capital Planning Commission meeting comes days before the new Congress begins and the political balance of the panel changes.",
+   "link": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050",
+   "terbit_utc": "2026-12-31T10:00:42Z",
+   "feed": [
+    "Politics",
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
+   "kategori": [
+    "Presiden AS",
+    "Pemerintahan & kebijakan",
+    "Partai & Kongres"
+   ],
+   "jenis": "artikel",
+   "seksi": "politics/trump-administration"
+  },
+  {
    "judul": "How a looming hard-right wave could threaten Europe’s postwar order",
    "ringkas": "Europe is facing a looming hard-right wave as elections could dismantle climate policies, tighten borders, and fracture the E.U.’s united front against Russia.",
    "link": "https://www.nbcnews.com/world/europe/europe-far-right-elections-post-war-order-france-italy-spain-russia-rcna615135",
@@ -517,6 +677,21 @@
     "U.S. news"
    ],
    "pertama_dilihat_utc": "2026-12-31T06:36:10Z",
+   "kategori": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "seksi": "weather/storms"
+  },
+  {
+   "judul": "Rains hit California as a major atmospheric river storm soaks New Year’s Eve",
+   "ringkas": "A powerful dayslong atmospheric river rain event in California caused flooding, rescues and the unprecedented postponement of the Rose Parade, with the most powerful effects in Los Angeles forecast for New Year’s Eve.",
+   "link": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
+   "terbit_utc": "2026-12-31T05:11:51Z",
+   "feed": [
+    "U.S. news"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
    "kategori": [
     "Lainnya"
    ],
@@ -846,21 +1021,6 @@
    ],
    "jenis": "artikel",
    "seksi": "news/us-news"
-  },
-  {
-   "judul": "Midterm Elections 2026: Congress Polls, Charts and More",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-   "terbit_utc": "2026-12-30T20:30:20Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-25T21:49:58Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
   },
   {
    "judul": "‘The last bonanza’: Trump strikes renew dreams of riches in post-Castro Cuba",
@@ -1201,6 +1361,21 @@
    ],
    "jenis": "artikel",
    "seksi": "weather/storms"
+  },
+  {
+   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
+   "ringkas": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
+   "terbit_utc": "2026-12-30T04:46:58Z",
+   "feed": [
+    "Google News"
+   ],
+   "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
+   "kategori": [
+    "Presiden AS"
+   ],
+   "jenis": "artikel",
+   "seksi": "google-news"
   },
   {
    "judul": "Trump says administration wants a ‘free Cuba’",
@@ -3057,6 +3232,22 @@
    "seksi": "world/israel"
   },
   {
+   "judul": "A Look Back at the News Stories That Defined 2026",
+   "ringkas": "2026 began with a pair of fatal shootings in the streets of Minneapolis that sparked national outrage, followed by the beginning of an ongoing war in Iran, which culminated in part to a complete political reset in the U.S. Artificial...",
+   "link": "https://www.today.com/video/top-news-stories-of-2026-ai-race-immigration-nba-finals-more-275923013591",
+   "terbit_utc": "2026-12-27T14:35:19Z",
+   "feed": [
+    "Top stories"
+   ],
+   "pertama_dilihat_utc": "2027-01-01T07:04:29Z",
+   "kategori": [
+    "Perang",
+    "Iran"
+   ],
+   "jenis": "video",
+   "seksi": "google-news"
+  },
+  {
    "judul": "Israel Launches Deadly Strikes Against Hezbollah Commander",
    "ringkas": "Israel’s military launched a deadly strike against a senior leader of Hezbollah in Lebanon Saturday night. It is the first strike against the group under Israel’s new Prime Minister Gadi Eisenkot.",
    "link": "https://www.today.com/video/israel-launches-deadly-strikes-against-hezbollah-commander-275920965763",
@@ -4448,21 +4639,6 @@
    "kategori": [
     "Ekonomi",
     "Suku bunga"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Donald Trump News: Breaking Headlines and Video on President Trump",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSmtma1NveGJ6Q2xJUmwxempzNzE2WmxGTUxjMklLVkZheWJrcFNPSGNKX2NRNmRnSnZGNzlWaHVvSmVpTDZCZHFBQjdfTU1RVGVHNWx3RUM?oc=5",
-   "terbit_utc": "2026-12-24T02:49:52Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-26T03:59:36Z",
-   "kategori": [
-    "Presiden AS"
    ],
    "jenis": "artikel",
    "seksi": "google-news"
@@ -8367,218 +8543,6 @@
    ],
    "jenis": "artikel",
    "seksi": "google-news"
-  },
-  {
-   "judul": "Latest U.S. military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWJDVVNHQnl6SC1BNmF4dTFnUXdXLWw4elcwalA3V0FnQ1lZWm9KOUtjSl94dHJNRjV1RXh5UF9hWEY1TG5BM21iNjB4c3daUmE2UnRZT2wzVTRhRXM2Mlk3MDUxbDRMc2k5MEhETjZBcUNMYXFZQVRiT2t5Slg5eGptMFJCeUwyVVh3UDdranlYWFFxa2FUczBFQUQ3dk5XYzJWOFY3RU5mQl9pMjE0S0pkcUIzM3hPVENLSzBhYklLa0hQMEE1TEJDUExZd056?oc=5",
-   "terbit_utc": "2026-12-18T05:15:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T13:12:23Z",
-   "kategori": [
-    "Perang"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "James Taylor says house fire cause likely electrical",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ01EcUtOd2VxNFFKMndZeFBHeF9nLTFYRGUwbjBFMVBFeE05U0E4eE1XSTJFRnh6b29EZ3QxN3U4WUJ3SkN4em5lWnRabWwxMG9vSGxPRFk1eWNpVUVIdjltV25fMFVOTGl2d0FkdzA4TDJTenMzVDE1SVJ0emtXRmtpSFEydFVfek8yY0FISHIyeTBSdkpOSUlsLVk3bGRxem5JXw?oc=5",
-   "terbit_utc": "2026-12-18T05:04:39Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-19T15:47:08Z",
-   "kategori": [
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Minnesota charged a federal immigration agent with murder. What comes next?",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMkllTWlWUnlMVDM4a3hXQjRBU3lFOURoRHVJN2dzLWlBU3RYeVBaZkwzc29BVGtLZTkxcWNMTkFrRUoxV1gzemkwU0RlaUpJME1zTDdVajRDMHJKcWtodTlOYXB3QjNER0ZTU01vMWViQ2ZfaUE2NXlENS16TXg4T1Rlc0xicXAzcm8wTkNlN05hN3RreGE3eENaMmxMUGdXVXJpNTRFWQ?oc=5",
-   "terbit_utc": "2026-12-18T02:32:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Texas governor-elect says she’d help extradite agent charged with Alex Pretti’s murder",
-   "ringkas": "EDINBURG, Texas — Texas would “absolutely” assist in extraditing the federal immigration agent charged in Alex Pretti’s death if Minnesota requests the help, Gov.-elect Gina Hinojosa told NBC News in an interview Thursday.",
-   "link": "https://www.nbcnews.com/news/us-news/texas-incoming-governor-says-state-help-extradite-border-patrol-agent-rcna615270",
-   "terbit_utc": "2026-12-18T02:13:22Z",
-   "feed": [
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "artikel",
-   "seksi": "news/us-news"
-  },
-  {
-   "judul": "D.C. attorney general sues to block key vote on Trump’s proposed construction projects",
-   "ringkas": "The attorney general for Washington, D.C., sued the Trump administration Thursday over a last-minute plan to vote on President Donald Trump’s proposed construction projects just days before Republicans lose power in Congress.",
-   "link": "https://www.nbcnews.com/politics/trump-administration/dc-attorney-general-sues-block-key-vote-trumps-proposed-construction-p-rcna615260",
-   "terbit_utc": "2026-12-18T01:52:51Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
-   "kategori": [
-    "Presiden AS",
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "politics/trump-administration"
-  },
-  {
-   "judul": "Texas Gov.-elect Gina Hinojosa criticizes ‘expedited’ training for ICE agents",
-   "ringkas": "In an interview with NBC News’ Ryan Chandler Texas Gov.-elect Gina Hinojosa says ICE agents need more thorough training before being deployed. Hinojosa says “nobody is above the law” after Minnesota prosecutors charged Border Patrol...",
-   "link": "https://www.nbcnews.com/video/texas-gov-elect-gina-hinojosa-criticizes-expedited-training-for-ice-agents-275495493648",
-   "terbit_utc": "2026-12-18T01:36:38Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
-   "kategori": [
-    "Pemerintahan & kebijakan"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Trump faces two rebellions in the last days of the Republican-led Congress",
-   "ringkas": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeEY5ZWhDWm9SYmtVQm15R2JrTVBOQUxVUWg3TXpKVlVuSG5NVF9JRHphTk5HdVpTUWxaaWs2ZlFEREVKejg1RF9ISlNHV2trTm9kQ1h2cWthU0pTTWxXYng1U0xkQlA4OU5IQkNzNTRwdzJ6WWRQUWRpT2NGWkU2Yl93eFhaTXQyLXAzc2xVc3M1dmN6aFpXQVFCU3EzTXBNMzZDZU02dkpSclJobmEtMk5aaER5T2VVZmRr?oc=5",
-   "terbit_utc": "2026-12-18T01:34:00Z",
-   "feed": [
-    "Google News"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T04:00:12Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "artikel",
-   "seksi": "google-news"
-  },
-  {
-   "judul": "Congress overrides Trump’s veto of Epstein files bill",
-   "ringkas": "Nearly every Republican joined Democrats to override the president’s veto of a bill intended to compel the release of more Jeffrey Epstein files. The bill will now become law. NBC News’ Hallie Jackson reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275489861852",
-   "terbit_utc": "2026-12-18T00:32:50Z",
-   "feed": [
-    "Google News",
-    "Politics",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Dangerous flash flooding across South Florida",
-   "ringkas": "A powerful system drenches South Florida with inches of rain and disrupts air travel just as the holiday rush begins. NBC News’ Jesse Kirsch reports.",
-   "link": "https://www.nbcnews.com/nightly-news/video/dangerous-flash-flooding-across-south-florida-275491397545",
-   "terbit_utc": "2026-12-18T00:28:04Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "New documentary raises scrutiny over then-Prince Andrew's ties to Epstein",
-   "ringkas": "As Congress overwhelmingly votes to override President Trump's veto of the Epstein files enforcement bill, a new documentary raises scrutiny over then Prince-Andrew's relationship to the late sex offender.",
-   "link": "https://www.nbcnews.com/video/new-documentary-raises-scrutiny-over-then-prince-andrew-s-ties-to-epstein-275489861795",
-   "terbit_utc": "2026-12-18T00:26:21Z",
-   "feed": [
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Presiden AS",
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "video"
-  },
-  {
-   "judul": "Wheelchair users face months of delays when seeking repairs",
-   "ringkas": "As part of our series “The Cost of Denial,” NBC News’ Anne Thompson reports on what’s behind the months of delays when it comes to getting wheelchairs repaired.",
-   "link": "https://www.nbcnews.com/nightly-news/video/wheelchair-users-face-months-of-delays-when-seeking-repairs-275490373795",
-   "terbit_utc": "2026-12-18T00:24:10Z",
-   "feed": [
-    "Google News",
-    "Top stories",
-    "U.S. news"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Teen released in deadly NYC subway attack case",
-   "ringkas": "The 15-year-old charged in connection with Jacky Liang’s death is now released. She is not accused of having directly participated in the beating that killed Liang but she’s been charged with attempted assault of the 42-year-old father....",
-   "link": "https://www.nbcnews.com/nightly-news/video/teen-released-in-deadly-nyc-subway-attack-case-275490373682",
-   "terbit_utc": "2026-12-18T00:17:53Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Lainnya"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
-  },
-  {
-   "judul": "Commerce Secretary Howard Lutnick grilled over NVIDIA chip smuggling",
-   "ringkas": "Secretary Lutnick appeared before the Senate Banking Committee and was pressed repeatedly on why the Commerce Department didn’t add the company Megaspeed to its Entity list before last month given concerns that the company was diverting...",
-   "link": "https://www.nbcnews.com/nightly-news/video/commerce-secretary-howard-lutnick-grilled-over-nvidia-chip-smuggling-275490373600",
-   "terbit_utc": "2026-12-18T00:08:31Z",
-   "feed": [
-    "Google News",
-    "Top stories"
-   ],
-   "pertama_dilihat_utc": "2026-12-18T01:17:51Z",
-   "kategori": [
-    "Pemerintahan & kebijakan",
-    "Partai & Kongres"
-   ],
-   "jenis": "video",
-   "seksi": "nightly-news/video"
   }
  ],
  "errors": []
