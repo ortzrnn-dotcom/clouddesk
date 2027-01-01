@@ -1,6 +1,6 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2026-12-31T18:29:48Z",
+ "dibuat_utc": "2027-01-01T03:30:33Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
  "jumlah": 371,
@@ -89,6 +89,16 @@
    "pertama_dilihat_utc": "2026-12-30T18:20:10Z"
   },
   {
+   "judul": "Join us and help move the world forward",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pd0g2aVF2WjBpclhWS1dQVHVxWnBEb3hzbHNNRkdlcVliZFdRZ0JCRzloODlHd2U3REk4ZWdwUjkxUG9nV1E?oc=5",
+   "terbit_utc": "2026-12-29T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-30T18:20:10Z"
+  },
+  {
    "judul": "India's population will soon be bigger than China's. And the economic implications are huge.",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3FRaVlWMGFPaDFzRHV4TFJpVDdFd0RBRVFzZS1EeFNyQ1Z4WFNoTzlXQnpoeDg2SGdiUkVzbUV0TG9ZOTBtZndmNHFoWDhBSHBtLVVMTUIxMkwyamFrdTUyYzdhS2piRTdFS194YzBFNXhtWW1nYzRobG5sYktxbDJZcnRQMm9XQ2RzR1JXM1VOUEhZSUZCYVV5dw?oc=5",
    "terbit_utc": "2026-12-29T05:44:41Z",
@@ -108,16 +118,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-29T18:38:28Z"
-  },
-  {
-   "judul": "Join us and help move the world forward",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pd0g2aVF2WjBpclhWS1dQVHVxWnBEb3hzbHNNRkdlcVliZFdRZ0JCRzloODlHd2U3REk4ZWdwUjkxUG9nV1E?oc=5",
-   "terbit_utc": "2026-12-28T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-30T18:20:10Z"
   },
   {
    "judul": "Learn at the Forum | Careers",
