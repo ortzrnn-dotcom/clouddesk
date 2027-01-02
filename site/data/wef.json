@@ -1,26 +1,26 @@
 {
  "nama": "World Economic Forum",
- "dibuat_utc": "2027-01-01T20:42:51Z",
+ "dibuat_utc": "2027-01-02T03:03:58Z",
  "sumber": "Google News RSS (site:weforum.org); weforum.org sendiri tanpa RSS/API dan memblokir bot",
  "catatan": "Judul dan tautan saja; topik ditebak dari kata di judul. Tanggal = waktu terbit menurut Google News.",
- "jumlah": 364,
+ "jumlah": 368,
  "jumlah_7h": 35,
  "topik": [
   {
    "nama": "Ekonomi & keuangan",
-   "n": 128
+   "n": 129
   },
   {
    "nama": "Geopolitik & perdagangan",
-   "n": 37
+   "n": 38
   },
   {
    "nama": "AI & teknologi",
-   "n": 77
+   "n": 78
   },
   {
    "nama": "Iklim & energi",
-   "n": 49
+   "n": 50
   },
   {
    "nama": "Davos",
@@ -32,10 +32,31 @@
   },
   {
    "nama": "Lainnya",
-   "n": 97
+   "n": 98
   }
  ],
  "artikel": [
+  {
+   "judul": "Why technology will be at the heart of the circular economy",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcE1ZMDEyRnRXUjBCb01xOVk5TzZHR1Z2OG5oN3JvWjdUTlhhZDZ0V0FHUFRZUlhfU0FpTHlfU0xZVVR4R0M0cnJicEY3VWJxanlRYVBFN2FURDVFR29mMmIwNWNaeE0zblNraS03Nk16NkVDZ2dGQ1ViN2cyOXB1VUc2QWk0OGNFTEoycWJydFlHRkp1?oc=5",
+   "terbit_utc": "2027-01-01T19:14:36Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "AI & teknologi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2027-01-02T03:03:58Z"
+  },
+  {
+   "judul": "BIS warns of negative rates risk, attempts to bridge Greece bailout rift and China-related bankruptcies spike in Japan",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT3JlcnZCTDFRdUE3aUtzemplU09JaWliMGI4Vk9STTg2OVlzVUJqdTdfV2xFaWI1aE1nOTh5NHhDRWFkREp0X3UzNXd0UXhiNFd5TE5Mc1pTcUFiZ3gzVnZoeTJHS1dScUVHdy10cFdQQ1pOc1NuUm81ZW8zaWpLMmVzaTlTeTYwazJ6Sl9Ha19IcGl5czlsbWtsRVk4bVJqS0w1S1YtWEY5RlZ6cEN5aDE5RzNManZrTXU4b0gwc3RaNHdPcVRoMGJaUGdNbUh3cXRQblF5WENtd2RjRVdlanUzbzlRV2FTOTdSNlFqYWw0YktXcUow?oc=5",
+   "terbit_utc": "2027-01-01T09:43:17Z",
+   "topik": [
+    "Geopolitik & perdagangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2027-01-02T03:03:58Z"
+  },
   {
    "judul": "Trump and Clinton rack up wins, Europe’s border controls exact a toll and how to stay sane on business trips",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUmdnWUJ0cnZJc1BycXJJUmRUdW1XTUhzdE5oTnljS0txUUlJZkctUVpxUFFWa256aU05MEh1bTJhZFpfZXp3ZGVfSVJfSzN1ODdOOWxjRDltd09iemdvRHRRNGp1MkdwaE9sMkdGR19KUmlkMWhHdVNDbEJGd1l5dGNQZ3NKWXM2US1weHVqX1lJaV9QWnNLLTcyYTVRTndSaGxORF9XM3lWV0FkTkFNUnJVaV9QOTBXbzd5Y2xnWlY4eU00aTJUWmVSbU8ycUFaWm1tNzJhRGNaWnFrWnlXVERCdFdkcktVOHc?oc=5",
@@ -79,6 +100,16 @@
    "pertama_dilihat_utc": "2026-12-31T03:23:19Z"
   },
   {
+   "judul": "Learn at the Forum | Careers",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS2E3YnQ3b1hsRlkzZUZHdUI0UzlVRDlnQnV3NDdyV014elJjTGlPOEVvc0xTVmpJMTZPMEVEN251Zkl5NnhzMGN1M3RGVUd4T1F6MzhxWHNaYUJLclhr?oc=5",
+   "terbit_utc": "2026-12-30T08:00:00Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
+  },
+  {
    "judul": "Road to Davos: why music, dance and art matter",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHRKNkZxVnFNZFRBMGxrLW1Ib2ZWTWJfMUhiRExEeU1tNGdlVFFyN2pjUk14X3NpaTlkUFEzNGNhSkcxUEozOG0tU3BpZFU3SlVzVXliRGs3bFBUWkQ0VFdqR0V2VW1GUU05WDR2OGRjS1Iyc3NIV1Uzekh4MDlpV253SEZva1hxbW8wM3JiWVpHSGU2bDlUSld4MA?oc=5",
    "terbit_utc": "2026-12-30T06:26:50Z",
@@ -107,16 +138,6 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-30T18:20:10Z"
-  },
-  {
-   "judul": "Learn at the Forum | Careers",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS2E3YnQ3b1hsRlkzZUZHdUI0UzlVRDlnQnV3NDdyV014elJjTGlPOEVvc0xTVmpJMTZPMEVEN251Zkl5NnhzMGN1M3RGVUd4T1F6MzhxWHNaYUJLclhr?oc=5",
-   "terbit_utc": "2026-12-29T08:00:00Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-26T11:26:55Z"
   },
   {
    "judul": "India's population will soon be bigger than China's. And the economic implications are huge.",
@@ -446,16 +467,6 @@
    "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
   },
   {
-   "judul": "6 leaders recommend their best books of 2026",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WX3JBU0FQd3lQcnlpMW81VVJTZEwyX0RWSFZNTXN6X1lCV0FvZThXTG9tQnNLWDRqMGZ3RnZLdWVPZ1BBWXVaWS1IRV9QdVc3UzNxTWdFXzZNa2Z0c0E?oc=5",
-   "terbit_utc": "2026-12-23T20:10:28Z",
-   "topik": [
-    "Lainnya"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
-  },
-  {
    "judul": "AM27 Trailer 4 - Watch the Latest Preview",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pNzRoNmllRTVPdUVVTnRQXzRwT09RM1dtZVJmQ0lOb2FpemU1OGdHVjFNeUhQNnVxRzhoZHVFX2VMdjU1TXlGM29xVGpLVFNib1QyUFRmU1k?oc=5",
    "terbit_utc": "2026-12-23T20:10:28Z",
@@ -541,6 +552,16 @@
    "terbit_utc": "2026-12-23T13:07:42Z",
    "topik": [
     "Ekonomi & keuangan"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "6 leaders recommend their best books of 2026",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WX3JBU0FQd3lQcnlpMW81VVJTZEwyX0RWSFZNTXN6X1lCV0FvZThXTG9tQnNLWDRqMGZ3RnZLdWVPZ1BBWXVaWS1IRV9QdVc3UzNxTWdFXzZNa2Z0c0E?oc=5",
+   "terbit_utc": "2026-12-23T08:00:00Z",
+   "topik": [
+    "Lainnya"
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
@@ -812,16 +833,6 @@
    "pertama_dilihat_utc": "2026-12-28T11:43:30Z"
   },
   {
-   "judul": "HPE CEO Antonio Neri: What’s next for hybrid AI and how leaders can prepare for 2027",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0ZZNHhXbUJXcElHdjNJNVdBZDUyZ1Y5TzBqNGpPcXVfbFN4UlFVSl9WN3BVYkNoMnAxUDluV3VqZmRhTDJ3dk5falhGUTNxcGV4VXN6S05RWkllU0E2SFhsQU5icjlPQVA5dUV4bVJaYXZXMWNtQ2pTdmZvVlJBSXRCV2puQndrY1dKX2xES2hRWEUteUlnVi14MHM4X2tu?oc=5",
-   "terbit_utc": "2026-12-21T09:08:28Z",
-   "topik": [
-    "AI & teknologi"
-   ],
-   "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-21T23:26:27Z"
-  },
-  {
    "judul": "How can AI redesign work in financial services?",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREs5MlJhUFJ5dDlMZVZDbHRIWXR0ejl6ZzlkTjJOOVE5WlgyRUxoOEhNOUpGeWNhU0F3ZlNfRUhFa0lHOERGRGIzajVPU3NlcUU3NF9ObHdUY1JqeVJQTXNGSXpSZ1d2aTZsUnMxWU5YWTZnY0RjWkRWZWVxSkNjRVloS1daQm9qazd5R3FFZWduVXdhWXc1V2ZRMDc0TkJsT0NPQjVPQl90dnB5OGRBN0EtYk8ydkE?oc=5",
    "terbit_utc": "2026-12-21T09:01:56Z",
@@ -834,16 +845,15 @@
    "pertama_dilihat_utc": "2026-12-21T23:26:27Z"
   },
   {
-   "judul": "The next AI breakthrough in financial services isn’t a model — it’s how we work with AI",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREs5MlJhUFJ5dDlMZVZDbHRIWXR0ejl6ZzlkTjJOOVE5WlgyRUxoOEhNOUpGeWNhU0F3ZlNfRUhFa0lHOERGRGIzajVPU3NlcUU3NF9ObHdUY1JqeVJQTXNGSXpSZ1d2aTZsUnMxWU5YWTZnY0RjWkRWZWVxSkNjRVloS1daQm9qazd5R3FFZWduVXdhWXc1V2ZRMDc0TkJsT0NPQjVPQl90dnB5OGRBN0EtYk8ydkE?oc=5",
-   "terbit_utc": "2026-12-21T09:01:56Z",
+   "judul": "Finland is aiming for the world's best digital financial literacy by 2030. Here's how it will do it",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0dzcTd4b2xBeXl1eE9OVnRkaFhqUFZad1k0OHBvbjRuNWt6RTl3aGZLOHByTE9Tcnl6OWFEcmNHN1dEMjJuUDNtOWdrRlVDLWVKM0ZmTFZRVy1GZnowM0RWNEtvT2dHdUFNSDBNRDBPTFlDUGlROTRmYkZwdDVIRXhCVExIeVNkcTFzaWdkSE04VG5Xa0QwWWhwaW13Z0doajBFYURwUXVwVUYzQ0pSWg?oc=5",
+   "terbit_utc": "2026-12-21T08:39:48Z",
    "topik": [
     "Ekonomi & keuangan",
-    "AI & teknologi",
-    "Kerja & masyarakat"
+    "AI & teknologi"
    ],
    "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
+   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
   },
   {
    "judul": "What Hong Kong’s new five-year plan reveals about the future of global intermediary hubs",
@@ -856,15 +866,26 @@
    "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
   },
   {
-   "judul": "Finland is aiming for the world's best digital financial literacy by 2030. Here's how it will do it",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0dzcTd4b2xBeXl1eE9OVnRkaFhqUFZad1k0OHBvbjRuNWt6RTl3aGZLOHByTE9Tcnl6OWFEcmNHN1dEMjJuUDNtOWdrRlVDLWVKM0ZmTFZRVy1GZnowM0RWNEtvT2dHdUFNSDBNRDBPTFlDUGlROTRmYkZwdDVIRXhCVExIeVNkcTFzaWdkSE04VG5Xa0QwWWhwaW13Z0doajBFYURwUXVwVUYzQ0pSWg?oc=5",
+   "judul": "HPE CEO Antonio Neri: What’s next for hybrid AI and how leaders can prepare for 2027",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0ZZNHhXbUJXcElHdjNJNVdBZDUyZ1Y5TzBqNGpPcXVfbFN4UlFVSl9WN3BVYkNoMnAxUDluV3VqZmRhTDJ3dk5falhGUTNxcGV4VXN6S05RWkllU0E2SFhsQU5icjlPQVA5dUV4bVJaYXZXMWNtQ2pTdmZvVlJBSXRCV2puQndrY1dKX2xES2hRWEUteUlnVi14MHM4X2tu?oc=5",
    "terbit_utc": "2026-12-21T08:00:00Z",
    "topik": [
-    "Ekonomi & keuangan",
     "AI & teknologi"
    ],
    "jenis": "artikel",
-   "pertama_dilihat_utc": "2026-12-27T11:34:12Z"
+   "pertama_dilihat_utc": "2026-12-21T23:26:27Z"
+  },
+  {
+   "judul": "The next AI breakthrough in financial services isn’t a model — it’s how we work with AI",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREs5MlJhUFJ5dDlMZVZDbHRIWXR0ejl6ZzlkTjJOOVE5WlgyRUxoOEhNOUpGeWNhU0F3ZlNfRUhFa0lHOERGRGIzajVPU3NlcUU3NF9ObHdUY1JqeVJQTXNGSXpSZ1d2aTZsUnMxWU5YWTZnY0RjWkRWZWVxSkNjRVloS1daQm9qazd5R3FFZWduVXdhWXc1V2ZRMDc0TkJsT0NPQjVPQl90dnB5OGRBN0EtYk8ydkE?oc=5",
+   "terbit_utc": "2026-12-21T08:00:00Z",
+   "topik": [
+    "Ekonomi & keuangan",
+    "AI & teknologi",
+    "Kerja & masyarakat"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
   },
   {
    "judul": "The 1:1,000 wealth adviser: How agentic AI can scale professional financial advice",
@@ -948,6 +969,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-23T11:38:02Z"
+  },
+  {
+   "judul": "Why successful leaders are compassionate",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVmYyUWlMajdsT1NTdXBDcUMwSjA2dmFxNGlGVlM5N0dJRGMtS0hjSkNkVHhfQUJlbEtLeHpMVW5sQzJvTzJIRkRqOHZqdDdwRHdBMzBGMFRtMTJ6UWVQMHY3WlhKczQ2RlAzakFvM19zZDN2bnBDN2FnQnNDVEczZDdBUkNOSDI0V0E?oc=5",
+   "terbit_utc": "2026-12-20T11:05:32Z",
+   "topik": [
+    "Lainnya"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2027-01-02T03:03:58Z"
   },
   {
    "judul": "3 things that make a job great",
@@ -3441,6 +3472,16 @@
    ],
    "jenis": "artikel",
    "pertama_dilihat_utc": "2026-12-23T23:28:41Z"
+  },
+  {
+   "judul": "The Blue Miracle: Why Water Shapes Our Future",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45NlBBUHNaWDhESDRIOVlEWTI4TnRaOGFzbE5wa01mMEkwSHBQc3hORlpUYnRfaVI4UzlfUXRicGVXRFpwTzd5VEJCcjZpU0R5R3lIMHNPeDVaYlk?oc=5",
+   "terbit_utc": "2026-12-08T08:00:00Z",
+   "topik": [
+    "Iklim & energi"
+   ],
+   "jenis": "artikel",
+   "pertama_dilihat_utc": "2027-01-02T03:03:58Z"
   },
   {
    "judul": "4 ways Africa’s digital growth can benefit everyone",
